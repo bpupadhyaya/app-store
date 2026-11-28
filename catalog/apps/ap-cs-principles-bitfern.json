@@ -1,0 +1,98 @@
+{
+  "slug": "ap-cs-principles-bitfern",
+  "name": "CS Principles AP: Bitfern",
+  "subtitle": "AP CS Principles: labs, mocks",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "offline"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "CS Principles AP: Bitfern teaches AP Computer Science Principles the way a good teacher would: short lessons, hands-on labs and practice questions that explain…",
+  "longDescription": "CS Principles AP: Bitfern teaches AP Computer Science Principles the way a good teacher would: short lessons, hands-on labs and practice questions that explain every answer.\n\nBitfern follows the five big ideas of the course: Creative Development, Data, Algorithms and Programming, Computer Systems and Networks, and Impact of Computing. All 35 topics are here, with 528 original practice questions covering 66 learning objectives.\n\n### Learn Your Way\n- Classical view: the course in syllabus order.\n- Real-World view: the same content as missions and builds taken from real situations.\n- Switch at any time. Your progress is shared, and both views adapt to you.\n- Pin and reorder topics, set a focus and an exam date, and keep one plan across both views.\n\n### Practice That Teaches\n- Every answer comes with a full explanation, right or wrong, and step-by-step working for code and calculations.\n- Adaptive sets that follow your weak spots, plus spaced review of questions you missed.\n- Questions with code use the same pseudocode style as the exam reference sheet, as text or as blocks.\n- Single-select, reading-passage and select-two questions.\n- Timed mock exams that follow the weights of the five big ideas.\n\n### Labs\n- Binary and bits, compression, a pseudocode playground with step-through, binary search, network and packets, and parallel speedup.\n\n### Create Task Planner\n- Understand what the Create performance task and its four written responses ask, tick off a self-check list and practise the related objectives. Bitfern never writes or checks your work.\n\n### More\n- Exact coverage screen against the course description.\n- A curriculum map to GCSE, A Level and IB Computer Science.\n- Text size from 50% to 300%, designed for phones and tablets.\n- Works offline.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bitfern.html",
+  "releasedAt": "2026-11-28",
+  "updatedAt": "2026-11-28",
+  "version": "1.0.0",
+  "icon": "assets/apps/ap-cs-principles-bitfern/icon-512.png",
+  "hero": "assets/apps/ap-cs-principles-bitfern/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/ap-cs-principles-bitfern/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/ap-cs-principles-bitfern/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/ap-cs-principles-bitfern/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/ap-cs-principles-bitfern/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/ap-cs-principles-bitfern/shot-5.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/ap-cs-principles-bitfern/shot-6.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/ap-cs-principles-bitfern/shot-7.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/ap-cs-principles-bitfern/shot-8.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/ap-cs-principles-bitfern/tablet-1.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/ap-cs-principles-bitfern/tablet-2.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/ap-cs-principles-bitfern/tablet-3.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/ap-cs-principles-bitfern/tablet-4.webp",
+      "device": "tablet",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/cs-principles-ap-bitfern/id6839530694",
+    "bundleId": "com.equalinformation.bitfern.app",
+    "appleId": "6839530694"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": ""
+  },
+  "related": []
+}
