@@ -46,6 +46,26 @@
       "src": "assets/apps/optimization-for-ml-gradvale/shot-4.webp",
       "device": "phone",
       "caption": ""
+    },
+    {
+      "src": "assets/apps/optimization-for-ml-gradvale/tablet-1.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/optimization-for-ml-gradvale/tablet-2.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/optimization-for-ml-gradvale/tablet-3.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/optimization-for-ml-gradvale/tablet-4.webp",
+      "device": "tablet",
+      "caption": ""
     }
   ],
   "ios": {
@@ -57,5 +77,6 @@
   "android": {
     "status": "soon",
     "url": ""
-  }
+  },
+  "hero": "assets/apps/optimization-for-ml-gradvale/hero.webp"
 }

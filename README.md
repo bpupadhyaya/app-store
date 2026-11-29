@@ -30,6 +30,12 @@ git add catalog assets && git commit -m "catalog: <slug>" && git push     # CI v
 ```
 `ingest-app.mjs` reads command-center `docs/tasks/publish-program/STATUS.md`, `play-packets/<slug>.md`, `docs/tasks/<SLUG>-STORE-TEXT.md`, the app's `publish-program/assets/<slug>/store*/` art (icon, feature graphic, iphone/ipad shots), probes the App Store lookup and the Play URL, optimises images (webp, resized) and writes `catalog/apps/<slug>.json` after schema validation. Hand-edited fields (editorial, related, tags, accent, categories) survive re-runs. Use `--dry` to preview, `--no-probe` offline. Review the printed summary; fix gaps by editing the JSON. A nightly Action runs `refresh-store-status.mjs --write` so live/soon flips automatically.
 
+## Filling missing media (`tools/ingest-from-asc.mjs`)
+`--only <text>` limits EVERY mode (add, `--fill-media`, `--fill-tablet`, cached runs) to apps whose name, slug or bundle id contains `<text>`; use the full bundle id to be exact. Nothing else is read, fetched or rewritten.
+- `--fill-media` fills EMPTY screenshots and a missing hero on existing entries (ASC art first, else the app repo's store art); a missing hero with no iPad/feature art is composed by `tools/compose-hero.py` from the app's own phone shots (no new text or claims).
+- `--fill-tablet` (with `--fill-media`) also adds up to 4 tablet shots to LIVE apps that have none (ASC iPad set, else repo iPad art).
+- Fill modes also touch non-live entries that lack media; always commit only the live apps you intend, or run per app with `--only`.
+
 ## Images, OG, i18n
 - `tools/lib/images.mjs`: webp width variants (320/640/960/1440; icons 96/192/384) with `srcset`/`sizes`, lazy loading, blur-up placeholders; per-app Open Graph JPEG (1200x630, hero + icon + name) rendered with headless Chrome + ffmpeg. Needs `cwebp`; without it originals are served and the default OG image is used. Generated files are cached in `.cache/` (gitignored; cached in CI).
 - Sources in `assets/` stay small; variants exist only in `dist/`.

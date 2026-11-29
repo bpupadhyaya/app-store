@@ -50,6 +50,26 @@
       "src": "assets/apps/lsat-prep-syllogra/shot-5.webp",
       "device": "phone",
       "caption": ""
+    },
+    {
+      "src": "assets/apps/lsat-prep-syllogra/tablet-1.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/lsat-prep-syllogra/tablet-2.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/lsat-prep-syllogra/tablet-3.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/lsat-prep-syllogra/tablet-4.webp",
+      "device": "tablet",
+      "caption": ""
     }
   ],
   "ios": {
@@ -62,5 +82,6 @@
     "status": "soon",
     "url": "",
     "package": "com.equalinformation.syllogra.app"
-  }
+  },
+  "hero": "assets/apps/lsat-prep-syllogra/hero.webp"
 }

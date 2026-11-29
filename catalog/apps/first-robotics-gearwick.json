@@ -57,6 +57,26 @@
       "src": "assets/apps/first-robotics-gearwick/shot-5.webp",
       "device": "phone",
       "caption": ""
+    },
+    {
+      "src": "assets/apps/first-robotics-gearwick/tablet-1.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/first-robotics-gearwick/tablet-2.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/first-robotics-gearwick/tablet-3.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/first-robotics-gearwick/tablet-4.webp",
+      "device": "tablet",
+      "caption": ""
     }
   ],
   "ios": {
@@ -69,5 +89,6 @@
     "status": "soon",
     "url": "",
     "package": "com.equalinformation.gearwick.app"
-  }
+  },
+  "hero": "assets/apps/first-robotics-gearwick/hero.webp"
 }

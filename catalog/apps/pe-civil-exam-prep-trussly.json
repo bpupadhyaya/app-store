@@ -49,6 +49,26 @@
       "src": "assets/apps/pe-civil-exam-prep-trussly/shot-5.webp",
       "device": "phone",
       "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-civil-exam-prep-trussly/tablet-1.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-civil-exam-prep-trussly/tablet-2.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-civil-exam-prep-trussly/tablet-3.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-civil-exam-prep-trussly/tablet-4.webp",
+      "device": "tablet",
+      "caption": ""
     }
   ],
   "ios": {
@@ -61,5 +81,6 @@
     "status": "soon",
     "url": "",
     "package": "com.equalinformation.trussly.app"
-  }
+  },
+  "hero": "assets/apps/pe-civil-exam-prep-trussly/hero.webp"
 }

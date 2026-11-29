@@ -46,6 +46,26 @@
       "src": "assets/apps/machine-learning-lossmere/shot-4.webp",
       "device": "phone",
       "caption": ""
+    },
+    {
+      "src": "assets/apps/machine-learning-lossmere/tablet-1.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/machine-learning-lossmere/tablet-2.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/machine-learning-lossmere/tablet-3.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/machine-learning-lossmere/tablet-4.webp",
+      "device": "tablet",
+      "caption": ""
     }
   ],
   "ios": {
@@ -58,5 +78,6 @@
     "status": "soon",
     "url": "",
     "package": "com.equalinformation.lossmere.app"
-  }
+  },
+  "hero": "assets/apps/machine-learning-lossmere/hero.webp"
 }

@@ -49,6 +49,26 @@
       "src": "assets/apps/usmle-step-2-ck-prep-vignetta/shot-5.webp",
       "device": "phone",
       "caption": ""
+    },
+    {
+      "src": "assets/apps/usmle-step-2-ck-prep-vignetta/tablet-1.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/usmle-step-2-ck-prep-vignetta/tablet-2.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/usmle-step-2-ck-prep-vignetta/tablet-3.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/usmle-step-2-ck-prep-vignetta/tablet-4.webp",
+      "device": "tablet",
+      "caption": ""
     }
   ],
   "ios": {
@@ -61,5 +81,6 @@
     "status": "soon",
     "url": "",
     "package": "com.equalinformation.vignetta.app"
-  }
+  },
+  "hero": "assets/apps/usmle-step-2-ck-prep-vignetta/hero.webp"
 }

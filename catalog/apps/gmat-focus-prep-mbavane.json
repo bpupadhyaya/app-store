@@ -50,6 +50,26 @@
       "src": "assets/apps/gmat-focus-prep-mbavane/shot-5.webp",
       "device": "phone",
       "caption": ""
+    },
+    {
+      "src": "assets/apps/gmat-focus-prep-mbavane/tablet-1.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/gmat-focus-prep-mbavane/tablet-2.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/gmat-focus-prep-mbavane/tablet-3.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/gmat-focus-prep-mbavane/tablet-4.webp",
+      "device": "tablet",
+      "caption": ""
     }
   ],
   "ios": {
@@ -62,5 +82,6 @@
     "status": "soon",
     "url": "",
     "package": "com.equalinformation.mbavane.app"
-  }
+  },
+  "hero": "assets/apps/gmat-focus-prep-mbavane/hero.webp"
 }

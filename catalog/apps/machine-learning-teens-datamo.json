@@ -46,6 +46,26 @@
       "src": "assets/apps/machine-learning-teens-datamo/shot-4.webp",
       "device": "phone",
       "caption": ""
+    },
+    {
+      "src": "assets/apps/machine-learning-teens-datamo/tablet-1.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/machine-learning-teens-datamo/tablet-2.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/machine-learning-teens-datamo/tablet-3.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/machine-learning-teens-datamo/tablet-4.webp",
+      "device": "tablet",
+      "caption": ""
     }
   ],
   "ios": {
@@ -57,5 +77,6 @@
   "android": {
     "status": "soon",
     "url": ""
-  }
+  },
+  "hero": "assets/apps/machine-learning-teens-datamo/hero.webp"
 }

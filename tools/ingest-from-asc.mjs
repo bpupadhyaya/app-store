@@ -20,10 +20,12 @@ import { monetizationFor } from './lib/monetization.mjs';
 const argv = process.argv.slice(2);
 const opt = k => { const i = argv.indexOf('--' + k); return i > -1 ? argv[i + 1] : undefined; }, flag = k => argv.includes('--' + k);
 const DRY = flag('dry');
+const ONLY_MATCH = str => !opt('only') || str.toLowerCase().includes(opt('only').toLowerCase()); // --only <substring of name/bundle/slug>
 const OPS = process.env.RELEASE_OPS || path.join(os.homedir(), 'coding_common/pvt/release-ops');
 const WORK = path.join(os.homedir(), 'coding_common/pvt/studio-work');
 const accounts = (opt('accounts') || 'company,personal').split(',');
 const INCLUDE_PREPARE = new Set((opt('include-prepare') || 'com.equalinformation.game-lightbend.app').split(','));
+const FILL_TABLET = flag('fill-tablet'); // with --fill-media: also add up to 4 tablet shots (ASC iPad set, else repo iPad art) to LIVE apps that have none
 const FILL = flag('fill-media'); // --fill-media: only fill EMPTY screenshots / missing hero of existing entries (never overwrites or deletes)
 const APPS = path.join(ROOT, 'catalog/apps');
 const CACHE = path.join(ROOT, '.cache/asc'); fs.mkdirSync(CACHE, { recursive: true });
@@ -37,7 +39,7 @@ const cwebp = spawnSync('which', ['cwebp']).status === 0;
 const existing = fs.readdirSync(APPS).filter(f => f.endsWith('.json')).map(f => ({ ...JSON.parse(fs.readFileSync(path.join(APPS, f), 'utf8')), _f: f }));
 const byBundle = new Map(), bySlug = new Map(), byName = new Map();
 for (const a of existing) { if (a.ios?.bundleId) byBundle.set(a.ios.bundleId, a); bySlug.set(a.slug, a); for (const n of [a.name, a.name.split(':').pop(), a.name.split(' - ')[0]]) byName.set(norm(n), a); }
-const FILLB = new Set(existing.filter(a => !(a.screenshots || []).length && a.ios?.bundleId).map(a => a.ios.bundleId));
+const FILLB = new Set(existing.filter(a => (!(a.screenshots || []).length || (FILL_TABLET && a.ios?.status === 'live' && !a.screenshots.some(x => x.device === 'tablet'))) && a.ios?.bundleId).map(a => a.ios.bundleId));
 const findExisting = (bundle, name, slug) => byBundle.get(bundle) || bySlug.get(slug) || [name, name.split(':').pop(), name.split(' - ')[0]].map(n => byName.get(norm(n))).find(Boolean);
 
 // ---- category mapping (ASC category ids -> catalog category ids)
@@ -65,6 +67,7 @@ async function loadAccount(acct) {
   const out = [];
   for (const a of apps) {
     const cf = path.join(CACHE, `${a.id}.json`);
+    if (opt('only') && !ONLY_MATCH(a.attributes.name + a.attributes.bundleId)) continue; // --only: never touch (or even return) other apps, cached or not
     if (!flag('refresh') && fs.existsSync(cf)) { const c = JSON.parse(fs.readFileSync(cf, 'utf8')); if (!(FILL && FILLB.has(c.bundle) && !c.sets)) { out.push(c); continue; } }
     const name = a.attributes.name, bundle = a.attributes.bundleId;
     if (opt('only') && !(name + bundle).toLowerCase().includes(opt('only').toLowerCase())) continue;
@@ -229,7 +232,9 @@ if (FILL) {
   const filled = [], still = [];
   for (const a of existing) {
     const p = path.join(APPS, a._f); const cur = JSON.parse(fs.readFileSync(p, 'utf8'));
-    if ((cur.screenshots || []).length && cur.hero) continue;
+    if (!ONLY_MATCH(`${cur.name} ${cur.slug} ${cur.ios?.bundleId || ''}`)) continue;
+    const hasTablet = (cur.screenshots || []).some(x => x.device === 'tablet');
+    if ((cur.screenshots || []).length && cur.hero && (hasTablet || !FILL_TABLET)) continue;
     const adir = path.join(ROOT, 'assets/apps', cur.slug), arel = `assets/apps/${cur.slug}`; let src = '';
     const shots = [], rec = asc.get(cur.ios?.bundleId); let heroSrc;
     const needShots = !(cur.screenshots || []).length, needHero = !cur.hero;
@@ -250,8 +255,18 @@ if (FILL) {
         const pad = ART_PAD.map(x => imgs(path.join(d, x))).find(x => x.length); const h = fg || pad?.[0];
         if (h && !DRY) { try { let c = h; if (!fg) { c = path.join(TMP, 'hc.png'); const dim = execFileSync('sips', ['-g', 'pixelWidth', h], { encoding: 'utf8' }).match(/(\d+)\s*$/)[1]; execFileSync('sips', ['--cropToHeightWidth', String(Math.round(dim * 9 / 16)), dim, h, '--out', c], { stdio: 'ignore' }); } fs.mkdirSync(adir, { recursive: true }); toWebp(c, path.join(adir, 'hero.webp'), 1600, 74); heroSrc = 'repo'; } catch { } } }
     }
+    // tablet shots (live apps only): ASC iPad set first, else the repo's iPad store art
+    const tabs = [];
+    if (FILL_TABLET && cur.ios?.status === 'live' && !hasTablet && !DRY) {
+      const tb = (rec?.sets || []).find(x => /IPAD/.test(x.type) && x.shots.length);
+      if (tb) for (const [i, x] of tb.shots.slice(0, SHOTS).entries()) { try { const w = 800, h = Math.round(w * x.height / x.width); toWebp(await imgDl(tpl(x.templateUrl, w * 2, h * 2, 'jpg'), path.join(TMP, `t${i}.jpg`)), path.join(adir, `tablet-${i + 1}.webp`), 800, 72); tabs.push(`${arel}/tablet-${i + 1}.webp`); } catch { } }
+      if (!tabs.length && rd) { const dir = ART_PAD.map(x => path.join(WORK, rd, x)).find(x => imgs(x).length >= 2); if (dir) for (const [i, f] of imgs(dir).slice(0, SHOTS).entries()) { fs.mkdirSync(adir, { recursive: true }); toWebp(f, path.join(adir, `tablet-${i + 1}.webp`), 800, 72); tabs.push(`${arel}/tablet-${i + 1}.webp`); } }
+    }
+    // hero fallback: compose from the app's own existing phone shots (no new claims)
+    if (needHero && !heroSrc && !DRY) { const have = (shots.length ? shots : (cur.screenshots || []).filter(x => x.device === 'phone').map(x => x.src)).slice(0, 3); const abs = have.map(x => path.join(ROOT, x)).filter(f => fs.existsSync(f)); if (abs.length >= 2) { try { fs.mkdirSync(adir, { recursive: true }); execFileSync('python3', [path.join(ROOT, 'tools/compose-hero.py'), path.join(adir, 'hero.webp'), ...abs], { stdio: 'ignore' }); heroSrc = 'composed'; } catch { } } }
     let ch = [];
-    if (shots.length && needShots) { cur.screenshots = shots.map(s => ({ src: s, device: 'phone', caption: '' })); ch.push(`${shots.length} shots (${src})`); }
+    if (tabs.length) { cur.screenshots = [...(cur.screenshots || []), ...tabs.map(x => ({ src: x, device: 'tablet', caption: '' }))]; ch.push(`${tabs.length} tablet shots`); }
+    if (shots.length && needShots) { cur.screenshots = [...shots.map(s => ({ src: s, device: 'phone', caption: '' })), ...(cur.screenshots || []).filter(x => x.device === 'tablet')]; ch.push(`${shots.length} shots (${src})`); }
     if (heroSrc && needHero) { cur.hero = `${arel}/hero.webp`; ch.push('hero'); }
     if (ch.length) { if (!DRY) fs.writeFileSync(p, JSON.stringify(cur, null, 2) + '\n'); filled.push(`${cur.slug}: ${ch.join(', ')}`); }
     if (needShots && !shots.length) still.push(`${cur.slug} [ios=${cur.ios.status}] ${rd ? 'repo ' + rd + ' has no store-composed iPhone art' : 'no repo/ASC art'}`);

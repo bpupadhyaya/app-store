@@ -46,6 +46,26 @@
       "src": "assets/apps/data-science-basics-datawren/shot-4.webp",
       "device": "phone",
       "caption": ""
+    },
+    {
+      "src": "assets/apps/data-science-basics-datawren/tablet-1.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/data-science-basics-datawren/tablet-2.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/data-science-basics-datawren/tablet-3.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/data-science-basics-datawren/tablet-4.webp",
+      "device": "tablet",
+      "caption": ""
     }
   ],
   "ios": {
@@ -58,5 +78,6 @@
     "status": "soon",
     "url": "",
     "package": "com.equalinformation.datawren.app"
-  }
+  },
+  "hero": "assets/apps/data-science-basics-datawren/hero.webp"
 }
