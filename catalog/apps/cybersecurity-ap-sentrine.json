@@ -1,0 +1,69 @@
+{
+  "slug": "cybersecurity-ap-sentrine",
+  "name": "Cybersecurity AP: Sentrine",
+  "subtitle": "Cybersecurity adaptive labs",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "ap-exam",
+    "cyber",
+    "network-security",
+    "firewall",
+    "phishing",
+    "encryption",
+    "study",
+    "quiz",
+    "mock-exam",
+    "hash",
+    "passwords"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Study AP Cybersecurity in course order or by defending real-life scenarios. Both views adapt to your answers. Explanations after every question, offline.",
+  "longDescription": "Both views adapt to you. Study the AP Cybersecurity syllabus in course order, or switch to Real World and build defences in guided missions. In each view your answers, labs and missions change what comes next, a miss links to its fix, and the app says why.\n\n### Coverage You Can Check\nBuilt against the College Board AP Cybersecurity Course and Exam Description effective Fall 2026: all 79 learning objectives across the 5 units, with lesson cards for each of the 335 essential knowledge statements. 679 original questions (at least 8 per objective) plus 27 items built on shared sources. The Coverage screen lists every objective and links to practice. The questions are ours, not College Board items.\n\n### After Every Answer\nSee why the best answer is right, why your choice was not, why the other options miss, the key idea and the lesson to revisit. Calculations and rule tracing add numbered steps.\n\n### Learn By Doing\nTen self-contained simulations with invented data: firewall rule order, Linux file permissions, sign-in log alerts, phishing warning signs, risk rating, network zones, physical security, passwords, toy keys and file integrity. Nothing connects to or tests a real device or network. This app teaches defence.\n\n### Exam Practice\nA starting check, unit tests, a half-length paper and three full 60-question papers with source-based sets and a timer. Four invented Device Security Analysis desks ask you to read a policy, firewall rules, file permissions and a log. Their scoring checklists are our own. Results are practice feedback, not a predicted AP score.\n\n### Your Plan\nPin topics or missions, reorder them, choose a focus and set your exam date. Your plan and progress carry across both views. Text can be sized from 50 to 300 percent, and tablets get multi-pane layouts. Study works offline.\n\n### About the Course and Exam\nAP Cybersecurity is newly launched. The published 2027 exam date is Wednesday 5 May 2027. Check current dates and requirements with your school and AP Central.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sentrine.html",
+  "supportUrl": "https://equalinformation.com/app-support-sentrine.html",
+  "releasedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "version": "1.0",
+  "icon": "assets/apps/cybersecurity-ap-sentrine/icon-512.webp",
+  "hero": "assets/apps/cybersecurity-ap-sentrine/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/cybersecurity-ap-sentrine/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/cybersecurity-ap-sentrine/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/cybersecurity-ap-sentrine/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/cybersecurity-ap-sentrine/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/cybersecurity-ap-sentrine/id6839842587",
+    "bundleId": "com.equalinformation.sentrine.app",
+    "appleId": "6839842587"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.sentrine.app"
+  },
+  "related": []
+}

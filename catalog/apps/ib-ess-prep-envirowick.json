@@ -1,0 +1,68 @@
+{
+  "slug": "ib-ess-prep-envirowick",
+  "name": "IB ESS Prep: Envirowick",
+  "subtitle": "IB ESS SL/HL practice",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "revision",
+    "quiz",
+    "ecology",
+    "sustainability",
+    "climate",
+    "biodiversity",
+    "systems",
+    "paper-1",
+    "paper-2",
+    "investigation"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Revise IB Environmental Systems and Societies your way: adaptive quizzes, real-world builds, simulation labs and timed mock papers. SL and HL clearly marked.",
+  "longDescription": "IB ESS Prep: Envirowick helps you revise IB Environmental Systems and Societies at Standard Level and Higher Level. It follows the current subject guide (first assessment 2026) and marks every HL-only unit clearly, so SL learners can hide it.\n\nLearn your way\n- Two views of the same course: Classical follows the syllabus order, Real-World turns it into missions such as planning a wetland restoration or advising a fishery. Switch at any time; your progress is shared.\n- Adaptive practice: every quiz and mock paper updates a mastery map, and the app suggests what to revise next, brings back weak points at spaced intervals and links each mistake to the right lesson.\n- Organise your own plan: pin and reorder topics, set an exam month, filter by topic or level and keep a saved study plan.\n\nUnderstand, do not just memorise\n- More than 1,100 original questions across all eight topics and the three HL lenses (law, economics, ethics), each with a full explanation: why the answer is right, why every other option is wrong, the key idea, and numbered step-by-step working for calculations.\n- Lessons with key terms and real-world cases from public sources.\n- Nine simulation labs with sliders and live charts: carbon cycle feedback, population growth, energy pyramids, predator and prey, eutrophication, ecological footprint, a simple climate energy balance, Simpson diversity and pollution strategies.\n- Timed mock papers and extended-response practice with marking plans.\n- An honest Coverage screen with exact counts and what was checked, and an optional Other boards map to related content in AP, GCSE and A Level courses.\n\nFree and Plus\nThe free part includes all lessons, half of the questions for every unit, several labs, two mock papers and a week of planning. Envirowick Plus is one optional monthly subscription (cancel any time in your account settings) that unlocks the rest.\n\nIndependent study aid. Not affiliated with or endorsed by the International Baccalaureate Organization. Lessons, questions and simulations are original and simplified for learning; check your current subject guide. The individual investigation and practical work are done in class.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ib-ess-envirowick.html",
+  "supportUrl": "https://equalinformation.com/app-support-ib-ess-envirowick.html",
+  "releasedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.0",
+  "icon": "assets/apps/ib-ess-prep-envirowick/icon-512.webp",
+  "hero": "assets/apps/ib-ess-prep-envirowick/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/ib-ess-prep-envirowick/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/ib-ess-prep-envirowick/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/ib-ess-prep-envirowick/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/ib-ess-prep-envirowick/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/ib-ess-prep-envirowick/id6839815843",
+    "bundleId": "com.equalinformation.ibessenvirowick.app",
+    "appleId": "6839815843"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.ibessenvirowick.app"
+  },
+  "related": []
+}
