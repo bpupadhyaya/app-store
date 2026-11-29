@@ -30,29 +30,39 @@
   "supportUrl": "https://bpupadhyaya.github.io/app-support-plainmoney.html",
   "releasedAt": "2026-09-22",
   "updatedAt": "2026-11-17",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "icon": "assets/apps/plainmoney/icon-512.webp",
   "hero": "assets/apps/plainmoney/hero.webp",
   "screenshots": [
     {
       "src": "assets/apps/plainmoney/shot-1.webp",
       "device": "phone",
-      "caption": ""
+      "caption": "No accounts, no bank linking"
     },
     {
       "src": "assets/apps/plainmoney/shot-2.webp",
       "device": "phone",
-      "caption": ""
+      "caption": "Know what is left until payday"
     },
     {
       "src": "assets/apps/plainmoney/shot-3.webp",
       "device": "phone",
-      "caption": ""
+      "caption": "See where your paycheck goes"
     },
     {
       "src": "assets/apps/plainmoney/shot-4.webp",
       "device": "phone",
-      "caption": ""
+      "caption": "Practical money tools"
+    },
+    {
+      "src": "assets/apps/plainmoney/shot-5.webp",
+      "device": "phone",
+      "caption": "How big a cushion do you need?"
+    },
+    {
+      "src": "assets/apps/plainmoney/shot-6.webp",
+      "device": "phone",
+      "caption": "Safety guides, always free"
     }
   ],
   "ios": {
