@@ -1,0 +1,69 @@
+{
+  "slug": "math-grade-12-yondarc",
+  "name": "Math Grade 12: Yondarc",
+  "subtitle": "Math Grade 12 and Precalculus",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "algebra",
+    "trigonometry",
+    "vectors",
+    "matrices",
+    "conics",
+    "polar",
+    "parametric",
+    "limits",
+    "probability",
+    "statistics",
+    "money"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Math Grade 12 in a flight-planning room: two personalized views, two 3D workbenches and step-by-step working for precalculus, statistics and money modelling.",
+  "longDescription": "Math Grade 12 for a US fourth year: precalculus math with statistics and finance math modelling, set in a mission-control flight-planning room.\n\n### Two Views, Both Personalized\nClassical keeps syllabus order. Each answer changes the plan: a miss brings a new question (from an easier level where one exists) or a repair of the skill underneath, correct work moves to harder levels, and a mastered skill returns after three days for a delayed check.\nReal-World is thirteen builds. Your design choices decide which subsystems are installed, which data you work with and what you solve. A weak foundation adds a briefing, a fault turns the part red and brings a repair order, and strong skills go straight to a solo order.\n\n### What Is Inside\n84 skills and 2,688 multiple-choice questions. After each answer: the key idea, numbered working, how to rule a choice out and a link to the lesson.\nFunctions, vectors, matrices, trigonometry, complex numbers, conics, parametric and polar curves, polynomial and rational functions, exponentials and logarithms, sequences and series, limits readiness, probability, statistics, and financial modelling.\nSeven workbenches drawn in code: two in 3D (trajectory table and cone slicer), plus beacon phase wheel, risk radar, approach scope, matrix workbench and money runway.\nSector pre-flight checks, sector checks and mock papers.\nA Coverage screen listing every mapped standard.\nA text size slider from 50% to 300%, read aloud with your device voice, portrait and landscape, and a side rail on large screens.\nA parent and teacher area with progress and next steps, behind a parental check.\n\n### Pathway\nThe US has no single national fourth-year course. This app maps the Common Core high-school (+) standards, selected statistics, probability and modelling standards, and the content items of Texas Precalculus strands 2 to 5. Limits and personal-finance topics beyond those are added by this pathway. England labels are indicative. IB levels are not verified. No teacher has reviewed the questions. It is not affiliated with or endorsed by any standards body, school or exam board, and it predicts no grade.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free; see the store listing for ads and subscription details",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-yondarc.html",
+  "supportUrl": "https://equalinformation.com/app-support-yondarc.html",
+  "releasedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "version": "1.0",
+  "icon": "assets/apps/math-grade-12-yondarc/icon-512.webp",
+  "hero": "assets/apps/math-grade-12-yondarc/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/math-grade-12-yondarc/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/math-grade-12-yondarc/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/math-grade-12-yondarc/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/math-grade-12-yondarc/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/math-grade-12-yondarc/id6840202697",
+    "bundleId": "com.equalinformation.yondarc.app",
+    "appleId": "6840202697"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.yondarc.app"
+  },
+  "related": []
+}

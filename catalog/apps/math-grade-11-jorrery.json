@@ -1,0 +1,68 @@
+{
+  "slug": "math-grade-11-jorrery",
+  "name": "Math Grade 11: Jorrery",
+  "subtitle": "Math: Algebra 2, tides, orbits",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "high-school",
+    "polynomial",
+    "logarithm",
+    "trigonometry",
+    "statistics",
+    "function",
+    "series",
+    "rational",
+    "exponent",
+    "quiz"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Math Grade 11 for Algebra 2: a course view and build projects, both personalised by your answers. Tide basin, orrery and 12 modelling labs.",
+  "longDescription": "Math for Grade 11, the US Algebra 2 pathway. Both views are personalised: your answers reorder the syllabus plan in the Almanac and the build projects in the Field Station, send a miss straight to its repair lesson, and bring weak skills back for review.\n\nTHE ALMANAC (course view)\n• 57 skills in seven units: complex numbers and polynomials; rational and radical functions; trigonometric functions; modelling with functions; exponentials and logarithms; sequences and series; statistics and inference\n• A short lesson and worked example for each skill, and 684 practice questions (348 of them in the free part) with explanations and numbered steps\n• Quiz lengths of 4, 8 or 12 questions, unit tests and two practice papers\n• Pin a skill, put a unit first, and see why each next step is suggested\n\nTHE FIELD STATION (real-world view)\n15 builds that cover the 57 skills. Set up a tide gauge, drive an orrery arm, aim a sampling probe, load a buoy, time a battery service, design a survey and more. The value you enter is wired into the machine, so a wrong one shows up as a wrong curve, a missed target or an overloaded hull. Your design choice changes the numbers you solve.\n\n### Observatory and Labs\nInteractive 3D tide basin and orrery drawn on the device, plus 12 modelling labs: complex plane, zeros and shapes, rational functions, false roots, unit circle, tides, feasible regions, half-life and logs, series, the normal curve, sampling spread and label shuffling.\n\n### For Parents and Guardians\nA free area behind a grown-up check: progress by unit, suggestions for how to help even without a maths background, cited sleep and screen-use guidance, subscriptions and settings.\n\n### Level Labels and Sources\nSkills carry Common Core codes with US, England and International Baccalaureate level labels. England labels are partly checked; IB labels are not verified. The skill list is our reading of the traditional Algebra 2 pathway; state and school outlines differ. The formal conditional-probability rules (HSS.CP) are not included, and the Common Core Appendix A course allocation has not been checked.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free; see the store listing for ads and subscription details",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-jorrery.html",
+  "supportUrl": "https://equalinformation.com/app-support-jorrery.html",
+  "releasedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.0",
+  "icon": "assets/apps/math-grade-11-jorrery/icon-512.webp",
+  "hero": "assets/apps/math-grade-11-jorrery/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/math-grade-11-jorrery/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/math-grade-11-jorrery/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/math-grade-11-jorrery/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/math-grade-11-jorrery/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/math-grade-11-jorrery/id6840202295",
+    "bundleId": "com.equalinformation.jorrery.app",
+    "appleId": "6840202295"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.jorrery.app"
+  },
+  "related": []
+}

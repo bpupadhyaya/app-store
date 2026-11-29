@@ -1,0 +1,70 @@
+{
+  "slug": "ib-digital-society-wiremoot",
+  "name": "IB Digital Society: Wiremoot",
+  "subtitle": "IB Digital Society revision",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "ib",
+    "diploma",
+    "sl",
+    "hl",
+    "quiz",
+    "concepts",
+    "contexts",
+    "data",
+    "ethics",
+    "algorithms",
+    "networks",
+    "media"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Two ways into the course, syllabus and real-world cases, both led by your own answers. Independent study aid; the official IB guide was not used.",
+  "longDescription": "IB Digital Society revision with two ways in: a Syllabus view and a Real-World view of cases. In both, your own answers decide what comes next, what returns for review and what to repair first.\n\n### Please Know First\nWiremoot is independent. The International Baccalaureate Organization did not make or endorse it. The official IB guide was not used to build it: the topic list was put together from openable third-party outlines of the course, so official coverage is not claimed. Check your teacher's guidance and the current guide.\n\n### What Is Inside\n- 107 course points in 26 topics: foundations, concepts, content, contexts and the HL challenges and interventions\n- 856 original questions, each followed by an explanation of the answer and of the other choices; the calculation items show numbered steps\n- 16 Real-World cases with decisions, evidence checks chosen from your weak points and a planning task\n- 6 hands-on benches: sampling, loan fairness, network failure, feed ranking, intervention scoring and an inquiry cube\n- 4 practice papers of our own with self-marking guides (they are not IB papers)\n- Coverage list, spaced review, a plan you can pin and reorder, SL or HL\n- An optional curriculum map pointing to similar ideas in GCSE, A Level and AP\n- Text size from 50 to 300 percent, portrait and landscape, iPhone and iPad\n- Lessons and questions work without a connection\n\n### Your Data\nA first-run screen explains optional usage sharing, with a switch (off by default in the EEA, UK and Switzerland). Diagnostic reports and feedback are sent only when you press Send. See the Privacy Policy for what is collected and how to ask for deletion.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-wiremoot.html",
+  "supportUrl": "https://equalinformation.com/support-wiremoot.html",
+  "releasedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.0",
+  "icon": "assets/apps/ib-digital-society-wiremoot/icon-512.webp",
+  "hero": "assets/apps/ib-digital-society-wiremoot/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/ib-digital-society-wiremoot/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/ib-digital-society-wiremoot/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/ib-digital-society-wiremoot/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/ib-digital-society-wiremoot/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/ib-digital-society-wiremoot/id6840202186",
+    "bundleId": "com.equalinformation.ibdigitalsocietywiremoot.app",
+    "appleId": "6840202186"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.ibdigitalsocietywiremoot.app"
+  },
+  "related": []
+}

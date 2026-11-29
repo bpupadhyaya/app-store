@@ -1,0 +1,69 @@
+{
+  "slug": "math-grade-8-rivetally",
+  "name": "Math Grade 8: Rivetally",
+  "subtitle": "Bridges, rail, linear maths",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "mathematics",
+    "8th",
+    "algebra",
+    "functions",
+    "pythagoras",
+    "gradient",
+    "slope",
+    "equations",
+    "exponents",
+    "geometry",
+    "year-9"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Grade 8 maths by building: set gradients, trusses and track, run the test trolley, and let your own work choose what comes next.",
+  "longDescription": "Grade 8 maths in a bridge-and-rail yard. Two views, Classical (syllabus) and Real-World (build), and in both of them your own work decides what comes next: the slip you made, the span you have not yet built, the re-check that is now due.\n\n### Classical: the Drawing Register\n- 33 drawings, one for each US Common Core grade 8 standard at its lowest published level\n- Short rule notes, a worked example you uncover step by step, and four help cards per drawing\n- Six-question checks whose level moves with your answers\n- An explanation and step-by-step working after each question\n- A plan that says why it suggests something, with pins and your own order\n- Practice papers written for this app\n\n### Real-World: the Works Yard\n- 33 works orders, each with two site versions and three inspection grades\n- Design gradients, track, trusses, piers, signals, junctions and test trains by setting the numbers\n- A 3D model and a matching drawing change as you design\n- Run the test trolley: it stops at the first broken rule and points to the matching help card\n- Built spans join your own railway line\n\n### What Is Inside the Maths\nRational and irrational numbers, exponents, roots, scientific notation, linear equations, pairs of equations, gradient and proportional graphs, functions, transformations, congruence and similarity, angle facts, Pythagoras, distance, volumes of cylinders, cones and spheres, scatter plots, fitted lines and two-way tables.\n\nDrawings are tagged for US, England and IB readers. We matched the England tags ourselves from the published key stage programmes, and nobody has checked the IB tags. Rivetally is organised on the US grade 8 standards, not on a complete England or IB syllabus.\n\n### For Grown-Ups\nAdults get their own corner, opened with a short number puzzle that small children are unlikely to solve. In it: what the learner has covered, what to try next, notes on screen use, plus the privacy and plan settings. Everything runs without a connection, there are no accounts, and the app never transmits anything to us on its own.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rivetally.html",
+  "supportUrl": "https://equalinformation.com/app-support-rivetally.html",
+  "releasedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "version": "1.0",
+  "icon": "assets/apps/math-grade-8-rivetally/icon-512.webp",
+  "hero": "assets/apps/math-grade-8-rivetally/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/math-grade-8-rivetally/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/math-grade-8-rivetally/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/math-grade-8-rivetally/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/math-grade-8-rivetally/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/math-grade-8-rivetally/id6840176853",
+    "bundleId": "com.equalinformation.rivetally.app",
+    "appleId": "6840176853"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.rivetally.app"
+  },
+  "related": []
+}
