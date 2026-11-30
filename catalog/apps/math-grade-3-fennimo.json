@@ -1,0 +1,68 @@
+{
+  "slug": "math-grade-3-fennimo",
+  "name": "Math Grade 3: Fennimo",
+  "subtitle": "Math Grade 3 and Year 4",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "maths",
+    "multiplication",
+    "division",
+    "fractions",
+    "time",
+    "area",
+    "arithmetic",
+    "times-tables",
+    "practice",
+    "elementary"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Run a travelling fair and learn Grade 3 maths: 83 stops, 18 build jobs, a picture and a step-by-step explanation for every answer.",
+  "longDescription": "Grade 3 and Year 4 maths, built around a travelling fair. Both views adapt to the learner: the Classical view follows the course in order and changes what comes next with each answer, and the Real-World view puts the learner in charge of the fair, where design choices decide what gets built and which problems follow.\n\nEvery answer, right or wrong, gets a step-by-step explanation with a picture. After a wrong answer you see what differed from the right one, can take a short fix-it walk-through, and meet the idea again later.\n\n### What Is Inside\n- 83 practice stops across multiplication and division, number, add and subtract, fractions and decimals, time, measures and money, area and perimeter, graphs and data, shape and position.\n- Matched to the US Common Core Grade 3 standards (33 of 33 listed) and the England national curriculum Year 4 (42 of 42 listed). Every stop shows its US, England and IB level; IB is not verified.\n- 18 build jobs in the Real-World view, four practice papers and unit quizzes. One paper is a tables check: 25 multiplications up to 12 x 12, 6 seconds each (a grown-up can switch the clock off). It is our own practice, not a government check.\n- Hands-on 3D: rope off crates, load the wheel, deal from the barrow, set the clock tower, pin ribbons on a number line, weigh, plot and peg on a grid, draw your own four-sided shape.\n- A Coverage screen that lists every matched point with your progress, search, filters and practice buttons.\n- Read-aloud questions, text size from 50% to 300%, large touch targets, phone and tablet layouts.\n- A grown-up area behind a written sum, with progress, how to help, screen-use information and sources.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free; see the store listing for ads and subscription details",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-math-grade-3-fennimo.html",
+  "supportUrl": "https://equalinformation.com/app-support-math-grade-3-fennimo.html",
+  "releasedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "version": "1.0",
+  "icon": "assets/apps/math-grade-3-fennimo/icon-512.webp",
+  "hero": "assets/apps/math-grade-3-fennimo/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/math-grade-3-fennimo/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/math-grade-3-fennimo/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/math-grade-3-fennimo/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/math-grade-3-fennimo/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/math-grade-3-fennimo/id6840274197",
+    "bundleId": "com.equalinformation.fennimo.app",
+    "appleId": "6840274197"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.fennimo.app"
+  },
+  "related": []
+}
