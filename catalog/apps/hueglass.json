@@ -27,8 +27,8 @@
   "ageRating": "4+",
   "privacyUrl": "https://equalinformation.com/privacy-hueglass.html",
   "supportUrl": "https://equalinformation.com/app-support-hueglass.html",
-  "releasedAt": "2026-11-06",
-  "updatedAt": "2026-11-06",
+  "releasedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
   "version": "1.0.0",
   "icon": "assets/apps/hueglass/icon-512.png",
   "hero": "assets/apps/hueglass/hero.webp",
@@ -66,8 +66,8 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/hueglass-colour-mix-puzzle/id6831039724",
     "appleId": "6831039724",
     "bundleId": "com.equalinformation.hueglass.app"
   },

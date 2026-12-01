@@ -27,8 +27,8 @@
   "ageRating": "4+",
   "privacyUrl": "https://equalinformation.com/privacy-bobwave.html",
   "supportUrl": "https://equalinformation.com/app-support-bobwave.html",
-  "releasedAt": "2026-11-06",
-  "updatedAt": "2026-11-06",
+  "releasedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
   "version": "1.0.0",
   "icon": "assets/apps/bobwave/icon-512.png",
   "hero": "assets/apps/bobwave/hero.webp",
@@ -66,8 +66,8 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/bobwave/id6830949571",
     "appleId": "6830949571",
     "bundleId": "com.equalinformation.bobwave.app"
   },

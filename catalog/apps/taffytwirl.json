@@ -27,8 +27,8 @@
   "ageRating": "4+",
   "privacyUrl": "https://equalinformation.com/privacy-taffytwirl.html",
   "supportUrl": "https://equalinformation.com/app-support-taffytwirl.html",
-  "releasedAt": "2026-11-06",
-  "updatedAt": "2026-11-06",
+  "releasedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
   "version": "1.0.0",
   "icon": "assets/apps/taffytwirl/icon-512.png",
   "hero": "assets/apps/taffytwirl/hero.webp",
@@ -66,8 +66,8 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/taffytwirl-taffy-fold-puzzle/id6831052039",
     "appleId": "6831052039",
     "bundleId": "com.equalinformation.taffytwirl.app"
   },
