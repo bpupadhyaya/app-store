@@ -1,0 +1,70 @@
+{
+  "slug": "quantum-computing-qubane",
+  "name": "Quantum Computing: Qubane",
+  "subtitle": "Qubits, circuits, algorithms",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "quantum",
+    "qubit",
+    "circuit",
+    "bloch",
+    "shor",
+    "grover",
+    "entanglement",
+    "error-correction",
+    "learn",
+    "physics",
+    "computing",
+    "course"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Learn quantum computing with 3D Bloch spheres, circuits and entanglement labs, adaptive quizzes and worked problems, in your own order or by building projects.",
+  "longDescription": "Quantum Computing: Qubane is an interactive course that takes you from the first qubit to error correction and recent developments, with its own explanations, worked examples and problems.\n\n### Two Ways to Learn, One Progress Record\n- Classical view: 13 chapters plus appendices in syllabus order, from linear algebra and circuits to the Fourier transform, search, noise, error correction and information theory.\n- Real-world view: 12 build projects with 68 steps, such as a qubit bench and a teleportation link. Theory arrives when a build step needs it.\n\n### Learning That Adapts to You\n- A diagnostic (12 questions, or all 36) sets a starting point for each chapter.\n- Quizzes pick easier or harder questions from your answers, and missed questions come back.\n- The next-section suggestion follows the prerequisite map and points to a shaky prerequisite first.\n- Explanations open in a large panel while you keep your place.\n\n20 INTERACTIVE 3D LABS\nBloch sphere, circuit builder, interferometer, entanglement and CHSH, teleportation and dense coding, oracle algorithms, Fourier phase wheels, phase estimation, Shor, amplitude amplification, noise channels, stabilizer syndromes, surface-code lattice, entropy, BB84 key exchange, qubit platforms, classical cost, Trotter error, distance between states and a variational loop. Each lab shows live readouts, a second-method check, a challenge and its sources. 6 labs are free (Bloch sphere, circuit builder, interferometer, oracle algorithms, classical cost and Trotter error); the other 14 need a subscription. They are teaching simulations, not quantum hardware.\n\nWHAT IS INSIDE (exact counts)\n- 124 sections\n- 416 worked examples\n- 1,549 quiz questions\n- 1,789 practice problems with Given, Plan, Calculate and Check solutions\n- 342 cited sources, each with an entry in the app and a link to read it\n\nThe content is checked by automated tests. No outside reviewer has audited it, so check anything you rely on against the cited sources. The topic order follows a standard graduate textbook; the app is not affiliated with or endorsed by its authors or publisher.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-quantum-computing-qubane.html",
+  "supportUrl": "https://equalinformation.com/support.html",
+  "releasedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "version": "1.0.0",
+  "icon": "assets/apps/quantum-computing-qubane/icon-512.webp",
+  "hero": "assets/apps/quantum-computing-qubane/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/quantum-computing-qubane/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/quantum-computing-qubane/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/quantum-computing-qubane/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/quantum-computing-qubane/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/quantum-computing-qubane/id6840540816",
+    "bundleId": "com.equalinformation.course-quantum-computing.app",
+    "appleId": "6840540816"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.course-quantum-computing.app"
+  },
+  "related": []
+}

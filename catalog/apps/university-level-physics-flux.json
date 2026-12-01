@@ -1,0 +1,69 @@
+{
+  "slug": "university-level-physics-flux",
+  "name": "University Level Physics: Flux",
+  "subtitle": "3D sims, builds and quizzes",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "mechanics",
+    "electromagnetism",
+    "optics",
+    "quantum",
+    "waves",
+    "thermodynamics",
+    "relativity",
+    "calculus",
+    "college",
+    "exam",
+    "stem"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Move physics in 3D: 132 interactive simulations, 44 chapters, boxed step-by-step results and quizzes that adapt to you. Learn in syllabus order or by building.",
+  "longDescription": "Calculus-based university physics with modern physics, built around things you can move. Turn a 3D scene, drag a slider, watch the numbers answer, then work through the mathematics one step at a time.\n\nWHAT IS INSIDE (exact counts for this version)\n- 44 chapters, 293 sections and 729 learning objectives, from units and vectors to particle physics and cosmology\n- 132 interactive 3D simulations with live readouts, source notes and a Challenge button with graded questions\n- 1022 worked examples and 284 derivations, with key and final results boxed\n- 4122 practice problems and 3267 quiz questions with step-by-step explanations\n- 131 real-world builds\n- 479 listed sources and further reading links\n\n### Two Ways Through the Course\nClassical follows syllabus order: lesson, diagram or simulation, equation, worked example, quiz.\nReal-world starts with something to build or explain, such as a range-finder, a coaster or a satellite mission, and brings in each idea when a step needs it.\nSwitch whenever you like. Both views share the same progress.\n\n### It Adapts to You\nA short placement check finds a starting point. Mastery is tracked objective by objective, a next step is suggested from your results, and you choose quizzes of 5, 10, 20 or 40 questions at an easier or harder level. Feedback is encouraging and shows the steps.\n\n### Built for Reading\nTypeset equations, text size from 50 to 300 percent, and layouts for both iPhone and iPad. Lessons, simulations and quizzes work offline. No account and no sign-in: your progress stays on your device.\n\n### Sources You Can Open\nEvery section and every simulation lists its sources. Their full entries are stored in the app; some pages open in a reading window inside the app and the rest in your browser, and both need a connection. Source pages belong to their publishers, and the app is not affiliated with or endorsed by them.\n\n### Please Note\nFlux is a study aid. It does not guarantee any grade or exam result and does not replace a course, an instructor or supervised laboratory work. Simulations are idealised models.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-university-level-physics-flux.html",
+  "supportUrl": "https://equalinformation.com/support.html",
+  "releasedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "version": "1.0.0",
+  "icon": "assets/apps/university-level-physics-flux/icon-512.webp",
+  "hero": "assets/apps/university-level-physics-flux/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/university-level-physics-flux/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/university-level-physics-flux/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/university-level-physics-flux/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/university-level-physics-flux/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/university-level-physics-flux/id6840478426",
+    "bundleId": "com.equalinformation.course-phys-university-level-physics.app",
+    "appleId": "6840478426"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.course-phys-university-level-physics.app"
+  },
+  "related": []
+}

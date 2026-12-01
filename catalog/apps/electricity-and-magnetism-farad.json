@@ -1,0 +1,68 @@
+{
+  "slug": "electricity-and-magnetism-farad",
+  "name": "Electricity & Magnetism: Farad",
+  "subtitle": "3D labs, adaptive E and M",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "electromagnetism",
+    "electricity",
+    "magnetism",
+    "maxwell",
+    "university",
+    "3d-labs",
+    "field-lines",
+    "solenoid",
+    "lorentz",
+    "gauss"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Watch fields, flux and waves in live 3D, then learn the equations. Adaptive questions, step-by-step derivations and real-world builds, each lab checked a…",
+  "longDescription": "Electricity & Magnetism: Farad teaches university electricity and magnetism by letting you see the fields first and then work out the equations.\n\n### What You Get\n- A syllabus of 20 chapters, 116 sections and 348 learning objectives, from vector calculus for fields through electrostatics, conductors and dielectrics, currents, magnetostatics, induction, Maxwell's equations, electromagnetic waves, radiation and relativity, with units and mathematical tools at the end.\n- 64 interactive 3D labs drawn on the GPU, across 19 of the 20 chapters: drag charges and watch field lines, slide a dielectric into a capacitor, push a magnet through a loop, shield a charge with a metal sphere, build a coil, send a pulse down a transmission line, boost into a moving frame and more. Each lab shows a second, independent calculation next to the first, so you can see whether the numbers agree.\n- 1,214 quiz questions and 2,116 practice problems with worked steps, from set-up to challenge.\n- Worked examples and step-by-step derivations in a full-width sheet you can step through, with typeset equations and the results boxed.\n- Adaptive practice: short checks, questions that step from beginner to research level, session lengths you choose, and encouraging feedback. Your mastery map decides what to suggest next.\n- Two views of the same course: Classical follows the syllabus order; Real-world starts from 19 things to build, such as an electroscope, a Gauss gadget, a capacitor design bench or a coil, and brings in the theory when the build needs it. Your progress carries across.\n- References for sections and labs, with web pages opening in a window inside the app.\n- Reading size from 50 to 300 percent, on iPhone and iPad, portrait and landscape.\n\n### About the Content\nThe lessons, questions and builds are written in our own words, with standard references cited. No outside examiner or university has checked them. Farad is a study aid, not a substitute for a course or a textbook, and it gives no guarantee of exam results. Electrical work can be dangerous; the builds use safe, low-energy set-ups only and never mains or high voltage.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-electricity-magnetism-faradix.html",
+  "supportUrl": "https://equalinformation.com/support.html",
+  "releasedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "version": "1.0.0",
+  "icon": "assets/apps/electricity-and-magnetism-farad/icon-512.webp",
+  "hero": "assets/apps/electricity-and-magnetism-farad/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/electricity-and-magnetism-farad/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/electricity-and-magnetism-farad/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/electricity-and-magnetism-farad/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/electricity-and-magnetism-farad/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/electricity-magnetism-farad/id6840478640",
+    "bundleId": "com.equalinformation.course-phys-electricity-magnetism.app",
+    "appleId": "6840478640"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.course-phys-electricity-magnetism.app"
+  },
+  "related": []
+}
