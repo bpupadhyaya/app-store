@@ -25,8 +25,8 @@
   "ageRating": "12+",
   "privacyUrl": "https://equalinformation.com/privacy-bindwell.html",
   "supportUrl": "https://equalinformation.com/app-support-bindwell.html",
-  "releasedAt": "2026-11-08",
-  "updatedAt": "2026-11-08",
+  "releasedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
   "version": "1.0.0",
   "icon": "assets/apps/bindwell/icon-512.png",
   "screenshots": [
@@ -92,8 +92,8 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/pharmacology-bindwell/id6832144498",
     "bundleId": "com.equalinformation.bindwell.app",
     "appleId": "6832144498"
   },
