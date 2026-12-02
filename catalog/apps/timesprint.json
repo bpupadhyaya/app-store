@@ -27,9 +27,9 @@
   "ageRating": "4+",
   "privacyUrl": "https://equalinformation.com/privacy-timesprint.html",
   "supportUrl": "https://equalinformation.com/app-support-timesprint.html",
-  "releasedAt": "2026-11-07",
-  "updatedAt": "2026-11-07",
-  "version": "1.0.0",
+  "releasedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "version": "1.0",
   "icon": "assets/apps/timesprint/icon-512.png",
   "screenshots": [
     {
@@ -94,8 +94,8 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/timesprint-times-tables/id6831882808",
     "bundleId": "com.equalinformation.timesprint.app",
     "appleId": "6831882808"
   },
