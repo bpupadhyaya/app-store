@@ -27,8 +27,8 @@
   "ageRating": "12+",
   "privacyUrl": "https://equalinformation.com/privacy-neuroanatomy-tracts.html",
   "supportUrl": "https://equalinformation.com/app-support-neuroanatomy-tracts.html",
-  "releasedAt": "2026-11-16",
-  "updatedAt": "2026-11-17",
+  "releasedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
   "version": "1.0",
   "icon": "assets/apps/neuroanatomy-axonlume/icon-512.webp",
   "hero": "assets/apps/neuroanatomy-axonlume/hero.webp",
@@ -55,9 +55,10 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "bundleId": "com.equalinformation.neuroanatomy-tracts.app"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/neuroanatomy-axonlume/id6835640758",
+    "bundleId": "com.equalinformation.neuroanatomy-tracts.app",
+    "appleId": "6835640758"
   },
   "android": {
     "status": "soon",
