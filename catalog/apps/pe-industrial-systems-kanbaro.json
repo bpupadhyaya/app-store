@@ -1,0 +1,65 @@
+{
+  "slug": "pe-industrial-systems-kanbaro",
+  "name": "PE Industrial Systems: Kanbaro",
+  "subtitle": "PE Industrial Systems prep",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "operations-research",
+    "queueing",
+    "quality-control",
+    "facility-layout",
+    "lean",
+    "ergonomics",
+    "work-design"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Adaptive practice, plant-floor 3D labs and linked cases for industrial and systems engineers.",
+  "longDescription": "Prepare for the PE Industrial and Systems exam with practice that adapts to your mistakes.\n\nEvery wrong answer is named, linked to the exact teaching section behind it, followed by a worked example and a fresh question of the same kind, and comes back later for spaced review. Two views use the same learner model: the Classical view follows the specification order, and the Real-World view works through linked plant cases where each step builds on the last.\n\nWhat is inside\n- 49 topics across the five knowledge areas: systems engineering, facilities engineering and planning, operations engineering, work design and quality engineering\n- Worked examples, quiz items and practice problems with step-by-step explanations after every answer\n- Three timed mock exams of 85 fresh questions, and eight chained Real-World cases\n- Six 3D labs with a live graph, results and a cross-check: a queue on a plant floor, a facility layout you rearrange, an inventory stock tower, a process capability bench, assembly line balancing and an inventory cost surface\n- A Coverage screen that shows exactly what is taught, which specification it follows and what is not reproduced\n- Text size from 50 to 300 percent, iPad side-by-side layouts and portrait or landscape use\n\nTwo optional monthly subscriptions, Kanbaro Lean Syllabus and Kanbaro Plant Floor, open more of each view. Cancel any time in your Apple Account settings. There is no free trial.\n\nKanbaro is an independent study aid. It is not affiliated with or endorsed by NCEES. NCEES and PE are marks of their owners. Questions are original and no guarantee of an exam result is made.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free; see the store listing for ads and subscription details",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pe-industrial-systems-kanbaro.html",
+  "supportUrl": "https://equalinformation.com/app-support-pe-industrial-systems-kanbaro.html",
+  "releasedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "version": "1.0.0",
+  "icon": "assets/apps/pe-industrial-systems-kanbaro/icon-512.webp",
+  "hero": "assets/apps/pe-industrial-systems-kanbaro/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/pe-industrial-systems-kanbaro/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-industrial-systems-kanbaro/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-industrial-systems-kanbaro/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-industrial-systems-kanbaro/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/pe-industrial-systems-kanbaro/id6840840132",
+    "bundleId": "com.equalinformation.kanbaro.app",
+    "appleId": "6840840132"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.kanbaro.app"
+  },
+  "related": []
+}

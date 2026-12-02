@@ -1,0 +1,68 @@
+{
+  "slug": "pe-environmental-greenvane",
+  "name": "PE Environmental: Greenvane",
+  "subtitle": "Adaptive PE Environmental prep",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "wastewater",
+    "air",
+    "groundwater",
+    "hazardous-waste",
+    "stormwater",
+    "mock-exam",
+    "ncees",
+    "engineering",
+    "study",
+    "simulation"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Practice for the PE Environmental exam that adapts to every slip: named mistakes, repairs, three 80-question mocks, six cases and six 3D labs. Works offline.",
+  "longDescription": "PE Environmental: Greenvane is an independent study app for the NCEES Principles and Practice of Engineering (PE) Environmental exam. It is built around one idea: your own mistakes decide what you study next.\n\nTwo views, both adaptive\nClassical follows the exam specification topic by topic (15 topics in six areas). Real-World follows six chained engineering cases, where each step uses the result of the one before. In both, every wrong answer is named as a specific slip, linked to the section and worked example that explains it, and brought back later as a fresh question on the same pattern.\n\nWhat is inside this version (counted from the app, shown on its Coverage screen)\n- 15 topics, 45 worked examples, 165 quiz questions and 225 practice problems\n- 3 timed practice exams of 80 questions each\n- 6 cases with 29 steps\n- 6 simulation labs, each with a labelled 3D scene you can turn, a live graph, a second calculation route that must agree, a task, cited sources and a short bench quiz: oxygen sag in a river, Gaussian air plume, groundwater drawdown, reactors in series, treatment train and noise dose\n- Typeset formulas with units, step-by-step explanations after every answer, and text zoom for all text and formulas\n\nHonest by design\nEvery numeric answer comes from the app's own solver and is re-checked by a second calculation route when the content is built, and each problem names the constants it uses. A few regulatory values were checked against the eCFR edition dated 2025-12-01; the other constants are recalled from the named references and were not re-fetched. The Coverage screen lists exact counts against the NCEES specification headings; it does not claim that every point is covered. No score or result is predicted or promised.\n\nWorks without an account and offline. A first-run notice explains the study-aid purpose; sharing anonymous usage information is optional and can be turned off at any time. Two optional monthly plans unlock the rest of the material; plan details, terms and cancellation are shown in the app before you subscribe.\n\nGreenvane is not affiliated with, endorsed by or sponsored by NCEES. Questions, solutions and simulations are original practice material and are not official exam content. Figures are indicative and educational, not engineering or regulatory advice.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free; see the store listing for ads and subscription details",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pe-environmental-greenvane.html",
+  "supportUrl": "https://equalinformation.com/app-support-pe-environmental-greenvane.html",
+  "releasedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "version": "1.0",
+  "icon": "assets/apps/pe-environmental-greenvane/icon-512.webp",
+  "hero": "assets/apps/pe-environmental-greenvane/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/pe-environmental-greenvane/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-environmental-greenvane/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-environmental-greenvane/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-environmental-greenvane/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/pe-environmental-greenvane/id6840840199",
+    "bundleId": "com.equalinformation.greenvane.app",
+    "appleId": "6840840199"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.greenvane.app"
+  },
+  "related": []
+}

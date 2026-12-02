@@ -1,0 +1,68 @@
+{
+  "slug": "circuits-and-electronics-gatera",
+  "name": "Circuits & Electronics: Gatera",
+  "subtitle": "Adaptive course with 3D labs",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "circuit-simulator",
+    "schematic",
+    "resistor",
+    "capacitor",
+    "mosfet",
+    "opamp",
+    "transistor",
+    "kirchhoff",
+    "thevenin",
+    "filter"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "From Kirchhoff's laws to logic gates and amplifiers, then to an audio chain you can hear. Both course views adapt to your answers.",
+  "longDescription": "Learn circuits and electronics with a course that adapts to you: the Syllabus view follows course order and bends it around your mistakes, and the Real World view builds six projects, adding detours or skips from what your answers show.\n\nGatera is one continuous introductory course in circuits and electronics, from lumped models and Kirchhoff's laws to BOTH digital gates and analog amplifiers, with the same transistor model carried through, ending in an audio playback chain.\n\n### What Is Inside\n• 18 units and 136 topics, each with a short lesson, formulas, a worked example and a common pitfall\n• 1,388 original questions, including 596 numeric ones, at four levels\n• An explanation after every answer: why it is right, why your choice was not, the key idea and step by step working\n• 13 interactive benches, 7 with 3D views: node voltages, equivalent circuits, gates and noise margins, MOSFET channel, diode, amplifier bias, RC and RLC transients, frequency response, op-amps, clocks, power and an audio chain\n• A Circuit Workbench: place resistors, capacitors, diodes, transistors, op amps, a 555 timer, a regulator, gates and flip-flops, wire them, run DC, transient and frequency analyses, read a meter, scope and parts list, try tolerance and temperature runs, get rating and wiring warnings, and solve graded design challenges. Ideal-model simulation for learning\n• Six real-world builds, from a night light to a playback chain, with design checks and a report you can share\n• Quizzes of 5, 10, 20 or all questions, spaced review, and four timed mock exams\n• A Coverage screen that lists every topic, and a map to related US, UK and IB course topics\n• Text size from 50% to 300%, works offline, on phones, tablets and foldables\n\n### The Topics\nLumped circuits; node and mesh analysis; superposition, Thevenin and Norton; the digital abstraction and Boolean logic; MOSFET switches and gates; nonlinear elements and small-signal analysis; dependent sources and MOSFET amplifiers; capacitors, inductors and first-order transients; digital memory and delay; second-order circuits; sinusoidal steady state and impedance; filters, resonance and Q; op-amp circuits; feedback and oscillators; energy and power; real components and measurement; signals and conversion.\n\n### Gatera Plus\nGatera is an independent study aid. It is not affiliated with any university, examination board or course platform and gives no credit or certificate. The models are simplified and are not engineering advice; do not use the simulator to design mains-powered or safety-critical equipment.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-eng-circuits-electronics.html",
+  "supportUrl": "https://equalinformation.com/app-support-course-eng-circuits-electronics.html",
+  "releasedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "version": "1.0.0",
+  "icon": "assets/apps/circuits-and-electronics-gatera/icon-512.webp",
+  "hero": "assets/apps/circuits-and-electronics-gatera/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/circuits-and-electronics-gatera/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/circuits-and-electronics-gatera/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/circuits-and-electronics-gatera/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/circuits-and-electronics-gatera/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/circuits-electronics-gatera/id6841306091",
+    "bundleId": "com.equalinformation.course-eng-circuits-electronics.app",
+    "appleId": "6841306091"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.course-eng-circuits-electronics.app"
+  },
+  "related": []
+}

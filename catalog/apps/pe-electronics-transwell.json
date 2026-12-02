@@ -1,0 +1,68 @@
+{
+  "slug": "pe-electronics-transwell",
+  "name": "PE Electronics: Transwell",
+  "subtitle": "PE Electronics Controls Comms",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "ncees",
+    "pe",
+    "electrical",
+    "computer",
+    "communications",
+    "licensure",
+    "exam",
+    "op-amp",
+    "signals",
+    "filters"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Prepare for the PE Electrical and Computer: Electronics, Controls, and Communications exam: adaptive syllabus, design cases, 3D benches, 85-question practice…",
+  "longDescription": "PE Electronics: Transwell is an independent study app for the NCEES PE Electrical and Computer: Electronics, Controls, and Communications exam (CBT specification effective April 2026). It teaches every one of the specification's 12 knowledge areas and 51 subtopics, then tests you on them and sends you back to whatever you missed.\n\nTwo ways to study, both adaptive\n- Syllabus Bench follows the specification in order. A learner model tracks your mastery of each subtopic, names the mistake behind each wrong answer, brings weak topics back, and offers \"your next step\" and a spaced review.\n- Design Desk works through eight chained design cases (57 steps): a step counts as applied only when the subtopic behind it is secure, and a weak step sends you back to its prerequisite.\n\nWhat is inside\n- 51 subtopic lessons in original words with 300 boxed, typeset equations.\n- 153 worked examples, each checked by a second, independent method.\n- 510 quiz questions with an explanation for every option and 765 practice problems with numbered, step-by-step solutions.\n- Three timed 85-question practice exams built inside the specification's question ranges, plus a coverage screen with exact counts for every subtopic.\n- Nine labs. Six are rotatable 3D benches with a linked graph, a results panel, a cross-check line and a task to complete: transistor bias on a drain-current surface, feedback poles in the s-plane, a series resonance landscape, an antenna array pattern, filter poles and op-amp gain and bandwidth. The link-budget, modulation and phase-locked-loop labs are 2D.\n- Every answer opens an explanation sheet with the working, why each wrong option fails, and sources.\n- Text size from 50% to 300%, equations included. Works in portrait and landscape; on iPad the index stays beside the page.\n\nSome of the material is included without a plan; the rest is available through two optional monthly subscriptions, Transwell Syllabus Bench and Transwell Design Desk, each renewing until you cancel. Prices are shown in the app before you subscribe. Cancel any time in your Apple account settings.\n\nHonest limits\nTranswell is not affiliated with or endorsed by NCEES. It does not contain released exam items and does not reproduce the NCEES Reference Handbook; standards are cited and linked, never copied. Scores and readiness figures describe your practice only and are not a prediction of an exam result. Study material can contain errors: check anything important against current official references. Not for design or safety decisions.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free; see the store listing for ads and subscription details",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pe-electronics-transwell.html",
+  "supportUrl": "https://equalinformation.com/app-support-pe-electronics-transwell.html",
+  "releasedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "version": "1.0",
+  "icon": "assets/apps/pe-electronics-transwell/icon-512.webp",
+  "hero": "assets/apps/pe-electronics-transwell/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/pe-electronics-transwell/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-electronics-transwell/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-electronics-transwell/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-electronics-transwell/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/pe-electronics-transwell/id6840839537",
+    "bundleId": "com.equalinformation.transwell.app",
+    "appleId": "6840839537"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.transwell.app"
+  },
+  "related": []
+}
