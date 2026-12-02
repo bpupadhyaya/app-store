@@ -28,8 +28,8 @@
   "ageRating": "12+",
   "privacyUrl": "https://equalinformation.com/privacy-preventive-dentistry.html",
   "supportUrl": "https://equalinformation.com/app-support-preventive-dentistry.html",
-  "releasedAt": "2026-11-09",
-  "updatedAt": "2026-11-17",
+  "releasedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
   "version": "1.0",
   "icon": "assets/apps/dentistry-enamelume/icon-512.webp",
   "hero": "assets/apps/dentistry-enamelume/hero.webp",
@@ -56,9 +56,10 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "bundleId": "com.equalinformation.preventive-dentistry.app"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/dentistry-enamelume/id6832826803",
+    "bundleId": "com.equalinformation.preventive-dentistry.app",
+    "appleId": "6832826803"
   },
   "android": {
     "status": "soon",
