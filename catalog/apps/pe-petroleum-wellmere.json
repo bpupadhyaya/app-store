@@ -1,0 +1,68 @@
+{
+  "slug": "pe-petroleum-wellmere",
+  "name": "PE Petroleum: Wellmere",
+  "subtitle": "PE Petroleum exam practice",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "ncees",
+    "engineer",
+    "licensure",
+    "reservoir",
+    "drilling",
+    "nodal-analysis",
+    "decline-curve",
+    "mock",
+    "well-control",
+    "wellbore"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Practice for the NCEES PE Petroleum exam topics: 41 modules, 3 timed mocks, 21 chained field cases and six hands-on 3D labs that adapt to what you miss.",
+  "longDescription": "PE Petroleum exam prep: Wellmere is independent practice for the NCEES Principles and Practice of Engineering exam in Petroleum Engineering. It teaches the specification areas the way a good instructor would: it watches what you get wrong, names the exact mistake, sends you to the right section, and picks what to practise next.\n\nTwo ways to study, both adaptive\n- Classical: follow the specification in order, drilling, production, facilities and reservoirs, with a lesson, a worked example, quizzes and practice for every lettered area.\n- Real-World: work through chained field cases, such as sizing a separator, planning pressure maintenance before the bubble point or deciding whether to pull out of hole on the margin mud. Every step depends on the one before it.\n\nSix 3D labs you can rotate, zoom and break\n- IPR and VLP nodal analysis: change reservoir pressure, tubing and wellhead pressure and watch the operating point move in the well and on the graph.\n- Decline curves, material balance, mud hydraulics at the bit, a well-control kill sheet and PVT, each with a labelled 3D scene, a linked graph, derived numbers with units and a cross-check line.\n\nBuilt for exam preparation\n- 48 lettered specification areas, 41 modules, 410 quiz items, 615 practice items and 123 worked examples, all original.\n- Three timed mock papers of 85 questions with a full review after you finish.\n- A thorough explanation after every answered item, with the steps shown.\n- Equations typeset offline, with text zoom from 50 to 300 percent.\n- A Coverage screen lists every specification area with its exact counts.\n\nWellmere is not affiliated with or endorsed by NCEES. It makes no promise about exam results. It is a study aid, not a design tool: real wells are designed by licensed engineers using site data.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free; see the store listing for ads and subscription details",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-wellmere.html",
+  "supportUrl": "https://equalinformation.com/app-support-wellmere.html",
+  "releasedAt": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "version": "1.0",
+  "icon": "assets/apps/pe-petroleum-wellmere/icon-512.webp",
+  "hero": "assets/apps/pe-petroleum-wellmere/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/pe-petroleum-wellmere/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-petroleum-wellmere/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-petroleum-wellmere/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-petroleum-wellmere/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/pe-petroleum-wellmere/id6840840802",
+    "bundleId": "com.equalinformation.wellmere.app",
+    "appleId": "6840840802"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.wellmere.app"
+  },
+  "related": []
+}

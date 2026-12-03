@@ -24,19 +24,43 @@
   "price": "Free",
   "monetization": "Free core course, optional monthly Plus",
   "ageRating": "4+",
-  "releasedAt": "2026-11-16",
-  "updatedAt": "2026-11-16",
-  "version": "1.0.0",
+  "releasedAt": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "version": "1.0",
   "icon": "assets/apps/spacecraft-systems-solquint/icon-512.png",
   "ios": {
-    "status": "soon",
-    "url": "",
-    "bundleId": "com.equalinformation.course-eng-spacecraft-systems.app"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/spacecraft-systems-solquint/id6838526497",
+    "bundleId": "com.equalinformation.course-eng-spacecraft-systems.app",
+    "appleId": "6838526497"
   },
   "android": {
     "status": "soon",
     "url": "",
     "package": "com.equalinformation.course_eng_spacecraft_systems.app"
   },
-  "related": []
+  "related": [],
+  "screenshots": [
+    {
+      "src": "assets/apps/spacecraft-systems-solquint/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/spacecraft-systems-solquint/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/spacecraft-systems-solquint/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/spacecraft-systems-solquint/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "hero": "assets/apps/spacecraft-systems-solquint/hero.webp"
 }
