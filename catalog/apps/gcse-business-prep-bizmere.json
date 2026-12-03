@@ -27,8 +27,8 @@
   "ageRating": "4+",
   "privacyUrl": "https://equalinformation.com/privacy-gcse-business-bizmere.html",
   "supportUrl": "https://equalinformation.com/app-support-gcse-business-bizmere.html",
-  "releasedAt": "2026-11-25",
-  "updatedAt": "2026-11-25",
+  "releasedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
   "version": "1.0",
   "icon": "assets/apps/gcse-business-prep-bizmere/icon-512.webp",
   "hero": "assets/apps/gcse-business-prep-bizmere/hero.webp",
@@ -55,9 +55,10 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "bundleId": "com.equalinformation.bizmere.app"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/gcse-business-prep-bizmere/id6839115122",
+    "bundleId": "com.equalinformation.bizmere.app",
+    "appleId": "6839115122"
   },
   "android": {
     "status": "soon",
