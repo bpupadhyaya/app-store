@@ -27,7 +27,7 @@
   "privacyUrl": "https://bpupadhyaya.github.io/privacy-akangoldweightdeluxe.html",
   "supportUrl": "https://bpupadhyaya.github.io/app-support-akangoldweightdeluxe.html",
   "releasedAt": "2026-10-30",
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-12-04",
   "version": "1.0.2",
   "icon": "assets/apps/weighmaster-gold-scales/icon-512.webp",
   "hero": "assets/apps/weighmaster-gold-scales/hero.webp",
@@ -54,9 +54,10 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "bundleId": "com.equalinformation.akangoldweightdeluxe.app"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/weighmaster-gold-scales/id6829078486",
+    "bundleId": "com.equalinformation.akangoldweightdeluxe.app",
+    "appleId": "6829078486"
   },
   "android": {
     "status": "soon",

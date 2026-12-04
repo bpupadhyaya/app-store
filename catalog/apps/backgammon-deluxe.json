@@ -17,7 +17,7 @@
   "monetization": "Free with ads, optional monthly ad-free",
   "ageRating": "4+",
   "releasedAt": "2026-11-12",
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-12-04",
   "icon": "assets/apps/backgammon-deluxe/icon-512.png",
   "privacyUrl": "https://equalinformation.com/privacy-backgammondeluxe.html",
   "supportUrl": "https://equalinformation.com/app-support-backgammondeluxe.html",
@@ -54,14 +54,15 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "appleId": "",
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/backgammon-table-tavla-3d/id6823578697",
+    "appleId": "6823578697",
     "bundleId": "com.equalinformation.backgammondeluxe.app"
   },
   "android": {
     "status": "live",
     "url": "https://play.google.com/store/apps/details?id=com.equalinformation.backgammondeluxe.app",
     "package": "com.equalinformation.backgammondeluxe.app"
-  }
+  },
+  "version": "1.0.2"
 }
