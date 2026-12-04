@@ -25,7 +25,7 @@
   "privacyUrl": "https://bpupadhyaya.github.io/privacy-kintsugideluxe.html",
   "supportUrl": "https://bpupadhyaya.github.io/app-support-kintsugideluxe.html",
   "releasedAt": "2026-10-30",
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-12-04",
   "version": "1.0.1",
   "icon": "assets/apps/goldseam-kintsugi-atelier/icon-512.webp",
   "hero": "assets/apps/goldseam-kintsugi-atelier/hero.webp",
@@ -52,9 +52,10 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "bundleId": "com.equalinformation.kintsugideluxe.app"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/goldseam-kintsugi-atelier/id6829063592",
+    "bundleId": "com.equalinformation.kintsugideluxe.app",
+    "appleId": "6829063592"
   },
   "android": {
     "status": "soon",
