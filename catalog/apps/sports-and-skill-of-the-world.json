@@ -26,7 +26,7 @@
   "privacyUrl": "https://equalinformation.com/world-heritage-games-site/privacy/",
   "supportUrl": "https://equalinformation.com/world-heritage-games-site/support/",
   "releasedAt": "2026-10-13",
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-12-04",
   "version": "1.1.0",
   "icon": "assets/apps/sports-and-skill-of-the-world/icon-512.webp",
   "hero": "assets/apps/sports-and-skill-of-the-world/hero.webp",
@@ -53,9 +53,10 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "bundleId": "com.equalinformation.whg.sportsandskilloftheworld"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/sports-skill-of-the-world/id6822325173",
+    "bundleId": "com.equalinformation.whg.sportsandskilloftheworld",
+    "appleId": "6822325173"
   },
   "android": {
     "status": "live",
