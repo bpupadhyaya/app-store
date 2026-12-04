@@ -22,9 +22,9 @@
   "price": "Free",
   "monetization": "Free with ads, optional monthly ad-free",
   "ageRating": "4+",
-  "releasedAt": "2026-11-18",
-  "updatedAt": "2026-11-18",
-  "version": "1.0.0",
+  "releasedAt": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "version": "1.0",
   "icon": "assets/apps/ai-literacy-work-clearpilot/icon-512.png",
   "screenshots": [
     {
@@ -49,8 +49,8 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/ai-at-work-clearpilot/id6837555999",
     "bundleId": "com.equalinformation.clearpilot.app"
   },
   "android": {
