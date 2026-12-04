@@ -1,0 +1,70 @@
+{
+  "slug": "pe-civil-structural-beamwick",
+  "name": "PE Civil Structural: Beamwick",
+  "subtitle": "PE Civil Structural Practice",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "ncees",
+    "professional-engineer",
+    "licensure",
+    "exam",
+    "steel",
+    "concrete",
+    "wind",
+    "seismic",
+    "bridge",
+    "footing",
+    "beam",
+    "column"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Practice for the NCEES PE Civil Structural exam: adaptive syllabus, real-world project cases, eight 3D labs and four 80-question practice exams.",
+  "longDescription": "PE Civil Structural: Beamwick is independent practice for the NCEES PE Civil: Structural exam. It teaches the specification in order, or through chained real-world building and bridge cases, and adapts to what you miss in both.\n\n### Adaptive in Both Views\nSheets follows the exam specification area by area. Site gives you five project cases, 24 connected steps; a miss on a step sends you into the section it rests on and back. In both views a wrong answer is named, linked to a worked example and followed by a fresh question, and your mastery by section decides your next best step.\n\nWHAT IS INSIDE (exact counts for this version)\n- 36 specification sections in five knowledge areas, about 42,000 words of original teaching with key equations\n- 108 worked examples, 464 quiz questions and 612 practice problems\n- 4 practice exams of 80 questions in the specification's area proportions\n- 5 real-world project cases with 24 steps\n- A worked explanation after every answered item, with numbered steps and sources that open in a panel\n- A Coverage screen with exact counts and what has and has not been checked against the standards\n- Reading size from 50 to 300 percent for text and equations\n\n### Eight 3d Labs\nDrag loads and dimensions on 3D models and see each answer computed two separate ways: beam moment and deflection, wind pressure up a building face, column buckling, retaining wall stability, a concrete section at strength, an eccentric bolt group, an off-center footing and a rigid diaphragm twisting.\n\n### Exam Editions\nWritten to the design standards NCEES lists for PE Civil: Structural exams beginning April 2027 (AASHTO LRFD 10th edition, IBC 2024, ASCE 7-22, ACI 318-19, AISC 360-22, NDS 2024 and others). If your exam is earlier it uses older editions and this app is not matched to it. Many code values are marked in the app as not yet checked against the printed standard.\n\n### Important\nBeamwick is not affiliated with or endorsed by NCEES. It does not contain the NCEES Reference Handbook or any NCEES exam question; all problems are original. Figures are for study and are not engineering advice. No pass is promised.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free; see the store listing for ads and subscription details",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pe-civil-structural-beamwick.html",
+  "supportUrl": "https://equalinformation.com/app-support-pe-civil-structural-beamwick.html",
+  "releasedAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "version": "1.0.0",
+  "icon": "assets/apps/pe-civil-structural-beamwick/icon-512.webp",
+  "hero": "assets/apps/pe-civil-structural-beamwick/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/pe-civil-structural-beamwick/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-civil-structural-beamwick/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-civil-structural-beamwick/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-civil-structural-beamwick/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/pe-civil-structural-beamwick/id6840839231",
+    "bundleId": "com.equalinformation.beamwick.app",
+    "appleId": "6840839231"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.beamwick.app"
+  },
+  "related": []
+}

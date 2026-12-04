@@ -1,0 +1,67 @@
+{
+  "slug": "fe-industrial-systems-kaizora",
+  "name": "FE Industrial Systems: Kaizora",
+  "subtitle": "FE Industrial Systems Practice",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "ncees",
+    "exam-prep",
+    "quality",
+    "ergonomics",
+    "queueing",
+    "forecasting",
+    "licensure",
+    "engineering-economics",
+    "operations"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Practice for the NCEES FE Industrial and Systems exam: adaptive syllabus, plant-floor cases, six 3D benches and two 110-question, 6-hour mock papers.",
+  "longDescription": "Kaizora is independent practice for the NCEES Fundamentals of Engineering (FE) Industrial and Systems exam. It follows the published specification: 13 knowledge areas and 47 topics, from engineering economics, probability and statistics, and quality to ergonomics, work design, facilities, supply chains, forecasting and systems engineering.\n\n### Learns What You Miss, in Two Views\nClassical follows the specification in order. Real-World works the same topics through plant-floor cases: a bottleneck line, a control chart that drifts, a project that slips. Both views adapt. A 13-question diagnostic starts your mastery map, every missed item comes back for review on a schedule, and a weak spot sends you to the topic page and a short drill that repairs it.\n\n### Six 3d Benches\nTurn each model with your finger and watch the numbers change: a service line where adding a server collapses the queue, a linear-programming surface with a moving best corner, a control chart that notices a shift, a schedule-risk simulator, a forecasting bench and a work-sampling study. Every bench has a linked graph, a results panel, two independent methods that must agree, a Try this task and a short question.\n\n### What Is Inside\n- 47 topics with teaching pages in our own words: 141 worked examples, 612 quiz questions and 879 practice problems.\n- Two full-length mock papers of 110 questions in 6 hours, with the number of questions per area inside the specification ranges.\n- 8 Real-World cases with 28 numeric steps you type in.\n- A numbered, step-by-step explanation after every answer, in a panel that covers the lower 85 percent of the screen at full width.\n- Sources open inside the app. Text and equations zoom from 50 to 300 percent.\n- A Coverage screen with exact counts for every topic.\n- Made for iPhone and iPad: on iPad a side rail, a list and a detail pane work together in portrait and landscape.\n\n### Honest Limits\nQuestions and solutions were written for this app and checked by computer routines; errors can remain, and nothing here predicts an exam result. Kaizora is not affiliated with or endorsed by NCEES and contains no NCEES questions. The NCEES Reference Handbook is not reproduced.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fe-industrial-systems-kaizora.html",
+  "supportUrl": "https://equalinformation.com/app-support-fe-industrial-systems-kaizora.html",
+  "releasedAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "version": "1.0.0",
+  "icon": "assets/apps/fe-industrial-systems-kaizora/icon-512.webp",
+  "hero": "assets/apps/fe-industrial-systems-kaizora/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/fe-industrial-systems-kaizora/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/fe-industrial-systems-kaizora/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/fe-industrial-systems-kaizora/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/fe-industrial-systems-kaizora/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/fe-industrial-systems-kaizora/id6840838526",
+    "bundleId": "com.equalinformation.kaizora.app",
+    "appleId": "6840838526"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.kaizora.app"
+  },
+  "related": []
+}

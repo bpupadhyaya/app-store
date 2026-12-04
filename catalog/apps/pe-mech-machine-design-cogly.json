@@ -1,0 +1,70 @@
+{
+  "slug": "pe-mech-machine-design-cogly",
+  "name": "PE Mech Machine Design: Cogly",
+  "subtitle": "PE Mech Machine Design Prep",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "ncees",
+    "mechanical",
+    "materials",
+    "gears",
+    "bearings",
+    "fatigue",
+    "licensure",
+    "exam",
+    "shafts",
+    "springs",
+    "stress",
+    "welds"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Prepare for the PE Mechanical Machine Design and Materials exam: adaptive syllabus, design projects, 3D benches, 85-question practice exams.",
+  "longDescription": "PE Mech Machine Design: Cogly is an independent study app for the NCEES PE Mechanical: Machine Design and Materials exam (computer-based specification effective October 2025). It teaches all 6 knowledge areas and 34 topics of the specification, tests you on them and sends you back to whatever you missed.\n\nTwo ways to study, both adaptive\n- Gear Syllabus follows the specification in order. A learner model tracks your mastery of every topic, names the mistake behind each wrong answer, brings weak topics back and offers your next step and a spaced review.\n- Design Shop builds six design projects (34 stages) and three capstone cases. A stage counts as applied only when the topic behind it is secure, and a weak stage sends you back to its prerequisite.\n\nWhat is inside\n- 34 topic lessons in original words with boxed, typeset equations.\n- 102 worked examples, each checked by a second route.\n- 409 quiz questions with a reason for every option and 533 practice problems with numbered, step-by-step solutions.\n- Four timed 85-question practice exams built inside the specification's question ranges, and a coverage screen with exact counts for every topic.\n- Six rotatable 3D benches with a linked graph, a results panel, a cross-check line, a task to complete and a short question: meshing spur gears with Lewis bending stress, a rotating shaft with the Goodman line and S-N curve, a bending beam coloured by moment, a compressing coil spring with its Goodman point, a bolted joint that separates under load, and a rolling bearing with its life curve.\n- Every answer opens an explanation sheet with the working, why each wrong option fails, and sources.\n- Text size from 50% to 300%, equations included. Works in portrait and landscape; on iPad the index stays beside the page.\n\nPart of the material is included without a plan; the rest is available through two optional monthly subscriptions, Cogly Gear Syllabus and Cogly Design Shop, each renewing until you cancel. Prices are shown in the app before you subscribe. Cancel any time in your Apple account settings.\n\nHonest limits\nCogly is not affiliated with or endorsed by NCEES. It does not contain released exam items and does not reproduce the NCEES Reference Handbook; standards are cited and linked, never copied. Scores and readiness figures describe your practice only and are not a prediction of an exam result. Study material can contain errors: check anything important against current official references. Not for design or safety decisions.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free; see the store listing for ads and subscription details",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pe-mech-machine-design-cogly.html",
+  "supportUrl": "https://equalinformation.com/app-support-pe-mech-machine-design-cogly.html",
+  "releasedAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "version": "1.0",
+  "icon": "assets/apps/pe-mech-machine-design-cogly/icon-512.webp",
+  "hero": "assets/apps/pe-mech-machine-design-cogly/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/pe-mech-machine-design-cogly/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-mech-machine-design-cogly/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-mech-machine-design-cogly/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-mech-machine-design-cogly/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/pe-mech-machine-design-cogly/id6840839509",
+    "bundleId": "com.equalinformation.cogly.app",
+    "appleId": "6840839509"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.cogly.app"
+  },
+  "related": []
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "statistics-mastery-datavane",
+  "name": "Statistics Mastery: Datavane",
+  "subtitle": "Statistics Mastery Labs",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "regression",
+    "hypothesis",
+    "anova",
+    "confidence",
+    "sampling",
+    "quality",
+    "homework",
+    "exam",
+    "ap",
+    "college",
+    "data",
+    "tests"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Statistics by solving: 1,529 worked problems, 101 lessons, 7 live 3D labs and a tutor that adapts to you. Classical or Real-World.",
+  "longDescription": "Statistics Mastery: Datavane is a problem-first statistics course that teaches like a patient tutor: it finds out what you know, teaches what you need next, and gives you a very large bank of fully worked problems to practise on.\n\n### Two Ways Through One Course\nClassical follows the syllabus in order: 5 parts, 23 chapters and 101 sections, from data and graphs through probability tools, sampling distributions, estimation and confidence intervals, hypothesis tests, chi-square, ANOVA, regression, correlation, nonparametric tests and statistical process control.\nReal-World starts from things you build or decide, such as a campus survey, a quality-control line, a diagnostic test, an A/B test or a house-price model. Each step opens the lesson it needs when you need it. There are 14 projects, and your progress is shared between the two views.\n\n### Problems, Not Just Reading\n1,529 practice problems at four levels, each with a worked solution. 303 fully worked examples. 1,010 quiz questions with explanations. Every numeric answer was computed in code and checked by a second method.\n\n### A Tutor That Adapts\nDatavane keeps a mastery estimate for every section, shows it as a ring and suggests what to study next. Quiz results decide which material comes next. You choose how long each quiz is: 5, 10, 20, 40 questions or all. Feedback is encouraging and always names the next step. Your progress is stored on your device; optional, anonymous usage sharing can be switched off at any time.\n\n### Interactive 3d Labs\nSeven live 3D labs put a formula beside an independent computation of the same number: a histogram landscape, the binomial turning into the bell curve, a sampling distribution factory with 20,000 samples, confidence-interval coverage, error and power landscapes, a least-squares bowl with a rolling ball, and Bayes tiles. Drag to look around and move the sliders.\n\n### Built to Read and to Check\nEquations are typeset properly and key results are boxed. Tap any worked example for a step-by-step sheet. Every chapter lists its sources (125 citations from 50 distinct textbooks, university courses, standards and landmark papers) and each opens inside the app. Text and formulas zoom from 50 to 300 percent on every reading screen. iPhone and iPad, portrait and landscape, with a side rail and two panes on iPad.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mastery-statistics-datavane.html",
+  "supportUrl": "https://equalinformation.com/app-support-mastery-statistics-datavane.html",
+  "releasedAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "version": "1.0.0",
+  "icon": "assets/apps/statistics-mastery-datavane/icon-512.webp",
+  "hero": "assets/apps/statistics-mastery-datavane/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/statistics-mastery-datavane/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/statistics-mastery-datavane/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/statistics-mastery-datavane/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/statistics-mastery-datavane/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/statistics-mastery-datavane/id6840497896",
+    "bundleId": "com.equalinformation.mastery-statistics.app",
+    "appleId": "6840497896"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.mastery-statistics.app"
+  },
+  "related": []
+}

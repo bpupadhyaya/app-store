@@ -1,0 +1,67 @@
+{
+  "slug": "economics-math-mastery-margin",
+  "name": "Economics Math Mastery: Margin",
+  "subtitle": "Economics Math Mastery Labs",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "calculus",
+    "optimization",
+    "lagrange",
+    "matrix",
+    "elasticity",
+    "microeconomics",
+    "econometrics",
+    "equilibrium",
+    "growth"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "2,435 solved problems, 10 interactive 3D labs and a course that adapts to every answer, from marginal analysis to optimal control.",
+  "longDescription": "Economics Math Mastery: Margin is a problem-rich course in the mathematics of economics. Every idea starts from an economic model, every step is shown, and the course adapts to each answer you give.\n\n### Two Views, One Progress\nClassical: 14 units in syllabus order, from exponents and straight-line markets through derivatives, marginal analysis, growth and discounting, partial derivatives, Lagrange multipliers, matrices and input-output analysis, comparative statics and Kuhn-Tucker, integration and surplus, differential and difference equations, the calculus of variations and optimal control.\nReal-World: eight build-first projects. Price a market and a sales tax, plan a profit-maximising firm, allocate a budget with shadow prices, value a loan, model a three-sector economy, forecast a market's adjustment, build a policy multiplier dashboard and plan the optimal depletion of a resource. Each step opens the lesson it needs, and checkpoints take your real numbers.\n\n### Problems, and More Problems\n- 2,435 problems with full step-by-step solutions: 378 worked problems and 2,057 practice problems in four levels, from Foundation to Challenge\n- 1,511 quiz questions with an explanation sheet after every answer\n- Boxed key equations and typeset mathematics throughout\n- Every worked number is checked by code a second way\n\n### Learns How You Learn\nA short placement quiz sets your starting point in each unit. Each answer updates your mastery, weak sections move to the front of a revisit queue, and quiz results link you to what to study next. Choose the quiz length yourself, or build a test of 5, 10, 20, 40 or any number of questions from one unit, the sections you have read, your weakest sections or the whole course.\n\n### Ten Interactive 3d Labs\nSupply, demand and a tax wedge; the production surface and its budget tangency; a three-sector input-output economy; the cobweb through time; the Hessian curvature explorer; compound growth and the continuous limit; Riemann sums and consumer surplus; IS-LM comparative statics; eigen-directions of a dynamic system; optimal depletion and Hotelling's rule. Each lab shows its answer computed two independent ways.\n\n### Sources You Can Open\nEvery unit lists authoritative textbooks, classic journal papers and university course pages. They open inside the app with Back, Forward and Close.\n\n### Read Your Way\nText size from 50% to 300% on every screen. Designed for iPhone and iPad, portrait and landscape, with a side rail and two panes on iPad.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mastery-economics-math-margin.html",
+  "supportUrl": "https://equalinformation.com/app-support-mastery-economics-math-margin.html",
+  "releasedAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "version": "1.0.0",
+  "icon": "assets/apps/economics-math-mastery-margin/icon-512.webp",
+  "hero": "assets/apps/economics-math-mastery-margin/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/economics-math-mastery-margin/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/economics-math-mastery-margin/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/economics-math-mastery-margin/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/economics-math-mastery-margin/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/economics-math-mastery-margin/id6840498734",
+    "bundleId": "com.equalinformation.mastery-economics-math.app",
+    "appleId": "6840498734"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.mastery-economics-math.app"
+  },
+  "related": []
+}
