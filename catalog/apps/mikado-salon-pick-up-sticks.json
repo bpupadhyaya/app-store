@@ -1,0 +1,67 @@
+{
+  "slug": "mikado-salon-pick-up-sticks",
+  "name": "Mikado Salon: Pick-up Sticks",
+  "subtitle": "Lift one stick, hold steady",
+  "categories": [
+    "puzzle"
+  ],
+  "tags": [
+    "mikado",
+    "lacquered-sticks",
+    "steady-gauge",
+    "mandarin-stick",
+    "coolie",
+    "samurai",
+    "bonze",
+    "stick-tray",
+    "jade-sticks"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Thirty generated tables, a Steady gauge that trembles when you hurry, five stick sets and duels against a computer hand.",
+  "longDescription": "Pick-up sticks goes by many names. In German and French it is Mikado, after the black stick that scores highest, and children have played it on kitchen tables for as long as there have been thin sticks to drop. Mikado Salon is a calm, tactile version for steady hands.\n\nA pile of lacquered sticks lies on felt. Every stick rests on its neighbours the way it would on a real table: a stick is free when nothing lies on it, and the rest stay locked until you clear what is on top. Touch a free stick and drag it clear of the pile; it follows your finger and drops into your tray once it is in the open.\n\nYour hand is not perfectly still. The Steady gauge falls when you hurry and refills when you slow down, and the lower it is, the more the stick trembles. Brush another stick and it glows with strain; push too hard and the pile clatters.\n\nPlay thirty generated tables from a quiet studio to a grand salon of 41 sticks, each with its own goal in a limited number of hands, up to three stars each. Unlock five stick sets: Lacquer, Bamboo, Ivory Resin, Jade and Midnight. The set scores one black Mikado worth 20, two Mandarins worth 10, three Samurai worth 5, five Bonzes worth 3 and thirty Coolies worth 2.\n\nDuel a computer hand at four levels, or pass the device. Free with ads; go ad-free with a monthly pass or earn ad-free time from videos.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free with ads",
+  "ageRating": "4+",
+  "privacyUrl": "https://bpupadhyaya.github.io/privacy-pickupsticksdeluxe.html",
+  "supportUrl": "https://bpupadhyaya.github.io/app-support-pickupsticksdeluxe.html",
+  "releasedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "version": "1.0.2",
+  "icon": "assets/apps/mikado-salon-pick-up-sticks/icon-512.webp",
+  "hero": "assets/apps/mikado-salon-pick-up-sticks/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/mikado-salon-pick-up-sticks/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/mikado-salon-pick-up-sticks/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/mikado-salon-pick-up-sticks/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/mikado-salon-pick-up-sticks/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/mikado-salon-pick-up-sticks/id6829062708",
+    "bundleId": "com.equalinformation.pickupsticksdeluxe.app",
+    "appleId": "6829062708"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.pickupsticksdeluxe.app"
+  },
+  "related": []
+}

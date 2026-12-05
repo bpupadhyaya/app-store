@@ -1,0 +1,69 @@
+{
+  "slug": "signals-mastery-sinca",
+  "name": "Signals Mastery: Sinca",
+  "subtitle": "Signals and Systems Mastery",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "convolution",
+    "fourier",
+    "laplace",
+    "z-transform",
+    "dsp",
+    "filters",
+    "sampling",
+    "spectrum",
+    "engineering",
+    "lti",
+    "aliasing"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "A smart signals and systems course: 49 sections, 763 practice problems, 490 quiz questions, 12 interactive 3D labs, and two ways to learn: syllabus or build…",
+  "longDescription": "Signals Mastery: Sinca is a complete, adaptive course in signals and systems for engineering students and working engineers. Every explanation, worked example and problem was written for this app.\n\n### Two Ways to Learn the Same Course\nClassical follows the syllabus: signals and systems, convolution and LTI systems, the Laplace transform, the z-transform, Fourier series and transforms, sampling, state space and random signals, 9 chapters and 49 sections.\nReal-world is build-first. Pick a project such as an RLC filter builder, a digital filter chain or a spectrum analyser, and each lesson appears at the moment the build needs it. Switch views at any time; your progress is shared.\n\n### It Adapts to You\nA 27-question placement quiz finds your starting point. Quizzes and practice update a mastery map for every section. You choose the length of each quiz. The app recommends what to study next and sends you back to a prerequisite when a topic keeps slipping. Feedback is encouraging and never makes you feel bad about a miss.\n\n### Problems, with Every Step\n490 quiz questions and 763 practice problems across four levels, plus 147 worked examples. Each solution opens in a full-width sheet that reveals the steps one at a time, with a second method for checking. Key results appear in boxed form. Zoom the reading text from 50 to 300 percent.\n\n### Twelve Interactive 3d Labs\nConvolution machine, Fourier synthesis with the Gibbs ripple, a spectrum waterfall, a pole-zero studio, sampling and aliasing, a filter studio, an LTI eigenfunction lab, a Laplace landscape, an FFT butterfly lab, a state-space orbit, a random-signal lab and a signal workbench. Each lab shows its answer two ways, for example a numerical sum against a closed form, and names its source.\n\n### Private By Design\nYour progress stays on your device. Anonymous usage sharing is optional, switchable at any time, and there is no tracking.\n\nSignals Mastery: Sinca is an educational tool. Worked examples are for learning, not for certification or engineering sign-off.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free; see the store listing for ads and subscription details",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mastery-signals-sinca.html",
+  "supportUrl": "https://equalinformation.com/app-support-mastery-signals-sinca.html",
+  "releasedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "version": "1.0.0",
+  "icon": "assets/apps/signals-mastery-sinca/icon-512.webp",
+  "hero": "assets/apps/signals-mastery-sinca/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/signals-mastery-sinca/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/signals-mastery-sinca/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/signals-mastery-sinca/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/signals-mastery-sinca/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/signals-mastery-sinca/id6840499060",
+    "bundleId": "com.equalinformation.mastery-signals.app",
+    "appleId": "6840499060"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.mastery-signals.app"
+  },
+  "related": []
+}
