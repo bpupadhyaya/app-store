@@ -1,0 +1,70 @@
+{
+  "slug": "probability-mastery-chancely",
+  "name": "Probability Mastery: Chancely",
+  "subtitle": "Probability Mastery Labs",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "bayes",
+    "markov",
+    "statistics",
+    "combinatorics",
+    "binomial",
+    "poisson",
+    "normal",
+    "dice",
+    "exam",
+    "homework",
+    "sets",
+    "random"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Probability by solving: 887 worked practice problems, 59 lessons, 6 live 3D labs and quizzes that adapt to you. Classical syllabus or Real-World projects.",
+  "longDescription": "Probability, learned from puzzles. Why is a positive test for a rare illness usually still good news? Chancely lets you answer by counting people in a live 3D scene, then proves it with Bayes' rule. That is the spirit of the whole course: you meet a puzzle first, get the tools you need, and check every result two ways.\n\n### What Is Inside\n8 chapters and 59 sections that run from sets, counting and the axioms through conditional probability, random variables, the binomial, Poisson and normal laws, the law of large numbers, the central limit theorem and Markov chains. Alongside the reading you get 177 worked examples, 887 practice problems with full solutions and 708 quiz questions. Scripts recompute the numbers before each release.\n\n### Choose Your Route\nClassical: the textbook order, chapter by chapter.\nReal-World: eight projects such as auditing a casino game, designing a screening protocol, stocking spare parts, staffing a call centre or ranking a small web. A project calls up each lesson at the moment you need it. One set of progress records covers both routes, so you can switch whenever you like.\n\n### It Learns How You Learn\nStart with a 12-question placement quiz. After that every section carries a mastery ring that rises and fades with your results. Pick the quiz length you want; a wrong answer steps the difficulty down and explains why, and the app suggests what to revisit before moving on. Tone stays kind.\n\n### Six Labs You Can Touch\nCentral limit theorem, binomial turning into Poisson, the law of large numbers, Markov walkers, Monte Carlo darts and Bayes by counting people. Each shows the simulation next to the exact value. Turn the scene with a finger and move the sliders to test your guesses.\n\n### For Careful Readers\nFormulas are typeset and the key results sit in boxes. Each section lists its references, 289 in all (open textbooks, MIT OpenCourseWare and landmark papers), and you can open them without leaving Chancely. Text scales from 50 to 300 percent on every reading screen. The layout adapts to iPhone and iPad, upright or sideways, and iPad shows two panes.\n\n### What Costs What\n29 of the 59 sections in each route are free to study. Chancely Classical Monthly opens everything else in the Classical route. Chancely Real-World Monthly opens everything else in the Real-World route. Subscriptions are charged monthly at the price in your App Store listing and renew until you cancel in your Apple Account settings.\n\nChancely is a study aid. Its screening, gambling and reliability examples are teaching models, not professional advice. Sharing of anonymous usage data is optional and can be turned off at any time.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free; see the store listing for ads and subscription details",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mastery-probability-chancely.html",
+  "supportUrl": "https://equalinformation.com/app-support-mastery-probability-chancely.html",
+  "releasedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "version": "1.0.0",
+  "icon": "assets/apps/probability-mastery-chancely/icon-512.webp",
+  "hero": "assets/apps/probability-mastery-chancely/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/probability-mastery-chancely/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/probability-mastery-chancely/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/probability-mastery-chancely/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/probability-mastery-chancely/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/probability-mastery-chancely/id6840498468",
+    "bundleId": "com.equalinformation.mastery-probability.app",
+    "appleId": "6840498468"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.mastery-probability.app"
+  },
+  "related": []
+}

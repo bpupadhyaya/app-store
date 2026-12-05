@@ -1,0 +1,67 @@
+{
+  "slug": "college-math-mastery-sumly",
+  "name": "College Math Mastery: Sumly",
+  "subtitle": "College Math Mastery Labs",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "algebra",
+    "trigonometry",
+    "precalculus",
+    "conics",
+    "logarithms",
+    "probability",
+    "determinants",
+    "complex-numbers",
+    "series"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Find your level, practise 1,043 problems, build 13 real projects and explore 15 cited 3D labs. Adaptive quizzes you size yourself.",
+  "longDescription": "College Math Mastery: Sumly is a problem-first course that carries you from algebra through trigonometry and conics to a first look at calculus, and it adapts to you as you go.\n\n### Pick Your View\nClassical view: 55 sections in syllabus order, each with theory, three worked examples with a second-method check, a quiz and a practice set at four levels. Real-world view: 13 builds with 91 guided steps (a household budget lab, phone plans and break-even, a dish and headlight designer, tides and sound, surveying a lot, odds, a small graphics engine, box and cable optimisation). Each step tells you which lesson to open when you need it. Switching views keeps one shared progress record.\n\n### A Teacher That Pays Attention\nA placement check of about 18 questions sets your start. After that every quiz and practice answer updates a mastery estimate for each section, decides what to review, and chooses what comes next. You choose how long a test runs: 5, 10, 20 or 40 questions, or a mixed test from what you have studied. Feedback is written to encourage, never to scold.\n\n1,218 PRACTICE PROBLEMS, 554 QUIZ QUESTIONS\nOriginal problems with worked steps in a full-width sheet, and answers that were computed twice by different methods before they reached the app.\n\n15 CITED 3D LABS\nSpin a function surface, slice a cone into conics, drop balls through a Galton board, race series, watch a tangent form, push a matrix through a unit square. Every lab names its source and shows a second-method readout that must agree.\n\n### Sources You Can Open\nEach section lists textbooks, university course pages and reference works. Tap one and it opens inside the app in a panel with Back, Forward and Close. A coverage screen counts exactly what is inside.\n\n### Made for Reading\nTypeset mathematics, boxed key results, text zoom from 50 to 300 percent on every reading screen, and layouts built for iPhone and iPad in both orientations.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mastery-college-math-sumly.html",
+  "supportUrl": "https://equalinformation.com/app-support-mastery-college-math-sumly.html",
+  "releasedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "version": "1.0.0",
+  "icon": "assets/apps/college-math-mastery-sumly/icon-512.webp",
+  "hero": "assets/apps/college-math-mastery-sumly/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/college-math-mastery-sumly/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/college-math-mastery-sumly/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/college-math-mastery-sumly/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/college-math-mastery-sumly/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/college-math-mastery-sumly/id6840498459",
+    "bundleId": "com.equalinformation.mastery-college-math.app",
+    "appleId": "6840498459"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.mastery-college-math.app"
+  },
+  "related": []
+}
