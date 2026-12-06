@@ -1,0 +1,66 @@
+{
+  "slug": "fe-mechanical-torqvane",
+  "name": "FE Mechanical: Torqvane",
+  "subtitle": "Mechanical FE exam practice",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "engineering",
+    "engineer-in-training",
+    "eit",
+    "statics",
+    "thermodynamics",
+    "fluids",
+    "dynamics",
+    "mock-test"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Study by the specification or by building: adaptive practice, 320-minute mocks and 3D labs for FE Mechanical. Not affiliated with or endorsed by NCEES.",
+  "longDescription": "FE Mechanical: Torqvane is independent practice for the NCEES Fundamentals of Engineering (FE) Mechanical exam. Study topic by topic, or work through engineering projects. In both views the app keeps track of what you miss and changes what it puts in front of you next.\n\n### Two Adaptive Views\nSpec order follows the 14 knowledge areas of the specification. A weak topic is brought back with a short repair quiz, a weak prerequisite is repaired first, and missed questions return for review.\nReal-World works through six projects: a gear-drive shaft, a pressure vessel with a bolted cover, a cooling loop with pipe, pump and exchanger, a cantilever beam, a machine mount and a rod trapped between walls. A wrong step sends you to the topic behind it, then back to the step.\n\nWHAT IS INSIDE (exact counts for this version)\n- 108 units: all 101 lettered topics of the July 2020 specification plus 7 supplements\n- 324 worked examples, 1421 quiz questions and 1825 practice problems\n- 3 mock exams of 110 questions with a 320-minute clock, the exam time NCEES states for the FE; the break is not simulated. In each mock 67 questions are not in the topic quizzes; they are the same problem types in all three mocks with different numbers\n- 6 projects with 24 steps, answered with a number and its unit\n- 9 3D labs: bending beam, stress element, gear pair, buckling column, twisting shaft, vibration isolation, heat through a wall, pipe friction and a pressure cylinder\n- An explanation after every answered item\n- Typeset key equations, a mastery map, a readiness estimate and a mistake log\n- Public sources for further study that open inside the app\n- A Coverage screen with the counts, and text size from 50 to 300 percent\n- On iPad, a side rail with a list pane and a working pane in both orientations\n\n### Monthly Plans\nFree: 61 of the 108 units (about the first half of every knowledge area, and the supplements), mock exam 1, three projects, three labs and the diagnostic, with the same adaptive engine. Torqvane Spec Plus (monthly) opens the other 47 topics and mock exams 2 and 3. Torqvane Workshop Plus (monthly) opens projects 4 to 6 and the other six labs. Subscriptions renew monthly until cancelled; cancel any time in your Apple Account settings.\n\n### Important\nNot affiliated with or endorsed by NCEES. All questions are written for this app; no NCEES examination question and no part of the FE Reference Handbook is included. Many constants are textbook values, and the content has had automated checks but no independent expert review. Labs are idealised teaching models, not design tools. The readiness figure is a study estimate. No pass is promised.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/torqvane/privacy.html",
+  "supportUrl": "https://equalinformation.com/torqvane/support.html",
+  "releasedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "version": "1.0.0",
+  "icon": "assets/apps/fe-mechanical-torqvane/icon-512.webp",
+  "hero": "assets/apps/fe-mechanical-torqvane/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/fe-mechanical-torqvane/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/fe-mechanical-torqvane/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/fe-mechanical-torqvane/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/fe-mechanical-torqvane/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/fe-mechanical-torqvane/id6840838573",
+    "bundleId": "com.equalinformation.torqvane.app",
+    "appleId": "6840838573"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.torqvane.app"
+  },
+  "related": []
+}

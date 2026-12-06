@@ -1,0 +1,70 @@
+{
+  "slug": "linear-algebra-mastery-eigen",
+  "name": "Linear Algebra Mastery: Eigen",
+  "subtitle": "Linear Algebra Mastery in 3D",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "matrix",
+    "eigenvalue",
+    "eigenvector",
+    "svd",
+    "determinant",
+    "least-squares",
+    "vector-space",
+    "jordan-form",
+    "lu",
+    "qr",
+    "pca",
+    "rank"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Rigorous linear algebra with 429 worked examples, 2,145 solved practice problems and 14 interactive 3D labs. Adapts to you in a Classical or Real-World view.",
+  "longDescription": "Linear Algebra Mastery: Eigen is a problem-heavy linear algebra course for engineering, data science, physics and computer science students. Every topic gets rigorous theory with full derivations, then far more worked problems and practice than a normal course, so you leave able to compute, prove and apply.\n\n### Problems Until It Sticks\n143 sections in 15 units. Each section has a full explanation, boxed key results, 3 worked examples with a second-method check, 10 adaptive quiz questions and 15 practice problems with complete solutions. That is 429 worked examples, 2,145 practice problems and 1,430 quiz questions, all original, every number recomputed by code a second way.\n\n### From Vectors to Svd\nVectors and geometry, matrix algebra, linear systems and Gaussian elimination, inverses and LU, determinants, vector spaces, linear maps, inner products and least squares, norms and conditioning, eigenvalues, Jordan and rational canonical forms, matrix functions and linear dynamics, duality and quadratic forms, numerical and applied methods (QR algorithm, SVD, pseudoinverse, Markov chains, PCA, circulant matrices) and algebraic foundations.\n\n### Two Views, One Progress Record\nClassical follows the syllabus unit by unit. Real-World starts with 14 things to build, such as a 3D graphics pipeline, a truss stiffness solver, a web ranker, an SVD image compressor and an error-correcting code, and opens each piece of theory when a build step needs it. Switching keeps every score.\n\n### Adapts to You\nA 24-question diagnostic places you. Quizzes climb or drop a level with each answer; you pick 5, 10, 20, 40 or a custom number of questions. A mastery estimate per section sends you to your weakest prerequisite before moving you on, with feedback that explains, never scolds.\n\n14 INTERACTIVE 3D LABS\nDeform a cube with a 3x3 matrix, find the directions a matrix does not turn, watch a sphere become the SVD ellipsoid, move three planes with row operations, see a determinant as signed volume, run power and QR iteration, play coupled oscillators and matrix exponential flows. Every readout is computed by two independent methods.\n\n### Sources You Can Open\nEach unit cites standard textbooks, journal papers and university course pages; tap one to read it inside the app. A Coverage screen gives exact counts and maps the course against the contents of two classic problem-and-solution texts.\n\n### Made for Iphone and Ipad\nA side rail and two-pane layouts on iPad, typeset math that works offline, and text you can scale from 50 to 300 percent on every reading screen.\n\n### Plans\nAbout half of each view is open to everyone. Two optional monthly plans each open the rest of one view: Eigen Classical Monthly and Eigen Real-World Monthly. No trial. Subscriptions renew monthly at the price shown in the app until cancelled in your Apple Account settings at least 24 hours before the period ends.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mastery-linear-algebra-eigen.html",
+  "supportUrl": "https://equalinformation.com/app-support-mastery-linear-algebra-eigen.html",
+  "releasedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "version": "1.0.0",
+  "icon": "assets/apps/linear-algebra-mastery-eigen/icon-512.webp",
+  "hero": "assets/apps/linear-algebra-mastery-eigen/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/linear-algebra-mastery-eigen/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/linear-algebra-mastery-eigen/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/linear-algebra-mastery-eigen/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/linear-algebra-mastery-eigen/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/linear-algebra-mastery-eigen/id6840498024",
+    "bundleId": "com.equalinformation.mastery-linear-algebra.app",
+    "appleId": "6840498024"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.mastery-linear-algebra.app"
+  },
+  "related": []
+}

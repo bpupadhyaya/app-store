@@ -1,0 +1,69 @@
+{
+  "slug": "materials-mastery-stressa",
+  "name": "Materials Mastery: Stressa",
+  "subtitle": "Strength of Materials Mastery",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "mechanics",
+    "stress",
+    "strain",
+    "beam",
+    "torsion",
+    "mohr-circle",
+    "buckling",
+    "fatigue",
+    "statics",
+    "shear",
+    "deflection"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "A smart strength of materials course: 792 practice problems, 51 lessons, 15 interactive 3D labs, and two ways to learn: syllabus order or build first.",
+  "longDescription": "Materials Mastery: Stressa is a course in the strength of materials, taught the way a good teacher would teach it: start where you are, practise, get explanations, and see the physics move.\n\n### Two Ways to Learn the Same Course\nClassical view: 51 sections in syllabus order, from internal forces, stress and strain, through combined stress and Mohr's circle, pressure vessels, torsion, beam bending and shear, deflection, indeterminate beams, columns and buckling, energy methods, to fatigue.\nReal-world view: 10 builds with 52 guided steps, such as a lifting tie rod, a rail gap, a pressure tank, a drive shaft and a floor beam. Each step tells you which section to open, just when you need it. Switching views keeps your progress.\n\n### Adaptive Practice\nQuizzes and practice adjust to you: weak spots return, strong ones move on. 792 practice problems in four levels, 511 quiz questions and 153 worked examples, each worked example cross-checked by a second method. Step-by-step solutions open in a full-width sheet.\n\n15 INTERACTIVE 3D LABS\nTension test, axial bar, Poisson cube, bolted joint, stress concentration plate, pressure vessel, thermal stress, torsion, section properties, shear and moment builder, beam bending, Mohr's circle, yield surfaces, column buckling and fatigue. Each shows its result beside an independent second calculation and cites its formulas.\n\n### Built for Reading\nTypeset mathematics, boxed key results, zoom from 50% to 300%, iPhone and iPad in portrait and landscape, with a bright light theme.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mastery-materials-stressa.html",
+  "supportUrl": "https://equalinformation.com/app-support-mastery-materials-stressa.html",
+  "releasedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "version": "1.0",
+  "icon": "assets/apps/materials-mastery-stressa/icon-512.webp",
+  "hero": "assets/apps/materials-mastery-stressa/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/materials-mastery-stressa/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/materials-mastery-stressa/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/materials-mastery-stressa/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/materials-mastery-stressa/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/materials-mastery-stressa/id6840498342",
+    "bundleId": "com.equalinformation.mastery-materials.app",
+    "appleId": "6840498342"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.mastery-materials.app"
+  },
+  "related": []
+}

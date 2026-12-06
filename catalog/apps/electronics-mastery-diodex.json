@@ -1,0 +1,70 @@
+{
+  "slug": "electronics-mastery-diodex",
+  "name": "Electronics Mastery: Diodex",
+  "subtitle": "Electronics Mastery, 3D labs",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "diode",
+    "transistor",
+    "op-amp",
+    "circuits",
+    "bjt",
+    "mosfet",
+    "semiconductor",
+    "amplifier",
+    "rectifier",
+    "filter",
+    "analog",
+    "spice"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Learn diodes, transistors, op amps and power supplies the way a good teacher would: adaptive quizzes, 12 live labs and twelve circuits to build.",
+  "longDescription": "Electronics Mastery: Diodex is a problem-first electronics course that teaches like a patient tutor: it finds what you already know, teaches what you need next, and gives you a very large bank of fully worked problems.\n\n### Two Ways Through One Course\nClassical follows the syllabus in order: 12 chapters and 93 sections, from semiconductor physics and diodes through bipolar and field-effect transistors, bias design, small-signal amplifiers, frequency response, operational amplifiers, switched-mode power supplies, feedback and oscillators.\nReal-world starts from twelve circuits you build, such as a bench supply, an LED indicator, an audio preamplifier, a sensor front end, a Butterworth filter and a buck converter. Each step opens the lesson it needs when you need it. Progress is shared between the two views.\n\n### Problems, Not Just Reading\n1,578 practice problems at four levels, each with step-by-step solutions. 279 worked examples, each with a second-method check. 1,189 quiz questions with explanations. Every number is computed in code and checked a second way.\n\n### A Tutor That Adapts\nA 24-question placement quiz finds your starting point. Diodex keeps a mastery estimate for every section, shows it as a ring and recommends what to study next. You choose how long each quiz is: 5, 10, 20, 40 questions, the full set or your own number. Feedback is encouraging and always names the next step.\n\n### Live 3d Labs\nTwelve labs put a formula beside an independent computation of the same number: a transistor current surface with its load line, conduction and valence bands bending across a junction, a MOSFET channel pinching off, a pole-zero landscape, a buck converter efficiency map, op-amp circuits on a scope, a cloud of 500 random transistors, oscillators that start from noise. Drag to look around and move the sliders.\n\n### Built to Read and to Check\nEquations are typeset properly and key results are boxed. Tap any worked example for a step-by-step sheet. Every chapter lists its sources (52 citations, including textbooks, landmark papers, MIT OpenCourseWare, data sheets and application notes), and each opens inside the app. Text zooms from 50 to 300 percent. iPhone and iPad, portrait and landscape, with a multi-pane layout on iPad.\n\n### Tell Us\nMark an explanation or a lab as helpful or not, report a problem on a question, or suggest content from the More tab. It is optional.\n\n### For Study\nDiodex is a study aid, not engineering advice. Keep every build at low voltage and never connect your own wiring to mains power. Your progress stays on your device; optional anonymous usage sharing can be switched off at any time.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mastery-electronics-diodex.html",
+  "supportUrl": "https://equalinformation.com/app-support-mastery-electronics-diodex.html",
+  "releasedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "version": "1.0.0",
+  "icon": "assets/apps/electronics-mastery-diodex/icon-512.webp",
+  "hero": "assets/apps/electronics-mastery-diodex/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/electronics-mastery-diodex/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/electronics-mastery-diodex/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/electronics-mastery-diodex/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/electronics-mastery-diodex/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/electronics-mastery-diodex/id6840498212",
+    "bundleId": "com.equalinformation.mastery-electronics.app",
+    "appleId": "6840498212"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.mastery-electronics.app"
+  },
+  "related": []
+}

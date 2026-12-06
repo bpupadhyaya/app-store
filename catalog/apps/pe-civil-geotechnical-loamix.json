@@ -1,0 +1,68 @@
+{
+  "slug": "pe-civil-geotechnical-loamix",
+  "name": "PE Civil Geotechnical: Loamix",
+  "subtitle": "PE Civil Geotechnical Practice",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "professional-engineer",
+    "licensure",
+    "exam",
+    "soil",
+    "foundation",
+    "slope",
+    "seepage",
+    "pile",
+    "liquefaction",
+    "borehole"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "PE Geotech practice: adaptive syllabus or site casebook, seven 3D labs, three 80-question exams. Not affiliated with or endorsed by NCEES.",
+  "longDescription": "PE Civil Geotechnical: Loamix is independent practice for the NCEES PE Civil: Geotechnical exam. Study the specification in order, or work through site cases, and the app adapts to what you get wrong in both.\n\n### Adaptive in Both Views\nSpec Strata follows the exam specification area by area. Site Casebook gives you six ground projects with 34 steps, from a mid-rise foundation to a levee. In both views a wrong answer is explained and tracked: the syllabus view queues it for repair, the casebook opens a short detour, and your mastery by topic decides what is suggested next.\n\nWHAT IS INSIDE (exact counts for this version)\n- 10 knowledge areas and 45 specification topics, about 54,000 words of original teaching with the key relations\n- 136 worked examples, 675 practice problems and 495 quiz questions\n- 3 practice exams of 80 questions in the specification's area proportions, full or half sitting, with a clock\n- 6 site cases with 34 steps\n- An explanation after every answered item; calculation problems show numbered steps with the numbers substituted\n- A Coverage screen with the exact counts and the values not yet confirmed in the cited documents\n- Reading size from 50 to 300 percent for text and equations\n- Side rail and two panes on iPad, and the screen keeps your place when you rotate\n\n### Seven 3d Labs\nTurn labelled soil scenes, watch the live graph and the cross-check line, then try the task: the stress bulb under a footing, Mohr-Coulomb failure in a triaxial test, seepage under a sheet pile, a slip circle by slices, the active wedge behind a wall, load transfer along a pile, and liquefaction triggering with depth.\n\n### Important\nLoamix is not affiliated with or endorsed by NCEES. It does not contain the NCEES Reference Handbook or any NCEES exam question; all problems are original. Soil values and labs are teaching models, not engineering advice or design. No pass is promised.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pe-civil-geotechnical-loamix.html",
+  "supportUrl": "https://equalinformation.com/app-support-pe-civil-geotechnical-loamix.html",
+  "releasedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "version": "1.0.0",
+  "icon": "assets/apps/pe-civil-geotechnical-loamix/icon-512.webp",
+  "hero": "assets/apps/pe-civil-geotechnical-loamix/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/pe-civil-geotechnical-loamix/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-civil-geotechnical-loamix/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-civil-geotechnical-loamix/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-civil-geotechnical-loamix/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/pe-civil-geotechnical-loamix/id6840839057",
+    "bundleId": "com.equalinformation.loamix.app",
+    "appleId": "6840839057"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.loamix.app"
+  },
+  "related": []
+}

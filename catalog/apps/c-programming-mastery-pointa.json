@@ -1,0 +1,70 @@
+{
+  "slug": "c-programming-mastery-pointa",
+  "name": "C Programming Mastery: Pointa",
+  "subtitle": "C Programming Mastery, memory",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "malloc",
+    "undefined-behavior",
+    "data-structures",
+    "debugging",
+    "quiz",
+    "compiler",
+    "struct",
+    "stdio",
+    "c17",
+    "heap",
+    "stack",
+    "arrays"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Learn C by tracing real programs: 1,596 practice problems, 91 lessons and 11 interactive 3D memory labs. Learn in syllabus order or build first.",
+  "longDescription": "Learn C the way working programmers read it: by tracing what the machine does.\n\nC Programming Mastery: Pointa is a complete, adaptive course in C (C17 on a typical 64-bit platform), from bits and bytes to pointers, memory, structures, files, data structures and safe, secure code. The code is checked on a real compiler: 1,566 of the 1,767 listings run cleanly, including a second run under AddressSanitizer and UndefinedBehaviorSanitizer. The rest are there to show compile errors, warnings, sanitizer reports or undefined behaviour (three are fragments that are not compiled).\n\n### Two Ways to Learn, One Progress\n- Classical: 16 chapters and 91 sections in syllabus order.\n- Real-world: build-first projects (41 builds), with just-in-time lessons pulled in when a build needs them.\nSwitch any time; your progress is shared.\n\n### Adaptive From the First Minute\n- A 20-question placement check finds your starting point.\n- Quizzes you size yourself (5, 10, 20, 40 or unlimited) are weighted toward what you are still learning.\n- A recommender picks your next section or build and sends you back to review when answers show a gap.\n- Explanations open in a full-width sheet with step navigation.\n\nWHAT IS INSIDE (counted from this build)\n- 91 sections, each with worked examples and a second-method check\n- 274 worked examples, 1,092 quiz questions, 1,596 practice problems\n- Boxed key results, level-labelled items from recall to challenge\n- A Coverage screen with the exact counts\n\n3D LABS AND A C PLAYGROUND\nEleven simulations replay verified traces of real runs: memory city, pointer arrows, the call stack, struct layout and padding, two's complement and IEEE 754, linked lists and trees, the heap, hash tables, loops, file streams and the build pipeline.\nThe C playground runs a safe subset of C on a simulated memory, one statement at a time, and reports undefined behaviour it can detect: out-of-bounds access, use after free, double free, signed overflow and division by zero.\n\n### Safe C\nA whole track on undefined behaviour, integer overflow, buffer overflows and secure coding that most introductory courses skip.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mastery-c-programming-pointa.html",
+  "supportUrl": "https://equalinformation.com/app-support-mastery-c-programming-pointa.html",
+  "releasedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "version": "1.0.0",
+  "icon": "assets/apps/c-programming-mastery-pointa/icon-512.webp",
+  "hero": "assets/apps/c-programming-mastery-pointa/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/c-programming-mastery-pointa/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/c-programming-mastery-pointa/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/c-programming-mastery-pointa/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/c-programming-mastery-pointa/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/c-programming-mastery-pointa/id6840498104",
+    "bundleId": "com.equalinformation.mastery-c-programming.app",
+    "appleId": "6840498104"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.mastery-c-programming.app"
+  },
+  "related": []
+}

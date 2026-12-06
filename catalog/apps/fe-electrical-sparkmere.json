@@ -1,0 +1,70 @@
+{
+  "slug": "fe-electrical-sparkmere",
+  "name": "FE Electrical: Sparkmere",
+  "subtitle": "Adaptive FE Electrical prep",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "computer",
+    "engineering",
+    "eit",
+    "exam",
+    "circuits",
+    "power",
+    "electronics",
+    "signals",
+    "controls",
+    "mock",
+    "ncees",
+    "ece"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Study in specification order or through chained engineering cases. Quizzes, practice, 320-minute mocks and 3D labs adapt to what you miss.",
+  "longDescription": "Electrical and computer engineering practice that responds to you, in two views you can switch between at any time.\n\n### Classical View\nWork through 75 topics in the order of the FE Electrical and Computer specification. When a quiz goes badly, the app sends you back to the worked examples and then to the prerequisite topic before moving on. When it goes well, you move ahead.\n\n### Real-World View\nSix chained engineering cases, from power-factor correction to a data chain for a temperature sensor. Each step uses what came before, and the app suggests the case that touches your weakest topics. Progress in each view is kept separately.\n\n### What Is Inside\n- 225 worked examples\n- 758 quiz items, every option explained\n- 1,363 practice problems with typed numeric answers\n- Half-length and full-length mock exams (the full mock runs 320 minutes, with an optional exam clock) and results by knowledge area\n- A step-by-step explanation after every answer, in a panel that fills the width of your screen\n- A mistake review that groups your most frequent slips, and a placement check\n- Six interactive labs: circuit step response, filter Bode plots, op-amp clipping, three-phase phasors in 3D, diode and MOSFET operating points, and a sequence-detecting state machine\n- Text size from 50 to 300 percent\n- A coverage screen with exact counts, and cited sources that open inside the app\n\n### On Ipad\nA side rail, a topic list and a working pane use the whole screen in both orientations.\n\n### Plans\nAbout half of each view is free. Sparkmere Syllabus Plus (US$2.99 a month) opens the rest of the syllabus, the longer mocks and the premium labs. Sparkmere Cases Plus (US$4.99 a month) opens the remaining cases and the premium labs. Each renews monthly until you cancel in your Apple Account settings.\n\n### Please Note\nSparkmere is independent exam preparation. It is not affiliated with, endorsed by or approved by NCEES. All questions, solutions and simulations are our own. Practice results do not predict an exam result, and nothing here is professional engineering advice.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/sparkmere/privacy.html",
+  "supportUrl": "https://equalinformation.com/sparkmere/support.html",
+  "releasedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "version": "1.0",
+  "icon": "assets/apps/fe-electrical-sparkmere/icon-512.webp",
+  "hero": "assets/apps/fe-electrical-sparkmere/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/fe-electrical-sparkmere/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/fe-electrical-sparkmere/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/fe-electrical-sparkmere/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/fe-electrical-sparkmere/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/fe-electrical-sparkmere/id6840838277",
+    "bundleId": "com.equalinformation.sparkmere.app",
+    "appleId": "6840838277"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.sparkmere.app"
+  },
+  "related": []
+}
