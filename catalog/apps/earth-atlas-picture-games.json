@@ -30,7 +30,7 @@
   "privacyUrl": "https://bpupadhyaya.github.io/privacy-earth-atlas.html",
   "supportUrl": "https://bpupadhyaya.github.io/app-support-earth-atlas.html",
   "releasedAt": "2026-10-20",
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-12-06",
   "version": "1.0.1",
   "icon": "assets/apps/earth-atlas-picture-games/icon-512.webp",
   "hero": "assets/apps/earth-atlas-picture-games/hero.webp",
@@ -38,22 +38,42 @@
     {
       "src": "assets/apps/earth-atlas-picture-games/shot-1.webp",
       "device": "phone",
-      "caption": ""
+      "caption": "Play your way around the world"
     },
     {
       "src": "assets/apps/earth-atlas-picture-games/shot-2.webp",
       "device": "phone",
-      "caption": ""
+      "caption": "One hidden country"
     },
     {
       "src": "assets/apps/earth-atlas-picture-games/shot-3.webp",
       "device": "phone",
-      "caption": ""
+      "caption": "Fly parcels across the globe"
     },
     {
       "src": "assets/apps/earth-atlas-picture-games/shot-4.webp",
       "device": "phone",
-      "caption": ""
+      "caption": "Drop a pin, find the city"
+    },
+    {
+      "src": "assets/apps/earth-atlas-picture-games/shot-5.webp",
+      "device": "phone",
+      "caption": "Learn every region"
+    },
+    {
+      "src": "assets/apps/earth-atlas-picture-games/shot-6.webp",
+      "device": "phone",
+      "caption": "Explore any country"
+    },
+    {
+      "src": "assets/apps/earth-atlas-picture-games/shot-7.webp",
+      "device": "phone",
+      "caption": "Missions from the real world"
+    },
+    {
+      "src": "assets/apps/earth-atlas-picture-games/shot-8.webp",
+      "device": "phone",
+      "caption": "Collect stamps and planes"
     }
   ],
   "ios": {
