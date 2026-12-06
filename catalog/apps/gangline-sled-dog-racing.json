@@ -24,8 +24,8 @@
   "ageRating": "4+",
   "privacyUrl": "https://bpupadhyaya.github.io/privacy-sleddogdeluxe.html",
   "supportUrl": "https://bpupadhyaya.github.io/app-support-sleddogdeluxe.html",
-  "releasedAt": "2026-10-30",
-  "updatedAt": "2026-11-17",
+  "releasedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "version": "1.0.1",
   "icon": "assets/apps/gangline-sled-dog-racing/icon-512.webp",
   "hero": "assets/apps/gangline-sled-dog-racing/hero.webp",
@@ -52,9 +52,10 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "bundleId": "com.equalinformation.sleddogdeluxe.app"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/gangline-sled-dog-racing/id6829069388",
+    "bundleId": "com.equalinformation.sleddogdeluxe.app",
+    "appleId": "6829069388"
   },
   "android": {
     "status": "soon",

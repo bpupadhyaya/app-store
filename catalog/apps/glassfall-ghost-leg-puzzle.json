@@ -25,8 +25,8 @@
   "ageRating": "4+",
   "privacyUrl": "https://bpupadhyaya.github.io/privacy-amidakujideluxe.html",
   "supportUrl": "https://bpupadhyaya.github.io/app-support-amidakujideluxe.html",
-  "releasedAt": "2026-10-30",
-  "updatedAt": "2026-11-17",
+  "releasedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "version": "1.0.2",
   "icon": "assets/apps/glassfall-ghost-leg-puzzle/icon-512.webp",
   "hero": "assets/apps/glassfall-ghost-leg-puzzle/hero.webp",
@@ -53,9 +53,10 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "bundleId": "com.equalinformation.amidakujideluxe.app"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/glassfall-ghost-leg-puzzle/id6829069951",
+    "bundleId": "com.equalinformation.amidakujideluxe.app",
+    "appleId": "6829069951"
   },
   "android": {
     "status": "soon",

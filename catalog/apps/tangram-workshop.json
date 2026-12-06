@@ -28,8 +28,8 @@
   "ageRating": "4+",
   "privacyUrl": "https://bpupadhyaya.github.io/privacy-tangramworkshopdeluxe.html",
   "supportUrl": "https://bpupadhyaya.github.io/app-support-tangramworkshopdeluxe.html",
-  "releasedAt": "2026-11-08",
-  "updatedAt": "2026-11-17",
+  "releasedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "version": "1.0.1",
   "icon": "assets/apps/tangram-workshop/icon-512.webp",
   "hero": "assets/apps/tangram-workshop/hero.webp",
@@ -56,9 +56,10 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "bundleId": "com.equalinformation.tangramworkshopdeluxe.app"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/tangram-workshop/id6832402838",
+    "bundleId": "com.equalinformation.tangramworkshopdeluxe.app",
+    "appleId": "6832402838"
   },
   "android": {
     "status": "soon",

@@ -17,8 +17,8 @@
   "price": "Free",
   "monetization": "Free with ads, optional monthly ad-free",
   "ageRating": "4+",
-  "releasedAt": "2026-11-06",
-  "updatedAt": "2026-11-12",
+  "releasedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "icon": "assets/apps/word-game-deluxe/icon-512.png",
   "privacyUrl": "https://equalinformation.com/privacy-wordgamedeluxe.html",
   "supportUrl": "https://equalinformation.com/app-support-wordgamedeluxe.html",
@@ -55,9 +55,9 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "appleId": "",
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/letter-tide-word-voyage/id6820789913",
+    "appleId": "6820789913",
     "bundleId": "com.equalinformation.wordgamedeluxe.app"
   },
   "android": {

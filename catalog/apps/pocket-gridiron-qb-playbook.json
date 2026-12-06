@@ -24,8 +24,8 @@
   "ageRating": "4+",
   "privacyUrl": "https://bpupadhyaya.github.io/privacy-gridirondeluxe.html",
   "supportUrl": "https://bpupadhyaya.github.io/app-support-gridirondeluxe.html",
-  "releasedAt": "2026-10-30",
-  "updatedAt": "2026-11-17",
+  "releasedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "version": "1.0.1",
   "icon": "assets/apps/pocket-gridiron-qb-playbook/icon-512.webp",
   "hero": "assets/apps/pocket-gridiron-qb-playbook/hero.webp",
@@ -52,9 +52,10 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "bundleId": "com.equalinformation.gridirondeluxe.app"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/pocket-gridiron-qb-playbook/id6829070378",
+    "bundleId": "com.equalinformation.gridirondeluxe.app",
+    "appleId": "6829070378"
   },
   "android": {
     "status": "soon",

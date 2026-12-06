@@ -17,8 +17,8 @@
   "price": "Free",
   "monetization": "Free with ads, optional monthly ad-free",
   "ageRating": "4+",
-  "releasedAt": "2026-11-06",
-  "updatedAt": "2026-11-12",
+  "releasedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "icon": "assets/apps/solitaire-deluxe/icon-512.png",
   "privacyUrl": "https://equalinformation.com/privacy-solitairedeluxe.html",
   "supportUrl": "https://equalinformation.com/app-support-solitairedeluxe.html",
@@ -55,9 +55,9 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "appleId": "",
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/solitaire-studio-six-games/id6823536901",
+    "appleId": "6823536901",
     "bundleId": "com.equalinformation.solitairedeluxe.app"
   },
   "android": {

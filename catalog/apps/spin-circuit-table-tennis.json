@@ -23,8 +23,8 @@
   "ageRating": "4+",
   "privacyUrl": "https://bpupadhyaya.github.io/privacy-tabletennisdeluxe.html",
   "supportUrl": "https://bpupadhyaya.github.io/app-support-tabletennisdeluxe.html",
-  "releasedAt": "2026-10-30",
-  "updatedAt": "2026-11-17",
+  "releasedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "version": "1.0.1",
   "icon": "assets/apps/spin-circuit-table-tennis/icon-512.webp",
   "hero": "assets/apps/spin-circuit-table-tennis/hero.webp",
@@ -51,9 +51,10 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "bundleId": "com.equalinformation.tabletennisdeluxe.app"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/spin-circuit-table-tennis/id6829074719",
+    "bundleId": "com.equalinformation.tabletennisdeluxe.app",
+    "appleId": "6829074719"
   },
   "android": {
     "status": "live",

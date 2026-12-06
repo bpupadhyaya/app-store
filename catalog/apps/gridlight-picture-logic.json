@@ -25,8 +25,8 @@
   "ageRating": "4+",
   "privacyUrl": "https://equalinformation.com/privacy-gridlight.html",
   "supportUrl": "https://equalinformation.com/app-support-gridlight.html",
-  "releasedAt": "2026-10-30",
-  "updatedAt": "2026-11-17",
+  "releasedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "version": "1.0.2",
   "icon": "assets/apps/gridlight-picture-logic/icon-512.webp",
   "hero": "assets/apps/gridlight-picture-logic/hero.webp",
@@ -53,9 +53,10 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "bundleId": "com.equalinformation.nonogramdeluxe.app"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/gridlight-picture-logic/id6829068413",
+    "bundleId": "com.equalinformation.nonogramdeluxe.app",
+    "appleId": "6829068413"
   },
   "android": {
     "status": "soon",

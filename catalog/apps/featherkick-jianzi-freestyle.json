@@ -23,8 +23,8 @@
   "ageRating": "4+",
   "privacyUrl": "https://bpupadhyaya.github.io/privacy-arcforge.html",
   "supportUrl": "https://bpupadhyaya.github.io/app-support-arcforge.html",
-  "releasedAt": "2026-10-30",
-  "updatedAt": "2026-11-17",
+  "releasedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "version": "1.0.1",
   "icon": "assets/apps/featherkick-jianzi-freestyle/icon-512.webp",
   "hero": "assets/apps/featherkick-jianzi-freestyle/hero.webp",
@@ -51,9 +51,10 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "bundleId": "com.equalinformation.jianzideluxe.app"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/featherkick-jianzi-freestyle/id6829069221",
+    "bundleId": "com.equalinformation.jianzideluxe.app",
+    "appleId": "6829069221"
   },
   "android": {
     "status": "soon",

@@ -17,8 +17,8 @@
   "price": "Free",
   "monetization": "Free with ads, optional monthly ad-free",
   "ageRating": "4+",
-  "releasedAt": "2026-11-06",
-  "updatedAt": "2026-11-12",
+  "releasedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "icon": "assets/apps/four-in-a-row-deluxe/icon-512.png",
   "privacyUrl": "https://equalinformation.com/privacy-fourinarowdeluxe.html",
   "supportUrl": "https://equalinformation.com/app-support-fourinarowdeluxe.html",
@@ -55,9 +55,9 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "appleId": "",
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/rackline-four-in-a-row/id6829069159",
+    "appleId": "6829069159",
     "bundleId": "com.equalinformation.fourinarowdeluxe.app"
   },
   "android": {

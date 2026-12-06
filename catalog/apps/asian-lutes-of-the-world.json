@@ -26,8 +26,8 @@
   "ageRating": "4+",
   "privacyUrl": "https://equalinformation.com/world-heritage-games-site/privacy/",
   "supportUrl": "https://equalinformation.com/world-heritage-games-site/support/",
-  "releasedAt": "2026-10-30",
-  "updatedAt": "2026-11-17",
+  "releasedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "version": "1.1.0",
   "icon": "assets/apps/asian-lutes-of-the-world/icon-512.webp",
   "hero": "assets/apps/asian-lutes-of-the-world/hero.webp",
@@ -54,9 +54,10 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "bundleId": "com.equalinformation.whg.asianlutesoftheworld"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/asian-lutes-of-the-world/id6829059532",
+    "bundleId": "com.equalinformation.whg.asianlutesoftheworld",
+    "appleId": "6829059532"
   },
   "android": {
     "status": "live",

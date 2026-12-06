@@ -16,8 +16,8 @@
   "price": "Free",
   "monetization": "Free with ads, optional monthly ad-free",
   "ageRating": "4+",
-  "releasedAt": "2026-11-06",
-  "updatedAt": "2026-11-12",
+  "releasedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "icon": "assets/apps/harvest-sling-deluxe/icon-512.png",
   "privacyUrl": "https://equalinformation.com/privacy-goldensling.html",
   "supportUrl": "https://equalinformation.com/app-support-goldensling.html",
@@ -54,9 +54,9 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "appleId": "",
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/golden-sling-harvest-birds/id6819127995",
+    "appleId": "6819127995",
     "bundleId": "com.equalinformation.goldensling.app"
   },
   "android": {
