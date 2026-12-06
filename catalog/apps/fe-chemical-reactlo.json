@@ -1,0 +1,68 @@
+{
+  "slug": "fe-chemical-reactlo",
+  "name": "FE Chemical: Reactlo",
+  "subtitle": "Adaptive FE Chemical prep",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "eit",
+    "exam",
+    "ncees",
+    "reactor",
+    "distillation",
+    "heat-transfer",
+    "thermodynamics",
+    "process-control",
+    "mock",
+    "engineer"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Study in specification order or through six plant cases. Quizzes, practice, 320-minute mocks and 3D labs adapt to what you miss. Not affiliated with NCEES.",
+  "longDescription": "Chemical engineering exam practice that responds to you, in two views you can switch between at any time.\n\n### Classical View\nWork through 88 topics in the order of the FE Chemical specification. When a quiz goes badly, the app sends you back to the worked examples and then to the weak prerequisite before moving on. When it goes well, you move ahead.\n\n### Real-World View\nSix plant cases, from a solvent dispensing room to a semibatch cooling failure. A missed step opens just the lesson it needs, then a fresh variant. Progress in each view is kept separately.\n\n### What Is Inside\n- 264 worked examples\n- 883 quiz items, every option explained\n- 1,714 practice problems with typed numeric answers\n- Three 110-question mock exams on a 320-minute clock (strict time-up is optional) with results by knowledge area\n- A step-by-step explanation after every answer, in a panel that fills the width of your screen\n- A mistake log with spaced review, and a placement check\n- Six 3D labs: reactor kinetics, McCabe-Thiele distillation, heat exchanger, phase equilibrium, mass transfer and process control, each checked by a second method\n- Text size from 50 to 300 percent\n- A coverage screen with exact counts, and cited sources that open inside the app\n\n### On Ipad\nA side rail, a list pane and a working pane use the whole screen in both orientations.\n\n### Plans\nAbout half of each view is free. Reactlo Syllabus Plus (US$2.99 a month) opens the rest of the syllabus, the other mocks and the premium labs. Reactlo Plant Cases Plus (US$4.99 a month) opens the remaining cases and their lessons. Each renews monthly until you cancel in your Apple Account settings. There is no free trial.\n\n### Please Note\nReactlo is independent exam preparation. It is not affiliated with, endorsed by or approved by NCEES. All questions, solutions and simulations are our own. Practice results do not predict an exam result, and nothing here is professional engineering advice.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/reactlo/privacy.html",
+  "supportUrl": "https://equalinformation.com/reactlo/support.html",
+  "releasedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "version": "1.0",
+  "icon": "assets/apps/fe-chemical-reactlo/icon-512.webp",
+  "hero": "assets/apps/fe-chemical-reactlo/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/fe-chemical-reactlo/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/fe-chemical-reactlo/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/fe-chemical-reactlo/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/fe-chemical-reactlo/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/fe-chemical-reactlo/id6840838381",
+    "bundleId": "com.equalinformation.reactlo.app",
+    "appleId": "6840838381"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.reactlo.app"
+  },
+  "related": []
+}

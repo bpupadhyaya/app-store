@@ -1,0 +1,70 @@
+{
+  "slug": "fe-other-disciplines-sundrel",
+  "name": "FE Other Disciplines: Sundrel",
+  "subtitle": "FE Other Disciplines prep",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "fe",
+    "engineering",
+    "eit",
+    "exam",
+    "statics",
+    "thermo",
+    "fluids",
+    "materials",
+    "ethics",
+    "mock",
+    "ncees",
+    "review"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Study the 14 FE areas in order, or work twelve plant and site cases. Quizzes, practice and 320-minute mocks follow what you miss. Not affiliated with NCEES.",
+  "longDescription": "FE Other Disciplines exam practice that notices where you slip, with two ways to study that you can switch between at any time.\n\n### Classical View\nFollow the 14 knowledge areas and 86 topic lines of the NCEES FE Other Disciplines specification in order: mathematics, statistics, chemistry, instrumentation, ethics, safety, economics, statics, dynamics, strength of materials, materials, fluids, electrical and thermodynamics. Every topic has a lesson with typeset equations, three worked examples that are each solved a second way, practice problems and an adaptive quiz. Miss a question and the app sends you to the part of the lesson that explains it, then brings the question back later.\n\n### Real-World View\nTwelve chained cases, such as sizing a pump skid, checking a steel bracket, a press-shop noise dose and a steam-line expansion, plus six 3D laboratories (beam, projectile, piston, pipe loss, Mohr's circle, RLC phasors) and nine judgement situations in ethics and safety. Each case step uses what came before, and the app suggests the case that touches your thinnest topics.\n\n### One Record, Both Views\nMastery per topic, a mistake log that returns missed questions at widening intervals, and a starting check with one question per area are shared, so switching views loses nothing.\n\n### Mock Exams\nThree 110-question mocks with a 5 hour 20 minute clock that you can pause or turn off. Every question explains why the right option is right and why each other option is wrong, with numbered working for calculations.\n\n### Honest Coverage\nThe Coverage screen lists exact counts for every topic: 258 worked examples, 1,033 quiz questions, 1,437 practice problems. A lesson for a topic does not mean every possible exam question is covered. References for values and limits open in the app from Sources.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/sundrel/privacy.html",
+  "supportUrl": "https://equalinformation.com/sundrel/support.html",
+  "releasedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "version": "1.0",
+  "icon": "assets/apps/fe-other-disciplines-sundrel/icon-512.webp",
+  "hero": "assets/apps/fe-other-disciplines-sundrel/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/fe-other-disciplines-sundrel/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/fe-other-disciplines-sundrel/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/fe-other-disciplines-sundrel/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/fe-other-disciplines-sundrel/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/fe-other-disciplines-sundrel/id6840838947",
+    "bundleId": "com.equalinformation.sundrel.app",
+    "appleId": "6840838947"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.sundrel.app"
+  },
+  "related": []
+}
