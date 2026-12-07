@@ -1,0 +1,66 @@
+{
+  "slug": "pe-mechanical-hvac-chillwick",
+  "name": "PE Mechanical HVAC: Chillwick",
+  "subtitle": "PE Mechanical HVAC Exam Prep",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "ncees",
+    "psychrometrics",
+    "load-calculation",
+    "refrigeration",
+    "duct-sizing",
+    "licensure",
+    "mock-tests",
+    "cooling-tower"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Adaptive quizzes, worked examples, four real project cases and six 3D labs for the NCEES exam. Not affiliated with or endorsed by NCEES.",
+  "longDescription": "Chillwick is a study app for engineers preparing for the NCEES PE Mechanical exam, HVAC and Refrigeration depth (CBT specification effective October 2025). It follows the four knowledge areas and all 19 topics of that specification, from psychrometrics and load calculation to refrigeration cycles, duct and pipe sizing, equipment and controls.\n\n### Two Ways to Study, Both Adaptive\nSyllabus view: topics in the order of the specification, with a reader, worked examples, a quiz per topic and graded practice problems. Real-World view: four chained project cases (each step is a decision with a checked number) that steer you to the skills where you are weakest first. In both views every answer feeds one learner model, a missed question shows the exact remedy, and the list reorders itself around what you need.\n\n### What Is Inside\n- 19 topics with explanations, 57 worked examples and 190 quiz questions\n- 318 practice problems, each with a typed answer, units and tolerance, and numbered step-by-step working\n- 3 full practice exams of 80 questions each, with the exam timer, flagging and a question list\n- Six 3D labs you can orbit and drive with sliders: psychrometric chart, vapor-compression cycle (R-134a and R-410A), duct and pipe network, cooling load, cooling tower, fan and pump curves. Each lab ends with a graded check question.\n- A coverage screen listing every topic against the specification, and cited sources opened inside the app\n- Text size from 50 to 300 percent, portrait and landscape, iPhone and iPad\n\n### Honest Limits\nAll questions are original and are not NCEES exam content. Numeric answers were checked by recomputing each one a second way; the material has not been reviewed by a licensed engineer or independent expert, and some reference values are marked in the app as taken from public sources. Scores do not predict an exam result. Never use the app to size or run real equipment.\n\n### Plans\nAbout half of each view is free: 10 of 19 topics, all quizzes, mock exam 1, three of six labs and the opening steps of every project. Two optional monthly subscriptions open the rest: Chillwick Design Day Course (Syllabus view, US$4.99 per month) and Chillwick Commissioning Desk (Real-World view, US$9.99 per month). Auto-renewing, cancel any time in your account settings, no free trial.\n\n### Please Note\nNCEES and PE are named only to say which exam this app helps with. Chillwick is not affiliated with, endorsed by or approved by NCEES.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly subscriptions",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/chillwick/privacy.html",
+  "supportUrl": "https://equalinformation.com/chillwick/support.html",
+  "releasedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "version": "1.0",
+  "icon": "assets/apps/pe-mechanical-hvac-chillwick/icon-512.webp",
+  "hero": "assets/apps/pe-mechanical-hvac-chillwick/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/pe-mechanical-hvac-chillwick/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-mechanical-hvac-chillwick/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-mechanical-hvac-chillwick/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-mechanical-hvac-chillwick/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/pe-mechanical-hvac-chillwick/id6840839541",
+    "bundleId": "com.equalinformation.chillwick.app",
+    "appleId": "6840839541"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.chillwick.app"
+  },
+  "related": []
+}

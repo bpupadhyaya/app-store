@@ -1,0 +1,68 @@
+{
+  "slug": "pe-nuclear-isotely",
+  "name": "PE Nuclear: Isotely",
+  "subtitle": "PE Nuclear Exam Practice",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "ncees",
+    "reactor",
+    "radiation",
+    "shielding",
+    "criticality",
+    "licensure",
+    "dose",
+    "kinetics",
+    "fuel-cycle",
+    "mock-tests"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "NCEES PE Nuclear practice: adaptive quizzes, typed answers, worked examples, job cases and six 3D labs. Not affiliated with or endorsed by NCEES.",
+  "longDescription": "Prepare for the NCEES PE Nuclear exam (Principles and Practice of Engineering) with a study plan that follows your answers.\n\n### Two Ways to Study, Both Adaptive\nClassical follows the 13 topic areas of the exam specification in order: radiation principles, interaction of radiation with matter, detection and protection, fuel cycle, fuel performance, system design and performance, neutronics, steady-state and kinetic behaviour of critical systems, criticality safety, design basis analysis and severe accident analysis. Real-World gives you ten jobs as an engineer would meet them, such as an approach to power after refuelling, an Ir-192 radiography job from source certificate to dose, or the thermal margin of the hottest rod. In both views the app steers you to where you are weakest, brings missed questions back, and links each miss to the teaching that explains it.\n\n### What Is Inside\n- Teaching for every topic in plain words, with typeset equations and the common pitfalls.\n- Worked examples, quizzes and practice problems where you type the number and its unit, and the answer is marked with units.\n- After every answer, a full explanation that opens in a large sheet: step by step, and why each wrong option fails.\n- Three paper-style mock exams of 85 questions with a clock, flags and a topic-by-topic result.\n- Six 3D labs you can turn and change: point kinetics, shielding and dose, reliability voting, decay chains, neutron diffusion and criticality, and thermal margin along a fuel channel.\n- A Coverage screen with the exact number of items for every specification point, and cited sources that open inside the app.\n\n### Plans\nAbout half of the material is free, including mock exam 1 and three labs. Two optional monthly plans open the rest: Isotely Full Syllabus (US$4.99 per month) for the remaining topic questions and mock exams 2 and 3, and Isotely Reactor Hall (US$9.99 per month) for the remaining job rounds and three more labs. Plans renew monthly until you cancel them in your Apple account settings. There is no free trial.\n\n### Please Note\nNCEES and PE are named only to say which exam this app helps with. Isotely is independent practice material, contains no NCEES exam questions, and is not affiliated with, endorsed by or approved by NCEES. It does not guarantee a pass.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly subscriptions",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/isotely/privacy.html",
+  "supportUrl": "https://equalinformation.com/isotely/support.html",
+  "releasedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "version": "1.0",
+  "icon": "assets/apps/pe-nuclear-isotely/icon-512.webp",
+  "hero": "assets/apps/pe-nuclear-isotely/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/pe-nuclear-isotely/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-nuclear-isotely/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-nuclear-isotely/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-nuclear-isotely/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/pe-nuclear-isotely/id6840840814",
+    "bundleId": "com.equalinformation.isotely.app",
+    "appleId": "6840840814"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.isotely.app"
+  },
+  "related": []
+}
