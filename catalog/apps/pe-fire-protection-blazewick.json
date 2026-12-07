@@ -1,0 +1,70 @@
+{
+  "slug": "pe-fire-protection-blazewick",
+  "name": "PE Fire Protection: Blazewick",
+  "subtitle": "PE Fire Protection Exam Prep",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "nfpa",
+    "sprinkler",
+    "smoke",
+    "egress",
+    "alarm",
+    "ncees",
+    "engineer",
+    "licensure",
+    "suppression",
+    "hydraulics",
+    "fpe",
+    "mock"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Practise for the NCEES PE Fire Protection exam: adaptive quizzes, three 85-question mocks, cases and six live 3D labs. Not affiliated with NCEES or NFPA.",
+  "longDescription": "Blazewick is a study app for the NCEES PE Fire Protection exam. It follows the 8 knowledge areas and 28 topics of the NCEES specification and teaches them two ways, each adaptive: Classical follows the syllabus in order; Real-World starts from cases and labs and works back to the skills they need. Your answers decide what comes next in both views: misses are repaired, due items return, and weak skills move to the front.\n\n### What Is Inside\n- 28 topics with typeset equations, 84 worked examples, 420 practice problems and 336 quiz items. Every answer has an explanation, and numeric answers are marked with relative tolerance and units.\n- Three 85-question mock exams, with an optional clock and a review afterwards.\n- 8 chained cases of five parts each, in which later parts use your earlier answers.\n- Six live 3D labs you can turn and zoom, each with a prediction task first: sprinkler hydraulics and supply curves, plume and ceiling jet, egress and RSET against ASET, detector response, smoke filling and tenability, and clean agent design and hold time. Every lab has a linked graph and readable results.\n- Standards of record are named in the app (NFPA 11, 13, 20, 30, 72, 92, 101, 400, 855 and 2001) and cited sources open inside the app.\n\n### How It Is Priced\nAbout half of each view is free. The Classical plan (US$4.99 a month) opens every remaining syllabus topic and practice exams 2 and 3. The Real-World plan (US$9.99 a month) opens every case and lab and everything in Classical. Plans renew monthly until you cancel in your Apple Account settings; there is no free trial.\n\n### Please Note\nBlazewick is independent study material. It is not affiliated with, endorsed or approved by NCEES or NFPA, and it does not promise an exam result. Calculations and models are educational; confirm values against the codes adopted where you work.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly subscriptions",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/blazewick/privacy.html",
+  "supportUrl": "https://equalinformation.com/blazewick/support.html",
+  "releasedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "version": "1.0.0",
+  "icon": "assets/apps/pe-fire-protection-blazewick/icon-512.webp",
+  "hero": "assets/apps/pe-fire-protection-blazewick/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/pe-fire-protection-blazewick/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-fire-protection-blazewick/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-fire-protection-blazewick/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-fire-protection-blazewick/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/pe-fire-protection-blazewick/id6840839902",
+    "bundleId": "com.equalinformation.blazewick.app",
+    "appleId": "6840839902"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.blazewick.app"
+  },
+  "related": []
+}
