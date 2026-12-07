@@ -27,14 +27,15 @@
   "price": "Free",
   "monetization": "Free with ads, optional monthly ad-free",
   "ageRating": "4+",
-  "releasedAt": "2026-11-16",
-  "updatedAt": "2026-11-16",
+  "releasedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "version": "1.0.0",
   "icon": "assets/apps/engineering-dynamics-inertiq/icon-512.png",
   "ios": {
-    "status": "soon",
-    "url": "",
-    "bundleId": "com.equalinformation.course-eng-engineering-dynamics.app"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/engineering-dynamics-inertiq/id6842236543",
+    "bundleId": "com.equalinformation.course-eng-engineering-dynamics.app",
+    "appleId": "6842236543"
   },
   "android": {
     "status": "soon",
