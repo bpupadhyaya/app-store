@@ -1,0 +1,70 @@
+{
+  "slug": "pe-structural-loadwick",
+  "name": "PE Structural: Loadwick",
+  "subtitle": "PE Structural Exam Prep",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "ncees",
+    "engineer",
+    "licensure",
+    "steel",
+    "concrete",
+    "timber",
+    "masonry",
+    "seismic",
+    "wind",
+    "bridge",
+    "lateral",
+    "vertical"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Independent NCEES Structural PE practice: adaptive quizzes, 30 topics, 13 projects, 7 timed mocks, 8 3D labs. Not affiliated with or endorsed by NCEES.",
+  "longDescription": "Loadwick is a study app for the Structural Engineering PE exam from NCEES, in both its vertical and lateral forces parts. It teaches from the exam specification, then adapts to the answers you actually give.\n\n### Adapts to What You Miss\nA wrong answer is traced to the slip behind it, such as a dropped unit, a wrong load factor or a mixed-up member check, and sends you to the topic and worked example that repair it. Your next topic, your review queue and your mastery map change with every answer.\n\n### Two Ways to Study, Both Adaptive\nClassical follows the specification: 30 topics covering vertical and lateral breadth, building depth and bridge depth, from load generation, steel, concrete, wood and masonry to diaphragms, shear walls, connections, prestress and fatigue.\nReal-World gives you 13 chained projects, such as a warehouse seismic load path or a composite bridge girder. Each step is a typed calculation, checked with its unit, and the next step uses your result.\n\n### Depth Where the Exam Is Deep\n30 topics, 90 worked examples, 333 quiz questions, 450 practice problems, 36 scenario sets of chained parts, and 7 timed mock exams: four 55-question breadth papers and three 48-question depth papers. Every answer has a step-by-step explanation.\n\n### Eight 3d Labs\nOrbit a beam under two moving axles and find the governing moment. Stack a building and watch seismic story forces grow. Shift a centre of mass and see torsion load the walls. Strain a concrete beam, stress a prestressed section, load a footing with moment, buckle a column. Every lab shows live numbers you can check by hand.\n\n### Cited, Not Assumed\nSources open in a reader inside the app. Code values are written for study; confirm them against the edition your jurisdiction adopts.\n\n### Plans\nAbout half of each view is free, including the adaptive engine, the starting check, worked examples, four labs and three mocks. Two optional monthly plans open the rest: Syllabus Path (US$4.99 per month) and Project Studio (US$9.99 per month). Plans renew automatically until cancelled in your Apple ID settings. There is no free trial.\n\n### Please Note\nLoadwick is independent practice material. It is not affiliated with, endorsed by or sponsored by NCEES, and a score in it does not predict an exam result.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly subscriptions",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/loadwick/privacy.html",
+  "supportUrl": "https://equalinformation.com/loadwick/support.html",
+  "releasedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "version": "1.0",
+  "icon": "assets/apps/pe-structural-loadwick/icon-512.webp",
+  "hero": "assets/apps/pe-structural-loadwick/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/pe-structural-loadwick/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-structural-loadwick/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-structural-loadwick/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-structural-loadwick/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/pe-structural-loadwick/id6840840863",
+    "bundleId": "com.equalinformation.loadwick.app",
+    "appleId": "6840840863"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.loadwick.app"
+  },
+  "related": []
+}
