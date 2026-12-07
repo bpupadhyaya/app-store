@@ -1,0 +1,68 @@
+{
+  "slug": "pe-metallurgical-alloymere",
+  "name": "PE Metallurgical: Alloymere",
+  "subtitle": "PE Metallurgical Exam Practice",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "ncees",
+    "materials",
+    "alloys",
+    "phase-diagrams",
+    "heat-treatment",
+    "corrosion",
+    "fatigue",
+    "licensure",
+    "mock-tests",
+    "steel"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "PE Metallurgical and Materials practice: adaptive quizzes, worked examples, jobs and six 3D labs. Not affiliated with or endorsed by NCEES.",
+  "longDescription": "PE Metallurgical: Alloymere is independent practice for the NCEES PE Metallurgical and Materials exam. Study the specification topic by topic, or take on engineering jobs the way a working materials engineer meets them. In both views the app tracks what you miss, explains every option, points to the lesson and worked example that repair the gap, and changes what it suggests next.\n\n### Two Adaptive Views\nClassical follows the four areas of the NCEES specification in 37 topics: structure, performance, processing, and characterization and properties. Quiz items get easier or harder with your answers, and a miss brings back the linked teaching section and a worked example.\nReal-World gives seven engineering jobs, each with a client, your role and a deliverable: a broken conveyor shaft, a wind turbine gear, a seawater pump, a turbine blade upgrade, a cryogenic weld repair, a printed aerospace bracket and a composite bicycle frame. Jobs are offered weakest area first, on purpose, so each one strengthens you where you need it. Progress in one view counts in the other.\n\n### What Is Inside\n- 37 topics with teaching text, typeset equations and 111 worked examples\n- 424 quiz items with a reason for every option\n- 555 numeric practice problems with the working, checked to a stated tolerance\n- 3 mock exams of 85 multi-step calculation items\n- 6 labs with orbitable 3D benches: lever rule, Jominy hardenability, carburising diffusion, tensile test, fatigue crack growth and heat treatment on a TTT diagram\n- A course map from first-year prerequisites to graduate study, a coverage screen with exact counts, and text size from 50 to 300 percent\n- iPhone and iPad layouts, portrait and landscape\n\n### Honest Limits\nAll questions are original and are not NCEES exam content. Explanations were checked by recalculation, but not every item has had an independent second check, and some cited reference values are marked in the app as not verified against their source. Scores do not predict an exam result. Never use the app to choose materials or treatments for real components.\n\n### Plans\nAbout half of each view is free: 19 of 37 topics with all their material, mock exam 1, three of the six labs and three of the seven jobs. Two optional monthly subscriptions open the rest: Alloymere Classical Monthly (US$4.99 per month) and Alloymere Case Files Monthly (US$9.99 per month). They are separate, auto-renewing and can be cancelled at any time in your account settings. There is no free trial.\n\n### Please Note\nNCEES and PE are named only to say which exam this app helps with. Alloymere is not affiliated with, endorsed by or approved by NCEES.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly subscriptions",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/alloymere/privacy.html",
+  "supportUrl": "https://equalinformation.com/alloymere/support.html",
+  "releasedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "version": "1.0.0",
+  "icon": "assets/apps/pe-metallurgical-alloymere/icon-512.webp",
+  "hero": "assets/apps/pe-metallurgical-alloymere/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/pe-metallurgical-alloymere/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-metallurgical-alloymere/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-metallurgical-alloymere/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-metallurgical-alloymere/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/pe-metallurgical-alloymere/id6840840725",
+    "bundleId": "com.equalinformation.alloymere.app",
+    "appleId": "6840840725"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.alloymere.app"
+  },
+  "related": []
+}
