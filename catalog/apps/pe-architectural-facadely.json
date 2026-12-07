@@ -1,0 +1,70 @@
+{
+  "slug": "pe-architectural-facadely",
+  "name": "PE Architectural: Facadely",
+  "subtitle": "PE Architectural Exam Practice",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "building",
+    "ncees",
+    "licensure",
+    "egress",
+    "lighting",
+    "acoustics",
+    "structural",
+    "hvac",
+    "engineer",
+    "facade",
+    "mock",
+    "design"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Independent PE Architectural practice: adaptive quizzes, worked examples, thirteen building missions and eight labs. Not affiliated with NCEES.",
+  "longDescription": "PE Architectural: Facadely is independent practice for the NCEES PE Architectural exam. Study the specification topic by topic, or learn by working through building jobs. In both views the app notes what you miss, names the likely mistake, points you to the lesson that repairs it, and changes what it suggests next.\n\n### Two Adaptive Views\nClassical follows the four knowledge areas of the specification in order: electrical systems, mechanical systems, structural systems and project administration. A wrong answer is explained, tied to a named mistake and sent to the matching lesson and worked example; missed items come back for review after 1, 3, 7, 16 and 35 days.\nReal-World follows thirteen building missions, from bringing power into a tower and cooling a zone to loading and framing the structure and delivering the project. A miss sends you to the lesson and a practice step on the same skill, then back to the mission.\n\nWHAT IS INSIDE (exact counts for this version)\n- 44 specification topics with original lessons (about 48,000 words) and 370 typeset equations\n- 132 worked examples, 485 quiz questions and 660 practice problems\n- 13 Real-World building missions\n- 3 mock exams of 85 questions, weighted by area, with an optional exam clock\n- Eight interactive labs: egress flow, lighting points, daylighting, acoustics, sprinkler hydraulics, beam analysis, portal frame and water and drainage\n- An explanation after every answered item, with numbered steps for calculations\n- Cited code and standard values, each labelled with how well it is supported; cited pages open inside the app\n- Text size from 50 to 300 percent; a side rail and side-by-side panes on tablets, and layouts that follow portrait and landscape\n\n### Plans\nAbout half of the app is free: 22 topics with their lessons, worked examples, quizzes and practice, mock exam 1, 7 missions, 4 labs, and the adaptive next steps and review in both views. Two optional monthly subscriptions, each cancelled any time in your App Store settings: Facadely Syllabus Plan (the other 22 topics and mock exams 2 and 3) and Facadely Building Jobs Plan (the other 6 missions and 4 labs). There is no free trial.\n\n### Honest Limits\nPractice material is original and is not NCEES exam content. Some code clause numbers and constants are marked inside the app as unverified or from secondary sources; check current editions before relying on them. Scores describe your practice only and do not predict an exam result. No figures or reference handbook pages are included.\n\nNot affiliated with or endorsed by NCEES.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus subscriptions",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/facadely/privacy.html",
+  "supportUrl": "https://equalinformation.com/facadely/support.html",
+  "releasedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "version": "1.0.0",
+  "icon": "assets/apps/pe-architectural-facadely/icon-512.webp",
+  "hero": "assets/apps/pe-architectural-facadely/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/pe-architectural-facadely/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-architectural-facadely/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-architectural-facadely/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-architectural-facadely/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/pe-architectural-facadely/id6840839802",
+    "bundleId": "com.equalinformation.facadely.app",
+    "appleId": "6840839802"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.facadely.app"
+  },
+  "related": []
+}

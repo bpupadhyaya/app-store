@@ -1,0 +1,67 @@
+{
+  "slug": "pe-chemical-reactwick",
+  "name": "PE Chemical: Reactwick",
+  "subtitle": "PE Chemical Exam Practice",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "ncees",
+    "reactors",
+    "distillation",
+    "heat-transfer",
+    "fluids",
+    "thermodynamics",
+    "licensure",
+    "mock-tests",
+    "process"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Independent NCEES PE Chemical practice: adaptive quizzes, worked examples, six plant cases and six 3D labs. Not affiliated with or endorsed by NCEES.",
+  "longDescription": "PE Chemical: Reactwick is independent practice for the NCEES PE Chemical exam. Study the specification topic by topic, or work through plant problems the way an operating engineer meets them. In both views the app notes what you miss, names the likely mistake, points to the lesson and worked example that repair it, and reorders what it suggests next.\n\n### Two Adaptive Views\nClassical follows the seven areas of the NCEES specification in 16 topics. Every wrong answer is explained option by option and tagged with a named mistake family; repeated slips bring the matching lesson section and worked example to the front, and the quiz order follows your level.\nReal-World gives six plant cases (cooling circuit, blanketing and relief, distillation debottleneck, equilibrium converter with recycle, pump and NPSH, fouling and cleaning) in 24 chained steps. Typed values that match a known slip are recognised, and the case list is ranked by your weak topics.\n\n### What Is Inside\n- 16 topics with teaching text, typeset equations and 48 worked examples\n- 161 quiz questions with an explanation for every option\n- 240 numeric practice problems checked to one percent, each with its working\n- 3 full mock exams of 80 questions with the specification's area counts\n- 6 labs with orbitable 3D models: reactor, McCabe-Thiele column, heat exchanger, relief valve sizing, control loop tuning, pump and system curve\n- Text size from 50 to 300 percent, iPhone and iPad layouts, portrait and landscape\n\n### Plans\nAbout half of each view is free: all teaching and worked examples, all quizzes, 80 of the 240 practice problems, mock exam 1, three of the six cases and three of the six labs. Two optional monthly subscriptions open the rest: Reactwick Exam Binder (Classical view, US$4.99 per month) and Reactwick Operating Floor (Real-World view, US$9.99 per month). Auto-renewing, cancel any time in your account settings, no free trial.\n\n### Honest Limits\nAll questions are original and are not NCEES exam content. Material was checked by recalculation; it has not been reviewed by an independent subject expert, and some reference values are marked in the app as taken from public sources. Scores do not predict an exam result. Never use the app to size or run real equipment.\n\n### Please Note\nRoadmere is independent exam preparation. It is not affiliated with or endorsed by NCEES.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus subscriptions",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/reactwick/privacy.html",
+  "supportUrl": "https://equalinformation.com/reactwick/support.html",
+  "releasedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "version": "1.0",
+  "icon": "assets/apps/pe-chemical-reactwick/icon-512.webp",
+  "hero": "assets/apps/pe-chemical-reactwick/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/pe-chemical-reactwick/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-chemical-reactwick/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-chemical-reactwick/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-chemical-reactwick/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/pe-chemical-reactwick/id6840840149",
+    "bundleId": "com.equalinformation.reactwick.app",
+    "appleId": "6840840149"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.reactwick.app"
+  },
+  "related": []
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "pe-civil-transport-roadmere",
+  "name": "PE Civil Transport: Roadmere",
+  "subtitle": "PE Civil Transport Exam Prep",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "pe",
+    "transportation",
+    "traffic",
+    "highway",
+    "signals",
+    "pavement",
+    "drainage",
+    "ncees",
+    "engineer",
+    "licensure",
+    "roadway",
+    "design"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Independent PE Civil Transportation practice: adaptive quizzes, 80-question mocks, projects and three labs. Not affiliated with NCEES.",
+  "longDescription": "Roadmere is a study app for the transportation depth module of the NCEES Principles and Practice of Engineering civil exam. It teaches from the exam specification, then adapts to what you actually get wrong.\n\n### Learns From Your Misses\nEvery wrong answer is traced to the slip behind it (a forgotten unit, a wrong sign, a mixed-up formula) and links you to the exact heading and worked example that fixes it. Your review, your next-best topic and your mastery map change with every answer you give.\n\n### Two Ways to Study, Both Adaptive\nClassical follows the exam specification order: 35 topics across ten knowledge areas, from project management and traffic engineering to signals, pavement and drainage.\nReal-World follows six project cases (a rural two-lane road, signal retiming, a freeway ramp, a work zone, pavement and drainage, a safety program). Each step is a typed calculation that is marked and diagnosed, with a full solution after every answer.\n\n### Built to the Depth the Exam Asks For\n35 topics, 105 worked examples, 350 quiz questions, 525 practice problems and three 80-question timed mock exams, each answer explained step by step. Practice problems carry a second-method check and are labelled honestly as an independent check, a numerical check or a restated check.\n\n### Three Interactive Labs\nDrive a car at an object on a 3D road and watch reaction and braking distance grow with speed and grade. Tune a two-phase signal against the Webster cycle and its delay curve. Build a rational-method hydrograph and size the detention pond.\n\n### Mock Exams\nArea-weighted inside the specification ranges, with an optional 8-hour clock, flags, a jump menu and a review of every miss.\n\n### Cited, Not Assumed\nEach topic lists the standard-derived values it uses and whether they were checked. Cited public documents open inside the app.\n\n### Plans\nAbout half of each view is free, including the adaptive engine, worked examples and the first mock exam. Two optional monthly plans open the rest: Lanewise Classical (US$4.99 per month) and Corridor Real-World (US$9.99 per month, includes Classical). Plans renew automatically until cancelled in your Apple ID settings. There is no free trial.\n\n### Please Note\nRoadmere is independent exam preparation. It is not affiliated with or endorsed by NCEES.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus subscriptions",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/roadmere/privacy.html",
+  "supportUrl": "https://equalinformation.com/roadmere/support.html",
+  "releasedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "version": "1.0",
+  "icon": "assets/apps/pe-civil-transport-roadmere/icon-512.webp",
+  "hero": "assets/apps/pe-civil-transport-roadmere/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/pe-civil-transport-roadmere/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-civil-transport-roadmere/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-civil-transport-roadmere/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-civil-transport-roadmere/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/pe-civil-transport-roadmere/id6840839341",
+    "bundleId": "com.equalinformation.roadmere.app",
+    "appleId": "6840839341"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.roadmere.app"
+  },
+  "related": []
+}
