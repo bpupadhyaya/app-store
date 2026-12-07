@@ -21,16 +21,16 @@
     "study"
   ],
   "developer": "EqualInformation",
-  "shortDescription": "Adaptive engineering dynamics course: particle and rigid-body motion, work-energy, impact and vibration with five hands-on labs. Learning only.",
-  "longDescription": "Engineering Dynamics is a hands-on course for the second mechanics class of an engineering degree: how things move, and why. Work from a line of motion up to spinning rigid bodies and vibrating machines, one short practice set at a time.\n\nWhat you study\n- Particle kinematics: rectilinear motion, projectiles, normal-tangential and polar components\n- Relative and dependent motion with cables and pulleys\n- Newton's laws, friction, banked curves and circular motion\n- Work, energy, power, impulse, momentum and angular momentum\n- Impact with a coefficient of restitution\n- Planar rigid-body kinematics: instantaneous centre, relative velocity and acceleration, slider-crank\n- Planar rigid-body kinetics: moments of inertia, rolling, pulleys with mass, rod and pendulum problems\n- Introduction to vibration: natural frequency, damping ratio, damped frequency\n\nHow it adapts\nYour answers feed a mastery model for each of 13 topics. Every wrong option is tied to a named slip (for example a dropped factor or a wrong instantaneous centre), so the next question goes after the exact mistake. Choose the Personalised path, or follow the Traditional syllabus order, and switch any time. Spaced review brings old items back just before you forget them.\n\n208 original practice items, each with a worked solution that is always free. The numeric answers were checked offline against a second method (numerical integration and symbolic solving) before release.\n\nFive interactive labs\n- Projectile tracker with air drag and velocity component plots\n- Four-bar linkage with a live instantaneous-centre construction\n- Collision lab with restitution, momentum and energy bars\n- Rolling race for a ring, disk and sphere, plus a pulley with mass\n- Mass-spring-damper vibration with envelope and regime readout\n\nStudy tools\n- Timed 12-question mock exams without ads\n- Tap-to-open citations with licences and links to open course material and textbooks\n- Simpler and deeper pop-ups on every topic, from school level to later courses\n- A- and A+ text size on every screen, works offline, no account\n\nAds and subscription\nThe app is free with ads shown at natural breaks, never during a mock exam. Optional video ads can earn an extra mock-exam credit. An optional monthly ad-free subscription with a 7-day free trial removes ads and unlocks unlimited mock exams; the price is shown by the App Store before you subscribe, and you can cancel in Settings at any time.\n\nFor learning only. Results and simulations are educational and must never be used for real design or safety decisions. The app makes no professional or accreditation claim. Sources are cited and linked, not copied.",
+  "shortDescription": "University dynamics course in two views: particle and rigid-body motion, impact and vibration, with six interactive 3D labs.",
+  "longDescription": "Engineering Dynamics: Inertiq is a university-level dynamics course for people who want to see motion, not just solve for it. It covers particle and rigid-body kinematics and kinetics, work and energy, impulse and impact, central-force orbits, rotating frames, three-dimensional rigid bodies, vibration and Lagrange's equations, in 12 units and 52 lessons.\n\nTwo ways to study the same course\nClassical follows the usual syllabus order. Real-World starts from a thing to build, such as a ball launcher, a roller-coaster loop, a satellite transfer or a washing-machine mount, and brings in each lesson at the stage where the build needs it. Switch at any time and your progress comes with you.\n\nWhat is inside\n- 156 worked examples and 156 practice problems with hints and full solutions, plus 32 checked build stages\n- 433 quiz items. You choose the length, from 5 to 30 questions, and the level, from beginner to advanced, or a research-reading level of 17 questions tied to cited papers and books, or let the app follow your mastery\n- 6 interactive 3D labs: a projectile with air drag, a turntable showing the Coriolis effect, a rolling race down a slope, an off-centre impact on a free rod, the tennis-racket twist of a spinning body, and a Hohmann transfer orbit. Each lab shows a second, independent calculation next to its answer\n- 39 cited sources, from standard textbooks to journal papers and university course pages, each opened in a window inside the app\n- A degree screen listing 8 universities with their own course numbers and credits, linked to their official pages, plus the degree programmes, the prerequisites and a knowledge map from early school to graduate study that shows your mastery\n- A coverage screen that counts exactly which topics of the published MIT 16.07 and MIT 2.003SC outlines and two Georgia Tech course titles are covered: 57 of 60 fully, 3 partly\n\nLearning that adapts\nYour answers update a mastery score for every lesson. The app suggests what to read, practise or build next, explains each miss kindly, and never times you. Text and formulas can be enlarged from 50 percent to 300 percent.\n\nFree and Plus\nAbout half of each view is free. Classical Plus Monthly (3.99 USD per month) opens every lesson, quiz item and lab. Real-World Plus Monthly (4.99 USD per month) opens every build. Both renew monthly until cancelled in your Apple ID settings. No account is needed and the course works offline.\n\nInertiq is for study. Results are for learning and must not be used to design or certify real machines, vehicles or spacecraft. Subscriptions are also covered by Apple's standard terms: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
   "whatsNew": "First release.",
   "price": "Free",
-  "monetization": "Free with ads, optional monthly ad-free",
+  "monetization": "Free core course, optional monthly subscription",
   "ageRating": "4+",
   "releasedAt": "2026-12-06",
   "updatedAt": "2026-12-07",
-  "version": "1.0.0",
-  "icon": "assets/apps/engineering-dynamics-inertiq/icon-512.png",
+  "version": "1.0",
+  "icon": "assets/apps/engineering-dynamics-inertiq/icon-512.webp",
   "ios": {
     "status": "live",
     "url": "https://apps.apple.com/us/app/engineering-dynamics-inertiq/id6842236543",
@@ -45,5 +45,30 @@
   "related": [
     "materials-mechanics-torquill",
     "analytical-mechanics-hamvale"
-  ]
+  ],
+  "hero": "assets/apps/engineering-dynamics-inertiq/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/engineering-dynamics-inertiq/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/engineering-dynamics-inertiq/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/engineering-dynamics-inertiq/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/engineering-dynamics-inertiq/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "privacyUrl": "https://equalinformation.com/privacy-engineering-dynamics-inertiq.html",
+  "supportUrl": "https://equalinformation.com/app-support-engineering-dynamics-inertiq.html"
 }

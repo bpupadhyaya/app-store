@@ -1,0 +1,68 @@
+{
+  "slug": "control-systems-mastery-loopa",
+  "name": "Control Systems Mastery: Loopa",
+  "subtitle": "Adaptive feedback control course",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "control-systems",
+    "feedback",
+    "pid",
+    "root-locus",
+    "bode",
+    "nyquist",
+    "state-space",
+    "engineering",
+    "undergraduate",
+    "adaptive"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Adaptive feedback control course in two views: 78 sections, 12 real-world projects and 14 interactive labs.",
+  "longDescription": "Control Systems Mastery: Loopa is a problem-rich course in feedback control that adapts to you: modelling, stability, Nyquist and Bode analysis, root locus, Nichols charts, state space, digital control and an introduction to nonlinear and advanced methods. 20 chapters, 78 sections.\n\n### Two Views, One Progress\nClassical follows the order of a university control course. Real-world starts from 12 projects, such as a cruise control, a heated tank, a servo drive and an aircraft pitch loop, and opens the lesson you need exactly when a build task calls for it. Switch whenever you like: your progress is shared.\n\n### Practice That Adapts\nA short diagnostic places you on the course map. Quizzes follow your mastery and you choose their length. Practice problems are drawn at your level, from recall to design, and each opens a worked solution step by step in a sheet with Back, Next and Close. When a section leans on something you are shaky on, the app suggests a short refresher first.\n\n### The Course In Numbers\n78 sections, 234 worked examples, 780 quiz questions, 1,173 practice problems with worked solutions, 12 projects with 66 build tasks. The Coverage screen lists the counts for every chapter.\n\n### Interactive Labs\n14 interactive labs, four of them in 3D: fly through a pole-zero landscape, watch the root locus climb a gain tower, tune a PID loop on a thermal tank, wind a Nyquist curve around minus one, drag state-space trajectories, see aliasing happen, slide down a Lyapunov bowl. Every lab shows a second, independent calculation of its main number.\n\n### Sources You Can Open\nEach section lists references (standard textbooks, original journal papers, recent control papers and university course pages) that open inside the app, with Back, Forward and Close.\n\n### Read Comfortably\nBoxed key results, typeset equations, and reading zoom from 50 to 300 percent on iPhone and iPad, in portrait and landscape, with side panels on larger screens.\n\n### Plans\nFree: 39 of 78 sections with their quizzes and 312 level 1 and 2 practice problems, 6 of 12 projects, and 7 of 14 labs. Classical Monthly (3.99 USD per month) opens the rest of the Classical view: all sections, level 3 and 4 problems and the 7 showpiece labs, including the four 3D ones. Real-world Monthly (4.99 USD per month) does the same for the Real-world view, with all 12 projects. Subscriptions renew monthly until cancelled in your Apple ID settings. Prices may vary by country.\n\nLoopa is an independent study aid. It is not a substitute for a professional design review of any real system.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus subscriptions",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mastery-control-systems-loopa.html",
+  "supportUrl": "https://equalinformation.com/app-support-mastery-control-systems-loopa.html",
+  "releasedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
+  "version": "1.0.0",
+  "icon": "assets/apps/control-systems-mastery-loopa/icon-512.webp",
+  "hero": "assets/apps/control-systems-mastery-loopa/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/control-systems-mastery-loopa/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/control-systems-mastery-loopa/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/control-systems-mastery-loopa/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/control-systems-mastery-loopa/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/control-systems-mastery-loopa/id6840497954",
+    "bundleId": "com.equalinformation.mastery-control-systems.app",
+    "appleId": "6840497954"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.mastery-control-systems.app"
+  },
+  "related": []
+}
