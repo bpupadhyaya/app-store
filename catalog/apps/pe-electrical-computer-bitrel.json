@@ -1,7 +1,7 @@
 {
   "slug": "pe-electrical-computer-bitrel",
-  "name": "PE Electrical Computer: Bitrel",
-  "subtitle": "PE Electrical Computer Prep",
+  "name": "PE Electrical & Computer: Bit",
+  "subtitle": "PE Electrical & Computer Prep",
   "categories": [
     "education"
   ],
@@ -18,17 +18,17 @@
     "pipeline"
   ],
   "developer": "EqualInformation",
-  "shortDescription": "PE Electrical and Computer practice: adaptive quizzes, worked examples, system cases and six labs. Not affiliated with or endorsed by NCEES.",
-  "longDescription": "PE Electrical Computer: Bitrel is independent practice for the NCEES PE Electrical and Computer exam, Computer Engineering. Study the specification area by area, or work through the problems a computer engineer meets on the job. In both views the app records what you miss, names the likely mistake, points to the lesson and worked example that repair it, and reorders what it suggests next.\n\n### Two Adaptive Views\nClassical follows the 8 knowledge areas and 37 subtopics of the NCEES specification: digital logic, computer architecture, embedded systems, networking, software, signal processing, reliability and testing. Every wrong option is explained and tagged with a named mistake family; repeated slips bring the matching lesson and worked example forward, and question difficulty follows your level.\nReal-World gives six chained cases in 30 steps, such as sizing a cache for a latency budget or finding why a link stalls, and ranks them by your weak topics.\n\n### What Is Inside\n- 37 subtopics with teaching text, typeset equations and 111 worked examples\n- 370 quiz questions with a rationale for every option, plus 271 multi-step problems\n- 557 numeric practice problems, each with numbered working\n- 3 practice exams of 85 questions with a 510 minute clock and break\n- 6 labs: cache simulator, pipeline hazards, TCP congestion window, CRC and Hamming codes, real-time scheduling, setup and hold timing\n- Coverage screen with exact counts per subtopic\n- Text size from 50 to 300 percent, iPhone and iPad layouts, portrait and landscape\n\n### Honest Limits\nAll questions are original and are not NCEES exam content. Material was checked by recalculation; it has not been reviewed by an independent subject expert, and some standards values are marked in the app as unverified. Scores do not predict an exam result. Never use the app to design or run real systems.\n\n### Plans\nAbout half of each view is free: all teaching text, the first worked example of every subtopic, the first two difficulty levels of quizzes and practice, half of the multi-step items, three of the six cases and three of the six labs. Two optional monthly subscriptions open the rest: Bitrel Classical Monthly (US$4.99 per month) and Bitrel Real-World Monthly (US$9.99 per month). Auto-renewing, cancel any time in your account settings. No free trial.\n\n### Please Note\nNCEES and PE are named only to say which exam this app helps with. Bitrel is not affiliated with, endorsed by or approved by NCEES.",
-  "whatsNew": "First release.",
+  "shortDescription": "PE Electrical & Computer practice: adaptive quizzes, worked examples, system cases and six labs. Not affiliated with or endorsed by NCEES.",
+  "longDescription": "PE Electrical & Computer: Bit is independent practice for the NCEES PE Electrical and Computer exam, Computer Engineering. Study the specification area by area, or work through the problems a computer engineer meets on the job. In both views the app records what you miss, names the likely mistake, points to the lesson and worked example that repair it, and reorders what it suggests next.\n\n### Two Adaptive Views\nClassical follows the 8 knowledge areas and 37 subtopics of the NCEES specification: digital logic, computer architecture, embedded systems, networking, software, signal processing, reliability and testing. Every wrong option is explained and tagged with a named mistake family; repeated slips bring the matching lesson and worked example forward, and question difficulty follows your level.\nReal-World gives six chained cases in 30 steps, such as sizing a cache for a latency budget or finding why a link stalls, and ranks them by your weak topics.\n\n### What Is Inside\n- 37 subtopics with teaching text, typeset equations and 111 worked examples\n- 370 quiz questions with a rationale for every option, plus 271 multi-step problems\n- 557 numeric practice problems, each with numbered working\n- 3 practice exams of 85 questions with a 510 minute clock and break\n- 6 labs: cache simulator, pipeline hazards, TCP congestion window, CRC and Hamming codes, real-time scheduling, setup and hold timing\n- Coverage screen with exact counts per subtopic\n- Text size from 50 to 300 percent, iPhone and iPad layouts, portrait and landscape\n\n### Honest Limits\nAll questions are original and are not NCEES exam content. Material was checked by recalculation; it has not been reviewed by an independent subject expert, and some standards values are marked in the app as unverified. Scores do not predict an exam result. Never use the app to design or run real systems.",
+  "whatsNew": "The app is now called PE Electrical & Computer: Bit, with a new light colour theme. Your progress and any subscription carry over.",
   "price": "Free",
   "monetization": "Free core course, optional monthly subscriptions",
   "ageRating": "4+",
   "privacyUrl": "https://equalinformation.com/privacy-bitrel.html",
   "supportUrl": "https://equalinformation.com/app-support-bitrel.html",
   "releasedAt": "2026-12-07",
-  "updatedAt": "2026-12-07",
-  "version": "1.0",
+  "updatedAt": "2026-12-08",
+  "version": "1.0.1",
   "icon": "assets/apps/pe-electrical-computer-bitrel/icon-512.webp",
   "hero": "assets/apps/pe-electrical-computer-bitrel/hero.webp",
   "screenshots": [
@@ -55,7 +55,7 @@
   ],
   "ios": {
     "status": "live",
-    "url": "https://apps.apple.com/us/app/pe-electrical-computer-bitrel/id6840839385",
+    "url": "https://apps.apple.com/us/app/pe-electrical-computer-bit/id6840839385",
     "bundleId": "com.equalinformation.bitrel.app",
     "appleId": "6840839385"
   },
