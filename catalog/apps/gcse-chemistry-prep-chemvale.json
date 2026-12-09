@@ -26,9 +26,9 @@
   "ageRating": "4+",
   "privacyUrl": "https://equalinformation.com/privacy-gcse-chemistry-chemvale.html",
   "supportUrl": "https://equalinformation.com/app-support-gcse-chemistry-chemvale.html",
-  "releasedAt": "2026-11-24",
-  "updatedAt": "2026-11-25",
-  "version": "1.0",
+  "releasedAt": "2026-12-09",
+  "updatedAt": "2026-12-09",
+  "version": "1.0.0",
   "icon": "assets/apps/gcse-chemistry-prep-chemvale/icon-512.webp",
   "hero": "assets/apps/gcse-chemistry-prep-chemvale/hero.webp",
   "screenshots": [
@@ -51,12 +51,33 @@
       "src": "assets/apps/gcse-chemistry-prep-chemvale/shot-4.webp",
       "device": "phone",
       "caption": ""
+    },
+    {
+      "src": "assets/apps/gcse-chemistry-prep-chemvale/shot-5.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/gcse-chemistry-prep-chemvale/shot-6.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/gcse-chemistry-prep-chemvale/shot-7.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/gcse-chemistry-prep-chemvale/shot-8.webp",
+      "device": "phone",
+      "caption": ""
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "bundleId": "com.equalinformation.chemvale.app"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/gcse-chemistry-prep-chemvale/id6838950941",
+    "bundleId": "com.equalinformation.chemvale.app",
+    "appleId": "6838950941"
   },
   "android": {
     "status": "soon",
