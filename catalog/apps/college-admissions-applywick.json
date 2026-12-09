@@ -27,8 +27,8 @@
   "ageRating": "4+",
   "privacyUrl": "https://equalinformation.com/privacy-applywick.html",
   "supportUrl": "https://equalinformation.com/app-support-applywick.html",
-  "releasedAt": "2026-11-21",
-  "updatedAt": "2026-11-25",
+  "releasedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "version": "1.0.0",
   "icon": "assets/apps/college-admissions-applywick/icon-512.webp",
   "hero": "assets/apps/college-admissions-applywick/hero.webp",
@@ -55,9 +55,10 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "bundleId": "com.equalinformation.applywick.app"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/college-admissions-applywick/id6837882132",
+    "bundleId": "com.equalinformation.applywick.app",
+    "appleId": "6837882132"
   },
   "android": {
     "status": "soon",
