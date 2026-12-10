@@ -28,8 +28,8 @@
   "ageRating": "4+",
   "privacyUrl": "https://equalinformation.com/privacy-ib-business-management-orrenmere.html",
   "supportUrl": "https://equalinformation.com/app-support-ib-business-management-orrenmere.html",
-  "releasedAt": "2026-11-25",
-  "updatedAt": "2026-11-25",
+  "releasedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
   "version": "1.0.0",
   "icon": "assets/apps/ib-business-mgmt-orrenmere/icon-512.webp",
   "hero": "assets/apps/ib-business-mgmt-orrenmere/hero.webp",
@@ -56,9 +56,10 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "bundleId": "com.equalinformation.ibbusinessmanagementorrenmere.app"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/ib-business-mgmt-orrenmere/id6839236686",
+    "bundleId": "com.equalinformation.ibbusinessmanagementorrenmere.app",
+    "appleId": "6839236686"
   },
   "android": {
     "status": "soon",
