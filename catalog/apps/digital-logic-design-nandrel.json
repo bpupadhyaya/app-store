@@ -26,14 +26,15 @@
   "price": "Free",
   "monetization": "Free with ads, optional monthly ad-free",
   "ageRating": "4+",
-  "releasedAt": "2026-11-16",
-  "updatedAt": "2026-11-16",
+  "releasedAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
   "version": "1.0.0",
   "icon": "assets/apps/digital-logic-design-nandrel/icon-512.png",
   "ios": {
-    "status": "soon",
-    "url": "",
-    "bundleId": "com.equalinformation.course-eng-digital-logic-design.app"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/digital-logic-design-nandrel/id6842239686",
+    "bundleId": "com.equalinformation.course-eng-digital-logic-design.app",
+    "appleId": "6842239686"
   },
   "android": {
     "status": "soon",

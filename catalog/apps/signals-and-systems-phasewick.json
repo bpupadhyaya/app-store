@@ -27,14 +27,15 @@
   "price": "Free",
   "monetization": "Free with ads, optional monthly ad-free",
   "ageRating": "4+",
-  "releasedAt": "2026-11-16",
-  "updatedAt": "2026-11-16",
+  "releasedAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
   "version": "1.0.0",
   "icon": "assets/apps/signals-and-systems-phasewick/icon-512.png",
   "ios": {
-    "status": "soon",
-    "url": "",
-    "bundleId": "com.equalinformation.course-eng-signals-and-systems.app"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/signals-and-systems-phasewick/id6842247000",
+    "bundleId": "com.equalinformation.course-eng-signals-and-systems.app",
+    "appleId": "6842247000"
   },
   "android": {
     "status": "soon",
