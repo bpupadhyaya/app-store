@@ -1,0 +1,109 @@
+{
+  "slug": "learning-path-finder-ridero",
+  "name": "Learning Path Finder: Ridero",
+  "subtitle": "Learning path and skill finder",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "placement",
+    "test",
+    "math",
+    "fractions",
+    "grade",
+    "english",
+    "grammar",
+    "comprehension",
+    "curriculum",
+    "study",
+    "practice",
+    "level"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Take a short adaptive check, see your skills on a 3D map and get one clear next step. Real-World jobs and games pick up where the check leaves off.",
+  "longDescription": "Learning path finder for school math, reading and English. Not sure what to study next? Ridero checks where you are, draws it as a map and gives you one next step.\n\n### Two Views That Adapt to You\n• Classical: a short check that moves up or down with your answers, a 3D learning map showing each skill as known, shaky or not yet, a recommended next step, spaced reviews and progress checks with before and after counts.\n• Real-World: jobs with a client, a role and a clear finish line, such as totalling a weighed order. The jobs suggested first are the ones that use your weakest skills.\nA Games tab adds short practice games: River Landing, Lantern Pairs, Stepping Stones, Word Bridge and Balance Bay. Game results never change your skills record.\n\n### What Is Inside\n• 73 skills (37 math, 18 reading, 18 English) and 438 original questions\n• An explanation after every answer, including why the chosen wrong answer is wrong\n• Each skill linked to the official curriculum statement it samples: US Common Core, the national curriculum in England and the Australian Curriculum\n• A skills record you can share or export, labelled as self-study evidence\n• Optional review reminders, read aloud, text size from 50% to 300%, iPhone and iPad in either orientation\n• On iPad, a working-out pad beside each question\n\n### Level and Where It Leads\nSchool level: Kindergarten to Grade 10 and above (US), Key Stages 1 to 4 (England), Foundation to Year 10 (Australia). It is a starting point before course study and school exams, not an exam preparation course. For each skill the app shows what it builds on and, where one exists, which of our own apps covers it; when none fits, it says so.\n\n### Honest Limits\nRidero samples one statement per skill. It does not cover every point of any curriculum, and its results are an estimate from a limited number of questions, not a grade or certificate. No government, examination board or school runs or endorses it.\n\n### Category\nPrimary Education. Secondary Reference.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "12+",
+  "privacyUrl": "https://equalinformation.com/privacy-ridero.html",
+  "releasedAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "version": "1.0.0",
+  "icon": "assets/apps/learning-path-finder-ridero/icon-512.png",
+  "hero": "assets/apps/learning-path-finder-ridero/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/learning-path-finder-ridero/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/learning-path-finder-ridero/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/learning-path-finder-ridero/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/learning-path-finder-ridero/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/learning-path-finder-ridero/shot-5.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/learning-path-finder-ridero/shot-6.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/learning-path-finder-ridero/shot-7.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/learning-path-finder-ridero/shot-8.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/learning-path-finder-ridero/tablet-1.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/learning-path-finder-ridero/tablet-2.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/learning-path-finder-ridero/tablet-3.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/learning-path-finder-ridero/tablet-4.webp",
+      "device": "tablet",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/learning-path-finder-ridero/id6846605115",
+    "bundleId": "com.equalinformation.ridero.app",
+    "appleId": "6846605115"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.ridero.app"
+  },
+  "related": []
+}
