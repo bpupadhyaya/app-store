@@ -28,8 +28,8 @@
   "ageRating": "12+",
   "privacyUrl": "https://equalinformation.com/privacy-anatomy-atlas-living.html",
   "supportUrl": "https://equalinformation.com/app-support-anatomy-atlas-living.html",
-  "releasedAt": "2026-11-09",
-  "updatedAt": "2026-11-09",
+  "releasedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
   "version": "1.0.0",
   "icon": "assets/apps/corpolume/icon-512.png",
   "hero": "assets/apps/corpolume/hero.webp",
@@ -96,9 +96,10 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "bundleId": "com.equalinformation.anatomy-atlas-living.app"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/anatomy-atlas-corpolume/id6832486962",
+    "bundleId": "com.equalinformation.anatomy-atlas-living.app",
+    "appleId": "6832486962"
   },
   "android": {
     "status": "soon",

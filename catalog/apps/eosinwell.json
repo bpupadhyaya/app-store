@@ -28,8 +28,8 @@
   "ageRating": "12+",
   "privacyUrl": "https://equalinformation.com/privacy-eosinwell.html",
   "supportUrl": "https://equalinformation.com/app-support-eosinwell.html",
-  "releasedAt": "2026-11-09",
-  "updatedAt": "2026-11-09",
+  "releasedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "version": "1.0.0",
   "icon": "assets/apps/eosinwell/icon-512.png",
   "screenshots": [
@@ -95,8 +95,8 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/histology-eosinwell/id6832419810",
     "bundleId": "com.equalinformation.eosinwell.app",
     "appleId": "6832419810"
   },

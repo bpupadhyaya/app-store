@@ -27,8 +27,8 @@
   "ageRating": "12+",
   "privacyUrl": "https://equalinformation.com/privacy-petrilume.html",
   "supportUrl": "https://equalinformation.com/app-support-petrilume.html",
-  "releasedAt": "2026-11-08",
-  "updatedAt": "2026-11-08",
+  "releasedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
   "version": "1.0.0",
   "icon": "assets/apps/petrilume/icon-512.png",
   "screenshots": [
@@ -94,8 +94,8 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/microbiology-petrilume/id6832141020",
     "bundleId": "com.equalinformation.petrilume.app",
     "appleId": "6832141020"
   },

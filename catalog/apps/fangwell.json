@@ -27,8 +27,8 @@
   "monetization": "Free with ads, optional monthly ad-free",
   "ageRating": "4+",
   "privacyUrl": "https://equalinformation.com/privacy-safety-bite-guide.html",
-  "releasedAt": "2026-11-14",
-  "updatedAt": "2026-11-14",
+  "releasedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
   "version": "1.0.0",
   "icon": "assets/apps/fangwell/icon-512.png",
   "hero": "assets/apps/fangwell/hero.webp",
@@ -95,9 +95,10 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "bundleId": "com.equalinformation.safetybiteguide.app"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/bite-first-aid-guide-fangwell/id6834734876",
+    "bundleId": "com.equalinformation.safetybiteguide.app",
+    "appleId": "6834734876"
   },
   "android": {
     "status": "soon",

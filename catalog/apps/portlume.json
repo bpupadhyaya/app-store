@@ -27,8 +27,8 @@
   "monetization": "Free with ads, optional monthly ad-free",
   "ageRating": "4+",
   "privacyUrl": "https://equalinformation.com/privacy-util-passport-photo.html",
-  "releasedAt": "2026-11-14",
-  "updatedAt": "2026-11-14",
+  "releasedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
   "version": "1.0.0",
   "icon": "assets/apps/portlume/icon-512.png",
   "hero": "assets/apps/portlume/hero.webp",
@@ -95,9 +95,10 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "bundleId": "com.equalinformation.utilpassportphoto.app"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/passport-photo-maker-portlume/id6834714497",
+    "bundleId": "com.equalinformation.utilpassportphoto.app",
+    "appleId": "6834714497"
   },
   "android": {
     "status": "soon",

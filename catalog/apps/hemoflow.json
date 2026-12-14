@@ -26,8 +26,8 @@
   "monetization": "Free with ads, optional monthly ad-free",
   "ageRating": "4+",
   "privacyUrl": "https://equalinformation.com/privacy-physiology-vascular.html",
-  "releasedAt": "2026-11-09",
-  "updatedAt": "2026-11-09",
+  "releasedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
   "version": "1.0.0",
   "icon": "assets/apps/hemoflow/icon-512.png",
   "hero": "assets/apps/hemoflow/hero.webp",
@@ -94,9 +94,10 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "bundleId": "com.equalinformation.physiology-vascular.app"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/physiology-hemoflow/id6832783871",
+    "bundleId": "com.equalinformation.physiology-vascular.app",
+    "appleId": "6832783871"
   },
   "android": {
     "status": "soon",
