@@ -28,8 +28,8 @@
   "ageRating": "4+",
   "privacyUrl": "https://equalinformation.com/privacy-pillridge.html",
   "supportUrl": "https://equalinformation.com/app-support-pillridge.html",
-  "releasedAt": "2026-11-09",
-  "updatedAt": "2026-11-09",
+  "releasedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
   "version": "1.0.0",
   "icon": "assets/apps/pillridge/icon-512.png",
   "hero": "assets/apps/pillridge/hero.webp",
@@ -96,9 +96,10 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "bundleId": "com.equalinformation.pharmacy-drug-classes.app"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/pharmacology-pillridge/id6832670859",
+    "bundleId": "com.equalinformation.pharmacy-drug-classes.app",
+    "appleId": "6832670859"
   },
   "android": {
     "status": "soon",
