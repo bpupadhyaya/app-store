@@ -1,7 +1,7 @@
 {
   "slug": "differential-equations-odelo",
   "name": "Differential Equations: Odelo",
-  "subtitle": "Differential Equations Course",
+  "subtitle": "Differential Equations in 3D",
   "categories": [
     "education"
   ],
@@ -13,29 +13,91 @@
     "phase portrait",
     "Euler method",
     "Runge-Kutta",
-    "eigenvalue",
-    "calculus",
-    "quiz",
-    "adaptive",
+    "eigenvalues",
+    "Fourier",
+    "partial differential equations",
     "undergraduate",
-    "study",
     "math"
   ],
   "developer": "EqualInformation",
-  "shortDescription": "Adaptive differential equations course: practice that learns from your mistakes, interactive labs and full worked solutions. Free to use.",
-  "longDescription": "Differential Equations: Odelo is an adaptive differential equations course for second-year undergraduates. Study first-order differential equations (separable, linear, exact), modelling, existence and uniqueness, numerical methods, second-order linear differential equations, Laplace transforms, systems with phase portraits, and series solutions.\n\n### What makes it different\n- A personalised path that follows your mistakes, or the traditional course order. Switch any time.\n- Practice that spots the slip behind a wrong answer, schedules spaced review and picks your next question.\n- 282 original practice questions with full worked solutions, timed unit tests and three mock finals.\n- Six hero simulations: Field Weaver (a living slope field with equilibria), Portrait Atlas (nine phase-portrait classes on the trace-determinant plane), Step Lab (Euler, Heun and RK4 error orders and stability regions), Oscillator Helix (a 3D driven oscillator with resonance curve), Pole Stage (Laplace poles and a sliding convolution) and Bifurcation Strip. Every number is checked by a second method on screen and each lab has a Sources button that opens its textbook and course references in the app.\n- Five more labs: slope fields, spring-mass-damper, phase portraits and eigenvalues, Euler versus Runge-Kutta, predator-prey.\n- Tap any concept for a short explanation from school level up to graduate level, plus before-this-course and after-this-course pages.\n- Every source is cited and linked (MIT OpenCourseWare, OpenStax, Khan Academy, Coursera, edX, textbooks, popular videos); nothing is copied.\n- Text size buttons (A- and A+) on every screen, and your progress stays on your device. No account needed.\n\nFree with optional ads at natural breaks (never during timed tests). Differential Equations Ad-Free is an optional monthly auto-renewing subscription with a 7-day free trial that removes ads. The price is shown by the App Store before you subscribe. Payment is charged to your Apple ID, the subscription renews each month unless cancelled at least 24 hours before the period ends, and you can manage or cancel it in your Apple ID settings. Explanations and solutions are never locked.\n\nNot affiliated with, or endorsed by, any university, course provider or publisher named in the app.",
+  "shortDescription": "Differential Equations: Odelo is a university differential equations course with 15 interactive labs, five of them in 3D.",
+  "longDescription": "Differential Equations: Odelo is a differential equations course for university students in year 1 to 2. It teaches ordinary differential equations by letting you watch them move, then use them to settle real design questions.\n\n### Classical and Real-World\nClassical follows syllabus order: eight units from calculus refresher to first-order methods, numerical solvers, second-order linear equations, Laplace transforms, systems and phase portraits, series solutions, Fourier series and partial differential equations. Real-World gives you jobs with something to design or decide: how long until the coffee is drinkable, whether a footbridge will sway, how often to repeat a dose. The theory arrives when the job needs it, and the jobs that train your weakest topics come first. Both views adapt to your answers and share your progress.\n\n### What Is Inside\n- 50 lessons with typeset, boxed key equations and 151 worked examples\n- 1,252 questions, each with an explanation after you answer and a full solution\n- 67 of 67 points of our merged syllabus list covered, shown on the Coverage screen\n- 16 real jobs, each with a design value to find and test\n- A practice builder, timed unit tests, four mock papers and spaced review\n\n### 15 Interactive Labs\nFive of them are in 3D: heat spreading along a rod, a vibrating square drum, the Lorenz attractor, three-state flows and an oscillator helix.\n\n### Course Map and Sources\nSee what is required before the course and what it leads to, and how its units line up with courses at universities in the US, UK, Canada and Australia. Sources for lessons and labs open in a window inside the app.\n\n### Free and Plans\nUnits 1 to 3, 8 of the 16 jobs and 7 labs are free. Two optional monthly subscriptions, one for each view, open the rest.\n\nText size runs from 50 to 300 percent. No account needed. The app is a study aid: it awards no credit and is not affiliated with any university, exam body or publisher.",
   "whatsNew": "First release.",
   "price": "Free",
-  "monetization": "Free with ads, optional monthly ad-free",
+  "monetization": "Free core course, optional monthly Plus",
   "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-differential-equations-odelo.html",
   "releasedAt": "2026-11-16",
-  "updatedAt": "2026-11-18",
+  "updatedAt": "2026-12-16",
   "version": "1.0.0",
   "icon": "assets/apps/differential-equations-odelo/icon-512.png",
+  "screenshots": [
+    {
+      "src": "assets/apps/differential-equations-odelo/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/differential-equations-odelo/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/differential-equations-odelo/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/differential-equations-odelo/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/differential-equations-odelo/shot-5.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/differential-equations-odelo/shot-6.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/differential-equations-odelo/shot-7.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/differential-equations-odelo/shot-8.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/differential-equations-odelo/tablet-1.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/differential-equations-odelo/tablet-2.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/differential-equations-odelo/tablet-3.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/differential-equations-odelo/tablet-4.webp",
+      "device": "tablet",
+      "caption": ""
+    }
+  ],
   "ios": {
-    "status": "soon",
+    "status": "review",
     "url": "",
-    "bundleId": "com.equalinformation.course-math-differential-equations.app"
+    "bundleId": "com.equalinformation.course-math-differential-equations.app",
+    "appleId": "6842239923"
   },
   "android": {
     "status": "soon",
@@ -45,5 +107,6 @@
   "related": [
     "calculus-i-course-epsilume",
     "linear-algebra-vectrine"
-  ]
+  ],
+  "supportUrl": "https://equalinformation.com/app-support-differential-equations-odelo.html"
 }
