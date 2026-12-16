@@ -27,8 +27,8 @@
   "ageRating": "12+",
   "privacyUrl": "https://equalinformation.com/privacy-anatomy-muscles.html",
   "supportUrl": "https://equalinformation.com/app-support-anatomy-muscles.html",
-  "releasedAt": "2026-11-16",
-  "updatedAt": "2026-11-17",
+  "releasedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
   "version": "1.0",
   "icon": "assets/apps/anatomy-muscles-myoloom/icon-512.webp",
   "hero": "assets/apps/anatomy-muscles-myoloom/hero.webp",
@@ -55,9 +55,10 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "bundleId": "com.equalinformation.anatomy-muscles.app"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/anatomy-muscles-myoloom/id6835640483",
+    "bundleId": "com.equalinformation.anatomy-muscles.app",
+    "appleId": "6835640483"
   },
   "android": {
     "status": "soon",
