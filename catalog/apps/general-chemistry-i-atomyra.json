@@ -1,0 +1,109 @@
+{
+  "slug": "general-chemistry-i-atomyra",
+  "name": "General Chemistry I: Atomyra",
+  "subtitle": "General chemistry, labs, jobs",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "mole",
+    "stoichiometry",
+    "orbitals",
+    "vsepr",
+    "equilibrium",
+    "titration",
+    "ph",
+    "kinetics",
+    "thermochemistry",
+    "college",
+    "freshman"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "General Chemistry I: Atomyra is a first-semester university chemistry course for your phone and tablet.",
+  "longDescription": "General Chemistry I: Atomyra is a first-semester university chemistry course for your phone and tablet. Study it the classical way, unit by unit, or learn it the way chemists meet problems: as jobs. Both views adapt to you.\n\n### Classical\n17 units and 99 topics: measurement and the mole, light and atoms, electrons and periodicity, bonding, molecular shape, gases, thermochemistry, solution reactions, equilibrium, acids and bases, liquids and solids, entropy and free energy, electrochemistry, kinetics, transition metals, nuclear chemistry and a first look at biochemistry. Each topic has a full lesson, a typeset key equation, its own figure, worked examples, graded problems with full solutions, common errors, fresh numeric practice and cited sources.\n\n### Real-World\n33 jobs, from a quality-control technician weighing tablets to a battery engineer estimating cell voltage. The app puts the job where you are weakest first, so each one strengthens you.\n\n### Five 3D Labs\nOrbital clouds sampled from hydrogen wavefunctions, molecular shapes with lone pairs, a gas in a box with live pressure and Maxwell speeds, a titration bench with its pH curve, and an equilibrium chamber where Q approaches K.\n\n### Adaptive Learning\nA mastery estimate for every topic, quizzes of 5 to 30 questions at three levels, spaced review, a mid-term and a final exam, and a plain explanation of why each next step was chosen.\n\n### Know Where You Are\nCourse level, degree programs, a course map from early grades to graduate study, and a curriculum map to first-year chemistry at universities in the United States, the United Kingdom, Canada and Australia and to AP Chemistry, each linked to the official page with an honest match level.\n\nSources open inside the app. Mathematics and chemical formulas are properly typeset. Text size goes from 50 to 300 percent.\n\nNot affiliated with or endorsed by any university, board or exam body named. An educational aid, not a substitute for laboratory safety training.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-chem-general-chemistry-1.html",
+  "supportUrl": "https://equalinformation.com/app-support-course-chem-general-chemistry-1.html",
+  "releasedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "version": "1.0.0",
+  "icon": "assets/apps/general-chemistry-i-atomyra/icon-512.png",
+  "hero": "assets/apps/general-chemistry-i-atomyra/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/general-chemistry-i-atomyra/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/general-chemistry-i-atomyra/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/general-chemistry-i-atomyra/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/general-chemistry-i-atomyra/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/general-chemistry-i-atomyra/shot-5.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/general-chemistry-i-atomyra/shot-6.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/general-chemistry-i-atomyra/shot-7.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/general-chemistry-i-atomyra/shot-8.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/general-chemistry-i-atomyra/tablet-1.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/general-chemistry-i-atomyra/tablet-2.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/general-chemistry-i-atomyra/tablet-3.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/general-chemistry-i-atomyra/tablet-4.webp",
+      "device": "tablet",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "review",
+    "url": "",
+    "bundleId": "com.equalinformation.course-chem-general-chemistry-1.app",
+    "appleId": "6842758100"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.coursechemgeneralchemistry1.app"
+  },
+  "related": []
+}
