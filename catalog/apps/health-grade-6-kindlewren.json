@@ -1,0 +1,79 @@
+{
+  "slug": "health-grade-6-kindlewren",
+  "name": "Health Grade 6: Kindlewren",
+  "subtitle": "Grade 6 health course",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "health",
+    "grade-6"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Grade 6 health course: food, movement, sleep, the body, germs and emergencies.",
+  "longDescription": "Health Grade 6: Kindlewren is a health course for the whole body. A learner studies what food does, compares the sugar in drinks, measures a pulse, turns a 3D heart, follows germs from desk to desk, plans a safe day in the heat, practises the emergency call and reads a medicine label.\n\nTwo views that share the same progress:\n- Classical: the units in course order, from food jobs and drinks to sleep, germs, emergencies, and medicines and vaccines.\n- Real-World: each topic starts as a job, such as a hungry team bus or a dispatch desk, and the lesson arrives when the job needs it.\n\nInside: 44 skills in 11 units, 352 original questions with every answer explained, 11 hands-on labs, a Coverage screen and 39 cited sources. 6 of the 11 units need no plan; optional monthly subscriptions open the rest of each view.\n\nEducational content; not medical advice. WHO, NHS, CDC and the other organisations are cited as sources only; there is no partnership or endorsement.",
+  "whatsNew": "First release on Google Play.",
+  "price": "Free",
+  "monetization": "Free to start; optional monthly subscriptions",
+  "ageRating": "Everyone",
+  "privacyUrl": "https://equalinformation.com/privacy-kindlewren.html",
+  "supportUrl": "https://equalinformation.com/app-support-kindlewren.html",
+  "releasedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "version": "1.0",
+  "icon": "assets/apps/health-grade-6-kindlewren/icon-512.png",
+  "screenshots": [
+    {
+      "src": "assets/apps/health-grade-6-kindlewren/shot-1.webp",
+      "device": "phone",
+      "caption": "Your course, its level and the course map"
+    },
+    {
+      "src": "assets/apps/health-grade-6-kindlewren/shot-2.webp",
+      "device": "phone",
+      "caption": "Classical: units in course order"
+    },
+    {
+      "src": "assets/apps/health-grade-6-kindlewren/shot-3.webp",
+      "device": "phone",
+      "caption": "Real-World: topics start as jobs"
+    },
+    {
+      "src": "assets/apps/health-grade-6-kindlewren/shot-4.webp",
+      "device": "phone",
+      "caption": "Questions that adapt to your answers"
+    },
+    {
+      "src": "assets/apps/health-grade-6-kindlewren/shot-5.webp",
+      "device": "phone",
+      "caption": "Body systems lab"
+    },
+    {
+      "src": "assets/apps/health-grade-6-kindlewren/shot-6.webp",
+      "device": "phone",
+      "caption": "Coverage with exact counts"
+    },
+    {
+      "src": "assets/apps/health-grade-6-kindlewren/shot-7.webp",
+      "device": "phone",
+      "caption": "Week planner lab"
+    },
+    {
+      "src": "assets/apps/health-grade-6-kindlewren/shot-8.webp",
+      "device": "phone",
+      "caption": "Medicine label lab"
+    }
+  ],
+  "ios": {
+    "status": "soon",
+    "url": "",
+    "bundleId": "com.equalinformation.kindlewren.app",
+    "appleId": "6840874872"
+  },
+  "android": {
+    "status": "live",
+    "url": "https://play.google.com/store/apps/details?id=com.equalinformation.kindlewren.app",
+    "package": "com.equalinformation.kindlewren.app"
+  },
+  "related": []
+}
