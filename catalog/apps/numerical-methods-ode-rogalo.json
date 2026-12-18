@@ -1,0 +1,97 @@
+{
+  "slug": "numerical-methods-ode-rogalo",
+  "name": "Numerical Methods ODE: Rogalo",
+  "subtitle": "Adaptive numerical methods for ODEs",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "offline"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Numerical methods for differential equations, taught so that you can tell when a computed answer deserves to be believed.",
+  "longDescription": "Numerical methods for differential equations, taught so that you can tell when a computed answer deserves to be believed. Rogalo is a full undergraduate year 3 course on your iPhone or iPad: 8 units, 21 topics and 336 original questions, every one with a worked explanation.\n\n### Three Ways to Study\nClassical follows the syllabus. Read the topic, open the worked example step by step, then practise. Rogalo keeps a mastery estimate for each topic from your answers. When a topic goes badly and it rests on a prerequisite you have not secured, Rogalo sends you back to that prerequisite first, and the difficulty of the questions follows your estimate.\n\nReal-World gives you work orders in scientific computing: a client, your role, a brief and the conditions for acceptance. The jobs are ordered weakest first, so the one offered to you uses the skills where your answers show the least evidence. Finish it and the order changes.\n\nGames are four short flights through the course. Choose a method and step under a cost limit in Ridge Glide, read the order of a method off its error towers, predict whether a step will damp or amplify a mode, and find the largest safe time step for a grid. They feed the same mastery estimates.\n\n### What the Course Covers\n- Initial value problems, conditioning and Euler's method\n- Taylor and Runge-Kutta methods, order conditions\n- Convergence theory and adaptive step size control\n- Adams methods, zero stability, predictor-corrector pairs\n- Absolute stability, stiffness, A-stable implicit methods and Newton solves\n- Geometric integration and differential-algebraic equations\n- Shooting and finite differences for boundary value problems\n- Heat equation schemes, advection and the CFL condition, the Poisson equation on a grid\n\n### Simulations\nMove the step size and watch four solvers diverge or hold. Integrate the Lorenz system from two almost equal starts in 3D. Compare energy drift on a Kepler orbit, move h times lambda across a stability region, and push a heat scheme over the r = 1/2 line.\n\n### Tests and Place in Your Degree\nUnit tests, a mid-term and a final examination. The home screen shows the course level and a course map from school mathematics to graduate study. The outline was compared with public course pages from MIT OpenCourseWare and the Cambridge Mathematical Tripos (no affiliation or endorsement).\n\n### Works Where You Study\nNo account. Lessons and questions are on the device and work offline. Portrait and landscape, two panes on iPad, text size from 50% to 300%.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rogalo.html",
+  "releasedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "version": "1.0.0",
+  "icon": "assets/apps/numerical-methods-ode-rogalo/icon-512.png",
+  "screenshots": [
+    {
+      "src": "assets/apps/numerical-methods-ode-rogalo/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/numerical-methods-ode-rogalo/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/numerical-methods-ode-rogalo/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/numerical-methods-ode-rogalo/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/numerical-methods-ode-rogalo/shot-5.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/numerical-methods-ode-rogalo/shot-6.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/numerical-methods-ode-rogalo/shot-7.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/numerical-methods-ode-rogalo/shot-8.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/numerical-methods-ode-rogalo/tablet-1.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/numerical-methods-ode-rogalo/tablet-2.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/numerical-methods-ode-rogalo/tablet-3.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/numerical-methods-ode-rogalo/tablet-4.webp",
+      "device": "tablet",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/app/numerical-methods-ode-rogalo/id6846560082",
+    "bundleId": "com.equalinformation.rogalo.app",
+    "appleId": "6846560082"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.rogalo.app"
+  },
+  "related": []
+}
