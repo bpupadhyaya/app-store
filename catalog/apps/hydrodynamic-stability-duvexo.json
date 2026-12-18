@@ -1,0 +1,95 @@
+{
+  "slug": "hydrodynamic-stability-duvexo",
+  "name": "Hydrodynamic Stability: Duvexo",
+  "subtitle": "Adaptive hydrodynamic stability course",
+  "categories": [
+    "education"
+  ],
+  "tags": [],
+  "developer": "EqualInformation",
+  "shortDescription": "Hydrodynamic stability, taught as a graduate course: why a smooth flow keeps its shape, why another breaks into billows, fingers, rolls or turbulence, and how…",
+  "longDescription": "Hydrodynamic stability, taught as a graduate course: why a smooth flow keeps its shape, why another breaks into billows, fingers, rolls or turbulence, and how to calculate which will happen.\n\nDuvexo is for MS and PhD students in physics, applied mathematics, and mechanical or aerospace engineering, and for anyone who knows fluid dynamics, differential equations and some complex analysis.\n\n### The Course\nNine units and 22 topics: normal modes and energy methods; Kelvin-Helmholtz, Rayleigh-Taylor, capillary jets and Saffman-Taylor; Rayleigh-Benard convection, double diffusion and centrifugal instability; inflection-point theorems and stratified shear; the Orr-Sommerfeld equation, boundary-layer waves and numerical eigenvalues; transient growth and resolvents; absolute, convective and global instability; Landau and envelope equations; secondary instability and routes to transition.\n\n### Three Views\n- Classical: lessons in syllabus order with key relations, a worked example and a common mistake for every topic, topic practice, unit tests, a mid-term and a final.\n- Real-World: 11 jobs, from a coating stripe on a production line to keeping a test surface laminar. Each has a client, a role and a sign-off.\n- Games: call points on a convection neutral curve, hunt the fastest-growing wavenumber, and name the instability behind an observer's field notes.\n\n### It Adapts to You\nEvery answer updates a mastery estimate for its topic, on your device. Question difficulty follows that estimate, two misses in a row send you to the prerequisite that is holding you back, tests lean toward your weakest topics, and Real-World lists the jobs you are least ready for first.\n\n352 QUESTIONS, ALL EXPLAINED\n176 multiple-choice questions explain why each option is right or wrong. 176 numerical questions give a step-by-step solution.\n\n### Laboratory\nOrbit a growing fluid interface in 3D, trade buoyancy against surface tension on a dispersion bench, integrate the Landau equation through onset, and watch two decaying modes produce a large transient burst.\n\n### Know Where You Stand\nA course map shows what comes before and after. A coverage screen lists every learning point and its question count. A curriculum map compares the course with published course pages from Caltech, MIT, Cambridge, Leeds, EPFL, KTH, Oslo and IISc. Duvexo is not affiliated with these universities.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-duvexo.html",
+  "releasedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "version": "1.0.0",
+  "icon": "assets/apps/hydrodynamic-stability-duvexo/icon-512.png",
+  "screenshots": [
+    {
+      "src": "assets/apps/hydrodynamic-stability-duvexo/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/hydrodynamic-stability-duvexo/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/hydrodynamic-stability-duvexo/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/hydrodynamic-stability-duvexo/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/hydrodynamic-stability-duvexo/shot-5.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/hydrodynamic-stability-duvexo/shot-6.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/hydrodynamic-stability-duvexo/shot-7.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/hydrodynamic-stability-duvexo/shot-8.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/hydrodynamic-stability-duvexo/tablet-1.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/hydrodynamic-stability-duvexo/tablet-2.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/hydrodynamic-stability-duvexo/tablet-3.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/hydrodynamic-stability-duvexo/tablet-4.webp",
+      "device": "tablet",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/app/hydrodynamic-stability-duvexo/id6846575608",
+    "bundleId": "com.equalinformation.duvexo.app",
+    "appleId": "6846575608"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.duvexo.app"
+  },
+  "related": []
+}
