@@ -1,0 +1,94 @@
+{
+  "slug": "gcse-geology-cronrow",
+  "name": "GCSE Geology: Cronrow",
+  "subtitle": "Adaptive GCSE Geology revision",
+  "categories": [
+    "education"
+  ],
+  "tags": [],
+  "developer": "EqualInformation",
+  "shortDescription": "Cronrow is a revision app for the WJEC Eduqas GCSE (9-1) in Geology (C480). It adapts to you in two ways of studying, and both learn from the same answers.",
+  "longDescription": "Cronrow is a revision app for the WJEC Eduqas GCSE (9-1) in Geology (C480). It adapts to you in two ways of studying, and both learn from the same answers.\n\n### Classical\nWork through nine units in syllabus order, from minerals and igneous rocks to Earth resources and geological skills. After each question you see why the right answer is right and why your choice was not, with step-by-step working for calculations. Cronrow keeps an estimate of how secure each topic is and tells you what to read or practise next, and why.\n\n### Real-World\nTake on jobs a geologist might really be given: reading a site, advising on a hazard, checking a resource. The jobs are ordered so that the ones touching your weakest topics come first, so the work itself closes your gaps.\n\n### What Is Inside\n- 39 lessons with worked examples and common mistakes\n- 865 original questions, each with an explanation\n- 88 specification points mapped, with a Coverage screen that shows how many questions sit behind each one\n- Specimen drawers: 31 rocks, minerals and fossils to examine, scratch, streak and test with acid on screen\n- A fault block in 3D that you can turn and slip, plus volcano and earthquake benches\n- 13 Real-World jobs\n- Three 80-mark timed mocks, including one built around an original geological map, and four shorter timed sets\n- A course map showing what comes before GCSE Geology and where it leads\n- Sources that open inside the app\n- Text size from 50% to 300%\n\n### Works Where You Revise\nLessons, questions and mocks are stored on your device. Layouts adapt to iPhone and iPad, in portrait and landscape.\n\n### Honest Limits\nCronrow is written to the Eduqas specification, version 4; check with your school that this is your course. Extended written answers are not marked, fieldwork still happens outside, and the app does not predict grades. Questions and lessons are original and have not been reviewed by an independent subject specialist. Cronrow is made by EqualInformation, LLC and is not affiliated with or endorsed by WJEC or Eduqas.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "releasedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "version": "1.0.0",
+  "icon": "assets/apps/gcse-geology-cronrow/icon-512.png",
+  "screenshots": [
+    {
+      "src": "assets/apps/gcse-geology-cronrow/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/gcse-geology-cronrow/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/gcse-geology-cronrow/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/gcse-geology-cronrow/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/gcse-geology-cronrow/shot-5.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/gcse-geology-cronrow/shot-6.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/gcse-geology-cronrow/shot-7.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/gcse-geology-cronrow/shot-8.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/gcse-geology-cronrow/tablet-1.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/gcse-geology-cronrow/tablet-2.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/gcse-geology-cronrow/tablet-3.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/gcse-geology-cronrow/tablet-4.webp",
+      "device": "tablet",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/app/gcse-geology-cronrow/id6846539717",
+    "bundleId": "com.equalinformation.cronrow.app",
+    "appleId": "6846539717"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.cronrow.app"
+  },
+  "related": []
+}

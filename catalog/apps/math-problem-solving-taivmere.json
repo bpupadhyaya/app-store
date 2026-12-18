@@ -1,0 +1,96 @@
+{
+  "slug": "math-problem-solving-taivmere",
+  "name": "Math Problem Solving: Taivmere",
+  "subtitle": "Adaptive math problem solving",
+  "categories": [
+    "education"
+  ],
+  "tags": [],
+  "developer": "EqualInformation",
+  "shortDescription": "Math Problem Solving: Taivmere is an undergraduate course in the strategies that crack problems you have never seen before: invariants, the pigeonhole…",
+  "longDescription": "Math Problem Solving: Taivmere is an undergraduate course in the strategies that crack problems you have never seen before: invariants, the pigeonhole principle, extremal arguments, colouring, telescoping, reflection, games and careful proof.\n\n### Three Ways Through One Course\nClassical follows the syllabus: 8 units, 20 lessons with worked examples, and 320 questions that are chosen for your level. Miss two in a row and the app sends you back to the lesson or to the prerequisite that is holding you up.\nReal-World gives you 11 jobs with a client, a role and four steps each: count the layouts of a path, prove that a rebalancing script stops, check a rota before anyone builds it, referee a colleague's induction. The job that uses your weakest topics comes first.\nGames has six short games in 3D (Last Stone, Parity Gate, Box Forecast, Floor Verdict, Peg Survey, Collapse), eight unit tests, a mid-term and a final.\nAll three views share one picture of what you have mastered.\n\n### Level and Where It Leads\nLevel: undergraduate, typically year 1 to 2. The course map on the home screen shows what comes before it (algebra and trigonometry, introduction to proofs, discrete mathematics), what it leads to (combinatorics, number theory, real analysis) and how it connects from school mathematics to graduate study.\nIt contributes to BSc or BA Mathematics, BSc Computer Science and mathematics education degrees, and it is good preparation for university problem competitions.\nA curriculum map sets the course beside published problem-solving courses and seminars at MIT, Stanford, Carnegie Mellon, Stony Brook, Toronto and Alberta, and a study guide from Oxford, each with an honest match note.\n\n### What Is Inside\n- 20 lessons with typeset equations, a worked example revealed step by step and the common mistake for each topic\n- 320 questions, 160 multiple choice and 160 numeric, each with an explanation after you answer\n- 11 work-based jobs with 44 explained steps\n- Four 3D labs: a colouring board you can cut holes in, lines cutting the plane, a lattice pegboard and a shortest path by reflection\n- Six games and ten tests\n- A mastery figure for every topic and a Coverage screen listing all 20 points of the course\n- Text size from 50 to 300 percent, a side rail and two columns on iPad, portrait and landscape",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-math-problem-solving-taivmere.html",
+  "supportUrl": "https://equalinformation.com/app-support-math-problem-solving-taivmere.html",
+  "releasedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "version": "1.0.0",
+  "icon": "assets/apps/math-problem-solving-taivmere/icon-512.png",
+  "screenshots": [
+    {
+      "src": "assets/apps/math-problem-solving-taivmere/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/math-problem-solving-taivmere/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/math-problem-solving-taivmere/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/math-problem-solving-taivmere/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/math-problem-solving-taivmere/shot-5.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/math-problem-solving-taivmere/shot-6.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/math-problem-solving-taivmere/shot-7.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/math-problem-solving-taivmere/shot-8.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/math-problem-solving-taivmere/tablet-1.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/math-problem-solving-taivmere/tablet-2.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/math-problem-solving-taivmere/tablet-3.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/math-problem-solving-taivmere/tablet-4.webp",
+      "device": "tablet",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/app/math-problem-solving-taivmere/id6846560144",
+    "bundleId": "com.equalinformation.taivmere.app",
+    "appleId": "6846560144"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.taivmere.app"
+  },
+  "related": []
+}

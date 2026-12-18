@@ -1,0 +1,95 @@
+{
+  "slug": "jee-main-prep-metola",
+  "name": "JEE Main Prep: Metola",
+  "subtitle": "Adaptive JEE Main prep",
+  "categories": [
+    "education"
+  ],
+  "tags": [],
+  "developer": "EqualInformation",
+  "shortDescription": "Metola is an independent study aid for JEE (Main) Paper 1. It follows the NTA syllabus for Mathematics, Physics and Chemistry and adapts to what you actually…",
+  "longDescription": "Metola is an independent study aid for JEE (Main) Paper 1. It follows the NTA syllabus for Mathematics, Physics and Chemistry and adapts to what you actually get right and wrong.\n\nTwo ways to study, both adaptive:\n- Classical follows the syllabus in order. Each of the 54 topics has a short lesson, a worked example, the common mistake, and practice that gets harder or easier with your answers. If two answers in a row go wrong, Metola adds a question from the prerequisite topic that is holding you back.\n- Real-World gives you 12 jobs such as planning a festival lottery or sizing a power supply. The jobs are offered weakest first on purpose, so each one strengthens the part of the syllabus you are least ready for.\n\nWhat is inside\n- 609 original questions: multiple choice and numerical value, with a step-by-step explanation for every one and a reason for every option.\n- Three full practice papers in the JEE Main pattern: 75 questions, 180 minutes, +4 for a correct answer and -1 for a wrong one.\n- Class 11 and Class 12 labels on every topic, prerequisite links, and a course map.\n- Every lesson cites the NTA syllabus; many topics also cite MIT OpenCourseWare course pages or OpenStax books for scope. Sources open inside the app.\n- Text size from 50% to 300% on all text and formulas, and layouts that use the whole screen on phones, tablets and folding devices, in portrait and landscape.\n\nYour progress stays on your device. Sharing anonymous usage is off until you choose to turn it on; if you are under 18, please ask a parent or guardian first.\n\nMetola Plus (optional monthly subscription) unlocks all topics, all jobs and all practice papers. The first part of the course, six jobs and one practice paper are free to use. Subscriptions renew monthly until cancelled in your account settings. There is no free trial.\n\nMetola is independent. It is not made, approved or endorsed by the National Testing Agency. Questions are original; a practice score is not an official score or a prediction of your rank. Read the official JEE (Main) Information Bulletin for dates, rules and syllabus.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-metola.html",
+  "releasedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "version": "1.0.0",
+  "icon": "assets/apps/jee-main-prep-metola/icon-512.png",
+  "screenshots": [
+    {
+      "src": "assets/apps/jee-main-prep-metola/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/jee-main-prep-metola/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/jee-main-prep-metola/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/jee-main-prep-metola/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/jee-main-prep-metola/shot-5.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/jee-main-prep-metola/shot-6.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/jee-main-prep-metola/shot-7.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/jee-main-prep-metola/shot-8.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/jee-main-prep-metola/tablet-1.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/jee-main-prep-metola/tablet-2.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/jee-main-prep-metola/tablet-3.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/jee-main-prep-metola/tablet-4.webp",
+      "device": "tablet",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/app/jee-main-prep-metola/id6846600737",
+    "bundleId": "com.equalinformation.metola.app",
+    "appleId": "6846600737"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.metola.app"
+  },
+  "related": []
+}
