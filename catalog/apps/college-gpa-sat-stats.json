@@ -1,0 +1,110 @@
+{
+  "slug": "college-gpa-sat-stats",
+  "name": "College GPA & SAT Stats",
+  "subtitle": "GPA, SAT & ACT ranges",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "college",
+    "admissions",
+    "gpa",
+    "sat",
+    "act",
+    "scores",
+    "compare",
+    "universities",
+    "high-school",
+    "test-scores",
+    "ranges",
+    "stats"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "See the SAT, ACT and GPA ranges that colleges publish for their enrolled first-year students, year by year, and mark where your own numbers fall.",
+  "longDescription": "College GPA & SAT Stats puts the SAT, ACT and GPA figures that colleges publish into one clear, easy-to-compare place.\n\n### What You Can Do\n• Browse more than 60 U.S. colleges and universities with published test-score ranges.\n• See the middle 50% of enrolled first-year students for SAT reading/writing, SAT math and ACT, with the percentage who submitted scores.\n• See average GPA and the share of students at 4.0 where a college reports it.\n• Type your own GPA, SAT and ACT to see where they fall on each college's range. Your numbers stay on your device.\n• Follow each college year by year, with a link to the source for every figure.\n\n### Honest About the Data\n• Figures come from each college's own Common Data Set, its published admissions pages and federal IPEDS data, with a link to the source.\n• They describe students who enrolled, not everyone who was admitted. They are not admission odds and not a prediction.\n• Where a college has not published a figure, or we have not been able to read it yet, the app says \"Not published\" instead of guessing.\n• Most colleges do not say whether GPA is weighted or unweighted, so compare GPA with care. No college publishes AP scores for its students.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-collegestats.html",
+  "releasedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "version": "1.0.0",
+  "icon": "assets/apps/college-gpa-sat-stats/icon-512.png",
+  "hero": "assets/apps/college-gpa-sat-stats/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/college-gpa-sat-stats/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/college-gpa-sat-stats/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/college-gpa-sat-stats/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/college-gpa-sat-stats/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/college-gpa-sat-stats/shot-5.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/college-gpa-sat-stats/shot-6.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/college-gpa-sat-stats/shot-7.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/college-gpa-sat-stats/shot-8.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/college-gpa-sat-stats/tablet-1.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/college-gpa-sat-stats/tablet-2.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/college-gpa-sat-stats/tablet-3.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/college-gpa-sat-stats/tablet-4.webp",
+      "device": "tablet",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/app/college-gpa-sat-stats/id6847790511",
+    "bundleId": "com.equalinformation.collegestats.app",
+    "appleId": "6847790511"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.collegestats.app"
+  },
+  "related": [],
+  "supportUrl": "https://equalinformation.com/support-collegestats.html"
+}
