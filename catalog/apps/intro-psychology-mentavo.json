@@ -1,0 +1,99 @@
+{
+  "slug": "intro-psychology-mentavo",
+  "name": "Intro Psychology: Mentavo",
+  "subtitle": "Adaptive intro psychology",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "offline"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Intro Psychology: Mentavo is a personalised study app for a first-year introductory psychology course.",
+  "longDescription": "Intro Psychology: Mentavo is a personalised study app for a first-year introductory psychology course. It watches how you answer, brings back the topics you slipped on and moves you on when a topic is solid. No account is needed and lessons and practice work offline.\n\n### Level and Where It Fits\nUndergraduate, first year (US: college freshman survey; UK: university Year 1, FHEQ level 4). It is the introduction needed for BA or BSc Psychology and for neuroscience, education, nursing, social work and business degrees. It is a study aid, not preparation for any licensing or admission test, and it gives no clinical guidance. The Course map shows what to know before, and the courses that follow: research methods, statistics, biological, cognitive, developmental, social and abnormal psychology.\n\n### Two Ways to Learn, Both Adaptive\n- Classical follows the syllabus in order: 13 topics from psychology as a science, through brain and senses, learning, memory and thinking, development and motivation, to personality, social psychology and mental health. Each has a lesson, practice questions and a unit test. Every answer opens a full explanation, with steps for the calculations.\n- Real-World gives you a role and a client, such as a research assistant designing a fair test of a study-break scheme or a writer explaining sleep to night staff. Jobs are chosen to start where your record is weakest, on purpose, so each one strengthens you.\n\n### See It for Yourself\n- Pocket Study: run your own experiment, choose the variables, assign simulated students, skip random assignment and watch a confound give a confident wrong answer, then drag an outlier and watch a correlation jump.\n- Signal in the Noise: a short tone-detection game on your own ears that builds hits, false alarms and sensitivity.\n- Short games that train and score single skills: Variable Sort, Consequence Call, Bias Spotter, Span Climb and Term Sprint.\n\n### Sources You Can Check\nEvery topic cites its sources (open textbooks, university course pages and primary papers) and each one opens inside the app.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mentavo.html",
+  "supportUrl": "https://equalinformation.com/app-support-mentavo.html",
+  "releasedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
+  "version": "1.0.0",
+  "icon": "assets/apps/intro-psychology-mentavo/icon-512.png",
+  "screenshots": [
+    {
+      "src": "assets/apps/intro-psychology-mentavo/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/intro-psychology-mentavo/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/intro-psychology-mentavo/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/intro-psychology-mentavo/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/intro-psychology-mentavo/shot-5.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/intro-psychology-mentavo/shot-6.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/intro-psychology-mentavo/shot-7.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/intro-psychology-mentavo/shot-8.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/intro-psychology-mentavo/tablet-1.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/intro-psychology-mentavo/tablet-2.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/intro-psychology-mentavo/tablet-3.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/intro-psychology-mentavo/tablet-4.webp",
+      "device": "tablet",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/intro-psychology-mentavo/id6842830198",
+    "bundleId": "com.equalinformation.course-psy-introductory-psychology.app",
+    "appleId": "6842830198"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.course-psy-introductory-psychology.app"
+  },
+  "related": [],
+  "hero": "assets/apps/intro-psychology-mentavo/hero.webp"
+}

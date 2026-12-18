@@ -1,0 +1,98 @@
+{
+  "slug": "pe-electrical-power-gridwick",
+  "name": "PE Electrical Power: Gridwick",
+  "subtitle": "Adaptive PE Power exam prep",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "offline"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "PE Electrical Power exam prep: Gridwick is independent practice for the NCEES Principles and Practice of Engineering exam in Electrical and Computer, Power.",
+  "longDescription": "PE Electrical Power exam prep: Gridwick is independent practice for the NCEES Principles and Practice of Engineering exam in Electrical and Computer, Power. It follows what you answer: when you miss an item it names the kind of mistake, opens the matching worked example or paragraph, and chooses what to practise next.\n\nTwo ways to study, both adaptive\n- Classical: follow the specification in order, nine areas and 39 sections from measurement and circuit analysis to protection, with teaching text, typeset equations, worked examples, quizzes, practice problems, mock papers and the six 3D labs.\n- Real-World: work chained design cases such as a switchgear line-up, power-factor correction with harmonics, a rural feeder, relay coordination or a motor starting study. Each step uses the answer to the one before, and a missed step sends you back to the matching study page.\n\nSix 3D labs you can turn, zoom and push\n- Power flow between two buses, fault currents from sequence impedances, an induction motor against slip, relay coordination, harmonic distortion and a grounding rod, each with a live 3D scene, a linked plot, readouts with units and a task to try.\n\nKnow where you are\n- Level: professional licensing exam, taken after an electrical engineering degree and usually after the FE exam and qualifying experience. It belongs to the path from a BS or BEng in Electrical Engineering to a US PE licence.\n- A Course map on the home screen shows what comes before this exam, what it leads to, related PE exams and the nearest professional registrations in the UK, Canada, Australia, New Zealand and Ireland (partial matches, with links).\n\nBuilt for exam preparation\n- 39 sections, 392 quiz items, 585 practice problems, 118 worked examples and 51 multi-step problems, all original.\n- Three timed mock papers of 80 questions with a full review after you finish.\n- A thorough explanation after every answered item, with the steps shown.\n- Equations typeset offline and text size from A- to A+.\n- A Coverage screen lists every specification subtopic with its exact counts, and every study page says how each code value was checked.\n\nGridwick is not affiliated with or endorsed by NCEES. It makes no promise about exam results. It is a study aid, not a design tool: real power systems are designed by licensed engineers against the codes that apply.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free; see the store listing for ads and subscription details",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gridwick.html",
+  "releasedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
+  "version": "1.0.0",
+  "icon": "assets/apps/pe-electrical-power-gridwick/icon-512.png",
+  "screenshots": [
+    {
+      "src": "assets/apps/pe-electrical-power-gridwick/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-electrical-power-gridwick/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-electrical-power-gridwick/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-electrical-power-gridwick/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-electrical-power-gridwick/shot-5.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-electrical-power-gridwick/shot-6.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-electrical-power-gridwick/shot-7.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-electrical-power-gridwick/shot-8.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-electrical-power-gridwick/tablet-1.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-electrical-power-gridwick/tablet-2.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-electrical-power-gridwick/tablet-3.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-electrical-power-gridwick/tablet-4.webp",
+      "device": "tablet",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/pe-electrical-power-gridwick/id6840839254",
+    "bundleId": "com.equalinformation.gridwick.app",
+    "appleId": "6840839254"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.gridwick.app"
+  },
+  "related": [],
+  "hero": "assets/apps/pe-electrical-power-gridwick/hero.webp"
+}

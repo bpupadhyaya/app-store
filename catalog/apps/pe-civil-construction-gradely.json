@@ -1,0 +1,96 @@
+{
+  "slug": "pe-civil-construction-gradely",
+  "name": "PE Civil Construction: Gradely",
+  "subtitle": "Adaptive PE Construction prep",
+  "categories": [
+    "education"
+  ],
+  "tags": [],
+  "developer": "EqualInformation",
+  "shortDescription": "PE Construction exam prep: Gradely helps a site engineer or project engineer revise for the NCEES PE Civil: Construction exam with practice written for that…",
+  "longDescription": "PE Construction exam prep: Gradely helps a site engineer or project engineer revise for the NCEES PE Civil: Construction exam with practice written for that specification. When an answer is wrong, the app says which slip caused it, links to the paragraph or worked example that covers it, and queues the problem to come back later.\n\nClassical view\nSoil mechanics to site safety, in specification order: 48 topics, each with a typeset lesson, worked solutions, numeric and multiple-choice questions, and practice problems that run forward, in reverse, as a what-if or as a code check. Your mastery by area decides which topic Home suggests.\n\nReal-World view\nSix construction jobs, from a basement dig and a cool-weather wall pour to a lane closure and a drilled shaft. You carry each job through its calculations in sequence. Miss a step and the job waits while you repair that idea; the jobs you are weakest at move up the list.\n\nSix benches in 3D, inside Classical under Labs\n- Move activity durations and see the critical path and the chance of finishing change\n- Set progress and spend and read the earned value forecast\n- Balance cut and fill on a mass haul line\n- Choose a soil type and watch the trench slope and excavated volume\n- Cool or warm a slab and follow concrete maturity toward stripping strength\n- Change radius, sling angle and outrigger spread on a crane lift\nEvery bench shows its numbers with units and checks one of them by a second route.\n\nThe exam-day side\n- 480 quiz and 720 practice questions plus 144 worked examples, written for this app\n- Three 540-minute mock examinations, 80 questions each, scored by area\n- A Coverage screen with exact counts, and on every topic the code values we have not yet checked against a primary source\n- Lesson text scales from 50 to 300 percent; on iPad a side rail keeps both views one tap away\n\nPlans\nRoughly half of each view is open without paying. Gradely Bid Syllabus opens the rest of Classical and Gradely Site Superintendent opens the rest of Real-World. They are separate monthly subscriptions, renew automatically and can be cancelled whenever you like in your Apple ID settings.\n\nGradely is an independent product with no connection to NCEES, and it does not predict a score. No licensed engineer has independently reviewed the material. Use it to study; lifts, excavations and temporary works on a real site belong to the competent people responsible for them.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free; see the store listing for ads and subscription details",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gradely.html",
+  "releasedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
+  "version": "1.0.0",
+  "icon": "assets/apps/pe-civil-construction-gradely/icon-512.png",
+  "screenshots": [
+    {
+      "src": "assets/apps/pe-civil-construction-gradely/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-civil-construction-gradely/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-civil-construction-gradely/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-civil-construction-gradely/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-civil-construction-gradely/shot-5.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-civil-construction-gradely/shot-6.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-civil-construction-gradely/shot-7.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-civil-construction-gradely/shot-8.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-civil-construction-gradely/tablet-1.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-civil-construction-gradely/tablet-2.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-civil-construction-gradely/tablet-3.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/pe-civil-construction-gradely/tablet-4.webp",
+      "device": "tablet",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/pe-civil-construction-gradely/id6840838994",
+    "bundleId": "com.equalinformation.gradely.app",
+    "appleId": "6840838994"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.gradely.app"
+  },
+  "related": [],
+  "hero": "assets/apps/pe-civil-construction-gradely/hero.webp"
+}

@@ -1,0 +1,87 @@
+{
+  "slug": "investment-fundamentals-ledra",
+  "name": "Investment Fundamentals: Ledra",
+  "subtitle": "Learn investing in 3D labs",
+  "categories": [
+    "education"
+  ],
+  "tags": [],
+  "developer": "EqualInformation",
+  "shortDescription": "Investment Fundamentals: Ledra teaches long-term investing by making you do it. Every idea starts from a real case, becomes a decision, and is tested in an…",
+  "longDescription": "Investment Fundamentals: Ledra teaches long-term investing by making you do it. Every idea starts from a real case, becomes a decision, and is tested in an interactive 3D lab running on real 1928 to 2025 US market history.\n\n### What You Will Do\n- Watch compounding, discounting and inflation reshape a 3D landscape as you move the sliders.\n- Every lab pairs the 3D scene with a linked live graph that marks your operating point, a numbers panel, a cross-check where two methods agree, a Try-this task and a two-question quiz.\n- Place seven asset classes in a risk and return garden and see the worst year of your own mix.\n- Walk the drawdown canyon through 1929, 1973, 2000 and 2008.\n- Run 400 shuffled retirement futures and see how a withdrawal rate holds up.\n- See what fees, taxes and leverage do over decades.\n- Sit four timed mock papers drawn from 512 outcome-tagged questions, each answer followed by a worked explanation.\n- Build paper portfolios in ten Real-World missions (five in the free half): survive the Great Depression, retire in 1966, audit a fee, design a glide path. No real money is used.\n- Keep one paper portfolio across the years in the Workbench: change the mix each year with a written reason, and see the result against a dated 60/40 benchmark with risk and attribution.\n- Plan with your own numbers: a retirement drawdown planner replayed from every start year in the record, a tax-location planner, and a savings goal calculator.\n- Export a PDF report and CSV files of your mission results, your portfolio series and your decision journal.\n- Check readiness: a readiness score from practice and timed papers, results by topic and a weekly study plan. It is a study aid, not a grade or a credential.\n\n### Personalised and Adaptive\nA short diagnostic maps what you already know. Quizzes adapt to you, every answer comes with a worked explanation, weak topics return in practice, and a coach in the Real-World view guides you more or less depending on your mastery.\n\n### Sources You Can Check\nFacts are cited to regulators, central data sets and academic papers. Tap any source and it opens inside the app. The Coverage screen maps all 64 learning outcomes of the Investing topic of the 2021 National Standards for Personal Financial Education (Council for Economic Education and Jump$tart Coalition; grades 4, 8 and 12) to lessons, 3D labs and 8 or more questions each, and shows exact counts. That is one topic of a larger standards document and not a professional certification syllabus.\n\n### Two Views, Half of Each Free\nClassical follows the syllabus from compounding to building your first portfolio, then a short unit on portfolio mathematics (the Sharpe ratio, two-asset risk, evidence on beating the market, performance attribution). Real-World is build-first and includes the Workbench. Ledra is an introduction to investing, not a professional qualification or an MBA course. Data are bundled annual US returns 1928-2025 and are refreshed in updates. About half of each view is free. The paid half unlocks with an optional monthly subscription: Classical Monthly (USD 9.99 in the United States) or Real-World Monthly (USD 49.99). Subscriptions renew every month until cancelled in your Apple ID settings. There is no free trial.\n\nEducation only. Not investment advice. No real trading. Past performance does not predict future results.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free; see the store listing for ads and subscription details",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-investment-fundamentals-ledra.html",
+  "supportUrl": "https://equalinformation.com/app-support-investment-fundamentals-ledra.html",
+  "releasedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
+  "version": "1.0.0",
+  "icon": "assets/apps/investment-fundamentals-ledra/icon-512.png",
+  "screenshots": [
+    {
+      "src": "assets/apps/investment-fundamentals-ledra/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/investment-fundamentals-ledra/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/investment-fundamentals-ledra/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/investment-fundamentals-ledra/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/investment-fundamentals-ledra/shot-5.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/investment-fundamentals-ledra/shot-6.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/investment-fundamentals-ledra/tablet-1.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/investment-fundamentals-ledra/tablet-2.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/investment-fundamentals-ledra/tablet-3.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/investment-fundamentals-ledra/tablet-4.webp",
+      "device": "tablet",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/investment-fundamentals-ledra/id6840794535",
+    "bundleId": "com.equalinformation.finance-investment-fundamentals.app",
+    "appleId": "6840794535"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.finance-investment-fundamentals.app"
+  },
+  "related": [],
+  "hero": "assets/apps/investment-fundamentals-ledra/hero.webp"
+}

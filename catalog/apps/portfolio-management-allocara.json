@@ -1,0 +1,87 @@
+{
+  "slug": "portfolio-management-allocara",
+  "name": "Portfolio Management: Allocara",
+  "subtitle": "Build and test portfolios in 3D",
+  "categories": [
+    "education"
+  ],
+  "tags": [],
+  "developer": "EqualInformation",
+  "shortDescription": "Portfolio Management: Allocara teaches you to build, balance and explain a portfolio, then lets you test your decisions in interactive 3D labs.",
+  "longDescription": "Portfolio Management: Allocara teaches you to build, balance and explain a portfolio, then lets you test your decisions in interactive 3D labs. Everything is a simulation with no real money.\n\n### Two Ways to Learn the Same Course\nClassical: the syllabus in order. Nine units: return and risk, diversification, the efficient frontier, CAPM and factors, asset allocation, rebalancing, risk budgeting, performance attribution, and costs and taxes. Each unit starts from a real-world case and ends with a quiz.\nReal-World: build first. Missions give you a target and a paper portfolio; you set the weights, see the result, and the lesson you need appears when you need it.\n\n### Personal and Adaptive\nA short diagnostic finds where you stand. A mastery score for each unit picks what to study next, mistakes open the linked lesson, and every answer has a worked explanation. Feedback is encouraging.\n\n### What Is Inside\n36 syllabus points across the nine units, each with a full lesson (explanation, worked example, common mistake, check-yourself) linked to its sources, and 324 original questions (nine per point, covering recall, reasoning, application and problem-solving). Timed practice papers of 36 questions (A, B and C) and an adaptive mock built from your weakest points give you a paper-style test, marked by skill and by unit, with a study-next list. A readiness score and a seven-day plan follow your mastery and mock results. A Coverage screen lists every point with its exact question count and your mastery. The outline is our own, tied to the papers, regulator pages and data libraries cited in the app; it is not the syllabus of any exam.\n\n3D LABS\nSix interactive labs: a diversification surface, CAPM alpha, rebalancing drift, risk budgets, performance attribution and fee drag. Each one states its case, shows live numbers, and links to its source (a paper or a regulator page) in an in-app sheet.\n\n### Workbench on Real History\nA paper portfolio that stays on your device: choose weights across seven US asset classes, run them through dated annual returns from 1928 to 2025 against a benchmark you pick, with or without inflation, and see growth, drawdowns, rolling risk, a frontier built from the data and attribution by allocation, selection and interaction. Keep a decision journal and export a PDF and CSV. Work through eight dated history cases, run a three-factor regression on monthly data from 1926, and use calculators on your own numbers: allocation optimiser, rebalancing planner, fee and tax drag. Data sources are cited in the app (NYU Stern, FRED, Ken French data library).\n\n### Your Privacy\nYou choose whether to share anonymous usage information (off by default in the EEA, UK and Switzerland). You can send a diagnostics report from Settings after seeing exactly what it contains.\n\n### Important\nAllocara is education only. It is not investment advice, does not recommend any security, involves no real trading and makes no promise of results. The 3D labs and missions use illustrative inputs and say so; the Workbench uses real historical data with sources cited. Index returns exclude fees, taxes and trading costs. Past performance does not predict future results.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free; see the store listing for ads and subscription details",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-portfolio-management-allocara.html",
+  "supportUrl": "https://equalinformation.com/app-support-portfolio-management-allocara.html",
+  "releasedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
+  "version": "1.0.0",
+  "icon": "assets/apps/portfolio-management-allocara/icon-512.png",
+  "screenshots": [
+    {
+      "src": "assets/apps/portfolio-management-allocara/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/portfolio-management-allocara/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/portfolio-management-allocara/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/portfolio-management-allocara/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/portfolio-management-allocara/shot-5.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/portfolio-management-allocara/shot-6.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/portfolio-management-allocara/tablet-1.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/portfolio-management-allocara/tablet-2.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/portfolio-management-allocara/tablet-3.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/portfolio-management-allocara/tablet-4.webp",
+      "device": "tablet",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/portfolio-management-allocara/id6840794570",
+    "bundleId": "com.equalinformation.finance-portfolio-management.app",
+    "appleId": "6840794570"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.finance-portfolio-management.app"
+  },
+  "related": [],
+  "hero": "assets/apps/portfolio-management-allocara/hero.webp"
+}

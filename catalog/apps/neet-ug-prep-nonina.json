@@ -1,0 +1,96 @@
+{
+  "slug": "neet-ug-prep-nonina",
+  "name": "NEET UG Prep: Nonina",
+  "subtitle": "Adaptive NEET UG study aid",
+  "categories": [
+    "education"
+  ],
+  "tags": [],
+  "developer": "EqualInformation",
+  "shortDescription": "Nonina is an independent study aid for learners preparing for the NEET (UG) medical entrance examination.",
+  "longDescription": "Nonina is an independent study aid for learners preparing for the NEET (UG) medical entrance examination. It is not made, endorsed or approved by the National Testing Agency, the National Medical Commission or any other examination body.\n\nTwo views, both adaptive:\n- Classical: the syllabus in order. 8 units, 65 lessons, 50 syllabus points and 748 original questions across Physics, Chemistry and Biology, each with a worked explanation. Short quizzes and tests find your weak points and link you to the lesson to read next.\n- Real-World: short jobs where the same ideas solve real problems. Nonina steers you to the jobs where you are weakest, so each one strengthens you.\nGames: five skill games, a test for every unit, a mid-term and a final, all objective.\n\nEvery section is labelled with its level (India NEET UG, US, UK, IB equivalents). A course map shows prerequisites and where each unit leads.\n\nYour learning stays on your device; the app adapts to you without sending your progress anywhere. Sharing of usage and device information is off until a parent or guardian turns it on. No third-party analytics.\n\nFree: part of the course, including a game and the first unit test. Nonina Plus: the rest, at US$2.99 per month, billed monthly through your store account; cancel any time in your account settings.\n\nPlease note: all lessons and questions are original, written for this app from the published NMC syllabus and open textbooks. Some points could not yet be checked against NCERT chapters; compare with your NCERT books. The official NTA bulletin governs the syllabus, pattern and dates. No result, score or rank is guaranteed. Biology and chemistry content is exam study material, not medical advice.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nonina.html",
+  "releasedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
+  "version": "1.0.0",
+  "icon": "assets/apps/neet-ug-prep-nonina/icon-512.png",
+  "screenshots": [
+    {
+      "src": "assets/apps/neet-ug-prep-nonina/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/neet-ug-prep-nonina/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/neet-ug-prep-nonina/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/neet-ug-prep-nonina/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/neet-ug-prep-nonina/shot-5.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/neet-ug-prep-nonina/shot-6.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/neet-ug-prep-nonina/shot-7.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/neet-ug-prep-nonina/shot-8.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/neet-ug-prep-nonina/tablet-1.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/neet-ug-prep-nonina/tablet-2.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/neet-ug-prep-nonina/tablet-3.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/neet-ug-prep-nonina/tablet-4.webp",
+      "device": "tablet",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/neet-ug-prep-nonina/id6846600765",
+    "bundleId": "com.equalinformation.nonina.app",
+    "appleId": "6846600765"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.nonina.app"
+  },
+  "related": [],
+  "hero": "assets/apps/neet-ug-prep-nonina/hero.webp"
+}
