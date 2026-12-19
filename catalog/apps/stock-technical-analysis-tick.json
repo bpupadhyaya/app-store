@@ -1,0 +1,97 @@
+{
+  "slug": "stock-technical-analysis-tick",
+  "name": "Stock Technical Analysis: Tick",
+  "subtitle": "Stock technical analysis, play",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "candlestick",
+    "price-chart",
+    "rsi",
+    "macd",
+    "moving-average",
+    "chart-patterns",
+    "trend",
+    "support",
+    "resistance",
+    "investing"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Learn technical analysis by doing: 102 lessons, 372 practice problems, 12 build missions and 10 games on a simulated market. Education only, not advice.",
+  "longDescription": "Stock Technical Analysis: Tick teaches you to read price charts the way analysts do, and lets you practise on a simulated market with no real money.\n\n### Three Ways to Learn the Same Course\nClassical: the syllabus in order. 14 units, 102 lessons and 306 learning objectives, from what a price bar records to portfolios and testing ideas honestly. Each lesson has a worked example, boxed key equations and a source citation.\nReal-world: build first. 12 missions, 48 steps, where you size a position, place a stop, read a gap or test a moving-average rule, and the lesson you need appears when you need it. A paper portfolio and trading desk run on the Practice Market.\nGame: ten games, ten levels each, 500 verified rounds. Hunt wicks, draw trend lines, race moving averages, build stops, replay a hidden chart bar by bar.\n\n### Practice and Feedback\n372 practice problems with worked steps, 392 harder quiz items and 1,719 extra drill problems that unlock as your mastery grows, and a mastery map that picks your next lesson. Feedback is encouraging and never shaming. You choose quiz length.\n\n### Interactive 3d Labs\n23 cited labs: candlestick anatomy, moving averages, RSI, MACD, Bollinger bands, ADX, volume profile, drawdown, correlation, position sizing, a simple backtester and more. Every lab shows its formula and sources, and a second-method readout.\n\n### Data\nPractice Market prices are simulated and labelled as such. You may add your own free data key in Settings to load end-of-day prices for real symbols; data is delayed and limited by that provider's free plan. Nothing is traded and no brokerage account is connected.\n\n### Important\nTick is education only. It is not investment advice, does not recommend any security, does not trade, and makes no promise of results. Past patterns do not predict future prices. Markets involve risk of loss.\n\n### Facts used (exact counts, from content/ and docs/COVERAGE.md)\n14 units, 102 lessons, 306 objectives, 372 practice problems, 392 advanced quiz items, 1,719 extra drill problems, 12 missions with 48 steps, 10 games with 500 verified rounds, 23 distinct labs. Content status is \"drafted\" with two independent agent recheck passes (docs/REVIEW-U01-07.md, docs/REVIEW-U08-14.md); no external audit exists and none is claimed.\n\n### Wording rules kept\nNo investment claims, no returns, no \"beat the market\", no signals. No mention of ads, trials, refunds or testers.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-stock-technical-analysis-tick.html",
+  "supportUrl": "https://equalinformation.com/app-support-stock-technical-analysis-tick.html",
+  "releasedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
+  "version": "1.0.0",
+  "icon": "assets/apps/stock-technical-analysis-tick/icon-512.png",
+  "screenshots": [
+    {
+      "src": "assets/apps/stock-technical-analysis-tick/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/stock-technical-analysis-tick/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/stock-technical-analysis-tick/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/stock-technical-analysis-tick/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/stock-technical-analysis-tick/shot-5.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/stock-technical-analysis-tick/shot-6.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/stock-technical-analysis-tick/tablet-1.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/stock-technical-analysis-tick/tablet-2.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/stock-technical-analysis-tick/tablet-3.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/stock-technical-analysis-tick/tablet-4.webp",
+      "device": "tablet",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/stock-technical-analysis-tick/id6840478199",
+    "bundleId": "com.equalinformation.finance-stock-technical-analysis.app",
+    "appleId": "6840478199"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.finance-stock-technical-analysis.app"
+  },
+  "related": []
+}
