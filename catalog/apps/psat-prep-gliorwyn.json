@@ -1,0 +1,96 @@
+{
+  "slug": "psat-prep-gliorwyn",
+  "name": "PSAT Prep: Gliorwyn",
+  "subtitle": "PSAT/NMSQT adaptive practice",
+  "categories": [
+    "education"
+  ],
+  "tags": [],
+  "developer": "EqualInformation",
+  "shortDescription": "PSAT Prep: Gliorwyn adapts to you in two views. In Classical, lessons follow the syllabus and the app sends you back to the topic behind every miss.",
+  "longDescription": "PSAT Prep: Gliorwyn adapts to you in two views. In Classical, lessons follow the syllabus and the app sends you back to the topic behind every miss. In Real-World, you take on jobs that start with your weakest area, so each one builds you up where you need it. Both views share one learner model, so a wrong answer in either changes what comes next.\n\nBuilt for the PSAT/NMSQT, PSAT 10 and PSAT 8/9 skills (Digital SAT Suite), for students in US grades 10 to 11 (UK Years 11 to 12, IB MYP 5 to DP 1).\n\n### What Is Inside\n- 8 units and 31 lessons across Reading and Writing and Math, mapped to 34 testing points in College Board's Assessment Framework for the Digital SAT Suite (version 4)\n- 302 original practice questions: 210 multiple choice and 92 numeric, each with an explanation that opens right after you answer\n- Step-by-step working for every numeric question, and a reason for every wrong choice\n- 2 timed practice forms of 90 questions in four timed modules (134 minutes), with a review after the last module\n- A Coverage screen with exact counts and what the course does not include\n- A course map, level labels for US, UK and IB, a plan with your exam date, and pins to keep topics and jobs at the top\n\n### How It Adapts\nMastery estimates move with every answer. The next lesson, practice set or job is chosen from them. You can still choose your own focus: syllabus order, weak spots first, or an exam countdown.\n\n### Honest Limits\nAll passages, data and questions were written for this app. They are not official test items. The practice forms are not adaptive and give no score prediction. The multiple-choice keys were checked by the authors, not by an outside reviewer.\n\nPSAT/NMSQT, PSAT and SAT are trademarks of their owners. This app is independent and is not endorsed by or affiliated with College Board or the National Merit Scholarship Corporation.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gliorwyn.html",
+  "supportUrl": "https://equalinformation.com/support-psat-prep-gliorwyn.html",
+  "releasedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "version": "1.0.0",
+  "icon": "assets/apps/psat-prep-gliorwyn/icon-512.png",
+  "screenshots": [
+    {
+      "src": "assets/apps/psat-prep-gliorwyn/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/psat-prep-gliorwyn/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/psat-prep-gliorwyn/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/psat-prep-gliorwyn/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/psat-prep-gliorwyn/shot-5.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/psat-prep-gliorwyn/shot-6.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/psat-prep-gliorwyn/shot-7.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/psat-prep-gliorwyn/shot-8.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/psat-prep-gliorwyn/tablet-1.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/psat-prep-gliorwyn/tablet-2.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/psat-prep-gliorwyn/tablet-3.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/psat-prep-gliorwyn/tablet-4.webp",
+      "device": "tablet",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/psat-prep-gliorwyn/id6846537102",
+    "bundleId": "com.equalinformation.gliorwyn.app",
+    "appleId": "6846537102"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.gliorwyn.app"
+  },
+  "related": []
+}
