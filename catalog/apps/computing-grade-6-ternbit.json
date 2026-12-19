@@ -1,0 +1,107 @@
+{
+  "slug": "computing-grade-6-ternbit",
+  "name": "Computing Grade 6: Ternbit",
+  "subtitle": "Computing Grade 6: logic, bits",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "coding",
+    "gates",
+    "binary",
+    "truth-table",
+    "computer-science",
+    "year-7",
+    "ks3",
+    "myp",
+    "algorithms",
+    "stem"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Build gates, adders and tiny learners, then check a simulated helper. Six units that adapt to every answer, with a step-by-step explanation each time.",
+  "longDescription": "Computing for Grade 6, built by doing. Ternbit teaches how computers really work through short lessons, hands-on workshops and a 3D lunch-queue model, then checks what you learned and adapts to you.\n\nTwo skill tracks in every unit: Build it (make logic gates, adders, binary and tiny learners yourself) and Use it (check, test and direct a simulated practice helper while staying in charge).\n\nChoose how to learn. The Classical view follows the units in syllabus order and holds the labs. The Real-World view sets each unit as a numbered job with a client, a role, a brief and a \"done when\", worked in three steps: understand the request, do the work, check the work. In both, your own answers choose what comes next, slips return after a short gap, and shaky checking sends you back to a building skill.\n\nEvery answer comes with a step-by-step explanation. Six units: gates and truth tables, an adder from gates, binary and storage, blocks to text, data and tiny models, and models of real systems. Pitched at US Grade 6 and England Year 7 (Key Stage 3), age 11 to 12, with IB MYP shown as nearest, not verified. A course map places it between Nursery and graduate study. Some parts of the Key Stage 3 programme are not taught yet; the Coverage screen names them.\n\nThe practice helpers are small simulations inside the app and are always labelled as such. There is no sign-in and no messaging, and the camera and microphone are never used. Everything you do is kept on your device. Plus is an optional monthly subscription for each view and can be stopped at any time.",
+  "whatsNew": "Fresh store pictures with larger, easier-to-read text, a lighter look in the app, and Terms of Use and Privacy Policy now sit right under the plan buttons. Labs stay inside the Classical view next to their units.",
+  "price": "Free",
+  "monetization": "Optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-computing-grade-6-ternbit.html",
+  "supportUrl": "https://equalinformation.com/app-support-computing-grade-6-ternbit.html",
+  "releasedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "version": "1.0.0",
+  "icon": "assets/apps/computing-grade-6-ternbit/icon-512.png",
+  "hero": "assets/apps/computing-grade-6-ternbit/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/computing-grade-6-ternbit/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/computing-grade-6-ternbit/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/computing-grade-6-ternbit/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/computing-grade-6-ternbit/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/computing-grade-6-ternbit/shot-5.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/computing-grade-6-ternbit/shot-6.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/computing-grade-6-ternbit/shot-7.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/computing-grade-6-ternbit/shot-8.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/computing-grade-6-ternbit/tablet-1.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/computing-grade-6-ternbit/tablet-2.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/computing-grade-6-ternbit/tablet-3.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/computing-grade-6-ternbit/tablet-4.webp",
+      "device": "tablet",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "soon",
+    "url": "",
+    "bundleId": "com.equalinformation.ternbit.app"
+  },
+  "android": {
+    "status": "live",
+    "url": "https://play.google.com/store/apps/details?id=com.equalinformation.ternbit.app",
+    "package": "com.equalinformation.ternbit.app"
+  },
+  "related": []
+}
