@@ -1,0 +1,96 @@
+{
+  "slug": "cuet-ug-prep-kavimo",
+  "name": "CUET UG Prep: Kavimo",
+  "subtitle": "CUET UG Prep & Mock Tests",
+  "categories": [
+    "education"
+  ],
+  "tags": [],
+  "developer": "EqualInformation",
+  "shortDescription": "Prepare for CUET (UG), the Common University Entrance Test, with a study app that adapts to you in two ways: Classical, which follows the official test…",
+  "longDescription": "Prepare for CUET (UG), the Common University Entrance Test, with a study app that adapts to you in two ways: Classical, which follows the official test outlines in order, and Real-World, which gives you tasks as they appear in real work and starts with the one where you are weakest. One learner model sits under both views, so every answer you give sharpens the next recommendation in either of them.\n\n### What Is in This Release\nGeneral Aptitude Test (501), English (101), Physics (322), Chemistry (306) and Mathematics (319, Sections A1 and B1). 72 lessons in 30 units, 753 original questions (396 multiple choice and 357 numeric), five full papers and eight real-world tasks. The Coverage screen lists every outline point and exactly what is not yet included: the other languages and domain subjects, and dated current affairs.\n\n### Adapts to You\n- Quizzes drive what comes next. A wrong answer queues a fix for that topic and brings back the lesson, the common mistake and fresh questions.\n- Estimates for every topic fade over time, so topics you have not seen for a while return for review.\n- Pin topics, choose your subjects and set your exam date; the plan is shared by both views.\n\n### Explained, Every Time\nEach question ends with a full explanation: a worked solution for numeric items, and the reason for every option in multiple choice. Typeset formulas, worked examples and common mistakes sit in each lesson.\n\n### Papers That Follow the Pattern\nTimed papers of 50 questions in 60 minutes, with +5 for a correct answer, -1 for a wrong one and nothing for a blank, then a breakdown by topic, weakest first.\n\n### Simulations\nSix interactive models inside Classical: Coulomb force, resistors in series and parallel, image formation by a lens, radioactive decay, reaction order and half-life, and secant to tangent slope.\n\n### Course Map and Levels\nSee where CUET (UG) sits between Class 11 and 12 subject knowledge and bachelor's programmes, view prerequisites topic by topic, and compare each subject with US, UK and IB equivalents. Indicative only; syllabi differ.\n\n### Independent and Honest\nKavimo is not affiliated with or endorsed by the National Testing Agency or any university. Questions are original practice material, not official questions. Check the official bulletin for dates, eligibility and rules. Scores and estimates are not predictions, and no result or admission is promised.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kavimo.html",
+  "releasedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "version": "1.0.0",
+  "icon": "assets/apps/cuet-ug-prep-kavimo/icon-512.png",
+  "screenshots": [
+    {
+      "src": "assets/apps/cuet-ug-prep-kavimo/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/cuet-ug-prep-kavimo/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/cuet-ug-prep-kavimo/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/cuet-ug-prep-kavimo/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/cuet-ug-prep-kavimo/shot-5.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/cuet-ug-prep-kavimo/shot-6.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/cuet-ug-prep-kavimo/shot-7.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/cuet-ug-prep-kavimo/shot-8.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/cuet-ug-prep-kavimo/tablet-1.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/cuet-ug-prep-kavimo/tablet-2.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/cuet-ug-prep-kavimo/tablet-3.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/cuet-ug-prep-kavimo/tablet-4.webp",
+      "device": "tablet",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/cuet-ug-prep-kavimo/id6846821487",
+    "bundleId": "com.equalinformation.kavimo.app",
+    "appleId": "6846821487"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.kavimo.app"
+  },
+  "related": [],
+  "supportUrl": "https://equalinformation.com/support-kavimo.html"
+}
