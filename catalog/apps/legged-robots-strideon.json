@@ -1,0 +1,50 @@
+{
+  "slug": "legged-robots-strideon",
+  "name": "Legged Robots: Strideon",
+  "subtitle": "Legged Robots Course",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "legged robots",
+    "humanoid",
+    "gait",
+    "locomotion",
+    "balance",
+    "capture point",
+    "whole-body control",
+    "MPC",
+    "quadruped",
+    "biped",
+    "undergraduate",
+    "graduate",
+    "adaptive",
+    "quiz",
+    "robotics"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Adaptive legged-robot course: gaits, balance, centroidal dynamics and whole-body control with five 3D labs and cited sources.",
+  "longDescription": "Legged Robots: Strideon is an adaptive university course on how walking robots stay up and move: gait cycles and duty factor, support polygons, the linear inverted pendulum and the divergent component of motion, centroidal momentum, force distribution with friction cones, whole-body control and model predictive control, and push recovery.\n\n### Two views of one course\nClassical follows the syllabus order. Real-World gives you jobs, such as checking a quadruped's push-off plan, and the jobs you are weakest at come first so each one strengthens you. Progress carries across both.\n\n### Built to adapt\n29 topics and 232 original questions with worked solutions. Every numeric answer was re-derived with a second method. Quizzes and tests decide what you see next, and the feedback is encouraging.\n\n### Five 3D labs\nPush a biped and watch the divergent component, design a gait on a footfall diagram, view centroidal momentum, distribute load over four feet, and test push recovery with the capture region.\n\n### Sources you can open\nEvery lesson cites its sources, MIT Underactuated Robotics, journal papers and standard texts, and each opens in a full-width sheet with Back, Forward and Close.\n\nIndependent study aid. Not affiliated with any university or publisher named in the references.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free to start, optional monthly plans",
+  "ageRating": "4+",
+  "releasedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "version": "1.0.0",
+  "icon": "assets/apps/legged-robots-strideon/icon-512.png",
+  "ios": {
+    "status": "soon",
+    "url": "",
+    "bundleId": "com.equalinformation.course-mecha-legged-robots.app"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.coursemechaleggedrobots.app"
+  },
+  "related": [
+    "mechatronics-servoline",
+    "classical-mechanics-lagrix"
+  ]
+}
