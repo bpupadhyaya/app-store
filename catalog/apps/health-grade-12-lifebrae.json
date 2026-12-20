@@ -1,0 +1,66 @@
+{
+  "slug": "health-grade-12-lifebrae",
+  "name": "Health Grade 12: Lifebrae",
+  "subtitle": "Your health toolkit for life",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "self-care",
+    "health-literacy",
+    "meal-planning",
+    "food-labels",
+    "vaccines",
+    "medicine-labels",
+    "health-claims",
+    "wellbeing"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Make health, do not just fix illness. Health Grade 12: Lifebrae is a personalised, adaptive health course that ends in things you can do: a personal health…",
+  "longDescription": "Make health, do not just fix illness. Health Grade 12: Lifebrae is a personalised, adaptive health course that ends in things you can do: a personal health toolkit, a community project, a family emergency plan and a way to read health evidence.\n\n### Two Ways to Learn, Both Adaptive\nClassical follows a syllabus order across six units. Real-World starts from a problem, such as planning a week of meals, keeping a team safe on a hot sports day or checking a health claim. In both, short quizzes decide what comes next: a skill that is due for a re-check or that lags behind the others moves to the front, a wrong answer shows why and opens the part you need, and a skill counts as checked only when you get a new case right after a delay.\n\n### What Is Inside\n- 31 skills across nutrition and labels, how the body works together, movement, training and sleep, heat, air, water and food safety, disease risk and infection, emergencies, medicines and vaccines, and evidence and capstones.\n- 248 original questions, eight for every skill, each with an explanation.\n- 10 Real-World missions and 6 Do-it toolkit plans that stay on your device.\n- 5 hands-on labs: a 3D body-response lab, a 3D infection-spread lab where you break the chain, a drag-and-drop meal-week planner, an emergency practice runner (a simulation that never dials anything) and a claim check lab.\n- A Coverage screen with exact counts and a Curriculum map that relates each topic to US, UK and IB school health curricula (IB is the nearest match) and to international guidance, with every source opening inside the app.\n- Text size from 50% to 300%, portrait and landscape, iPhone and iPad.\n\n### Life Skills First\nHabits and energy in plain terms, not weight or dieting. Emergency awareness at the level cited sources teach, with a pointer to accredited first-aid courses. Medicine safety without doses. How vaccines and antibiotics work. How to check a claim before you share it.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free; see the store listing for ads and subscription details",
+  "ageRating": "12+",
+  "privacyUrl": "https://equalinformation.com/privacy-lifebrae.html",
+  "supportUrl": "https://equalinformation.com/app-support-lifebrae.html",
+  "releasedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
+  "version": "1.0",
+  "icon": "assets/apps/health-grade-12-lifebrae/icon-512.webp",
+  "hero": "assets/apps/health-grade-12-lifebrae/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/health-grade-12-lifebrae/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/health-grade-12-lifebrae/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/health-grade-12-lifebrae/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/health-grade-12-lifebrae/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/health-grade-12-lifebrae/id6840875064",
+    "bundleId": "com.equalinformation.lifebrae.app",
+    "appleId": "6840875064"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.lifebrae.app"
+  },
+  "related": []
+}
