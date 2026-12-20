@@ -29,7 +29,7 @@
   "privacyUrl": "https://equalinformation.com/facadely/privacy.html",
   "supportUrl": "https://equalinformation.com/facadely/support.html",
   "releasedAt": "2026-12-07",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-20",
   "version": "1.0.0",
   "icon": "assets/apps/pe-architectural-facadely/icon-512.webp",
   "hero": "assets/apps/pe-architectural-facadely/hero.webp",
@@ -62,8 +62,8 @@
     "appleId": "6840839802"
   },
   "android": {
-    "status": "soon",
-    "url": "",
+    "status": "live",
+    "url": "https://play.google.com/store/apps/details?id=com.equalinformation.facadely.app",
     "package": "com.equalinformation.facadely.app"
   },
   "related": []
