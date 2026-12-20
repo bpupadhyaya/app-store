@@ -1,0 +1,68 @@
+{
+  "slug": "irrigation-science-drippera",
+  "name": "Irrigation Science: Drippera",
+  "subtitle": "Irrigation Science and 3D labs",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "evapotranspiration",
+    "penman-monteith",
+    "drip",
+    "sprinkler",
+    "furrow",
+    "soil-moisture",
+    "salinity",
+    "leaching",
+    "kc",
+    "crop"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "University irrigation science with adaptive practice, worked solutions and five 3D labs: soil bucket, furrow, catch cans, pump duty point and salinity.",
+  "longDescription": "Irrigation Science: Drippera is a study course for the upper-division university subject of irrigation science, from the water held in a soil to the pump that lifts it onto a field.\n\nThirteen units follow the syllabus: soil water storage and the root zone, infiltration and the Kostiakov intake relation, reference evapotranspiration and the FAO Penman-Monteith equation, crop coefficients and water stress, effective rainfall and irrigation requirements, scheduling by water balance, performance measures, basin, border and furrow design, sprinkler application rates and nozzles, drip emitter hydraulics, pressure head and pump duty points, salinity and leaching, and system management.\n\nTwo views of the same course. Classical follows the syllabus with questions, worked solutions and course tests. Real-World hands you requests from growers and districts, chosen so that the skill you are weakest in comes first.\n\nWhat you get\n- Quiz questions with every option explained, a full step-by-step solution and the sources behind it, in a panel that opens at 85 percent of the screen height.\n- Five 3D labs you can turn with a finger: a root-zone bucket, a furrow intake explorer, a catch-can grid, a pump and pipe duty point, and a salinity balancer. Each picture follows the same numbers as its readout.\n- Practice that adapts: each answer updates a per-topic estimate, weak or fading topics return for review, and repeated slips are named.\n- Typeset equations, text zoom from 50 to 300 percent, and a layout that uses phones, tablets and foldables fully.\n- A coverage screen listing which outline topics are covered and which are not, a course map with prerequisites, and the degree programmes the course belongs to.\n\nThe first seven units of each view are free. Classical Plus Monthly (3.99 US dollars) unlocks the rest of the syllabus and the final test; Real-World Plus Monthly (4.99 US dollars) unlocks the remaining field requests. Subscriptions renew monthly until cancelled in your store account. There is no free trial.\n\nDrippera is an independent study aid. It is not affiliated with any university or irrigation body, it is not design or agronomic advice, and it promises no exam result.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-agr-irrigation-science.html",
+  "supportUrl": "https://equalinformation.com/support-course-agr-irrigation-science.html",
+  "releasedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "version": "1.0.0",
+  "icon": "assets/apps/irrigation-science-drippera/icon-512.webp",
+  "hero": "assets/apps/irrigation-science-drippera/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/irrigation-science-drippera/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/irrigation-science-drippera/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/irrigation-science-drippera/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/irrigation-science-drippera/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/irrigation-science-drippera/id6842782052",
+    "bundleId": "com.equalinformation.course-agr-irrigation-science.app",
+    "appleId": "6842782052"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.course-agr-irrigation-science.app"
+  },
+  "related": []
+}
