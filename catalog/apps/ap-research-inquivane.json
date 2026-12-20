@@ -1,0 +1,67 @@
+{
+  "slug": "ap-research-inquivane",
+  "name": "AP Research: Inquivane",
+  "subtitle": "Question, method, defence",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "capstone",
+    "research-paper",
+    "oral-defense",
+    "literature-review",
+    "citation",
+    "methods",
+    "thesis",
+    "irb",
+    "high-school"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "A year-long companion for your own inquiry: study each objective in syllabus order, or take on research jobs chosen for the skills where you are weakest.",
+  "longDescription": "Inquivane is a study coach for AP Research, the second year of AP Capstone. There is no multiple-choice final in this course: you find a question, read a field, choose a method, write 4,000 to 5,000 words and defend them to a panel. Inquivane is built around that year.\n\n### Two Ways to Study, Both Adaptive\nClassical follows the course in syllabus order: seven units, 42 learning objectives, a short lesson for each and explained practice questions. Miss a question and the lesson behind it moves to the top of your plan. Objectives you know come back later for spaced review.\n\nReal-World puts you to work: 15 research jobs, such as framing a study for a youth services librarian, with 60 explained decisions. Unlike a real job market, the jobs at the top of the board are the ones that exercise your weakest skills.\n\n### What Is Inside\n- 336 original practice questions, each with an explanation of the right answer and of each wrong one\n- Worked steps on the calculation questions\n- Method cards that compare what different methods can and cannot show\n- A data bench where you drag one value and watch the median, mean and spread react\n- Project milestones: 11 checkpoints across the school year, with checks to tick\n- A citation desk with 12 cases to diagnose\n- A defence room that deals a process, an understanding and a reflection question, with a timer\n- A self-check to read your own draft against\n- A course map from earlier study through AP Research to undergraduate and graduate research, with similar courses in other school systems\n- Text size from 50% to 300%, on iPhone and iPad, in portrait and landscape\n\n### Your Work Stays Yours\nInquivane does not write or rewrite your paper, choose your question or method, or produce or interpret your data. It does not approve research with people, animals or hazards, and it does not predict or award AP scores.\n\n### Level\nHigh school, usually grade 11 or 12, after AP Seminar. Part of the AP Capstone Diploma and the AP Seminar and Research Certificate, and preparation for undergraduate theses in any field.\n\n### Inquivane Plus\nEvery lesson, half of the practice questions, half of the jobs, the method cards, the data bench and the milestones are included without a subscription. Inquivane Plus is an optional monthly subscription that opens all questions and jobs, the citation desk, the defence room and the paper self-check. It renews monthly until cancelled, and you can cancel at any time in your App Store account settings. The price is shown in the app before you buy.\n\nAP is a trademark of the College Board, which is not affiliated with and does not endorse this app. Inquivane is an independent study aid. Lessons, questions and jobs are original.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-moathelm.html",
+  "supportUrl": "https://equalinformation.com/support-ap-research-inquivane.html",
+  "releasedAt": "2026-12-17",
+  "updatedAt": "2026-12-19",
+  "version": "1.0",
+  "icon": "assets/apps/ap-research-inquivane/icon-512.webp",
+  "hero": "assets/apps/ap-research-inquivane/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/ap-research-inquivane/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/ap-research-inquivane/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/ap-research-inquivane/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/ap-research-inquivane/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/ap-research-inquivane/id6846540865",
+    "bundleId": "com.equalinformation.moathelm.app",
+    "appleId": "6846540865"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.moathelm.app"
+  },
+  "related": []
+}

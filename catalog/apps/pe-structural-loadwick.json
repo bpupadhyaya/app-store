@@ -29,7 +29,7 @@
   "privacyUrl": "https://equalinformation.com/loadwick/privacy.html",
   "supportUrl": "https://equalinformation.com/loadwick/support.html",
   "releasedAt": "2026-12-07",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-19",
   "version": "1.0",
   "icon": "assets/apps/pe-structural-loadwick/icon-512.webp",
   "hero": "assets/apps/pe-structural-loadwick/hero.webp",
@@ -62,8 +62,8 @@
     "appleId": "6840840863"
   },
   "android": {
-    "status": "soon",
-    "url": "",
+    "status": "live",
+    "url": "https://play.google.com/store/apps/details?id=com.equalinformation.loadwick.app",
     "package": "com.equalinformation.loadwick.app"
   },
   "related": []

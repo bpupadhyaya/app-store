@@ -1,0 +1,53 @@
+{
+  "slug": "medforge-medical-games",
+  "name": "MedForge: Medical Games",
+  "subtitle": "Medical learning games",
+  "categories": [
+    "education",
+    "health"
+  ],
+  "tags": [],
+  "developer": "EqualInformation",
+  "shortDescription": "MedForge turns the medical curriculum into games you can play in minutes. Read the ECG strip, work through a blood gas, localize a lesion, order the next...",
+  "longDescription": "MedForge turns the medical curriculum into games you can play in minutes. Read the ECG strip, work through a blood gas, localize a lesion, order the next clue in a chest-pain case, build a drug's mechanism, run a trauma resuscitation, investigate an outbreak, balance a hormone axis or sort the digestive tract. Every answer explains the mechanism, and every statement is cited to its source, so you can check it in seconds.\n\nMADE FOR PEOPLE WHO LEARN MEDICINE AND PEOPLE WHO PRACTICE IT\n• Medical students: rebuild facts from first principles instead of memorising lists.\n• Residents and practicing doctors: short drills for the rhythm, the dose, the differential or the algorithm you want fresh before a shift or a rotation.\n• Emergency and surgical teams: branching trauma and chest-pain practice cases for revising the decisions that cannot wait.\n\nEVERY APP IS ITS OWN GAME\n• ECG Rhythm Trainer: read live-drawn strips, measure with calipers\n• Acid-Base Solver: five-step blood-gas workups with mixed disorders\n• Chest Pain Detective: fewer clues, higher score\n• Cardiac Drug Pathways: build mechanisms and side effects\n• Neuro Localizer: where is the lesion?\n• Nephron Navigator: follow the filtrate\n• Heart Plates: tap the structure on anatomical plates\n• Trauma Bay: primary survey under pressure\n• Spirometry Lab: read the loop, name the lung disease\n• Dose and Interaction Drill: label-based calculations and interaction rounds\n• Outbreak Desk: epidemic curves, attack rates and 2x2 tables (fictional teaching data)\n• GI Tract Tour: sort enzymes, hormones and diseases along the tract\n• Endocrine Axes: predict the hormone pattern in feedback loops\n\nCITED AND TRANSPARENT\n• Each explanation shows numbered citations that open the original page inside the app, with back and forward, right where you left off.\n• Sources include the U.S. National Library of Medicine (StatPearls, MedlinePlus), NHLBI, NIDDK, FDA drug labels, WHO and NICE.\n• Facts are paraphrased from the sources, never copied.\n\nBUILT TO BE READ\n• Text size from 40% to 300% with A- and A+ on every screen, high-contrast type, light and dark appearance.\n• Works in portrait and landscape on phones and tablets.\n• No accounts to create. Your progress stays on your device.\n\nIMPORTANT\nMedForge is for education only. It is not medical advice and must not be used to diagnose or treat patients. MedForge is not affiliated with or endorsed by any hospital, university, agency or examination body.",
+  "price": "Free",
+  "monetization": "Free with ads, optional one-time Remove Ads",
+  "ageRating": "4+",
+  "releasedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "version": "1.0.0",
+  "icon": "assets/apps/medforge-medical-games/icon-512.png",
+  "screenshots": [
+    {
+      "src": "assets/apps/medforge-medical-games/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/medforge-medical-games/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/medforge-medical-games/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/medforge-medical-games/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "soon",
+    "url": "",
+    "bundleId": "com.equalinformation.medforge.app"
+  },
+  "android": {
+    "status": "live",
+    "url": "https://play.google.com/store/apps/details?id=com.equalinformation.medforge.app",
+    "package": "com.equalinformation.medforge.app"
+  },
+  "related": []
+}

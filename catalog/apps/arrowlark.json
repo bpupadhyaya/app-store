@@ -1,0 +1,53 @@
+{
+  "slug": "arrowlark",
+  "name": "Arrowlark: Arrow Escape",
+  "subtitle": "Arrow escape puzzles",
+  "categories": [
+    "puzzle",
+    "casual"
+  ],
+  "tags": [],
+  "developer": "EqualInformation",
+  "shortDescription": "Tap an arrow. Whoosh, it slides straight out of the board. Unless something is in its way. Then it bumps back and gives you a look.",
+  "longDescription": "Tap an arrow. Whoosh, it slides straight out of the board. Unless something is in its way. Then it bumps back and gives you a look.\n\nThat is the whole idea, and it stays fun for a long, long time.\n\nTHE RIBBON DECIDES\nEvery arrow is pink, lilac or mint. The ribbon at the top shows the exact colour order they must leave in. Only the colour at the front is awake; the rest sleep until their turn. So you are not only asking \"which arrow is free?\" but also \"which free arrow should go first so the next colour still has a way out?\"\n\nPick well and the board unravels in one smooth chain. Pick badly and the board gets stuck. No worries: rewinding is free and unlimited.\n\nWAYS TO PLAY\n- Levels: 180 boards in 12 flights. Start with a tiny four-arrow warm-up and grow into big tangled beds of bendy arrows. Earn up to three stars on each.\n- Daily: one fresh board every day, the same for everyone. Keep your streak going.\n- Flock Run: an endless run of new boards with three hearts. How far can you fly?\n\nCOLLECT THE FLOCK\nStars and daily boards earn feathers. Feathers hatch stickers: 36 larks in six colours wearing six accessories. Fill the album and perch your favourite on the home screen.\n\nMADE TO FEEL GOOD\n- Chunky bubblegum art with bouncy, springy motion\n- Punchy little synth bleeps and thumps, plus crisp haptics\n- No timers and no rush. Play for one minute or twenty\n- Calm motion mode, and optional shape marks that help tell the colours apart\n- Works offline. No account needed\n\nEVERY BOARD CAN BE CLEARED\nBoards are generated, and each one is checked by the game so that a solution always exists.\n\nMade by EqualInformation, LLC (Breezy). Questions? support@equalinformation.com",
+  "price": "Free",
+  "monetization": "Free with ads",
+  "ageRating": "4+",
+  "releasedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "version": "1.0.0",
+  "icon": "assets/apps/arrowlark/icon-512.png",
+  "screenshots": [
+    {
+      "src": "assets/apps/arrowlark/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/arrowlark/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/arrowlark/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/arrowlark/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "soon",
+    "url": "",
+    "bundleId": "com.equalinformation.breezy.arrowlark"
+  },
+  "android": {
+    "status": "live",
+    "url": "https://play.google.com/store/apps/details?id=com.equalinformation.breezy.arrowlark",
+    "package": "com.equalinformation.breezy.arrowlark"
+  },
+  "related": []
+}

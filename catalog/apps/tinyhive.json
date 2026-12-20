@@ -1,0 +1,53 @@
+{
+  "slug": "tinyhive",
+  "name": "Tinyhive: Honey Flow",
+  "subtitle": "Honey flow puzzles",
+  "categories": [
+    "puzzle",
+    "casual"
+  ],
+  "tags": [],
+  "developer": "EqualInformation",
+  "shortDescription": "Turn the tiles. Let the honey flow. Watch a tiny picture bloom.",
+  "longDescription": "Turn the tiles. Let the honey flow. Watch a tiny picture bloom.\n\nTinyhive is a calm, cozy game for a quick break. Every level is a honeycomb with a hidden picture. Tap a hex tile to turn its wax channels, guide golden honey from the spigot to every cell, and each cell fills with colour as the honey reaches it.\n\nHOW IT PLAYS\n- Tap to turn tiles. That is the whole control scheme.\n- Every level can be solved, and you can undo any move for free.\n- No timers, no lives, no rush. Take as long as you like.\n- Earn up to three stars on every level for finishing with fewer taps.\n\nTWO WAYS TO PLAY\n- Journey: 60 levels that grow from tiny combs to big ones, with locked wax tiles to plan around.\n- Endless Hive: a score chase. Every tap costs a little wax, and every finished comb earns it back. Beat your best and see how close you came.\n\nCOLLECT AND CUSTOMISE\n- Reveal and collect cute pictures: a bumble bee, a blossom, a ladybug, a butterfly, a honey jar and more.\n- Earn honey just by playing, grow your hive level, and unlock comb themes such as Meadow, Blossom and Dusk.\n- Calm mode softens the effects for an even gentler game. Sound and vibration can be switched off.\n\nMADE TO BE FAIR\n- Play offline. No account and no sign-up.\n- No loot boxes and no random paid rewards.\n\nTinyhive is a Breezy game. Questions or feedback: support@equalinformation.com\nPrivacy Policy: https://equalinformation.com/breezy-site/privacy.html",
+  "price": "Free",
+  "monetization": "Free with ads",
+  "ageRating": "4+",
+  "releasedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "version": "1.0.0",
+  "icon": "assets/apps/tinyhive/icon-512.png",
+  "screenshots": [
+    {
+      "src": "assets/apps/tinyhive/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/tinyhive/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/tinyhive/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/tinyhive/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "soon",
+    "url": "",
+    "bundleId": "com.equalinformation.breezy.tinyhive"
+  },
+  "android": {
+    "status": "live",
+    "url": "https://play.google.com/store/apps/details?id=com.equalinformation.breezy.tinyhive",
+    "package": "com.equalinformation.breezy.tinyhive"
+  },
+  "related": []
+}

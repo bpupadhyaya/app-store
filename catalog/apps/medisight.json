@@ -1,0 +1,55 @@
+{
+  "slug": "medisight",
+  "name": "MediSight - Pill ID & Drug Ref",
+  "subtitle": "Pill ID and drug reference",
+  "categories": [
+    "health",
+    "education"
+  ],
+  "tags": [],
+  "developer": "EqualInformation",
+  "shortDescription": "MediSight is a comprehensive pill identifier and drug reference app for patients and healthcare professionals. Identify unknown pills, check drug interactions,",
+  "longDescription": "MediSight is a comprehensive pill identifier and drug reference app for patients and healthcare professionals. Identify unknown pills, check drug interactions,\nand access clinical-grade drug information — all 100% offline.\n\nFREE FEATURES:\n• Pill Identifier — Search 128+ medications by name, imprint, color, shape, or camera scan\n• Drug Interaction Checker — 55+ interactions with severity levels and recommendations\n• Full Drug Profiles — Mechanism of action, side effects, warnings, storage, how to take\n• Emergency Guide — Overdose, allergic reactions, wrong medication, pediatric ingestion\n• Pharmacy Glossary — 100+ pharmaceutical terms in plain language\n• Condition Lookup — Find medications for 20+ medical conditions\n• Side Effect Lookup — Which drugs cause specific side effects\n\n• Medication Log with streak tracking\n• Family Medication Management\n• Food & Drug Interactions\n• Pregnancy Safety (FDA categories, 30+ drugs)\n• Elderly Safety (Beers Criteria with safer alternatives)\n• Travel Mode (international drug equivalents)\n• Dosage Guide and Side Effect Reporter\n\n• Clinical Dosing — CrCl, BSA, IBW calculators. 16 evidence-based protocols\n• IV Compatibility — 77 drug pairs from Trissel's Handbook\n• Pharmacogenomics — 39 gene-drug alerts from CPIC guidelines\n• Deprescribing — 10 taper protocols with monitoring and alternatives\n• Antimicrobial Stewardship — 17 organism-specific empiric therapy protocols\n• Drug Alerts — FDA recalls, black box warnings, shortages\n• Drug Class Guide, Global Drug Mapper, Drug Comparison\n\n• Custom Hospital Formulary with restriction workflows\n• EMR Integration via FHIR R4\n• Admin Portal — Seat management, SSO, analytics, audit logs\n\nAUTHORITATIVE REFERENCES:\nAll clinical content cites FDA, IDSA, AHA/ACC, CDC, CPIC, AGS Beers Criteria, WHO, NIH, and landmark clinical trials.\n\nDISCLAIMER: MediSight is for informational purposes only. It does not provide medical advice, diagnosis, or treatment. Always consult a qualified healthcare\nprofessional. In an emergency, call 911.",
+  "price": "Free",
+  "monetization": "Free with ads, optional one-time Remove Ads",
+  "ageRating": "4+",
+  "releasedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "version": "1.0.0",
+  "privacyUrl": "https://equalinformation.com/privacy-medisight.html",
+  "supportUrl": "https://equalinformation.com/app-support-medisight.html",
+  "icon": "assets/apps/medisight/icon-512.png",
+  "screenshots": [
+    {
+      "src": "assets/apps/medisight/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/medisight/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/medisight/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/medisight/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "soon",
+    "url": "",
+    "bundleId": "com.equalinformation.medisight.app"
+  },
+  "android": {
+    "status": "live",
+    "url": "https://play.google.com/store/apps/details?id=com.equalinformation.medisight.app",
+    "package": "com.equalinformation.medisight.app"
+  },
+  "related": []
+}

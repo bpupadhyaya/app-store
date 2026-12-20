@@ -1,0 +1,53 @@
+{
+  "slug": "the-games-room",
+  "name": "The Games Room",
+  "subtitle": "Classic games in one room",
+  "categories": [
+    "board-strategy",
+    "casual"
+  ],
+  "tags": [],
+  "developer": "EqualInformation",
+  "shortDescription": "Pull up a chair at The Games Room: a quiet, beautifully made games collection, with nothing to sign up for and nothing to wait for.",
+  "longDescription": "Pull up a chair at The Games Room: a quiet, beautifully made games collection, with nothing to sign up for and nothing to wait for.\n\nFOUR IN A ROW\nDrop discs into a brass and walnut board and line up four before the house does. Discs fall with real weight and a satisfying clack, the board catches the lamplight, and a win ends with a glow across the winning four. Play against the house on Easy, Medium or Hard, or sit across from a friend with pass and play. Take back a move, ask for a hint, or try Tonight's Lamp, a fresh opening that is the same for everyone each day.\n\nHEARTS\nFour players, one match to 100, lowest score wins. Pass three cards, lead the 2 of clubs, dodge the hearts, and think twice before you pick up the Queen of Spades. Shoot the moon and everyone else pays. Your three opponents play at three levels, from a friendly Easy to a Medium that ducks, dumps and leads low like a regular at the club. Tap a card to play, see exactly which cards are legal, ask for a hint with the reason behind it, and follow the score hand by hand.\n\nHEX\nLink your shore to the far shore across a field of glass hexagons. One side links west to east, the house links north to south, and there are no draws, ever. Easy to learn, endless to master.\n\nDOTS AND BOXES\nPull threads between pegs on a linen cloth and seal squares with wax. Close a box and you move again. Spot the safe moves, count the chains and know when to sacrifice.\n\nYACHT\nThrow five glass dice up to three times, hold the ones you like and write a score on the ink card. Twelve categories, a bonus for the top half, and a hint that tells you why a score is worth taking.\n\nLIAR'S DICE\nCandlelight, three rivals under their cups and a bid to beat. Ash is careful, Ember bluffs, Cinder leaps the count. Raise, or call the bluff, with the odds one tap away.\n\nFILAMENT\nDraw one closed loop through a grid of pegs so that every number touches exactly that many sides of the loop. Fresh puzzles every time, and when the loop closes the filament lights up.\n\nLEARN AS YOU PLAY\nShort lessons at every table teach one idea at a time, from how discs fall to trapping the house with two threats at once, from passing to taking the moon, and from reading the odds to reading the clues. Every lesson is free.\n\nMADE FOR YOUR PHONE OR TABLET\n- Portrait and landscape, on phones, 7 inch and 10 inch tablets\n- Smooth, natural animation, with a Reduce Motion setting\n- Soft sounds made for the room, with a switch to turn them off\n- Adjustable text size, screen reader descriptions for every card, column and button\n- Light haptics you can switch off\n\nSettle in, dim the lights, deal.",
+  "price": "Free",
+  "monetization": "Free with ads, optional one-time Remove Ads",
+  "ageRating": "4+",
+  "releasedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "version": "1.0.0",
+  "icon": "assets/apps/the-games-room/icon-512.png",
+  "screenshots": [
+    {
+      "src": "assets/apps/the-games-room/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/the-games-room/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/the-games-room/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/the-games-room/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "soon",
+    "url": "",
+    "bundleId": "com.equalinformation.thegamesroom.app"
+  },
+  "android": {
+    "status": "live",
+    "url": "https://play.google.com/store/apps/details?id=com.equalinformation.thegamesroom.app",
+    "package": "com.equalinformation.thegamesroom.app"
+  },
+  "related": []
+}

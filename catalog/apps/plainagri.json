@@ -1,0 +1,53 @@
+{
+  "slug": "plainagri",
+  "name": "PlainAgri: Farm & Garden Plan",
+  "subtitle": "Farm and garden planning",
+  "categories": [
+    "lifestyle",
+    "education"
+  ],
+  "tags": [],
+  "developer": "EqualInformation",
+  "shortDescription": "PlainAgri turns your location into a growing plan.",
+  "longDescription": "PlainAgri turns your location into a growing plan.\n\nTell the app where you are. It works out your climate and lays out what is realistic to grow, when to sow and harvest, and which methods fit the way you work, from a few plants on a balcony to hand-tool plots, animal-drawn fields, machinery and large-scale farming.\n\nWHAT YOU GET\n- A plan built for your place: site and soil, what to grow, a hemisphere-aware calendar, planting, water, soil fertility and inputs, pests and disease, harvest, storage, and risks.\n- Any scale: hand and hand tools, animal draft, small and large machinery, robotic and precision methods, and aerial seeding. Pick the scale you work at.\n- Any climate: the guidance adapts to tropical, dry, temperate, continental and polar regions.\n- A manual fallback at every step, so you always have a way forward when machines, fertilizer or seed are hard to get.\n- Sources you can check: guidance cites public references such as FAO, CGIAR and university extension material, and every citation opens inside the app so you never lose your place.\n- Plant Finder: search more than 2,000 cultivated and useful plants, with 68 plain how-to-grow guides by plant type. Filter to plants whose climate figures do not rule them out at your place. That is a screen, not a recommendation. More than 150 crops have full guides; most other plants have an overview and a general method.\n- Invasive and restricted flags: 356 plants carry a warning with regions and source, and the most problematic are hidden from suggestions. Flags are mostly from United States lists, so always check your local rules.\n- My Farm records: diary with photos, harvest log, money ledger, inventory, calendar, learning paths and notes, with a backup file you keep. Home-screen widgets and shortcuts included.\n- A library you can browse by crop, method, scale or topic (698 cited sources, 271 glossary terms, 134 equipment items), plus saved plans and bookmarks on your device.\n- Text size from 50 to 300 percent on every screen, and a clean light look by default with optional Field, Night and Midnight themes.\n\nPRIVATE AND SIMPLE\n- Your location is used once, on your device, to find the nearest reference place. It is never uploaded.\n- English in this first release.\n\nGuides are AI-drafted and spot-checked; nothing is described as expert-reviewed. Where the app gives typical local conditions (what inputs are usually available in a region, for example) it labels them as estimates, not facts about a specific shop or route.\n\nPlainAgri is general educational information. It is not a substitute for local agricultural advice, product labels or regulations. Always check local rules before using any chemical input.\n\nPrivacy Policy: https://equalinformation.com/plain-agri-site/privacy/\n\nPlainAgri is built by one highly experienced engineer, amplified by the world's most advanced AI agents.",
+  "price": "Free",
+  "monetization": "Free with ads, optional one-time Remove Ads",
+  "ageRating": "4+",
+  "releasedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "version": "1.0.0",
+  "icon": "assets/apps/plainagri/icon-512.png",
+  "screenshots": [
+    {
+      "src": "assets/apps/plainagri/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/plainagri/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/plainagri/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/plainagri/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "soon",
+    "url": "",
+    "bundleId": "com.equalinformation.plainagri.app"
+  },
+  "android": {
+    "status": "live",
+    "url": "https://play.google.com/store/apps/details?id=com.equalinformation.plainagri.app",
+    "package": "com.equalinformation.plainagri.app"
+  },
+  "related": []
+}

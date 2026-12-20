@@ -1,0 +1,53 @@
+{
+  "slug": "anything-assistant",
+  "name": "Anything Assistant",
+  "subtitle": "Everyday references in one app",
+  "categories": [
+    "utilities",
+    "productivity"
+  ],
+  "tags": [],
+  "developer": "EqualInformation",
+  "shortDescription": "Anything Assistant brings together 9 powerful apps into a single, unified experience. Whether you need health information, legal references, auto repair...",
+  "longDescription": "Anything Assistant brings together 9 powerful apps into a single, unified experience. Whether you need health information, legal references, auto repair guidance, or productivity tools, everything is at your fingertips in one beautifully designed app.\n\nHealth & Medical\n- MediSight: Pill identifier and drug reference with 128 drugs, 55 interaction checks, clinical dosing protocols, and pharmacogenomics alerts.\n- PlainHealth: Your health explained simply. Lab results, vital signs, symptoms, medications, and preventive care in plain language.\n- PlainDental: Dental health reference covering procedures, conditions, insurance, and oral care guidance.\n\nCare & Wellness\n- CareCircle: Coordinate care for loved ones. Medication tracking, appointment management, and caregiver coordination.\n- Kindly: Mental wellness companion with mood tracking, guided journaling, breathing exercises, affirmations, and coping tools.\n\nHome & Auto\n- PlainAuto: Complete auto care reference. Maintenance schedules, repair guides, diagnostic codes, and vehicle systems explained.\n- RepairMate: Home repair and maintenance guide with step-by-step instructions, tool references, and skill assessments.\n\nLegal\n- PlainLaw: Legal concepts explained in plain language. Constitutional law, federal rules, case law references, and legal terminology.\n\nProductivity\n- ChronoTrack: Time tracking and productivity tools for managing tasks, projects, and daily routines.\n\nKEY FEATURES:\n- 9 full-featured apps in one download\n- Categorized home screen with easy navigation\n- Search across all modules instantly\n- Show or hide modules based on your needs\n- Dark theme with beautiful gradient headers\n- 100% offline - no internet required\n\nAll core features are free. Premium unlocks enhanced capabilities for power users and professionals.",
+  "price": "Free",
+  "monetization": "Free with ads, optional one-time Remove Ads",
+  "ageRating": "4+",
+  "releasedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "version": "1.0.0",
+  "icon": "assets/apps/anything-assistant/icon-512.png",
+  "screenshots": [
+    {
+      "src": "assets/apps/anything-assistant/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/anything-assistant/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/anything-assistant/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/anything-assistant/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "soon",
+    "url": "",
+    "bundleId": "com.equalinformation.anything.app"
+  },
+  "android": {
+    "status": "live",
+    "url": "https://play.google.com/store/apps/details?id=com.equalinformation.anything.app",
+    "package": "com.equalinformation.anything.app"
+  },
+  "related": []
+}

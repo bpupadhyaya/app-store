@@ -25,7 +25,7 @@
   "privacyUrl": "https://equalinformation.com/torqvane/privacy.html",
   "supportUrl": "https://equalinformation.com/torqvane/support.html",
   "releasedAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-19",
   "version": "1.0.0",
   "icon": "assets/apps/fe-mechanical-torqvane/icon-512.webp",
   "hero": "assets/apps/fe-mechanical-torqvane/hero.webp",
@@ -58,8 +58,8 @@
     "appleId": "6840838573"
   },
   "android": {
-    "status": "soon",
-    "url": "",
+    "status": "live",
+    "url": "https://play.google.com/store/apps/details?id=com.equalinformation.torqvane.app",
     "package": "com.equalinformation.torqvane.app"
   },
   "related": []
