@@ -1,0 +1,96 @@
+{
+  "slug": "spacecraft-attitude-torquette",
+  "name": "Spacecraft Attitude: Torquette",
+  "subtitle": "Spacecraft Attitude, two views",
+  "categories": [
+    "education"
+  ],
+  "tags": [],
+  "developer": "EqualInformation",
+  "shortDescription": "Spacecraft Attitude: Torquette is an upper-division undergraduate course in spacecraft attitude dynamics and control, taught with live 3D simulation and…",
+  "longDescription": "Spacecraft Attitude: Torquette is an upper-division undergraduate course in spacecraft attitude dynamics and control, taught with live 3D simulation and adaptive practice.\n\n### Two Views of One Course\nClassical follows the syllabus: 13 units and 52 topics, from direction cosine matrices and quaternions through Euler's equations, spin and gravity-gradient stabilisation, disturbance torques, sensors, attitude determination, actuators, control laws, flexible spacecraft and tethers. A mastery estimate for every topic decides which questions you see and what to review next.\n\nReal-World states 24 jobs the way they arrive at work: size reaction wheels, detumble a CubeSat, write a disturbance budget, build safe-mode attitude determination, find why a satellite turned the long way round. The jobs you are least ready for come first, on purpose.\n\n### Eight Simulators\n- Euler angles, matrix and quaternion\n- Tumbling body with its polhode\n- Gravity-gradient libration in orbit\n- Thruster phase plane\n- Spinner with energy loss\n- TRIAD from Sun and magnetic field\n- Reaction-wheel slew with quaternion feedback\n- Magnetic B-dot detumble\n\n### Explained and Cited\n511 questions, each with an explanation: option by option for concepts, step by step for calculations. Textbooks, journal papers and NASA design criteria are cited by topic and open inside the app. A coverage screen lists which points of two published course descriptions are taught and which are not.\n\n### Level, Programmes and Course Map\nLevel: upper-division undergraduate, typically year 4 of an aerospace engineering degree. It typically counts as an elective toward aerospace engineering degrees (BS, BSE, BASc) and early aeronautics and astronautics master's study, and its control and sensor topics support part of the NCEES FE Mechanical measurements, instrumentation and controls area. No credit, accreditation or exam pass is promised.\nA course map runs from nursery school to graduate research and separates what is required first, what helps and what this course unlocks. Course codes at universities that teach it are listed with links.\n\n### Plans\nHalf of each view is free. Classical Plus (3.99 US dollars a month) opens units 8 to 13, the final examination and four simulators. Real-World Plus (4.99 US dollars a month) opens jobs 13 to 24 and the same four simulators. Subscriptions renew monthly until cancelled in your account settings. There is no free trial.\n\nA study aid, not flight software or engineering approval. Not affiliated with any university or agency.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-spacecraft-attitude-torquette.html",
+  "supportUrl": "https://equalinformation.com/app-support-spacecraft-attitude-torquette.html",
+  "releasedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "version": "1.0.0",
+  "icon": "assets/apps/spacecraft-attitude-torquette/icon-512.png",
+  "screenshots": [
+    {
+      "src": "assets/apps/spacecraft-attitude-torquette/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/spacecraft-attitude-torquette/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/spacecraft-attitude-torquette/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/spacecraft-attitude-torquette/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/spacecraft-attitude-torquette/shot-5.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/spacecraft-attitude-torquette/shot-6.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/spacecraft-attitude-torquette/shot-7.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/spacecraft-attitude-torquette/shot-8.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/spacecraft-attitude-torquette/tablet-1.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/spacecraft-attitude-torquette/tablet-2.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/spacecraft-attitude-torquette/tablet-3.webp",
+      "device": "tablet",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/spacecraft-attitude-torquette/tablet-4.webp",
+      "device": "tablet",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/spacecraft-attitude-torquette/id6842237397",
+    "bundleId": "com.equalinformation.course-aero-spacecraft-attitude.app",
+    "appleId": "6842237397"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.course-aero-spacecraft-attitude.app"
+  },
+  "related": []
+}
