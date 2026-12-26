@@ -1,0 +1,67 @@
+{
+  "slug": "international-economics-exvia",
+  "name": "International Economics: Exvia",
+  "subtitle": "International Economics Labs",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "trade",
+    "tariffs",
+    "exchange-rate",
+    "balance-of-payments",
+    "comparative-advantage",
+    "currency",
+    "gravity",
+    "macro",
+    "lab"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Learn how economies trade, borrow and exchange currencies: lessons, 3D labs and practice that adapts to you.",
+  "longDescription": "Learn how the world economy fits together, one idea, one graph and one lab at a time. International Economics: Exvia covers trade and exchange rates in 24 modules, and it teaches you the way a good tutor would: it watches what you get right and wrong, then chooses the next question, the remediation and the next lesson for you.\n\n### Two Ways to Learn, Both Personalised\n- Classical: the course in syllabus order, with frequent short quizzes and tests. Miss an idea and the app links you to the lesson, worked example and lab that fix it; master it and you move on.\n- Real-World: the same economics posed as job-style problems, chosen weakest-first on purpose. The app steers you to the jobs where you are weakest, so each one strengthens you.\nYour mastery, spaced review and hints adapt in both views.\n\n### What You Get\n- 24 modules from why economies trade to open-economy accounts, currency markets, exchange-rate regimes, global finance and crises, plus the trading world since 2018 and a quantitative workshop.\n- 319 learning objectives, each practised at three levels (foundation, core, stretch).\n- 8,438 original practice questions with a full explanation after every answer.\n- 74 interactive 3D labs: change a tariff, a peg, an interest rate or a trade cost and watch the world respond, with callouts that tie the scene to the equation behind it.\n- 339 annotated equations where every symbol is labelled and colour-keyed, 122 step-by-step derivations, 255 annotated figures and 253 worked examples.\n- 77 Real-World jobs.\n- A Coverage screen that shows exactly what is in each module, and a course map showing prerequisites, higher courses and related courses.\n- Text size control for all text and formulas, and layouts that use the whole screen on phones, tablets and foldables, in portrait and landscape.\n\n### Level and Programs\nLevel: undergraduate, intermediate to upper-division, with a stretch tier toward graduate study. It supports study toward Economics, International Relations, International Business and Public Policy degree programs. Prerequisites: introductory micro and macroeconomics and light algebra. Related courses: development economics, international finance, macroeconomic policy and econometrics.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-exvia.html",
+  "supportUrl": "https://equalinformation.com/app-support-exvia.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "version": "1.0",
+  "icon": "assets/apps/international-economics-exvia/icon-512.webp",
+  "hero": "assets/apps/international-economics-exvia/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/international-economics-exvia/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/international-economics-exvia/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/international-economics-exvia/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/international-economics-exvia/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/international-economics-exvia/id6850884753",
+    "bundleId": "com.equalinformation.exvia.app",
+    "appleId": "6850884753"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.exvia.app"
+  },
+  "related": []
+}
