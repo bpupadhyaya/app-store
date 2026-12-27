@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "undergraduate",
-  "shortDescription": "Arrays, lists and more: Data Structures adapts its questions to you and explains every answer.",
-  "longDescription": "This app gives undergraduate-level students a focused place to study arrays, lists and trees.\n\nQuestions are matched to your level and adjusted after each answer on arrays. Detailed explanations walk through the reasoning behind every result, including the trickier points on hashing.\n\nUse Classical when you want the syllabus in order, with arrays early on. Use Real-World when you would rather meet heaps inside practical problems.",
+  "shortDescription": "Work through arrays, linked lists, trees and heaps, tracing operations by hand and comparing the cost of each approach.",
+  "longDescription": "Data structures are the ways programs organise information so it can be found and changed quickly. Learners meet arrays, linked lists, stacks and queues, binary search trees, heaps and hash tables, and learn to reason about running time for each.\n\nIn the Classical view, topics arrive in syllabus order with formal definitions, invariants and complexity notation. Switch to the Real-World view and you take on roles like backend engineer or game developer. Tasks are served weakest-first, so a shaky grasp of trees might send you to pick the structure for an autocomplete feature and justify it.\n\nQuizzes adapt as you answer: if rotations or heap ordering feel uncertain, the app routes you to the matching lesson before moving on. Each response comes with a full explanation, tracing steps where that is useful. This is undergraduate level computer science.",
   "tags": [
     "data structures",
     "computer science",

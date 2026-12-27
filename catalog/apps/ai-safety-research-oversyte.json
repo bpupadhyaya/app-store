@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "graduate",
-  "shortDescription": "Study how to make AI behave as intended. Alignment, robustness and more.",
-  "longDescription": "Study how to make AI behave as intended.\n\nExpect questions on alignment and robustness early, then harder mixed problems that pull in evaluation and oversight.\n\nIn Classical view ai safety research follows a standard teaching sequence; in Real-World view the same skills appear as practical jobs, starting where you are weakest, such as alignment. Every answer on robustness comes with a full explanation.",
+  "shortDescription": "Practise reasoning about alignment, robustness, evaluation and oversight of advanced AI systems.",
+  "longDescription": "AI safety research asks how to make capable systems do what people actually intend. Learners tackle specification and reward problems, distribution shift and adversarial robustness, designing evaluations, scalable oversight, and how to reason about failure modes.\n\nIn the Classical view the course unfolds in order with formal research vocabulary. The Real-World view sets practical tasks as research roles, chosen weakest-first so each strengthens a gap. One example: as a safety researcher, you design a test that would reveal a model gaming its reward signal.\n\nAdaptive quizzes notice where you are unsure, for instance on evaluation validity, and steer you to the right next material. Every answer comes with a full explanation, step by step for arguments. Level: graduate.",
   "tags": [
     "ai safety research",
     "safety",

@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "graduate",
-  "shortDescription": "Study why deep networks work. Generalisation, optimisation and more.",
-  "longDescription": "Study why deep networks work.\n\nTopics include generalisation, optimisation and overparameterisation, with representations as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in dl theory. A slip on generalisation returns as targeted practice, and you can read a complete explanation for every dl theory item in either the Classical or the Real-World view, including optimisation.",
+  "shortDescription": "Probe why deep networks generalise, how optimisation behaves on rugged loss landscapes, and what representations they learn.",
+  "longDescription": "Deep learning theory tries to explain why large networks work at all. You meet generalisation bounds and their limits, optimisation of non-convex losses, overparameterisation, implicit bias, and how learned representations are analysed.\n\nThe Classical view is a course-ordered treatment with formal statements, assumptions and proofs sketched in standard notation. The Real-World view gives you roles such as research engineer or model auditor, with jobs set weakest-first. As an example, you diagnose why a model trained to zero error still fails on new data and propose what to test.\n\nAdaptive quizzes notice the arguments you find shaky and steer you to what to revisit. Every answer is explained in full, step by step for derivations. Graduate level.",
   "tags": [
     "dl theory",
     "theory",

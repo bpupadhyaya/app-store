@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "undergraduate",
-  "shortDescription": "Learn to solve problems in stages. Stages, recursion and more.",
-  "longDescription": "Learn to solve problems in stages.\n\nShort tasks build fluency in stages and recursion; longer scenarios combine value functions with inventory problems.\n\nPick Classical for the syllabus order of dynamic Programming or Real-World for applied scenarios involving stages. Either way, quiz results on recursion decide what the app serves next, and explanations show every step.",
+  "shortDescription": "Break multi-stage problems into recursive pieces, writing value functions and solving inventory and routing style cases.",
+  "longDescription": "Dynamic programming solves big problems by solving smaller ones once and reusing the answers. You practise defining stages and states, writing recursions, using value functions, and applying them to inventory control, knapsack and shortest-route problems.\n\nUsing the Classical view, you study the method in course order with formal terms like optimal substructure and Bellman equation. Using the Real-World view, you work as an operations analyst or logistics planner, with jobs weakest-first. A typical task: decide weekly order quantities for a shop so that holding and shortage costs stay low.\n\nThe adaptive quizzes notice which steps trip you up, perhaps setting up the state, and lead you toward the right next lesson. Answers include full explanations, worked step by step. Level: undergraduate.",
   "tags": [
     "dynamic programming",
     "dynamic",

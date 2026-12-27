@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "undergraduate",
-  "shortDescription": "Learn to analyse signals from the body. Filtering, ECG and more.",
-  "longDescription": "Learn to analyse signals from the body.\n\nShort tasks build fluency in filtering and ECG; longer scenarios combine EEG with feature extraction.\n\nPick Classical for the syllabus order of Biosignal analysis or Real-World for applied scenarios involving filtering. Either way, quiz results on ECG decide what the app serves next, and explanations show every step.",
+  "shortDescription": "Practise filtering, feature extraction and interpretation of ECG and EEG signals, from baseline wander to detected heartbeats.",
+  "longDescription": "Biosignal analysis is about extracting meaning from recordings of the body. Core topics include digital filter design, removing baseline wander and powerline interference, detecting QRS complexes in an ECG, spectral bands in EEG, and choosing features for classification.\n\nWith the Classical view, you advance through a formal course sequence from sampling theory to feature extraction. With the Real-World view, you play a clinical signal analyst. A sample job: clean a noisy ECG and report the heart rate. Jobs are picked weakest-first, so the work always leans on whatever you find hardest right now.\n\nAdaptive quizzes pick up on where you are unsure and send you to the most useful next material. Every answer comes with a full explanation, step by step wherever a calculation is involved. The course sits at undergraduate level.",
   "tags": [
     "biosignal analysis",
     "biosignal",

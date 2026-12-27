@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "graduate",
-  "shortDescription": "Study the explore-exploit trade-off. Exploration, UCB and more.",
-  "longDescription": "Study the explore-exploit trade-off.\n\nYou will meet exploration, UCB, Thompson sampling and regret bounds as short lessons followed by checks, so gaps show up before they grow.\n\nTwo views, one subject: Classical for ordered study of Bandits and regret, Real-World for applied problems on exploration. Quizzes adapt to your results on UCB, and each explanation opens in full so you can follow the reasoning.",
+  "shortDescription": "Practise multi-armed bandits: exploration versus exploitation, UCB, Thompson sampling and proving regret bounds.",
+  "longDescription": "Bandit problems capture the trade-off between trying new options and using the best one so far. Graduate topics include regret as a performance measure, epsilon-greedy and UCB algorithms, Thompson sampling, concentration inequalities, and how regret bounds are derived.\n\nClassical view follows the course in order, with formal definitions, lemmas and proof steps. In the Real-World view you take jobs: an experimentation engineer might choose how an online shop tests three banner designs while losing as little as possible. Tasks arrive weakest-first, so a shaky proof technique is practised before comfortable ones.\n\nAdaptive quizzes find where you are unsure and direct you to the right next material. Every answer has a full explanation, with derivations laid out step by step. Level: graduate.",
   "tags": [
     "bandits and regret",
     "bandits",

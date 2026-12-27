@@ -6,8 +6,8 @@
     "artificial-intelligence",
     "education"
   ],
-  "shortDescription": "Study how vehicles drive themselves. Perception, planning and more.",
-  "longDescription": "Study how vehicles drive themselves.\n\nShort tasks build fluency in perception and planning; longer scenarios combine control with testing.\n\nPick Classical for the syllabus order of autonomous driving or Real-World for applied scenarios involving perception. Either way, quiz results on planning decide what the app serves next, and explanations show every step.",
+  "shortDescription": "Practise self-driving fundamentals: sensor perception, localisation, path planning, vehicle control and safety testing.",
+  "longDescription": "Autonomous driving combines sensing, decision making and control. You meet camera, radar and lidar perception, object detection and tracking, localisation on a map, behaviour and path planning, feedback controllers, and how systems are tested in simulation and on the road.\n\nThe Classical view takes the course in syllabus order with formal engineering terms and equations. In the Real-World view you work as roles, for example a perception engineer deciding why a tracker loses a cyclist behind a parked van. Tasks come weakest-first, so a topic like planning is practised early if it is your weak spot.\n\nAdaptive quizzes notice where you hesitate and steer you to the right next material, and each answer comes with a full explanation, step by step for calculations. Level: college level.",
   "tags": [
     "autonomous driving",
     "autonomous",

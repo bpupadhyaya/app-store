@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "undergraduate",
-  "shortDescription": "Practise econometrics on real data. Regression practice, data work and more.",
-  "longDescription": "Practise econometrics on real data.\n\nExpect questions on regression practice and data work early, then harder mixed problems that pull in causal designs and replication.\n\nIn Classical view applied econometrics follows a standard teaching sequence; in Real-World view the same skills appear as practical jobs, starting where you are weakest, such as regression practice. Every answer on data work comes with a full explanation.",
+  "shortDescription": "Practise regression, panel data, instrumental variables and difference-in-differences by interpreting real-style estimates.",
+  "longDescription": "Applied econometrics is about estimating relationships from data and judging whether they mean anything causal. You work with multiple regression, standard errors, fixed effects on panel data, instrumental variables, difference-in-differences and replication of published-style results, reading output tables with care.\n\nThe Classical view follows the course sequence, with formal definitions and derivations. Real-World view assigns practical tasks as jobs: a policy analyst might check whether a minimum wage estimate survives adding state fixed effects. Tasks surface weakest-first, so a weak spot such as omitted variable bias is tackled early.\n\nAdaptive quizzes pick up where your understanding is shaky and guide you to the right next material. Each answer is explained fully, with calculations broken into steps. Level: undergraduate.",
   "tags": [
     "applied econometrics",
     "applied",

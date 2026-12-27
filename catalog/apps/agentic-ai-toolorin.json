@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "undergraduate",
-  "shortDescription": "Study AI systems that act on goals. Tool use, planning and more.",
-  "longDescription": "Study AI systems that act on goals.\n\nExpect questions on tool use and planning early, then harder mixed problems that pull in memory and safety.\n\nIn Classical view Agentic ai follows a standard teaching sequence; in Real-World view the same skills appear as practical jobs, starting where you are weakest, such as tool use. Every answer on planning comes with a full explanation.",
+  "shortDescription": "Practise how AI agents plan, call tools, keep memory and stay safe, and how to judge when an agent is going wrong.",
+  "longDescription": "Agentic AI covers software that pursues goals by choosing actions rather than answering once. Learners study planning and task decomposition, tool and function calling, short and long term memory, evaluation of multi-step behaviour, and safety limits such as permissions and human checkpoints.\n\nThe Classical view follows the course in order, using formal terms for each component of an agent. The Real-World view recasts exercises as jobs, assigned weakest-first so each task shores up a weak area. Example: as an engineer on call, you trace why an agent looped on a failing tool and add a stopping rule.\n\nAdaptive quizzes sense where you are unsure, for instance on planning strategies or failure modes, and guide you to the right next material. Every answer gets a full explanation, step by step where a trace is involved. Level: undergraduate.",
   "tags": [
     "agentic ai",
     "agentic",

@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "undergraduate",
-  "shortDescription": "Learn to build instruments for the body. Amplifiers, sensors and more.",
-  "longDescription": "Learn to build instruments for the body.\n\nExpect questions on amplifiers and sensors early, then harder mixed problems that pull in noise and safety.\n\nIn Classical view Bioinstrumentation follows a standard teaching sequence; in Real-World view the same skills appear as practical jobs, starting where you are weakest, such as amplifiers. Every answer on sensors comes with a full explanation.",
+  "shortDescription": "Practise designing amplifiers and sensor front ends that pick up tiny body signals while rejecting noise and staying safe.",
+  "longDescription": "Bioinstrumentation is the craft of measuring signals from living tissue. Typical topics are instrumentation amplifiers, common-mode rejection, sensor interfaces, noise sources and filtering, and the electrical safety limits that protect patients from leakage current.\n\nIn the Classical view, material is laid out in syllabus order, from op-amp fundamentals up to complete measurement chains. In the Real-World view you act as a bench technician or design engineer. One task could be tracking down why a recorded trace is swamped by mains hum. The app picks tasks from your weakest areas first, so every job builds on something you find hard.\n\nAdaptive practice quizzes sense where your understanding is thin and point you to the right next topic. Each answer is followed by a complete explanation, with calculations shown step by step. Pitched at undergraduate level.",
   "tags": [
     "bioinstrumentation",
     "amplifiers",

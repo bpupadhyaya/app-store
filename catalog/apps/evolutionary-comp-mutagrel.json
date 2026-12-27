@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "undergraduate",
-  "shortDescription": "Study optimisation inspired by evolution. Genetic algorithms, swarm methods and more.",
-  "longDescription": "Study optimisation inspired by evolution.\n\nTopics include genetic algorithms, swarm methods and fitness landscapes, with design as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in evolutionary Comp. A slip on genetic algorithms returns as targeted practice, and you can read a complete explanation for every evolutionary Comp item in either the Classical or the Real-World view, including swarm methods.",
+  "shortDescription": "Build and tune genetic algorithms and swarm methods, and read fitness landscapes to solve search and design problems.",
+  "longDescription": "Evolutionary Comp: Mutagrel shows how ideas from natural selection solve hard optimisation problems. You work with genetic algorithms, selection, crossover and mutation, swarm methods, fitness landscapes, and evolutionary approaches to engineering design.\n\nThrough the Classical view the material runs in course order with formal definitions and notation. In the Real-World view the work is framed as jobs, such as an optimisation engineer tuning a mutation rate after a search keeps stalling on a local peak. Jobs are chosen weakest-first, so each one fills a weaker area.\n\nThe adaptive quizzes notice where you hesitate and send you to suitable next material. All answers come with a full explanation, worked step by step. Undergraduate level.",
   "tags": [
     "evolutionary comp",
     "evolutionary",

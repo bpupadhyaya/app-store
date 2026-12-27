@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "graduate",
-  "shortDescription": "Learn the core of econometrics. OLS, asymptotics and more.",
-  "longDescription": "Learn the core of econometrics.\n\nTopics include OLS, asymptotics and heteroskedasticity, with hypothesis tests as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in econometrics grad i. A slip on OLS returns as targeted practice, and you can read a complete explanation for every econometrics grad i item in either the Classical or the Real-World view, including asymptotics.",
+  "shortDescription": "Derive and apply OLS, large-sample theory and robust inference, including handling heteroskedasticity.",
+  "longDescription": "This is a first graduate course in econometrics. It covers the OLS estimator and its properties, asymptotic theory, heteroskedasticity and robust standard errors, and the construction of hypothesis tests.\n\nClassical view: you move in course order through formal derivations and matrix notation. Real-World view: you act as an applied economist or data scientist, handed jobs weakest-first. For example, you test a wage regression for heteroskedasticity, choose a fix, and report which conclusions survive.\n\nAdaptive quizzes detect where your understanding is thin and steer you to the right next material. Each answer comes with a full explanation, step by step for proofs and derivations. Level: graduate.",
   "tags": [
     "econometrics grad i",
     "econometrics",

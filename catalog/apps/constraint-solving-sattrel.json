@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "undergraduate",
-  "shortDescription": "Learn to solve problems by constraints. Constraint propagation, SAT and more.",
-  "longDescription": "Learn to solve problems by constraints.\n\nExpect questions on constraint propagation and SAT early, then harder mixed problems that pull in scheduling and search.\n\nIn Classical view constraint Solving follows a standard teaching sequence; in Real-World view the same skills appear as practical jobs, starting where you are weakest, such as constraint propagation. Every answer on SAT comes with a full explanation.",
+  "shortDescription": "Practise solving puzzles and scheduling problems with constraint propagation, SAT encodings and systematic search.",
+  "longDescription": "Constraint solving is how computers handle problems made of rules, such as timetables, Sudoku or resource allocation. Learners meet modelling with variables and domains, propagation that prunes impossible values, translating problems into Boolean satisfiability, backtracking search, and heuristics that choose what to try first.\n\nThe Classical view lays the topics out in course order with the formal terms of the field. In the Real-World view the work is framed as jobs: as a hospital scheduler you might encode shift rules so that no nurse works two nights in a row. The weakest-first choice means the technique you find hardest appears again soon.\n\nAdaptive quizzes sense where you hesitate and steer you to the next fitting material. Every answer is fully explained, step by step for traces of the search. This is undergraduate level content.",
   "tags": [
     "constraint solving",
     "constraint",
