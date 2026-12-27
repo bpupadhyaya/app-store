@@ -52,6 +52,7 @@ function windowPager(cur,total,go){if(total<2)return null;var nav=d.createElemen
 function renderList(res,list,pgEl,countEl,page,go){var n=list.length,pages=Math.max(1,Math.ceil(n/PG));page=Math.min(Math.max(1,page),pages);
  res.innerHTML=n?list.slice((page-1)*PG,page*PG).map(tile).join(''):'<p>'+esc(window.NO_RESULTS||'Nothing matched.')+'</p>';
  pgEl.innerHTML='';var pn=windowPager(page,pages,go);if(pn)pgEl.appendChild(pn);
+ var pgTop=pgEl.parentNode&&pgEl.parentNode.querySelector('.pgtop');if(pgTop){pgTop.innerHTML='';var pt=windowPager(page,pages,go);if(pt)pgTop.appendChild(pt)}
  if(countEl)countEl.textContent=n+' '+(n===1?(TX.match||'match'):(TX.matches||'matches'))}
 // pager "jump to page" box on static pages
 d.querySelectorAll('nav.pager[data-tpl]').forEach(function(nv){var f=nv.querySelector('.jump');if(!f)return;f.hidden=false;f.addEventListener('submit',function(e){e.preventDefault();var n=parseInt(f.querySelector('input').value,10),t=+nv.getAttribute('data-total');if(!(n>=1))return;n=Math.min(n,t);location.href=nv.getAttribute('data-tpl').replace('{n}',n).replace(/page\/1\/$/,'')})});
