@@ -1,0 +1,47 @@
+{
+  "slug": "geocomputation-voxeloth",
+  "name": "Geocomputation: Voxeloth",
+  "subtitle": "Geocomputation · Graduate",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A study companion for graduate-level students: spatial algorithms, scripting analyses, reproducible geographic workflows, and quizzes that adapt to what you",
+  "longDescription": "Start with spatial algorithms. Move on to scripting analyses, then scripting analyses. Return to reproducible geographic workflows once the basics feel steady. That is the rhythm of Geocomputation, a practice app for graduate-level students.\n\nEvery quiz item on spatial algorithms or scripting analyses comes with an explanation, and the app notes which ideas you handle well. If spatial algorithms is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving scripting analyses. Both views use the same adaptive engine, so your progress on scripting analyses counts either way.",
+  "tags": [
+    "geocomputation",
+    "geography and gis",
+    "spatial algorithms",
+    "scripting analyses",
+    "reproducible geographic workflows",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Geocomputation course",
+    "Geography and GIS Geocomputation",
+    "Geocomputation for beginners",
+    "Geocomputation revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-geo-grad-geocomputation.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b430ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-geo-grad-geocomputation.app",
+    "appleId": "6843566505"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-geo-grad-geocomputation.app"
+  },
+  "developer": "EqualInformation"
+}

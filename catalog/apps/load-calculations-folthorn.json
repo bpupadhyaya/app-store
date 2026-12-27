@@ -1,0 +1,50 @@
+{
+  "slug": "load-calculations-folthorn",
+  "name": "Load Calculations: Folthorn",
+  "subtitle": "Load Calculations",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practice the arithmetic electricians use to size services and feeders and to keep voltage drop in check.",
+  "longDescription": "Practice the arithmetic electricians use to size services and feeders and to keep voltage drop in check. Worked problems take a dwelling or small shop from connected loads to a demand-adjusted service size.\n\nService and feeder sizing comes first, followed by demand factors and voltage drop Calculations. Classical Load Calculations lessons keep a textbook order; Real-World cases reuse the ideas in realistic settings.\n\nYour quiz results drive the order of Load Calculations material: weak spots come back sooner, strong ones are spaced out, and every answer is explained. Load Calculations is pitched at the undergraduate level. This Load Calculations app is an independent study aid and is not affiliated with any licensing or accrediting body.",
+  "tags": [
+    "load calculations",
+    "electrical trades",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "service and feeder sizing",
+    "demand factors",
+    "voltage drop calculations",
+    "load calculations quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Load Calculations",
+    "Load Calculations course",
+    "Load Calculations study app",
+    "Electrical Trades Load Calculations"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-elec-load-calculations.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#be2c7b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-elec-load-calculations.app",
+    "appleId": "6843803887"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-elec-load-calculations.app"
+  },
+  "developer": "EqualInformation"
+}

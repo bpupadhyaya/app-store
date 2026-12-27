@@ -1,0 +1,47 @@
+{
+  "slug": "spatial-databases-geobasade",
+  "name": "Spatial Databases: Geobasade",
+  "subtitle": "Spatial Databases study",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Spatial indexing, queries and more: Spatial Databases adapts its questions to you and explains every answer.",
+  "longDescription": "This app gives undergraduate-level students a focused place to study spatial indexing, queries and topology.\n\nQuestions are matched to your level and adjusted after each answer on spatial indexing. Detailed explanations walk through the reasoning behind every result, including the trickier points on storing and retrieving geographic data.\n\nUse Classical when you want the syllabus in order, with spatial indexing early on. Use Real-World when you would rather meet spatial indexing inside practical problems.",
+  "tags": [
+    "spatial databases",
+    "geography and gis",
+    "spatial indexing",
+    "queries",
+    "topology",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Spatial Databases course",
+    "Geography and GIS Spatial Databases",
+    "Spatial Databases for beginners",
+    "Spatial Databases revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-geo-spatial-databases.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce305d",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-geo-spatial-databases.app",
+    "appleId": "6843566834"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-geo-spatial-databases.app"
+  },
+  "developer": "EqualInformation"
+}

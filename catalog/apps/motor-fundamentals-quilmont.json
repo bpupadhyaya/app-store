@@ -1,0 +1,50 @@
+{
+  "slug": "motor-fundamentals-quilmont",
+  "name": "Motor Fundamentals: Quilmont",
+  "subtitle": "Motor Fundamentals practice",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how single- and three-phase motors run, how to read a nameplate and what starting torque really means.",
+  "longDescription": "Learn how single- and three-phase motors run, how to read a nameplate and what starting torque really means. Items give a nameplate and ask for full-load current, speed or the effect of a lower supply voltage.\n\nCoverage runs from single- and three-phase motors through nameplate data to starting and torque characteristics, in a Classical syllabus view of Motor Fundamentals and a Real-World problem view.\n\nShort adaptive quizzes find what you have not yet mastered in Motor Fundamentals and steer you to the next lesson, and every answer comes with a full explanation. Motor Fundamentals is pitched at the undergraduate level. This Motor Fundamentals app is an independent study aid and is not affiliated with any licensing or accrediting body.",
+  "tags": [
+    "motor fundamentals",
+    "electrical trades",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "single- and three-phase motors",
+    "nameplate data",
+    "starting and torque characteristics",
+    "motor fundamentals quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Motor Fundamentals",
+    "Motor Fundamentals course",
+    "Motor Fundamentals study app",
+    "Electrical Trades Motor Fundamentals"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-elec-motor-fundamentals.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#50be2c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-elec-motor-fundamentals.app",
+    "appleId": "6843803986"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-elec-motor-fundamentals.app"
+  },
+  "developer": "EqualInformation"
+}

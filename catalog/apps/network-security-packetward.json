@@ -1,0 +1,50 @@
+{
+  "slug": "network-security-packetward",
+  "name": "Network Security: Packetward",
+  "subtitle": "Adaptive Network Security",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn network security: firewalls, VPNs and intrusion detection.",
+  "longDescription": "Learn network security: firewalls, VPNs and intrusion detection. You write a rule.\n\nCoverage runs from firewalls through VPNs to intrusion detection, in a Classical syllabus view of Network Security and a Real-World problem view.\n\nNetwork Security tests adapt as you go and send you back to the specific idea you missed, with worked explanations after every question. Network Security is pitched at the undergraduate level.",
+  "tags": [
+    "network security",
+    "information technology",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "firewalls",
+    "vpns",
+    "intrusion detection",
+    "network security quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Network Security",
+    "Network Security course",
+    "Network Security study app",
+    "Information Technology Network Security"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-itec-network-security.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#be2ca5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-itec-network-security.app",
+    "appleId": "6843572973"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-itec-network-security.app"
+  },
+  "developer": "EqualInformation"
+}

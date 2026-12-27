@@ -1,0 +1,46 @@
+{
+  "slug": "clinic-operations-bedflow",
+  "name": "Clinic Operations: Bedflow",
+  "subtitle": "Patient flow and capacity",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Improve patient flow with scheduling, capacity planning, staffing and process improvement in clinics.",
+  "longDescription": "Healthcare Operations focuses on how clinics and hospitals run. Learners work on patient flow mapping, scheduling and no-show rates, capacity and bed management, queueing, lean and six sigma, supply management, quality indicators and electronic health records.\n\nA typical scenario: a clinic has long afternoon waits and you redesign appointment slots and staffing to flatten them.\n\nBottlenecks are fixed in the wrong place, and learners optimise a step instead of the whole patient journey.",
+  "tags": [
+    "healthcare operations",
+    "patient flow",
+    "capacity planning",
+    "lean",
+    "six sigma",
+    "scheduling",
+    "health administration",
+    "quality improvement",
+    "undergraduate"
+  ],
+  "aliases": [
+    "health operations management",
+    "clinic management",
+    "hospital operations"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-hadm-healthcare-operations.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3067",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-hadm-healthcare-operations.app",
+    "appleId": "6843759517"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-hadm-healthcare-operations.app"
+  },
+  "developer": "EqualInformation"
+}

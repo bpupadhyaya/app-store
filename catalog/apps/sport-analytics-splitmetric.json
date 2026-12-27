@@ -1,0 +1,46 @@
+{
+  "slug": "sport-analytics-splitmetric",
+  "name": "Sport Analytics: Splitmetric",
+  "subtitle": "Numbers behind performance",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Turn training load, tracking and performance data into charts and decisions, and avoid mistaking correlation for cause in sport.",
+  "longDescription": "Sport Analytics applies data to athletes. You work with training load, performance metrics, tracking data, simple statistics, visualisation, and decision making.\n\nClassical view follows data to models. Real-World view might ask you to flag overtraining from weekly load.\n\nCorrelation and cause confuse learners, so quizzes test it.",
+  "tags": [
+    "sports analytics",
+    "performance",
+    "training load",
+    "statistics",
+    "kinesiology",
+    "data analysis",
+    "athletes",
+    "sport science",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Sports Analytics",
+    "Performance Analysis",
+    "Sport Data Science"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-kin-sport-performance-analytics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4f30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-kin-sport-performance-analytics.app",
+    "appleId": "6843511580"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-kin-sport-performance-analytics.app"
+  },
+  "developer": "EqualInformation"
+}

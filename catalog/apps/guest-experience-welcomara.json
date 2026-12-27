@@ -1,0 +1,47 @@
+{
+  "slug": "guest-experience-welcomara",
+  "name": "Guest Experience: Welcomara",
+  "subtitle": "Guest Experience study",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn service design alongside complaints; adaptive questions in Guest Experience find your weak spots and revisit them.",
+  "longDescription": "Made for undergraduate-level students, this app covers service design, complaints, loyalty and measuring satisfaction.\n\nLessons on service design and complaints are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on loyalty turns into something you can learn from.\n\nTwo ways to study complaints: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to service design if that is where you need it.",
+  "tags": [
+    "guest experience",
+    "hospitality and tourism",
+    "service design",
+    "complaints",
+    "loyalty",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Guest Experience course",
+    "Hospitality and Tourism Guest Experience",
+    "Guest Experience for beginners",
+    "Guest Experience revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-hsp-service-operations-experience.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce35",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-hsp-service-operations-experience.app",
+    "appleId": "6843553303"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-hsp-service-operations-experience.app"
+  },
+  "developer": "EqualInformation"
+}

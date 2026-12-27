@@ -1,0 +1,47 @@
+{
+  "slug": "development-places-australo",
+  "name": "Development Places: Australo",
+  "subtitle": "Development Places study",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A study companion for undergraduate-level students: poverty, aid, livelihoods, and quizzes that adapt to what you know.",
+  "longDescription": "Start with poverty. Move on to aid, then measuring development across regions. Return to livelihoods once the basics feel steady. That is the rhythm of Development Places, a practice app for undergraduate-level students.\n\nEvery quiz item on poverty or aid comes with an explanation, and the app notes which ideas you handle well. If inequality is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving aid. Both views use the same adaptive engine, so your progress on measuring development across regions counts either way.",
+  "tags": [
+    "development places",
+    "geography and gis",
+    "poverty",
+    "aid",
+    "livelihoods",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Development Places course",
+    "Geography and GIS Development Places",
+    "Development Places for beginners",
+    "Development Places revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-geo-development-geography.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c930ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-geo-development-geography.app",
+    "appleId": "6843566271"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-geo-development-geography.app"
+  },
+  "developer": "EqualInformation"
+}

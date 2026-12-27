@@ -1,0 +1,49 @@
+{
+  "slug": "probability-stats-varoquin",
+  "name": "Probability & Stats: Varoquin",
+  "subtitle": "Probability & Stats study",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A study companion for undergraduate-level students: joint distributions, covariance, estimation, and quizzes that adapt to what you know.",
+  "longDescription": "Start with joint distributions. Move on to covariance, then linking probability to data. Return to estimation once the basics feel steady. That is the rhythm of Probability & Stats, a practice app for undergraduate-level students.\n\nEvery quiz item on joint distributions or covariance comes with an explanation, and the app notes which ideas you handle well. If tests is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving covariance. Both views use the same adaptive engine, so your progress on linking probability to data counts either way.",
+  "tags": [
+    "probability & stats",
+    "probability and statistics",
+    "probability & statistics",
+    "joint distributions",
+    "covariance",
+    "estimation",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Probability & Statistics",
+    "Probability & statistics course",
+    "Probability and Statistics Probability & Stats",
+    "Probability & statistics for beginners",
+    "Probability & statistics revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-varoquin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3054ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-math-probability-statistics.app",
+    "appleId": "6852188725"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-math-probability-statistics.app"
+  },
+  "developer": "EqualInformation"
+}

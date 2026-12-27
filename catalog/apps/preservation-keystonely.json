@@ -1,0 +1,46 @@
+{
+  "slug": "preservation-keystonely",
+  "name": "Preservation: Keystonely",
+  "subtitle": "Conservation and documentation",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the principles of preservation. Conservation, documentation and more.",
+  "longDescription": "Learn the principles of preservation.\n\nShort tasks build fluency in conservation and documentation; longer scenarios combine principles with recording.\n\nPick Classical for the syllabus order of preservation or Real-World for applied scenarios involving conservation. Either way, quiz results on documentation decide what the app serves next, and explanations show every step.",
+  "tags": [
+    "preservation",
+    "conservation",
+    "documentation",
+    "principles",
+    "recording",
+    "undergraduate course",
+    "adaptive learning",
+    "practice quizzes"
+  ],
+  "aliases": [
+    "Preservation",
+    "Preservation course",
+    "Preservation study",
+    "Preservation lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-land-preservation-intro.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#75ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-land-preservation-intro.app",
+    "appleId": "6843766766"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-land-preservation-intro.app"
+  },
+  "developer": "EqualInformation"
+}

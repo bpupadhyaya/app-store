@@ -1,0 +1,47 @@
+{
+  "slug": "human-geography-ecumenade",
+  "name": "Human Geography: Ecumenade",
+  "subtitle": "Human Geography study",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise population and culture with adaptive quizzes and full explanations in Human Geography.",
+  "longDescription": "Human Geography is a study app for undergraduate-level students. You practise population, culture and settlement, with questions that become harder or easier as the app learns where you are strong and where you slip.\n\nIn the Classical view the material follows a familiar syllabus order, so the syllabus order puts population ahead of economy and place at global and local scales. The Real-World view instead sets problems the way they turn up outside the classroom, such as a task built around culture.\n\nAfter each answer on population or culture, a full explanation shows why it works. Weak areas such as population are brought back in later quizzes until they stick.",
+  "tags": [
+    "human geography",
+    "geography and gis",
+    "population",
+    "culture",
+    "settlement",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Human Geography course",
+    "Geography and GIS Human Geography",
+    "Human Geography for beginners",
+    "Human Geography revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-geo-human-geography.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3730",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-geo-human-geography.app",
+    "appleId": "6843566538"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-geo-human-geography.app"
+  },
+  "developer": "EqualInformation"
+}

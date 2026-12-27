@@ -1,0 +1,47 @@
+{
+  "slug": "healthcare-delivery-caregrid",
+  "name": "Healthcare Delivery: Caregrid",
+  "subtitle": "How Health Systems Work",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise understanding care delivery, financing, providers, quality and policy in health systems.",
+  "longDescription": "Healthcare delivery introduces the structure of health systems. Learners cover levels of care, hospitals and primary care, workforce, financing and insurance, quality and patient safety, access and equity, regulation and comparisons across countries.\n\nPick Classical to proceed unit by unit, system structure, then financing and workforce, then quality and policy. Pick Real-World to meet applied situations, for instance you trace a patient’s path from clinic to hospital and identify where cost and delay arise.\n\nExpect to wrestle with mixing public and private financing, confusing insurers with providers, and treating quality as a single measure.",
+  "tags": [
+    "healthcare delivery",
+    "health systems",
+    "health administration",
+    "health policy",
+    "health insurance",
+    "patient safety",
+    "quality",
+    "primary care",
+    "healthcare management",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Health Systems",
+    "Healthcare Systems",
+    "Introduction to Healthcare"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-hadm-healthcare-intro.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#84ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-hadm-healthcare-intro.app",
+    "appleId": "6843759271"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-hadm-healthcare-intro.app"
+  },
+  "developer": "EqualInformation"
+}

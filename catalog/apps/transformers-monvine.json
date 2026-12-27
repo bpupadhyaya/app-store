@@ -1,0 +1,50 @@
+{
+  "slug": "transformers-monvine",
+  "name": "Transformers: Monvine",
+  "subtitle": "Learn Transformers",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Understand Transformers: turns ratio, single- and three-phase connections, losses and protection.",
+  "longDescription": "Understand Transformers: turns ratio, single- and three-phase connections, losses and protection. Problems ask for secondary voltage and current, and which connection suits a given load.\n\nStart with turns ratio, move through single- and three-phase connections, and finish with losses and protection. Study Transformers in the Classical order or switch to Real-World problems at any point.\n\nQuizzes adjust to your answers, so time goes to the gaps in Transformers rather than what you already know; each result is explained in detail. Transformers is pitched at the undergraduate level. This Transformers app is an independent study aid and is not affiliated with any licensing or accrediting body.",
+  "tags": [
+    "transformers",
+    "electrical trades",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "turns ratio",
+    "single- and three-phase connections",
+    "losses and protection",
+    "transformers quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Transformers",
+    "Transformers course",
+    "Transformers study app",
+    "Electrical Trades Transformers"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-elec-transformers-power.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2c93be",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-elec-transformers-power.app",
+    "appleId": "6843804082"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-elec-transformers-power.app"
+  },
+  "developer": "EqualInformation"
+}

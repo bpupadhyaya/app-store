@@ -1,0 +1,47 @@
+{
+  "slug": "health-analytics-caresignal",
+  "name": "Health Analytics: Caresignal",
+  "subtitle": "Using data in health care",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Turn health records and claims into measures and decisions. Topics include electronic health records, data quality, rates and risk, dashboards.",
+  "longDescription": "At undergraduate level: Turn health records and claims into measures and decisions. Topics include electronic health records, data quality, rates and risk, dashboards, quality measures, predictive models and privacy.\n\nClassical view proceeds from data sources and quality to analysis and reporting. Real-World view poses applied problems: for example, you build a readmission rate by hospital and decide whether case mix explains the gap.\n\nTypical stumbling blocks here are comparing unadjusted rates, and trusting a dashboard without checking data quality; when one shows up, the app routes you to targeted review and explains each answer step by step.",
+  "tags": [
+    "health analytics",
+    "health informatics",
+    "electronic health records",
+    "data quality",
+    "quality measures",
+    "predictive models",
+    "healthcare data",
+    "statistics",
+    "undergraduate"
+  ],
+  "aliases": [
+    "healthcare analytics",
+    "health data analysis",
+    "clinical data analytics",
+    "health informatics analytics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-hadm-health-data-analytics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c430ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-hadm-health-data-analytics.app",
+    "appleId": "6843758999"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-hadm-health-data-analytics.app"
+  },
+  "developer": "EqualInformation"
+}

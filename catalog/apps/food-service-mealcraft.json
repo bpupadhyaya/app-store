@@ -1,0 +1,48 @@
+{
+  "slug": "food-service-mealcraft",
+  "name": "Food Service: Mealcraft",
+  "subtitle": "Food Service · Undergraduate",
+  "categories": [
+    "agriculture-food",
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A study companion for undergraduate-level students: menus, kitchens, service styles, and quizzes that adapt to what you know.",
+  "longDescription": "Start with menus. Move on to kitchens, then food safety. Return to service styles once the basics feel steady. That is the rhythm of Food Service, a practice app for undergraduate-level students.\n\nEvery quiz item on menus or kitchens comes with an explanation, and the app notes which ideas you handle well. If costing is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving kitchens. Both views use the same adaptive engine, so your progress on food safety counts either way.",
+  "tags": [
+    "food service",
+    "hospitality and tourism",
+    "menus",
+    "kitchens",
+    "service styles",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Food Service course",
+    "Hospitality and Tourism Food Service",
+    "Food Service for beginners",
+    "Food Service revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-hsp-food-beverage-operations.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce6a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-hsp-food-beverage-operations.app",
+    "appleId": "6843553043"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-hsp-food-beverage-operations.app"
+  },
+  "developer": "EqualInformation"
+}

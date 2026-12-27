@@ -1,0 +1,49 @@
+{
+  "slug": "laboratory-medicine-analytel",
+  "name": "Laboratory Medicine: Analytel",
+  "subtitle": "Reference ranges",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A medical school course on laboratory medicine: reference ranges, test selection and interpretation, with adaptive quizzes.",
+  "longDescription": "This app teaches laboratory medicine at medical school depth. Topics in laboratory medicine include reference ranges, test selection and interpretation. Choose the next test from an abnormal result.\n\nSwitch between the Classical view, which follows laboratory medicine in its usual topic order, and the Real-World view, which poses the same ideas as practical problems. Every answer about test selection in laboratory medicine opens a full explanation, and the quiz adapts so repeated mistakes on reference ranges get extra practice.\n\nThis laboratory medicine app is an independent learning aid and does not replace instruction from a school, university or licensed professional.",
+  "tags": [
+    "laboratory medicine",
+    "reference ranges",
+    "test selection",
+    "interpretation",
+    "course",
+    "study",
+    "quiz",
+    "laboratory medicine course",
+    "laboratory medicine practice",
+    "learn laboratory medicine",
+    "study laboratory medicine",
+    "laboratory medicine quiz"
+  ],
+  "aliases": [
+    "Laboratory Medicine",
+    "Laboratory medicine",
+    "interpretation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-med-laboratory-medicine.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#90db1c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-med-laboratory-medicine.app",
+    "appleId": "6842778269"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-med-laboratory-medicine.app"
+  },
+  "developer": "EqualInformation"
+}

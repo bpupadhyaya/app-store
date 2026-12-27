@@ -1,0 +1,51 @@
+{
+  "slug": "security-operations-alertwise",
+  "name": "Security Operations: Alertwise",
+  "subtitle": "Adaptive Security Operations",
+  "categories": [
+    "computer-science",
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn security Operations: monitoring, triage and threat hunting.",
+  "longDescription": "Learn security Operations: monitoring, triage and threat hunting. You triage an alert.\n\nThe material spans monitoring; triage; and threat hunting. Each Security Operations topic is offered both as a structured Classical lesson and as a Real-World scenario.\n\nSecurity Operations tests adapt as you go and send you back to the specific idea you missed, with worked explanations after every question. Security Operations is pitched at the undergraduate level.",
+  "tags": [
+    "security operations",
+    "information technology",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "monitoring",
+    "triage",
+    "threat hunting",
+    "security operations quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Security Operations",
+    "Security Operations course",
+    "Security Operations study app",
+    "Information Technology Security Operations"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-itec-security-operations.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2cbe8e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-itec-security-operations.app",
+    "appleId": "6843573114"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-itec-security-operations.app"
+  },
+  "developer": "EqualInformation"
+}

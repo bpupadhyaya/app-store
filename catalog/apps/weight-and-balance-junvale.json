@@ -1,0 +1,50 @@
+{
+  "slug": "weight-and-balance-junvale",
+  "name": "Weight and Balance: Junvale",
+  "subtitle": "Learn Weight and Balance",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn aircraft weight and balance: center of gravity, loading limits and weighing procedures.",
+  "longDescription": "Learn aircraft weight and balance: center of gravity, loading limits and weighing procedures. You compute the moment and say whether a loaded aircraft is within limits.\n\nCore themes are center of gravity, loading limits and weighing procedures, each taught step by step in Classical form and then applied in Real-World Weight and Balance cases.\n\nQuizzes adjust to your answers, so time goes to the gaps in weight and balance rather than what you already know; each result is explained in detail. Weight and Balance is pitched at the undergraduate level. This Weight and Balance app is an independent study aid and is not affiliated with any licensing or accrediting body.",
+  "tags": [
+    "weight and balance",
+    "aviation maintenance",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "center of gravity",
+    "loading limits",
+    "weighing procedures",
+    "weight and balance quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Weight and Balance",
+    "Weight and Balance course",
+    "Weight and Balance study app",
+    "Aviation Maintenance Weight and Balance"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-amt-weight-balance.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#49be2c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-amt-weight-balance.app",
+    "appleId": "6843798133"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-amt-weight-balance.app"
+  },
+  "developer": "EqualInformation"
+}

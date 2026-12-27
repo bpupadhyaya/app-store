@@ -1,0 +1,49 @@
+{
+  "slug": "neurology-neurovane",
+  "name": "Neurology: Neurovane",
+  "subtitle": "Stroke, seizures",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A medical school course on neurology: stroke, seizures and neurological examination, with adaptive quizzes.",
+  "longDescription": "This app teaches neurology at medical school depth. Topics in neurology include stroke, seizures and neurological examination. Localise a lesion from a set of signs.\n\nIn the Classical view neurology is taught in standard syllabus order; the Real-World view starts from realistic situations involving stroke and works back to the ideas. Adaptive quizzes track what you have mastered in neurology, then steer the next questions towards your weakest area, such as seizures.\n\nThis neurology app is an independent learning aid and does not replace instruction from a school, university or licensed professional.",
+  "tags": [
+    "neurology",
+    "stroke",
+    "seizures",
+    "neurological examination",
+    "course",
+    "study",
+    "quiz",
+    "neurology course",
+    "neurology practice",
+    "learn neurology",
+    "study neurology",
+    "neurology quiz"
+  ],
+  "aliases": [
+    "Neurology",
+    "seizures",
+    "neurological examination"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-med-grad-neurology.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c32371",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-med-grad-neurology.app",
+    "appleId": "6842780404"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-med-grad-neurology.app"
+  },
+  "developer": "EqualInformation"
+}

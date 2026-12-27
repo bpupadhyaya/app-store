@@ -1,0 +1,49 @@
+{
+  "slug": "clinical-reasoning-differa",
+  "name": "Clinical Reasoning: Differa",
+  "subtitle": "Differential diagnosis",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Adaptive medical school study of clinical reasoning, covering differential diagnosis, probability and cognitive bias.",
+  "longDescription": "A focused medical school study of clinical reasoning: differential diagnosis, probability and cognitive bias. Update a diagnosis as new test results arrive.\n\nIn the Classical view clinical reasoning is taught in standard syllabus order; the Real-World view starts from realistic situations involving differential diagnosis and works back to the ideas. Adaptive quizzes track what you have mastered in clinical reasoning, then steer the next questions towards your weakest area, such as probability.\n\nThis clinical reasoning app is an independent learning aid and does not replace instruction from a school, university or licensed professional.",
+  "tags": [
+    "clinical reasoning",
+    "differential diagnosis",
+    "probability",
+    "cognitive bias",
+    "course",
+    "study",
+    "quiz",
+    "clinical reasoning course",
+    "clinical reasoning practice",
+    "learn clinical reasoning",
+    "study clinical reasoning",
+    "clinical reasoning quiz"
+  ],
+  "aliases": [
+    "Clinical Reasoning",
+    "Clinical reasoning",
+    "cognitive bias"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-med-clinical-reasoning.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#1850bd",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-med-clinical-reasoning.app",
+    "appleId": "6842780848"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-med-clinical-reasoning.app"
+  },
+  "developer": "EqualInformation"
+}

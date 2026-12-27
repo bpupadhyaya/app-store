@@ -1,0 +1,50 @@
+{
+  "slug": "devops-practice-shiploop",
+  "name": "DevOps Practice: Shiploop",
+  "subtitle": "Adaptive DevOps Practice",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn DevOps practice: pipelines, containers and monitoring.",
+  "longDescription": "Learn DevOps practice: pipelines, containers and monitoring. You design a pipeline.\n\nTopics include pipelines, containers and monitoring. In DevOps Practice, the Classical view follows the usual teaching order while the Real-World view puts the same ideas into practical situations.\n\nDevOps Practice tests adapt as you go and send you back to the specific idea you missed, with worked explanations after every question. DevOps Practice is pitched at the undergraduate level.",
+  "tags": [
+    "devops practice",
+    "information technology",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "pipelines",
+    "containers",
+    "monitoring",
+    "devops practice quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "DevOps Practice",
+    "DevOps Practice course",
+    "DevOps Practice study app",
+    "Information Technology DevOps Practice"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-itec-devops.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2c80be",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-itec-devops.app",
+    "appleId": "6843572547"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-itec-devops.app"
+  },
+  "developer": "EqualInformation"
+}

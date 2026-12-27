@@ -1,0 +1,51 @@
+{
+  "slug": "digital-libraries-digitath",
+  "name": "Digital Libraries: Digitath",
+  "subtitle": "Digital Libraries",
+  "categories": [
+    "education-teaching",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn Digital Libraries at undergraduate level with adaptive quizzes and explained answers: evaluating a digital library.",
+  "longDescription": "A typical task: evaluating a digital library. That is the sort of problem Digitath builds Digital Libraries skills with, at undergraduate level.\n\nAlongside it, the Classical view gives a textbook-ordered path through digital library systems, repositories, interoperability, and users.\n\nAdaptive quizzes return to users and other weak spots until they are secure, and explanations after every answer show the steps.\n\nNot yet released: Digitath will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "digital libraries",
+    "digital libraries course",
+    "digital libraries practice",
+    "digital libraries quiz",
+    "library and information science",
+    "undergraduate digital libraries",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "digital library systems",
+    "repositories",
+    "interoperability"
+  ],
+  "aliases": [
+    "Digital Libraries",
+    "Digital Libraries course",
+    "Digital Libraries undergraduate",
+    "undergraduate Digital Libraries",
+    "Digital Libraries study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-lis-digital-libraries.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c57425",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-lis-digital-libraries.app",
+    "appleId": "6843565066"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-lis-digital-libraries.app"
+  },
+  "developer": "EqualInformation"
+}

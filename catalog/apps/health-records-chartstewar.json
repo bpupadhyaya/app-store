@@ -1,0 +1,46 @@
+{
+  "slug": "health-records-chartstewar",
+  "name": "Health Records: Chartstewar",
+  "subtitle": "Health Records Management",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise record content, coding, privacy, retention and quality in healthcare documentation.",
+  "longDescription": "Health Records management covers how patient information is created and protected. Learners study record content and structure, coding and classification, privacy law, release of information, retention, data quality and audit.\n\nSwitch to Real-World view for practice-style tasks, for example a request scenario where you decide what may be released and what must be redacted.\n\nAdaptive quizzes notice patterns in your slips, particularly treating confidentiality as optional when information seems harmless, and route you to short linked remediation before moving on.",
+  "tags": [
+    "health information management",
+    "medical records",
+    "coding",
+    "privacy",
+    "hipaa",
+    "data quality",
+    "documentation",
+    "health administration",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Medical Records",
+    "Health Information Management",
+    "Clinical Documentation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-hadm-health-records.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b3ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-hadm-health-records.app",
+    "appleId": "6843759251"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-hadm-health-records.app"
+  },
+  "developer": "EqualInformation"
+}

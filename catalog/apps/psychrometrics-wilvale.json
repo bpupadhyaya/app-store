@@ -1,0 +1,50 @@
+{
+  "slug": "psychrometrics-wilvale",
+  "name": "Psychrometrics: Wilvale",
+  "subtitle": "Psychrometrics study",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Read the psychrometric chart: dew point, humidity, sensible versus latent heat and what air does as it is conditioned.",
+  "longDescription": "Read the psychrometric chart: dew point, humidity, sensible versus latent heat and what air does as it is conditioned. You plot an air state and follow the line a cooling coil would take.\n\nYou will work through humidity and dew point, the psychrometric chart and sensible and latent heat. Switch between the Classical sequence and Real-World Psychrometrics cases whenever it helps.\n\nFrequent Psychrometrics quizzes decide what you see next, and explanations after each item show the reasoning rather than only the answer. Psychrometrics is pitched at the undergraduate level. This Psychrometrics app is an independent study aid and is not affiliated with any licensing or accrediting body.",
+  "tags": [
+    "psychrometrics",
+    "hvac and refrigeration",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "humidity and dew point",
+    "the psychrometric chart",
+    "sensible and latent heat",
+    "psychrometrics quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Psychrometrics",
+    "Psychrometrics course",
+    "Psychrometrics study app",
+    "HVAC and Refrigeration Psychrometrics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-hvac-psychrometrics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#452cbe",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-hvac-psychrometrics.app",
+    "appleId": "6843807075"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-hvac-psychrometrics.app"
+  },
+  "developer": "EqualInformation"
+}

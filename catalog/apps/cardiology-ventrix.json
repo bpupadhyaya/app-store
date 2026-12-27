@@ -1,0 +1,49 @@
+{
+  "slug": "cardiology-ventrix",
+  "name": "Cardiology: Ventrix",
+  "subtitle": "ECG reading, heart failure",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Adaptive medical school study of cardiology, covering ECG reading, heart failure and arrhythmias.",
+  "longDescription": "A focused medical school study of cardiology: ECG reading, heart failure and arrhythmias. Read an ECG rhythm strip and pick the treatment.\n\nStudy cardiology in its conventional order in the Classical view, or take on realistic tasks around heart failure in the Real-World view. Short adaptive quizzes notice where you slip on ECG reading in cardiology and send you to the matching lesson before moving on.\n\nThis cardiology app is an independent learning aid and does not replace instruction from a school, university or licensed professional.",
+  "tags": [
+    "cardiology",
+    "ecg reading",
+    "heart failure",
+    "arrhythmias",
+    "course",
+    "study",
+    "quiz",
+    "cardiology course",
+    "cardiology practice",
+    "learn cardiology",
+    "study cardiology",
+    "cardiology quiz"
+  ],
+  "aliases": [
+    "Cardiology",
+    "heart failure",
+    "arrhythmias"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-med-grad-cardiology.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b6bb2b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-med-grad-cardiology.app",
+    "appleId": "6842780829"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-med-grad-cardiology.app"
+  },
+  "developer": "EqualInformation"
+}

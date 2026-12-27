@@ -1,0 +1,49 @@
+{
+  "slug": "evidence-medicine-critiqa",
+  "name": "Evidence Medicine: Critiqa",
+  "subtitle": "Reading trials",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A medical school course on evidence-based medicine: reading trials, sensitivity and specificity and meta-analysis, with adaptive quizzes.",
+  "longDescription": "This app teaches evidence-based medicine at medical school depth. Topics in evidence-based medicine include reading trials, sensitivity and specificity and meta-analysis. Appraise a trial and compute number needed to treat.\n\nIn the Classical view evidence-based medicine is taught in standard syllabus order; the Real-World view starts from realistic situations involving reading trials and works back to the ideas. Short adaptive quizzes notice where you slip on reading trials in evidence-based medicine and send you to the matching lesson before moving on.\n\nThis evidence-based medicine app is an independent learning aid and does not replace instruction from a school, university or licensed professional.",
+  "tags": [
+    "evidence-based medicine",
+    "evidence medicine",
+    "reading trials",
+    "sensitivity and specificity",
+    "meta-analysis",
+    "course",
+    "study",
+    "quiz",
+    "evidence medicine course",
+    "evidence medicine practice",
+    "learn evidence medicine",
+    "study evidence medicine"
+  ],
+  "aliases": [
+    "Evidence Medicine",
+    "Evidence-based medicine",
+    "meta-analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-med-evidence-based-medicine.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#bd1827",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-med-evidence-based-medicine.app",
+    "appleId": "6842779180"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-med-evidence-based-medicine.app"
+  },
+  "developer": "EqualInformation"
+}

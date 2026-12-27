@@ -1,0 +1,50 @@
+{
+  "slug": "entrepreneurship-sparkvolt",
+  "name": "Entrepreneurship: Sparkvolt",
+  "subtitle": "Opportunity discovery",
+  "categories": [
+    "engineering-practice",
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A undergraduate-level course on entrepreneurship: opportunity discovery, business models and customer interviews, with adaptive quizzes.",
+  "longDescription": "This app teaches entrepreneurship at undergraduate-level depth. Topics in entrepreneurship include opportunity discovery, business models and customer interviews. Test an idea with customers.\n\nIn the Classical view entrepreneurship is taught in standard syllabus order; the Real-World view starts from realistic situations involving opportunity discovery and works back to the ideas. Adaptive quizzes track what you have mastered in entrepreneurship, then steer the next questions towards your weakest area, such as business models.\n\nThis entrepreneurship app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "entrepreneurship",
+    "opportunity discovery",
+    "business models",
+    "customer interviews",
+    "course",
+    "study",
+    "quiz",
+    "entrepreneurship course",
+    "entrepreneurship practice",
+    "learn entrepreneurship",
+    "study entrepreneurship",
+    "entrepreneurship quiz"
+  ],
+  "aliases": [
+    "Entrepreneurship",
+    "business models",
+    "customer interviews"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-mgt-entrepreneurship.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#e2a826",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-mgt-entrepreneurship.app",
+    "appleId": "6843554144"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-mgt-entrepreneurship.app"
+  },
+  "developer": "EqualInformation"
+}

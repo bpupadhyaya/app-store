@@ -1,0 +1,46 @@
+{
+  "slug": "sport-biomechanics-impulsor",
+  "name": "Sport Biomechanics: Impulsor",
+  "subtitle": "Forces, motion and technique",
+  "categories": [
+    "biomedical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Analyse human movement with kinematics, kinetics, joint torques and force-plate data from jumps, throws and gait.",
+  "longDescription": "Sport biomechanics applies mechanics to athletes. Learners study kinematics and kinetics, Newton's laws in sport, impulse and momentum, projectile motion, torque and levers, ground reaction forces, joint angles, gait and throwing mechanics and the use of video and force plates.\n\nA typical scenario: you use a jump's force-time curve to find impulse and take-off velocity and judge how to raise jump height.\n\nLearners mix up force and impulse, and apply linear formulae to rotating segments.",
+  "tags": [
+    "sport biomechanics",
+    "biomechanics",
+    "kinematics",
+    "kinetics",
+    "impulse",
+    "ground reaction force",
+    "human movement",
+    "kinesiology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "sports biomechanics",
+    "human movement mechanics",
+    "biomechanics of sport"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-kin-sport-biomechanics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#32ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-kin-sport-biomechanics.app",
+    "appleId": "6843511670"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-kin-sport-biomechanics.app"
+  },
+  "developer": "EqualInformation"
+}

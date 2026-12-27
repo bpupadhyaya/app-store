@@ -1,0 +1,49 @@
+{
+  "slug": "gis-programming-geocodio",
+  "name": "GIS Programming: Geocodio",
+  "subtitle": "GIS Programming study",
+  "categories": [
+    "earth-environment",
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A study companion for undergraduate-level students: automating GIS tasks, scripting, spatial libraries, and quizzes that adapt to what you know.",
+  "longDescription": "Start with automating GIS tasks. Move on to scripting, then automating GIS tasks. Return to spatial libraries once the basics feel steady. That is the rhythm of GIS Programming, a practice app for undergraduate-level students.\n\nEvery quiz item on automating GIS tasks or scripting comes with an explanation, and the app notes which ideas you handle well. If building tools is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving scripting. Both views use the same adaptive engine, so your progress on automating GIS tasks counts either way.",
+  "tags": [
+    "gis programming",
+    "geography and gis",
+    "automating gis tasks",
+    "scripting",
+    "spatial libraries",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Geographic Information Systems Programming",
+    "Geographic information systems Programming course",
+    "Geography and GIS GIS Programming",
+    "Geographic information systems Programming for beginners",
+    "Geographic information systems Programming revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-geo-gis-programming.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30cebb",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-geo-gis-programming.app",
+    "appleId": "6843566353"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-geo-gis-programming.app"
+  },
+  "developer": "EqualInformation"
+}

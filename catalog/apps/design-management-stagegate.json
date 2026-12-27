@@ -1,0 +1,52 @@
+{
+  "slug": "design-management-stagegate",
+  "name": "Design Management: Stagegate",
+  "subtitle": "Design Management",
+  "categories": [
+    "engineering-practice",
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn Design Management at undergraduate level with adaptive quizzes and explained answers: planning a design pipeline.",
+  "longDescription": "Stagegate is a study app on Design Management, at undergraduate level. Core themes: managing design work: teams, process, strategy, and metrics.\n\nTwo views, one subject. Classical lays Design Management out in conventional order; Real-World drops you into tasks such as planning a design pipeline.\n\nQuestions adapt to your results, so time goes to the topics that need it, and each answer carries a worked explanation.\n\nWatch for Stagegate: free to begin, with optional monthly Plus for those who want more.",
+  "tags": [
+    "design management",
+    "design management course",
+    "design management practice",
+    "design management quiz",
+    "industrial engineering",
+    "undergraduate design management",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "teams",
+    "process",
+    "strategy"
+  ],
+  "aliases": [
+    "Design Management",
+    "Design Management course",
+    "Design Management undergraduate",
+    "undergraduate Design Management",
+    "Design Management study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-inds-product-lifecycle.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52527",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-inds-product-lifecycle.app",
+    "appleId": "6843569022"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-inds-product-lifecycle.app"
+  },
+  "developer": "EqualInformation"
+}

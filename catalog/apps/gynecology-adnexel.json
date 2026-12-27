@@ -1,0 +1,49 @@
+{
+  "slug": "gynecology-adnexel",
+  "name": "Gynecology: Adnexel",
+  "subtitle": "Menstrual disorders",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A medical school course on gynaecology: menstrual disorders, pelvic pain and contraception, with adaptive quizzes.",
+  "longDescription": "This app teaches gynaecology at medical school depth. Topics in gynaecology include menstrual disorders, pelvic pain and contraception. Work from a history to a differential for pelvic pain.\n\nSwitch between the Classical view, which follows gynaecology in its usual topic order, and the Real-World view, which poses the same ideas as practical problems. Quizzes adjust to your level in gynaecology, and each explanation walks through the reasoning rather than just the result.\n\nThis gynaecology app is an independent learning aid and does not replace instruction from a school, university or licensed professional.",
+  "tags": [
+    "gynaecology",
+    "gynecology",
+    "menstrual disorders",
+    "pelvic pain",
+    "contraception",
+    "course",
+    "study",
+    "quiz",
+    "gynecology course",
+    "gynecology practice",
+    "learn gynecology",
+    "study gynecology"
+  ],
+  "aliases": [
+    "Gynecology",
+    "Gynaecology",
+    "contraception"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-med-grad-gynecology.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#77ad28",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-med-grad-gynecology.app",
+    "appleId": "6842780061"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-med-grad-gynecology.app"
+  },
+  "developer": "EqualInformation"
+}

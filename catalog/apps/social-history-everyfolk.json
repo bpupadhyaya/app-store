@@ -1,0 +1,47 @@
+{
+  "slug": "social-history-everyfolk",
+  "name": "Social History: Everyfolk",
+  "subtitle": "Social History · Undergraduate",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A study companion for undergraduate-level students: everyday life, class, gender, and quizzes that adapt to what you know.",
+  "longDescription": "Start with everyday life. Move on to class, then history seen from below. Return to gender once the basics feel steady. That is the rhythm of Social History, a practice app for undergraduate-level students.\n\nEvery quiz item on everyday life or class comes with an explanation, and the app notes which ideas you handle well. If family is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving class. Both views use the same adaptive engine, so your progress on history seen from below counts either way.",
+  "tags": [
+    "social history",
+    "history",
+    "everyday life",
+    "class",
+    "gender",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Social History course",
+    "History Social History",
+    "Social History for beginners",
+    "Social History revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-hist-women-gender-history.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b2ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-hist-women-gender-history.app",
+    "appleId": "6843769109"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-hist-women-gender-history.app"
+  },
+  "developer": "EqualInformation"
+}

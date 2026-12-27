@@ -1,0 +1,49 @@
+{
+  "slug": "critical-care-pressoru",
+  "name": "Critical Care: Pressoru",
+  "subtitle": "Ventilation, vasopressors",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Adaptive medical school study of critical care, covering ventilation, vasopressors and organ support.",
+  "longDescription": "A focused medical school study of critical care: ventilation, vasopressors and organ support. Adjust ventilator settings from blood gas results.\n\nTwo ways in to critical care: a Classical view that follows the subject in its usual order, and a Real-World view built around practical problems in ventilation. Every answer about vasopressors in critical care opens a full explanation, and the quiz adapts so repeated mistakes on ventilation get extra practice.\n\nThis critical care app is an independent learning aid and does not replace instruction from a school, university or licensed professional.",
+  "tags": [
+    "critical care",
+    "ventilation",
+    "vasopressors",
+    "organ support",
+    "course",
+    "study",
+    "quiz",
+    "critical care course",
+    "critical care practice",
+    "learn critical care",
+    "study critical care",
+    "critical care quiz"
+  ],
+  "aliases": [
+    "Critical Care",
+    "Critical care",
+    "organ support"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-med-grad-critical-care.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#20b5af",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-med-grad-critical-care.app",
+    "appleId": "6842780744"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-med-grad-critical-care.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "software-design-layerwise",
+  "name": "Software Design: Layerwise",
+  "subtitle": "Software Design quizzes",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn software design: patterns, modularity and documenting designs.",
+  "longDescription": "Learn software design: patterns, modularity and documenting designs. You pick a pattern.\n\nStart with patterns, move through modularity, and finish with documenting designs. Study Software Design in the Classical order or switch to Real-World problems at any point.\n\nThe adaptive engine tracks which software design ideas are secure, repeats the shaky ones and explains each answer thoroughly. Software Design is pitched at the undergraduate level.",
+  "tags": [
+    "software design",
+    "information technology",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "patterns",
+    "modularity",
+    "documenting designs",
+    "software design quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Software Design",
+    "Software Design course",
+    "Software Design study app",
+    "Information Technology Software Design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-itec-software-architecture.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#be2c56",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-itec-software-architecture.app",
+    "appleId": "6843573323"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-itec-software-architecture.app"
+  },
+  "developer": "EqualInformation"
+}

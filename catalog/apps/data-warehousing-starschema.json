@@ -1,0 +1,50 @@
+{
+  "slug": "data-warehousing-starschema",
+  "name": "Data Warehousing: Starschema",
+  "subtitle": "Learn Data Warehousing",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn data Warehousing: star schemas, ETL and analytical queries.",
+  "longDescription": "Learn data Warehousing: star schemas, ETL and analytical queries. You design a star schema.\n\nExpect lessons on star schemas and ETL, then analytical queries. Two views let you take Data Warehousing as a syllabus-style path or as problems framed the way they arise in practice.\n\nQuizzes adjust to your answers, so time goes to the gaps in data Warehousing rather than what you already know; each result is explained in detail. Data Warehousing is pitched at the undergraduate level.",
+  "tags": [
+    "data warehousing",
+    "information technology",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "star schemas",
+    "etl",
+    "analytical queries",
+    "data warehousing quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Data Warehousing",
+    "Data Warehousing course",
+    "Data Warehousing study app",
+    "Information Technology Data Warehousing"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-itec-data-warehousing.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#882cbe",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-itec-data-warehousing.app",
+    "appleId": "6843572506"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-itec-data-warehousing.app"
+  },
+  "developer": "EqualInformation"
+}

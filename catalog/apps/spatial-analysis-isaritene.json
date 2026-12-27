@@ -1,0 +1,48 @@
+{
+  "slug": "spatial-analysis-isaritene",
+  "name": "Spatial Analysis: Isaritene",
+  "subtitle": "Spatial Analysis study",
+  "categories": [
+    "earth-environment",
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Spatial Analysis: work through distance, patterns and autocorrelation, with every answer explained step by step.",
+  "longDescription": "What do you actually do in Spatial Analysis? You work through distance, patterns and autocorrelation, one short quiz at a time, and see exactly how each correct answer is reached.\n\nClassical view keeps to textbook sequence, so distance and patterns come in their usual places. Real-World view starts from a situation, for example one that needs interpolation, and asks what you would do.\n\nQuizzes in Spatial Analysis adapt: a miss on patterns sends you to a short refresher before the next set, and later questions return to hot-spot analysis so it is not forgotten.",
+  "tags": [
+    "spatial analysis",
+    "geography and gis",
+    "distance",
+    "patterns",
+    "autocorrelation",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Spatial Analysis course",
+    "Geography and GIS Spatial Analysis",
+    "Spatial Analysis for beginners",
+    "Spatial Analysis revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-geo-spatial-analysis.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce6c30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-geo-spatial-analysis.app",
+    "appleId": "6843566774"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-geo-spatial-analysis.app"
+  },
+  "developer": "EqualInformation"
+}

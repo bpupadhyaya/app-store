@@ -1,0 +1,49 @@
+{
+  "slug": "patient-dialogue-rapporta",
+  "name": "Patient Dialogue: Rapporta",
+  "subtitle": "History taking",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Adaptive medical school study of patient communication, covering history taking, breaking bad news and shared decisions.",
+  "longDescription": "A focused medical school study of patient communication: history taking, breaking bad news and shared decisions. Practise open questions and empathic responses.\n\nIn the Classical view patient communication is taught in standard syllabus order; the Real-World view starts from realistic situations involving history taking and works back to the ideas. Quizzes adjust to your level in patient communication, and each explanation walks through the reasoning rather than just the result.\n\nThis patient communication app is an independent learning aid and does not replace instruction from a school, university or licensed professional.",
+  "tags": [
+    "patient communication",
+    "patient dialogue",
+    "history taking",
+    "breaking bad news",
+    "shared decisions",
+    "course",
+    "study",
+    "quiz",
+    "patient dialogue course",
+    "patient dialogue practice",
+    "learn patient dialogue",
+    "study patient dialogue"
+  ],
+  "aliases": [
+    "Patient Dialogue",
+    "Patient communication",
+    "shared decisions"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-med-clinical-communication.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2f66c9",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-med-clinical-communication.app",
+    "appleId": "6842780550"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-med-clinical-communication.app"
+  },
+  "developer": "EqualInformation"
+}

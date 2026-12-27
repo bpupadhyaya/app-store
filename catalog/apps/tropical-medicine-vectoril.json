@@ -1,0 +1,49 @@
+{
+  "slug": "tropical-medicine-vectoril",
+  "name": "Tropical Medicine: Vectoril",
+  "subtitle": "Malaria",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A medical school course on tropical medicine: malaria, neglected tropical diseases and travel health, with adaptive quizzes.",
+  "longDescription": "This app teaches tropical medicine at medical school depth. Topics in tropical medicine include malaria, neglected tropical diseases and travel health. Match a returning traveller's fever to the likely cause.\n\nIn the Classical view tropical medicine is taught in standard syllabus order; the Real-World view starts from realistic situations involving malaria and works back to the ideas. Adaptive quizzes track what you have mastered in tropical medicine, then steer the next questions towards your weakest area, such as neglected tropical diseases.\n\nThis tropical medicine app is an independent learning aid and does not replace instruction from a school, university or licensed professional.",
+  "tags": [
+    "tropical medicine",
+    "malaria",
+    "neglected tropical diseases",
+    "travel health",
+    "course",
+    "study",
+    "quiz",
+    "tropical medicine course",
+    "tropical medicine practice",
+    "learn tropical medicine",
+    "study tropical medicine",
+    "tropical medicine quiz"
+  ],
+  "aliases": [
+    "Tropical Medicine",
+    "Tropical medicine",
+    "travel health"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-med-grad-tropical-medicine.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3520b5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-med-grad-tropical-medicine.app",
+    "appleId": "6842779889"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-med-grad-tropical-medicine.app"
+  },
+  "developer": "EqualInformation"
+}

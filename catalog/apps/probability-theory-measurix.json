@@ -1,0 +1,47 @@
+{
+  "slug": "probability-theory-measurix",
+  "name": "Probability Theory: Measurix",
+  "subtitle": "Probability Theory study",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A study companion for undergraduate-level students: probability spaces, random variables, distributions, and quizzes that adapt to what you know.",
+  "longDescription": "Start with probability spaces. Move on to random variables, then limit theorems. Return to distributions once the basics feel steady. That is the rhythm of Probability Theory, a practice app for undergraduate-level students.\n\nEvery quiz item on probability spaces or random variables comes with an explanation, and the app notes which ideas you handle well. If expectation is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving random variables. Both views use the same adaptive engine, so your progress on limit theorems counts either way.",
+  "tags": [
+    "probability theory",
+    "probability and statistics",
+    "probability spaces",
+    "random variables",
+    "distributions",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Probability Theory course",
+    "Probability and Statistics Probability Theory",
+    "Probability Theory for beginners",
+    "Probability Theory revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-measurix.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce305a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-math-measure-theoretic-probability.app",
+    "appleId": "6852190880"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-math-measure-theoretic-probability.app"
+  },
+  "developer": "EqualInformation"
+}

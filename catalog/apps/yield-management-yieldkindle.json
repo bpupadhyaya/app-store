@@ -1,0 +1,47 @@
+{
+  "slug": "yield-management-yieldkindle",
+  "name": "Yield Management: Yieldkindle",
+  "subtitle": "Yield Management study",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn capacity control alongside overbooking; adaptive questions in Yield Management find your weak spots and revisit them.",
+  "longDescription": "Made for undergraduate-level students, this app covers capacity control, overbooking, displacement and rate fences.\n\nLessons on capacity control and overbooking are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on displacement turns into something you can learn from.\n\nTwo ways to study overbooking: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to capacity control if that is where you need it.",
+  "tags": [
+    "yield management",
+    "hospitality and tourism",
+    "capacity control",
+    "overbooking",
+    "displacement",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Yield Management course",
+    "Hospitality and Tourism Yield Management",
+    "Yield Management for beginners",
+    "Yield Management revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-hsp-revenue-management.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4330ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-hsp-revenue-management.app",
+    "appleId": "6843553385"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-hsp-revenue-management.app"
+  },
+  "developer": "EqualInformation"
+}

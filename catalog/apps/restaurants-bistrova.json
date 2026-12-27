@@ -1,0 +1,47 @@
+{
+  "slug": "restaurants-bistrova",
+  "name": "Restaurants: Bistrova",
+  "subtitle": "Restaurants · Undergraduate",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A study companion for undergraduate-level students: concepts, menus, cost control, and quizzes that adapt to what you know.",
+  "longDescription": "Start with concepts. Move on to menus, then restaurant operations. Return to cost control once the basics feel steady. That is the rhythm of Restaurants, a practice app for undergraduate-level students.\n\nEvery quiz item on concepts or menus comes with an explanation, and the app notes which ideas you handle well. If service is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving menus. Both views use the same adaptive engine, so your progress on restaurant operations counts either way.",
+  "tags": [
+    "restaurants",
+    "hospitality and tourism",
+    "concepts",
+    "menus",
+    "cost control",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Restaurants course",
+    "Hospitality and Tourism Restaurants",
+    "Restaurants for beginners",
+    "Restaurants revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-hsp-restaurant-management.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce7130",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-hsp-restaurant-management.app",
+    "appleId": "6843553351"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-hsp-restaurant-management.app"
+  },
+  "developer": "EqualInformation"
+}

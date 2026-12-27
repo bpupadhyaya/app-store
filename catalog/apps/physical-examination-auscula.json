@@ -1,0 +1,49 @@
+{
+  "slug": "physical-examination-auscula",
+  "name": "Physical Examination: Auscula",
+  "subtitle": "Heart and lung signs",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A medical school course on physical examination: heart and lung signs, abdominal exam and neurological screen, with adaptive quizzes.",
+  "longDescription": "This app teaches physical examination at medical school depth. Topics in physical examination include heart and lung signs, abdominal exam and neurological screen. Match examination findings to conditions.\n\nIn the Classical view physical examination is taught in standard syllabus order; the Real-World view starts from realistic situations involving heart and lung signs and works back to the ideas. Quizzes adjust to your level in physical examination, and each explanation walks through the reasoning rather than just the result.\n\nThis physical examination app is an independent learning aid and does not replace instruction from a school, university or licensed professional.",
+  "tags": [
+    "physical examination",
+    "heart and lung signs",
+    "abdominal exam",
+    "neurological screen",
+    "course",
+    "study",
+    "quiz",
+    "physical examination course",
+    "physical examination practice",
+    "learn physical examination",
+    "study physical examination",
+    "physical examination quiz"
+  ],
+  "aliases": [
+    "Physical Examination",
+    "Physical examination",
+    "neurological screen"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-med-physical-examination.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#cc1aa5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-med-physical-examination.app",
+    "appleId": "6842780672"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-med-physical-examination.app"
+  },
+  "developer": "EqualInformation"
+}

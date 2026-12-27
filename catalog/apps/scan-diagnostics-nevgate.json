@@ -1,0 +1,50 @@
+{
+  "slug": "scan-diagnostics-nevgate",
+  "name": "Scan Diagnostics: Nevgate",
+  "subtitle": "Scan Diagnostics practice",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Use a scan tool the way professionals do: read trouble codes, watch live data and plan a diagnostic route.",
+  "longDescription": "Use a scan tool the way professionals do: read trouble codes, watch live data and plan a diagnostic route. Each problem gives codes and sensor values and asks for the most efficient next test.\n\nThe material spans reading trouble codes; live data streams; and diagnostic strategy. Each Scan Diagnostics topic is offered both as a structured Classical lesson and as a Real-World scenario.\n\nShort adaptive quizzes find what you have not yet mastered in Scan Diagnostics and steer you to the next lesson, and every answer comes with a full explanation. Scan Diagnostics is pitched at the undergraduate level.",
+  "tags": [
+    "scan diagnostics",
+    "automotive technology",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "reading trouble codes",
+    "live data streams",
+    "diagnostic strategy",
+    "scan diagnostics quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Scan Diagnostics",
+    "Scan Diagnostics course",
+    "Scan Diagnostics study app",
+    "Automotive Technology Scan Diagnostics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-auto-scan-tool-diagnostics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#be2c99",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-auto-scan-tool-diagnostics.app",
+    "appleId": "6843798512"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-auto-scan-tool-diagnostics.app"
+  },
+  "developer": "EqualInformation"
+}

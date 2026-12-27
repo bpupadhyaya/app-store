@@ -1,0 +1,47 @@
+{
+  "slug": "american-history-federalist",
+  "name": "American History: Federalist",
+  "subtitle": "American History study",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise colonial America and the founding with adaptive quizzes and full explanations in American History.",
+  "longDescription": "American History is a study app for undergraduate-level students. You practise colonial America, the founding and slavery and emancipation, with questions that become harder or easier as the app learns where you are strong and where you slip.\n\nIn the Classical view the material follows a familiar syllabus order, so the syllabus order puts colonial America ahead of industrial growth. The Real-World view instead sets problems the way they turn up outside the classroom, such as a task built around the founding.\n\nAfter each answer on colonial America or the founding, a full explanation shows why it works. Weak areas such as modern politics are brought back in later quizzes until they stick.",
+  "tags": [
+    "american history",
+    "history",
+    "colonial america",
+    "the founding",
+    "slavery and emancipation",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "American History course",
+    "History American History",
+    "American History for beginners",
+    "American History revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-hist-us-history-survey.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6730ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-hist-us-history-survey.app",
+    "appleId": "6843769027"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-hist-us-history-survey.app"
+  },
+  "developer": "EqualInformation"
+}

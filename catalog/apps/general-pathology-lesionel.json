@@ -1,0 +1,49 @@
+{
+  "slug": "general-pathology-lesionel",
+  "name": "General Pathology: Lesionel",
+  "subtitle": "Cell injury, inflammation",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A medical school course on general pathology: cell injury, inflammation and neoplasia, with adaptive quizzes.",
+  "longDescription": "This app teaches general pathology at medical school depth. Topics in general pathology include cell injury, inflammation and neoplasia. Explain what separates reversible from irreversible injury.\n\nTwo ways in to general pathology: a Classical view that follows the subject in its usual order, and a Real-World view built around practical problems in cell injury. Adaptive quizzes track what you have mastered in general pathology, then steer the next questions towards your weakest area, such as inflammation.\n\nThis general pathology app is an independent learning aid and does not replace instruction from a school, university or licensed professional.",
+  "tags": [
+    "general pathology",
+    "cell injury",
+    "inflammation",
+    "neoplasia",
+    "course",
+    "study",
+    "quiz",
+    "general pathology course",
+    "general pathology practice",
+    "learn general pathology",
+    "study general pathology",
+    "general pathology quiz"
+  ],
+  "aliases": [
+    "General Pathology",
+    "General pathology",
+    "neoplasia"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-med-pathology-general.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2fa5d9",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-med-pathology-general.app",
+    "appleId": "6842780070"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-med-pathology-general.app"
+  },
+  "developer": "EqualInformation"
+}

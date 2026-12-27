@@ -1,0 +1,46 @@
+{
+  "slug": "health-informatics-interopia",
+  "name": "Health Informatics: Interopia",
+  "subtitle": "Health Informatics",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise electronic records, standards, interoperability, decision support and clinical data use.",
+  "longDescription": "Health Informatics applies information technology to care. Learners study electronic health records, data standards, interoperability, clinical decision support, telehealth, usability, privacy and analytics for quality and population health.\n\nTwo ways in: Classical lays topics out in the order a lecture sequence would, while Real-World drops you into situations like a workflow review where you spot why two systems cannot exchange patient data.\n\nExpect to be nudged toward weak areas, especially assuming that digitising a record automatically makes data usable.",
+  "tags": [
+    "health informatics",
+    "ehr",
+    "interoperability",
+    "clinical decision support",
+    "health data",
+    "telehealth",
+    "hl7",
+    "health it",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Medical Informatics",
+    "Clinical Informatics",
+    "Healthcare IT"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-hadm-health-informatics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30cead",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-hadm-health-informatics.app",
+    "appleId": "6843759308"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-hadm-health-informatics.app"
+  },
+  "developer": "EqualInformation"
+}

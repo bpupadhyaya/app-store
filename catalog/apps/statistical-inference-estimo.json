@@ -1,0 +1,47 @@
+{
+  "slug": "statistical-inference-estimo",
+  "name": "Statistical Inference: Estimo",
+  "subtitle": "Statistical Inference study",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Build skill in estimation, then confidence intervals; short quizzes with detailed explanations steer you to what needs work.",
+  "longDescription": "Struggling with confidence intervals? Curious about estimation? Statistical Inference lets undergraduate-level students practise both, along with tests and likelihood.\n\nAdaptive quizzes pay attention to your mistakes in estimation, tests and the rest. Miss a question on Bayesian ideas and you will see an explanation, a related example and another try later on.\n\nSwitch between Classical, which follows the standard order from estimation onward, and Real-World, which sets tasks around likelihood the way they appear in daily life or work.",
+  "tags": [
+    "statistical inference",
+    "probability and statistics",
+    "estimation",
+    "confidence intervals",
+    "tests",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Statistical Inference course",
+    "Probability and Statistics Statistical Inference",
+    "Statistical Inference for beginners",
+    "Statistical Inference revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-estimo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6230ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-math-statistical-inference.app",
+    "appleId": "6852190526"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-math-statistical-inference.app"
+  },
+  "developer": "EqualInformation"
+}

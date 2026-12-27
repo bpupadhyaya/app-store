@@ -1,0 +1,51 @@
+{
+  "slug": "cloud-operations-autoscaly",
+  "name": "Cloud Operations: Autoscaly",
+  "subtitle": "Cloud Operations practice",
+  "categories": [
+    "computer-science",
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn cloud Operations: virtual machines, monitoring and cost control.",
+  "longDescription": "Learn cloud Operations: virtual machines, monitoring and cost control. You size and cost a deployment.\n\nThe material spans virtual machines; monitoring; and cost control. Each Cloud Operations topic is offered both as a structured Classical lesson and as a Real-World scenario.\n\nShort adaptive quizzes find what you have not yet mastered in Cloud Operations and steer you to the next lesson, and every answer comes with a full explanation. Cloud Operations is pitched at the undergraduate level.",
+  "tags": [
+    "cloud operations",
+    "information technology",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "virtual machines",
+    "monitoring",
+    "cost control",
+    "cloud operations quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Cloud Operations",
+    "Cloud Operations course",
+    "Cloud Operations study app",
+    "Information Technology Cloud Operations"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-itec-cloud-operations.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2cbe5d",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-itec-cloud-operations.app",
+    "appleId": "6843572253"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-itec-cloud-operations.app"
+  },
+  "developer": "EqualInformation"
+}

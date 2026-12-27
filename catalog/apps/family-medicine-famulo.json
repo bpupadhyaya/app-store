@@ -1,0 +1,49 @@
+{
+  "slug": "family-medicine-famulo",
+  "name": "Family Medicine: Famulo",
+  "subtitle": "Continuity of care",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A medical school course on family medicine: continuity of care, chronic disease and screening, with adaptive quizzes.",
+  "longDescription": "This app teaches family medicine at medical school depth. Topics in family medicine include continuity of care, chronic disease and screening. Manage a patient with several long-term conditions in one visit.\n\nSwitch between the Classical view, which follows family medicine in its usual topic order, and the Real-World view, which poses the same ideas as practical problems. Adaptive quizzes track what you have mastered in family medicine, then steer the next questions towards your weakest area, such as chronic disease.\n\nThis family medicine app is an independent learning aid and does not replace instruction from a school, university or licensed professional.",
+  "tags": [
+    "family medicine",
+    "continuity of care",
+    "chronic disease",
+    "screening",
+    "course",
+    "study",
+    "quiz",
+    "family medicine course",
+    "family medicine practice",
+    "learn family medicine",
+    "study family medicine",
+    "family medicine quiz"
+  ],
+  "aliases": [
+    "Family Medicine",
+    "Family medicine",
+    "screening"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-med-grad-family-medicine.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d0386b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-med-grad-family-medicine.app",
+    "appleId": "6842780479"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-med-grad-family-medicine.app"
+  },
+  "developer": "EqualInformation"
+}

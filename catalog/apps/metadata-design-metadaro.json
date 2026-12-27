@@ -1,0 +1,51 @@
+{
+  "slug": "metadata-design-metadaro",
+  "name": "Metadata Design: Metadaro",
+  "subtitle": "Graduate: Metadata Design",
+  "categories": [
+    "education-teaching",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn Metadata Design at graduate level with adaptive quizzes and explained answers: mapping two schemas.",
+  "longDescription": "Metadata Design is the focus of Metadaro, written at graduate level. Expect practice on designing Metadata schemas, vocabularies, linked data, and quality.\n\nThe Real-World view frames the work around tasks such as mapping two schemas. The Classical view keeps to the familiar order of a syllabus.\n\nQuizzes adapt as you go, spending time where you are weakest, and each one ends with explanations that show how an answer is reached.\n\nComing soon, Metadaro keeps its core free and offers Plus as an optional monthly subscription.",
+  "tags": [
+    "metadata design",
+    "metadata design course",
+    "metadata design practice",
+    "metadata design quiz",
+    "library and information science",
+    "graduate metadata design",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "designing metadata schemas",
+    "vocabularies",
+    "linked data"
+  ],
+  "aliases": [
+    "Metadata Design",
+    "Metadata Design course",
+    "Metadata Design graduate",
+    "graduate Metadata Design",
+    "Metadata Design study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-lis-grad-metadata.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#54c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-lis-grad-metadata.app",
+    "appleId": "6843565749"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-lis-grad-metadata.app"
+  },
+  "developer": "EqualInformation"
+}

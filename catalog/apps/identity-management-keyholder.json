@@ -1,0 +1,51 @@
+{
+  "slug": "identity-management-keyholder",
+  "name": "Identity Management: Keyholder",
+  "subtitle": "Identity Management practice",
+  "categories": [
+    "computer-science",
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn identity management: directories, single sign-on and privilege management.",
+  "longDescription": "Learn identity management: directories, single sign-on and privilege management. You design access for a role.\n\nCoverage runs from directories through single sign-on to privilege management, in a Classical syllabus view of Identity Management and a Real-World problem view.\n\nShort adaptive quizzes find what you have not yet mastered in Identity Management and steer you to the next lesson, and every answer comes with a full explanation. Identity Management is pitched at the undergraduate level.",
+  "tags": [
+    "identity management",
+    "information technology",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "directories",
+    "single sign-on",
+    "privilege management",
+    "identity management quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Identity Management",
+    "Identity Management course",
+    "Identity Management study app",
+    "Information Technology Identity Management"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-itec-identity-management.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a62cbe",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-itec-identity-management.app",
+    "appleId": "6843572773"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-itec-identity-management.app"
+  },
+  "developer": "EqualInformation"
+}

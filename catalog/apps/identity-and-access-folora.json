@@ -1,0 +1,50 @@
+{
+  "slug": "identity-and-access-folora",
+  "name": "Identity and Access: Folora",
+  "subtitle": "Adaptive Identity and Access",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Understand who gets into a system: authentication factors, access control models and the account lifecycle.",
+  "longDescription": "Understand who gets into a system: authentication factors, access control models and the account lifecycle. Scenarios decide whether a new access request should be granted and under which model.\n\nCoverage runs from authentication factors through access control models to account lifecycle, in a Classical syllabus view of Identity and Access and a Real-World problem view.\n\nIdentity and Access tests adapt as you go and send you back to the specific idea you missed, with worked explanations after every question. Identity and Access is pitched at the undergraduate level. This Identity and Access app is an independent study aid and is not affiliated with any licensing or accrediting body.",
+  "tags": [
+    "identity and access",
+    "cybersecurity",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "authentication factors",
+    "access control models",
+    "account lifecycle",
+    "identity and access quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Identity and Access",
+    "Identity and Access course",
+    "Identity and Access study app",
+    "Cybersecurity Identity and Access"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cybt-identity-access-mgmt.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2cb1be",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cybt-identity-access-mgmt.app",
+    "appleId": "6843801004"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cybt-identity-access-mgmt.app"
+  },
+  "developer": "EqualInformation"
+}

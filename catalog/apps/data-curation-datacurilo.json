@@ -1,0 +1,51 @@
+{
+  "slug": "data-curation-datacurilo",
+  "name": "Data Curation: Datacurilo",
+  "subtitle": "Graduate: Data Curation",
+  "categories": [
+    "education-teaching",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Datacurilo: study Data Curation at graduate level through tasks such as writing a data management plan, or in classical syllabus order, with adaptive quizzes.",
+  "longDescription": "A typical task: writing a data management plan. That is the sort of problem Datacurilo builds Data Curation skills with, at graduate level.\n\nAlongside it, the Classical view gives a textbook-ordered path through managing research data, curation lifecycle, metadata, and repositories.\n\nAdaptive quizzes return to repositories and other weak spots until they are secure, and explanations after every answer show the steps.\n\nComing soon, Datacurilo keeps its core free and offers Plus as an optional monthly subscription.",
+  "tags": [
+    "data curation",
+    "data curation course",
+    "data curation practice",
+    "data curation quiz",
+    "library and information science",
+    "graduate data curation",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "managing research data",
+    "curation lifecycle",
+    "metadata"
+  ],
+  "aliases": [
+    "Data Curation",
+    "Data Curation course",
+    "Data Curation graduate",
+    "graduate Data Curation",
+    "Data Curation study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-lis-grad-data-curation.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c5252c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-lis-grad-data-curation.app",
+    "appleId": "6843565152"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-lis-grad-data-curation.app"
+  },
+  "developer": "EqualInformation"
+}

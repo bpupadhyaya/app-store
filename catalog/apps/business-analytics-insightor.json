@@ -1,0 +1,49 @@
+{
+  "slug": "business-analytics-insightor",
+  "name": "Business Analytics: Insightor",
+  "subtitle": "Descriptive statistics",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A undergraduate-level course on business analytics: descriptive statistics, forecasting and optimisation, with adaptive quizzes.",
+  "longDescription": "This app teaches business analytics at undergraduate-level depth. Topics in business analytics include descriptive statistics, forecasting and optimisation. Forecast demand.\n\nStudy business analytics in its conventional order in the Classical view, or take on realistic tasks around forecasting in the Real-World view. Every answer about forecasting in business analytics opens a full explanation, and the quiz adapts so repeated mistakes on descriptive statistics get extra practice.\n\nThis business analytics app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "business analytics",
+    "descriptive statistics",
+    "forecasting",
+    "optimisation",
+    "course",
+    "study",
+    "quiz",
+    "business analytics course",
+    "business analytics practice",
+    "learn business analytics",
+    "study business analytics",
+    "business analytics quiz"
+  ],
+  "aliases": [
+    "Business Analytics",
+    "Business analytics",
+    "optimisation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-mis-business-analytics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#e26226",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-mis-business-analytics.app",
+    "appleId": "6843555291"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-mis-business-analytics.app"
+  },
+  "developer": "EqualInformation"
+}

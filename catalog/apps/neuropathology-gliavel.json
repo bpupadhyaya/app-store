@@ -1,0 +1,49 @@
+{
+  "slug": "neuropathology-gliavel",
+  "name": "Neuropathology: Gliavel",
+  "subtitle": "Stroke, neurodegeneration",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A medical school course on neuropathology: stroke, neurodegeneration and brain tumours, with adaptive quizzes.",
+  "longDescription": "This app teaches neuropathology at medical school depth. Topics in neuropathology include stroke, neurodegeneration and brain tumours. Match brain pathology to clinical syndromes.\n\nTwo ways in to neuropathology: a Classical view that follows the subject in its usual order, and a Real-World view built around practical problems in stroke. Short adaptive quizzes notice where you slip on stroke in neuropathology and send you to the matching lesson before moving on.\n\nThis neuropathology app is an independent learning aid and does not replace instruction from a school, university or licensed professional.",
+  "tags": [
+    "neuropathology",
+    "stroke",
+    "neurodegeneration",
+    "brain tumours",
+    "course",
+    "study",
+    "quiz",
+    "neuropathology course",
+    "neuropathology practice",
+    "learn neuropathology",
+    "study neuropathology",
+    "neuropathology quiz"
+  ],
+  "aliases": [
+    "Neuropathology",
+    "neurodegeneration",
+    "brain tumours"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-med-pathology-neuro.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c34623",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-med-pathology-neuro.app",
+    "appleId": "6842780659"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-med-pathology-neuro.app"
+  },
+  "developer": "EqualInformation"
+}

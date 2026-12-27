@@ -1,0 +1,47 @@
+{
+  "slug": "revenue-science-overbookr",
+  "name": "Revenue Science: Overbookr",
+  "subtitle": "Revenue Science · Graduate",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A study companion for graduate-level students: dynamic pricing, demand forecasting, optimisation, and quizzes that adapt to what you know.",
+  "longDescription": "Start with dynamic pricing. Move on to demand forecasting, then dynamic pricing. Return to optimisation once the basics feel steady. That is the rhythm of Revenue Science, a practice app for graduate-level students.\n\nEvery quiz item on dynamic pricing or demand forecasting comes with an explanation, and the app notes which ideas you handle well. If channel mix is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving demand forecasting. Both views use the same adaptive engine, so your progress on dynamic pricing counts either way.",
+  "tags": [
+    "revenue science",
+    "hospitality and tourism",
+    "dynamic pricing",
+    "demand forecasting",
+    "optimisation",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Revenue Science course",
+    "Hospitality and Tourism Revenue Science",
+    "Revenue Science for beginners",
+    "Revenue Science revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-hsp-grad-strategic-revenue-management.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6330ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-hsp-grad-strategic-revenue-management.app",
+    "appleId": "6843553085"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-hsp-grad-strategic-revenue-management.app"
+  },
+  "developer": "EqualInformation"
+}

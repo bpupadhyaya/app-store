@@ -1,0 +1,47 @@
+{
+  "slug": "geodesy-and-gnss-datumvene",
+  "name": "Geodesy and GNSS: Datumvene",
+  "subtitle": "Geodesy and GNSS study",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Geodesy and GNSS: work through geoid and datums, satellite positioning and coordinate systems, with every answer explained step by step.",
+  "longDescription": "What do you actually do in Geodesy and GNSS? You work through geoid and datums, satellite positioning and coordinate systems, one short quiz at a time, and see exactly how each correct answer is reached.\n\nClassical view keeps to textbook sequence, so geoid and datums and satellite positioning come in their usual places. Real-World view starts from a situation, for example one that needs survey accuracy, and asks what you would do.\n\nQuizzes in Geodesy and GNSS adapt: a miss on satellite positioning sends you to a short refresher before the next set, and later questions return to geoid and datums so it is not forgotten.",
+  "tags": [
+    "geodesy and gnss",
+    "geography and gis",
+    "geoid and datums",
+    "satellite positioning",
+    "coordinate systems",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Geodesy and GNSS course",
+    "Geography and GIS Geodesy and GNSS",
+    "Geodesy and GNSS for beginners",
+    "Geodesy and GNSS revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-geo-geodesy-gnss.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce66",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-geo-geodesy-gnss.app",
+    "appleId": "6843566307"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-geo-geodesy-gnss.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "clinical-allergy-atopyx",
+  "name": "Clinical Allergy: Atopyx",
+  "subtitle": "Hypersensitivity types",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A medical school course on clinical allergy: hypersensitivity types, anaphylaxis and allergy testing, with adaptive quizzes.",
+  "longDescription": "This app teaches clinical allergy at medical school depth. Topics in clinical allergy include hypersensitivity types, anaphylaxis and allergy testing. Decide when a reaction is an emergency and how to confirm a trigger.\n\nTwo ways in to clinical allergy: a Classical view that follows the subject in its usual order, and a Real-World view built around practical problems in hypersensitivity types. Short adaptive quizzes notice where you slip on hypersensitivity types in clinical allergy and send you to the matching lesson before moving on.\n\nThis clinical allergy app is an independent learning aid and does not replace instruction from a school, university or licensed professional.",
+  "tags": [
+    "clinical allergy",
+    "hypersensitivity types",
+    "anaphylaxis",
+    "allergy testing",
+    "course",
+    "study",
+    "quiz",
+    "clinical allergy course",
+    "clinical allergy practice",
+    "learn clinical allergy",
+    "study clinical allergy",
+    "clinical allergy quiz"
+  ],
+  "aliases": [
+    "Clinical Allergy",
+    "Clinical allergy",
+    "allergy testing"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-med-grad-allergy-immunology.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#1c51db",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-med-grad-allergy-immunology.app",
+    "appleId": "6842779498"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-med-grad-allergy-immunology.app"
+  },
+  "developer": "EqualInformation"
+}

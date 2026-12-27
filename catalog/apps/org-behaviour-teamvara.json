@@ -1,0 +1,49 @@
+{
+  "slug": "org-behaviour-teamvara",
+  "name": "Org Behaviour: Teamvara",
+  "subtitle": "Motivation, teams, leadership",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A undergraduate-level course on organisational Behaviour: motivation, teams and leadership, with adaptive quizzes.",
+  "longDescription": "This app teaches organisational Behaviour at undergraduate-level depth. Topics in organisational Behaviour include motivation, teams and leadership. Diagnose low motivation.\n\nSwitch between the Classical view, which follows organisational Behaviour in its usual topic order, and the Real-World view, which poses the same ideas as practical problems. Quizzes adjust to your level in organisational Behaviour, and each explanation walks through the reasoning rather than just the result.\n\nThis organisational Behaviour app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "organisational behaviour",
+    "org behaviour",
+    "motivation",
+    "teams",
+    "leadership",
+    "course",
+    "study",
+    "quiz",
+    "org behaviour course",
+    "org behaviour practice",
+    "learn org behaviour",
+    "study org behaviour"
+  ],
+  "aliases": [
+    "Org Behaviour",
+    "Organisational behaviour",
+    "leadership"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-mgt-organizational-behavior.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#332fd9",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-mgt-organizational-behavior.app",
+    "appleId": "6843554883"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-mgt-organizational-behavior.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "activity-health-stridewell",
+  "name": "Activity Health: Stridewell",
+  "subtitle": "Movement and long-term health",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study how physical activity prevents disease and improves wellbeing. Topics include activity guidelines, dose-response, cardiorespiratory fitness.",
+  "longDescription": "Study how physical activity prevents disease and improves wellbeing. Topics include activity guidelines, dose-response, cardiorespiratory fitness, sedentary time, measurement, chronic disease and behaviour change. This app is pitched at undergraduate level.\n\nIn Classical view the study order takes physiology and guidelines first, then population and behaviour. In Real-World view you work from practice instead: you design an activity plan for an inactive office worker and set a measurable target.\n\nWatch for mixing up physical activity with exercise and fitness, and ignoring the dose that matters. Adaptive quizzes flag these patterns, send you to linked remediation, and give a full explanation for every answered question.",
+  "tags": [
+    "physical activity",
+    "exercise",
+    "public health",
+    "fitness",
+    "sedentary behavior",
+    "chronic disease",
+    "kinesiology",
+    "health",
+    "undergraduate"
+  ],
+  "aliases": [
+    "exercise and health",
+    "activity and health",
+    "physical activity epidemiology",
+    "health and fitness"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-kin-physical-activity-health.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3040ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-kin-physical-activity-health.app",
+    "appleId": "6843511544"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-kin-physical-activity-health.app"
+  },
+  "developer": "EqualInformation"
+}

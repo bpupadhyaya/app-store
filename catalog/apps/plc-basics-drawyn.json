@@ -1,0 +1,50 @@
+{
+  "slug": "plc-basics-drawyn",
+  "name": "PLC Basics: Drawyn",
+  "subtitle": "Learn PLC Basics",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Meet programmable logic controllers: ladder logic, inputs and outputs, and simple automation programs.",
+  "longDescription": "Meet programmable logic controllers: ladder logic, inputs and outputs, and simple automation programs. You read a rung, predict when an output turns on, and fix a latch that never releases.\n\nExpect lessons on ladder logic and inputs and outputs, then simple automation programs. Two views let you take PLC Basics as a syllabus-style path or as problems framed the way they arise in practice.\n\nQuizzes adjust to your answers, so time goes to the gaps in plc Basics rather than what you already know; each result is explained in detail. PLC Basics is pitched at the undergraduate level. This PLC Basics app is an independent study aid and is not affiliated with any licensing or accrediting body.",
+  "tags": [
+    "plc basics",
+    "electrical trades",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "ladder logic",
+    "inputs and outputs",
+    "simple automation programs",
+    "plc basics quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "PLC Basics",
+    "PLC Basics course",
+    "PLC Basics study app",
+    "Electrical Trades PLC Basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-elec-plc-basics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6ebe2c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-elec-plc-basics.app",
+    "appleId": "6843804102"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-elec-plc-basics.app"
+  },
+  "developer": "EqualInformation"
+}

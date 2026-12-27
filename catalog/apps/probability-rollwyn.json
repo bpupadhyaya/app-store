@@ -1,0 +1,47 @@
+{
+  "slug": "probability-rollwyn",
+  "name": "Probability: Rollwyn",
+  "subtitle": "Probability · Undergraduate",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn axioms alongside combinatorics; adaptive questions in Probability find your weak spots and revisit them.",
+  "longDescription": "Made for undergraduate-level students, this app covers axioms, combinatorics, continuous and discrete variables and moments and generating functions.\n\nLessons on axioms and combinatorics are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on continuous and discrete variables turns into something you can learn from.\n\nTwo ways to study combinatorics: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to axioms if that is where you need it.",
+  "tags": [
+    "probability",
+    "probability and statistics",
+    "axioms",
+    "combinatorics",
+    "continuous and discrete",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Probability course",
+    "Probability and Statistics Probability",
+    "Probability for beginners",
+    "Probability revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rollwyn.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#82ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-math-probability-first-course.app",
+    "appleId": "6852184856"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-math-probability-first-course.app"
+  },
+  "developer": "EqualInformation"
+}

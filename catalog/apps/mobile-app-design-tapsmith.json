@@ -1,0 +1,50 @@
+{
+  "slug": "mobile-app-design-tapsmith",
+  "name": "Mobile App Design: Tapsmith",
+  "subtitle": "Mobile App Design quizzes",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn mobile App design: screen layouts, navigation and touch design.",
+  "longDescription": "Learn mobile App design: screen layouts, navigation and touch design. You lay out a screen.\n\nCore themes are screen layouts, navigation and touch design, each taught step by step in Classical form and then applied in Real-World Mobile App Design cases.\n\nThe adaptive engine tracks which mobile App design ideas are secure, repeats the shaky ones and explains each answer thoroughly. Mobile App Design is pitched at the undergraduate level.",
+  "tags": [
+    "mobile app design",
+    "information technology",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "screen layouts",
+    "navigation",
+    "touch design",
+    "mobile app design quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Mobile App Design",
+    "Mobile App Design course",
+    "Mobile App Design study app",
+    "Information Technology Mobile App Design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-itec-mobile-development.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7abe2c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-itec-mobile-development.app",
+    "appleId": "6843572742"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-itec-mobile-development.app"
+  },
+  "developer": "EqualInformation"
+}

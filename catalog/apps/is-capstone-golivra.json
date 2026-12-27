@@ -1,0 +1,49 @@
+{
+  "slug": "is-capstone-golivra",
+  "name": "IS Capstone: Golivra",
+  "subtitle": "Requirements, testing",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Adaptive undergraduate-level study of information systems capstone, covering requirements, testing and stakeholder demo.",
+  "longDescription": "A focused undergraduate-level study of information systems capstone: requirements, testing and stakeholder demo. Scope a system.\n\nStudy information systems capstone in its conventional order in the Classical view, or take on realistic tasks around testing in the Real-World view. Short adaptive quizzes notice where you slip on requirements in information systems capstone and send you to the matching lesson before moving on.\n\nThis information systems capstone app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "information systems capstone",
+    "is capstone",
+    "requirements",
+    "testing",
+    "stakeholder demo",
+    "course",
+    "study",
+    "quiz",
+    "is capstone course",
+    "is capstone practice",
+    "learn is capstone",
+    "study is capstone"
+  ],
+  "aliases": [
+    "IS Capstone",
+    "Information systems capstone",
+    "stakeholder demo"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-mis-capstone.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b123c3",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-mis-capstone.app",
+    "appleId": "6843555270"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-mis-capstone.app"
+  },
+  "developer": "EqualInformation"
+}

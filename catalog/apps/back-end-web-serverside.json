@@ -1,0 +1,50 @@
+{
+  "slug": "back-end-web-serverside",
+  "name": "Back-End Web: Serverside",
+  "subtitle": "Learn Back-End Web",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn back-end web: servers and APIs, databases and authentication.",
+  "longDescription": "Learn back-end web: servers and APIs, databases and authentication. You design an API.\n\nServers and apis comes first, followed by databases and authentication. Classical Back-End Web lessons keep a textbook order; Real-World cases reuse the ideas in realistic settings.\n\nQuizzes adjust to your answers, so time goes to the gaps in back-end web rather than what you already know; each result is explained in detail. Back-End Web is pitched at the undergraduate level.",
+  "tags": [
+    "back-end web",
+    "information technology",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "servers and apis",
+    "databases",
+    "authentication",
+    "back-end web quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Back-End Web",
+    "Back-End Web course",
+    "Back-End Web study app",
+    "Information Technology Back-End Web"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-itec-back-end.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2cbeac",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-itec-back-end.app",
+    "appleId": "6843572291"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-itec-back-end.app"
+  },
+  "developer": "EqualInformation"
+}

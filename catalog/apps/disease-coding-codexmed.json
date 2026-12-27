@@ -1,0 +1,46 @@
+{
+  "slug": "disease-coding-codexmed",
+  "name": "Disease Coding: Codexmed",
+  "subtitle": "Turning diagnoses into codes",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Assign ICD diagnosis and procedure codes, follow guidelines, sequence codes and avoid common Coding errors.",
+  "longDescription": "Clinical classification trains accurate medical Coding. You learn code structure, chapters and conventions, principal diagnosis selection, procedure Coding, sequencing, medical terminology, documentation review, grouping, audit and compliance.\n\nClassical view moves through code sets and guidelines. Real-World view gives chart-based cases, such as Coding an admission with several complications.\n\nSequencing and specificity errors are common. Quizzes adapt, and explanations justify each code choice.",
+  "tags": [
+    "icd coding",
+    "medical coding",
+    "clinical classification",
+    "health information",
+    "terminology",
+    "billing",
+    "health informatics",
+    "documentation",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Medical Coding",
+    "ICD Classification",
+    "Health Information Coding"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-hadm-clinical-classification.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c0ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-hadm-clinical-classification.app",
+    "appleId": "6843758665"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-hadm-clinical-classification.app"
+  },
+  "developer": "EqualInformation"
+}

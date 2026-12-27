@@ -1,0 +1,49 @@
+{
+  "slug": "dermatology-dermavil",
+  "name": "Dermatology: Dermavil",
+  "subtitle": "Lesion description",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A medical school course on dermatology: lesion description, eczema and psoriasis and skin cancer, with adaptive quizzes.",
+  "longDescription": "This app teaches dermatology at medical school depth. Topics in dermatology include lesion description, eczema and psoriasis and skin cancer. Describe a lesion in standard terms and rank the diagnoses.\n\nTwo ways in to dermatology: a Classical view that follows the subject in its usual order, and a Real-World view built around practical problems in lesion description. Adaptive quizzes track what you have mastered in dermatology, then steer the next questions towards your weakest area, such as eczema and psoriasis.\n\nThis dermatology app is an independent learning aid and does not replace instruction from a school, university or licensed professional.",
+  "tags": [
+    "dermatology",
+    "lesion description",
+    "eczema and psoriasis",
+    "skin cancer",
+    "course",
+    "study",
+    "quiz",
+    "dermatology course",
+    "dermatology practice",
+    "learn dermatology",
+    "study dermatology",
+    "dermatology quiz"
+  ],
+  "aliases": [
+    "Dermatology",
+    "eczema and psoriasis",
+    "skin cancer"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-med-grad-dermatology.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d92f35",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-med-grad-dermatology.app",
+    "appleId": "6842777813"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-med-grad-dermatology.app"
+  },
+  "developer": "EqualInformation"
+}

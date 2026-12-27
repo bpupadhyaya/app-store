@@ -1,0 +1,49 @@
+{
+  "slug": "spatial-ml-geoneulix",
+  "name": "Spatial ML: Geoneulix",
+  "subtitle": "Spatial ML · Graduate",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "From geographic prediction to clustering: structured practice for graduate-level students, in a Classical syllabus view or a Real-World view.",
+  "longDescription": "Spatial ML helps graduate-level students build confidence in geographic prediction and spatial cross-validation. Topics also include clustering, learning from maps and geographic prediction.\n\nA placement-style first quiz on spatial cross-validation and clustering estimates your starting point. From there the app picks questions that stretch you without overwhelming you, and explains each answer in plain steps, whether it concerns learning from maps or geographic prediction.\n\nThe Classical view mirrors a standard teaching sequence for geographic prediction. The Real-World view turns the same material into practical problems, such as applying clustering to a realistic situation.",
+  "tags": [
+    "spatial ml",
+    "geography and gis",
+    "spatial machine learning",
+    "geographic prediction",
+    "spatial cross-validation",
+    "clustering",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Spatial Machine Learning",
+    "Spatial machine learning course",
+    "Geography and GIS Spatial ML",
+    "Spatial machine learning for beginners",
+    "Spatial machine learning revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-geo-grad-spatial-ml.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#43ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-geo-grad-spatial-ml.app",
+    "appleId": "6843566507"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-geo-grad-spatial-ml.app"
+  },
+  "developer": "EqualInformation"
+}

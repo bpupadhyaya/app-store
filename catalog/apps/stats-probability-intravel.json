@@ -1,0 +1,49 @@
+{
+  "slug": "stats-probability-intravel",
+  "name": "Stats & Probability: Intravel",
+  "subtitle": "Stats & Probability study",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Data summaries, probability rules and more: Stats & Probability adapts its questions to you and explains every answer.",
+  "longDescription": "This app gives undergraduate-level students a focused place to study data summaries, probability rules and sampling.\n\nQuestions are matched to your level and adjusted after each answer on data summaries. Detailed explanations walk through the reasoning behind every result, including the trickier points on simple inference methods.\n\nUse Classical when you want the syllabus in order, with data summaries early on. Use Real-World when you would rather meet data summaries inside practical problems.",
+  "tags": [
+    "stats & probability",
+    "probability and statistics",
+    "statistics & probability",
+    "data summaries",
+    "probability rules",
+    "sampling",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Statistics & Probability",
+    "Statistics & Probability course",
+    "Probability and Statistics Stats & Probability",
+    "Statistics & Probability for beginners",
+    "Statistics & Probability revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-intravel.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#96ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-math-applied-statistics-probability.app",
+    "appleId": "6852184850"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-math-applied-statistics-probability.app"
+  },
+  "developer": "EqualInformation"
+}

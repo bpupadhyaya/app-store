@@ -1,0 +1,46 @@
+{
+  "slug": "health-value-outcomely",
+  "name": "Health Value: Outcomely",
+  "subtitle": "Costs and value in care",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Compare treatments with cost-effectiveness and QALYs, and examine insurance, incentives and payment models in health systems.",
+  "longDescription": "Health Value covers economics in health. You study cost-effectiveness, QALYs, insurance, incentives, payment models, demand, and budgeting.\n\nClassical view follows economic tools. Real-World view might ask you to compare two treatments by cost per QALY.\n\nRatio calculation errors are common, so quizzes drill them.",
+  "tags": [
+    "health economics",
+    "cost-effectiveness",
+    "qaly",
+    "health policy",
+    "healthcare management",
+    "insurance",
+    "payment models",
+    "economics",
+    "graduate"
+  ],
+  "aliases": [
+    "Health Economics",
+    "Healthcare Economics",
+    "Health Management Economics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-hadm-grad-health-economics-mgmt.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3067",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-hadm-grad-health-economics-mgmt.app",
+    "appleId": "6843758957"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-hadm-grad-health-economics-mgmt.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "lung-physiology-alveomer",
+  "name": "Lung Physiology: Alveomer",
+  "subtitle": "Ventilation, gas exchange",
+  "categories": [
+    "nursing-allied-health",
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A medical school course on respiratory physiology: ventilation, gas exchange and oxygen transport, with adaptive quizzes.",
+  "longDescription": "This app teaches respiratory physiology at medical school depth. Topics in respiratory physiology include ventilation, gas exchange and oxygen transport. Interpret an oxygen dissociation curve shift.\n\nStudy respiratory physiology in its conventional order in the Classical view, or take on realistic tasks around gas exchange in the Real-World view. Every answer about gas exchange in respiratory physiology opens a full explanation, and the quiz adapts so repeated mistakes on ventilation get extra practice.\n\nThis respiratory physiology app is an independent learning aid and does not replace instruction from a school, university or licensed professional.",
+  "tags": [
+    "respiratory physiology",
+    "lung physiology",
+    "ventilation",
+    "gas exchange",
+    "oxygen transport",
+    "course",
+    "study",
+    "quiz",
+    "lung physiology course",
+    "lung physiology practice",
+    "learn lung physiology",
+    "study lung physiology"
+  ],
+  "aliases": [
+    "Lung Physiology",
+    "Respiratory physiology",
+    "oxygen transport"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-med-respiratory-physiology.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d225c7",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-med-respiratory-physiology.app",
+    "appleId": "6842779025"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-med-respiratory-physiology.app"
+  },
+  "developer": "EqualInformation"
+}

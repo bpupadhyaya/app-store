@@ -1,0 +1,47 @@
+{
+  "slug": "adv-biomechanics-dynamoxa",
+  "name": "Adv Biomechanics: Dynamoxa",
+  "subtitle": "Forces Behind Movement",
+  "categories": [
+    "biomedical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Practise inverse dynamics, joint loading, gait and motion capture analysis in advanced biomechanics.",
+  "longDescription": "Advanced biomechanics analyses mechanics of human movement quantitatively. Graduate learners cover kinematics and kinetics, inverse dynamics, joint moments and power, force plates, motion capture, muscle models, gait and landing mechanics and measurement error.\n\nClassical view follows textbook order, from mechanics refresher, then inverse dynamics, then applications and modelling. Real-World view poses applied problems from practice; you compute a knee moment from force-plate and marker data and interpret it for a landing task.\n\nSince using wrong reference frames, ignoring segment inertial parameters, and over-reading noisy derivatives are common sticking points, the app tests often, steers you to targeted review on weak spots, and explains every answer step by step.",
+  "tags": [
+    "biomechanics",
+    "kinesiology",
+    "inverse dynamics",
+    "gait analysis",
+    "motion capture",
+    "force plate",
+    "joint moment",
+    "mechanics",
+    "sport science",
+    "graduate"
+  ],
+  "aliases": [
+    "Human Movement Mechanics",
+    "Advanced Mechanics of Movement",
+    "Clinical Biomechanics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-kin-grad-advanced-biomechanics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce3a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-kin-grad-advanced-biomechanics.app",
+    "appleId": "6843505825"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-kin-grad-advanced-biomechanics.app"
+  },
+  "developer": "EqualInformation"
+}

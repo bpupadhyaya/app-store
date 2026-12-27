@@ -1,0 +1,47 @@
+{
+  "slug": "health-law-basics-lexclinic",
+  "name": "Health Law Basics: Lexclinic",
+  "subtitle": "Law for healthcare settings",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the legal rules that shape clinical care and healthcare organisations. Topics include consent, negligence, malpractice, confidentiality, patient rights.",
+  "longDescription": "Learn the legal rules that shape clinical care and healthcare organisations. Topics include consent, negligence, malpractice, confidentiality, patient rights, licensing, privacy law and regulation.\n\nChoose Classical view and the material takes legal Basics first, then the clinic and organisation; choose Real-World view and you get tasks such as this one, where you examine a case where a patient was not told of a risk and decide whether consent was valid.\n\nTypical stumbling blocks here are mixing negligence with breach of contract, and treating guidelines as law; when one shows up, the app routes you to targeted review and explains each answer step by step.",
+  "tags": [
+    "health law",
+    "medical law",
+    "informed consent",
+    "negligence",
+    "patient rights",
+    "privacy",
+    "healthcare regulation",
+    "health administration",
+    "undergraduate"
+  ],
+  "aliases": [
+    "healthcare law",
+    "medical law basics",
+    "legal aspects of healthcare",
+    "law for health administrators"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-hadm-healthcare-law-principles.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7ace30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-hadm-healthcare-law-principles.app",
+    "appleId": "6843759460"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-hadm-healthcare-law-principles.app"
+  },
+  "developer": "EqualInformation"
+}

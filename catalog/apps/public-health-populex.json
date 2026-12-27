@@ -1,0 +1,49 @@
+{
+  "slug": "public-health-populex",
+  "name": "Public Health: Populex",
+  "subtitle": "Prevention levels",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A medical school course on public health: prevention levels, surveillance and vaccination programmes, with adaptive quizzes.",
+  "longDescription": "This app teaches public health at medical school depth. Topics in public health include prevention levels, surveillance and vaccination programmes. Plan a screening programme and judge its benefit.\n\nStudy public health in its conventional order in the Classical view, or take on realistic tasks around surveillance in the Real-World view. Every answer about surveillance in public health opens a full explanation, and the quiz adapts so repeated mistakes on prevention levels get extra practice.\n\nThis public health app is an independent learning aid and does not replace instruction from a school, university or licensed professional.",
+  "tags": [
+    "public health",
+    "prevention levels",
+    "surveillance",
+    "vaccination programmes",
+    "course",
+    "study",
+    "quiz",
+    "public health course",
+    "public health practice",
+    "learn public health",
+    "study public health",
+    "public health quiz"
+  ],
+  "aliases": [
+    "Public Health",
+    "Public health",
+    "vaccination programmes"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-med-public-health.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2554d2",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-med-public-health.app",
+    "appleId": "6842779683"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-med-public-health.app"
+  },
+  "developer": "EqualInformation"
+}

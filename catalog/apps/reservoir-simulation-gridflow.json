@@ -1,0 +1,50 @@
+{
+  "slug": "reservoir-simulation-gridflow",
+  "name": "Reservoir Simulation: Gridflow",
+  "subtitle": "Adaptive Reservoir Simulation",
+  "categories": [
+    "civil-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Graduate reservoir simulation: grid models, history matching and forecasting.",
+  "longDescription": "Graduate reservoir simulation: grid models, history matching and forecasting. You match history.\n\nTopics include grid models, history matching and forecasting. In Reservoir Simulation, the Classical view follows the usual teaching order while the Real-World view puts the same ideas into practical situations.\n\nReservoir Simulation tests adapt as you go and send you back to the specific idea you missed, with worked explanations after every question. Reservoir Simulation is pitched at the graduate level.",
+  "tags": [
+    "reservoir simulation",
+    "mining and petroleum",
+    "graduate course",
+    "study guide",
+    "practice quiz",
+    "grid models",
+    "history matching",
+    "forecasting",
+    "reservoir simulation quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Reservoir Simulation",
+    "Reservoir Simulation course",
+    "Reservoir Simulation study app",
+    "Mining and Petroleum Reservoir Simulation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-mine-grad-reservoir-simulation.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#be6b2c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-mine-grad-reservoir-simulation.app",
+    "appleId": "6843567976"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-mine-grad-reservoir-simulation.app"
+  },
+  "developer": "EqualInformation"
+}

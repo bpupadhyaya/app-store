@@ -1,0 +1,47 @@
+{
+  "slug": "sport-management-fixturely",
+  "name": "Sport Management: Fixturely",
+  "subtitle": "Sport Management study",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A study companion for undergraduate-level students: sports events, facilities, sponsorship, and quizzes that adapt to what you know.",
+  "longDescription": "Start with sports events. Move on to facilities, then fan experience. Return to sponsorship once the basics feel steady. That is the rhythm of Sport Management, a practice app for undergraduate-level students.\n\nEvery quiz item on sports events or facilities comes with an explanation, and the app notes which ideas you handle well. If governing bodies is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving facilities. Both views use the same adaptive engine, so your progress on fan experience counts either way.",
+  "tags": [
+    "sport management",
+    "hospitality and tourism",
+    "sports events",
+    "facilities",
+    "sponsorship",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Sport Management course",
+    "Hospitality and Tourism Sport Management",
+    "Sport Management for beginners",
+    "Sport Management revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-hsp-sport-management.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce5d30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-hsp-sport-management.app",
+    "appleId": "6843553446"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-hsp-sport-management.app"
+  },
+  "developer": "EqualInformation"
+}

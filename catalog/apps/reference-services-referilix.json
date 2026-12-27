@@ -1,0 +1,51 @@
+{
+  "slug": "reference-services-referilix",
+  "name": "Reference Services: Referilix",
+  "subtitle": "Graduate: Reference Services",
+  "categories": [
+    "education-teaching",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Referilix: study Reference Services at graduate level through tasks such as conducting a reference interview, or in classical syllabus order, with adaptive.",
+  "longDescription": "A typical task: conducting a reference interview. That is the sort of problem Referilix builds Reference Services skills with, at graduate level.\n\nAlongside it, the Classical view gives a textbook-ordered path through helping users find answers, the reference interview, sources, and virtual reference.\n\nAdaptive quizzes return to virtual reference and other weak spots until they are secure, and explanations after every answer show the steps.\n\nReferilix is coming soon. The core will be free to use, with an optional monthly Plus subscription adding more.",
+  "tags": [
+    "reference services",
+    "reference services course",
+    "reference services practice",
+    "reference services quiz",
+    "library and information science",
+    "graduate reference services",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "helping users find answers",
+    "the reference interview",
+    "sources"
+  ],
+  "aliases": [
+    "Reference Services",
+    "Reference Services course",
+    "Reference Services graduate",
+    "graduate Reference Services",
+    "Reference Services study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-lis-grad-reference-services.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#75c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-lis-grad-reference-services.app",
+    "appleId": "6843565821"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-lis-grad-reference-services.app"
+  },
+  "developer": "EqualInformation"
+}

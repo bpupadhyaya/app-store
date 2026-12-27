@@ -1,0 +1,50 @@
+{
+  "slug": "library-services-gilpine",
+  "name": "Library Services: Gilpine",
+  "subtitle": "Learn Library Services",
+  "categories": [
+    "education-teaching",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study patron service in libraries: reference desks, lending policies and information help.",
+  "longDescription": "Study patron service in libraries: reference desks, lending policies and information help. Scenarios handle a difficult request within a stated policy.\n\nExpect lessons on patron service and information desks, then lending policies. Two views let you take Library Services as a syllabus-style path or as problems framed the way they arise in practice.\n\nQuizzes adjust to your answers, so time goes to the gaps in library Services rather than what you already know; each result is explained in detail. Library Services is pitched at the undergraduate level.",
+  "tags": [
+    "library services",
+    "library technology",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "patron service",
+    "information desks",
+    "lending policies",
+    "library services quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Library Services",
+    "Library Services course",
+    "Library Services study app",
+    "Library Technology Library Services"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-libt-library-services-intro.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2c6dbe",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-libt-library-services-intro.app",
+    "appleId": "6843811454"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-libt-library-services-intro.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "internal-medicine-wardroot",
+  "name": "Internal Medicine: Wardroot",
+  "subtitle": "Multisystem cases",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A medical school course on internal medicine: multisystem cases, investigations and discharge planning, with adaptive quizzes.",
+  "longDescription": "This app teaches internal medicine at medical school depth. Topics in internal medicine include multisystem cases, investigations and discharge planning. Manage an inpatient with overlapping problems.\n\nStudy internal medicine in its conventional order in the Classical view, or take on realistic tasks around investigations in the Real-World view. Adaptive quizzes track what you have mastered in internal medicine, then steer the next questions towards your weakest area, such as investigations.\n\nThis internal medicine app is an independent learning aid and does not replace instruction from a school, university or licensed professional.",
+  "tags": [
+    "internal medicine",
+    "multisystem cases",
+    "investigations",
+    "discharge planning",
+    "course",
+    "study",
+    "quiz",
+    "internal medicine course",
+    "internal medicine practice",
+    "learn internal medicine",
+    "study internal medicine",
+    "internal medicine quiz"
+  ],
+  "aliases": [
+    "Internal Medicine",
+    "Internal medicine",
+    "discharge planning"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-med-grad-internal-medicine.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2f62d9",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-med-grad-internal-medicine.app",
+    "appleId": "6842780875"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-med-grad-internal-medicine.app"
+  },
+  "developer": "EqualInformation"
+}

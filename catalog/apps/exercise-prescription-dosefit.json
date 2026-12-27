@@ -1,0 +1,46 @@
+{
+  "slug": "exercise-prescription-dosefit",
+  "name": "Exercise Prescription: Dosefit",
+  "subtitle": "Fitness Tests and Plans",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise fitness assessment, VO2 testing, risk screening and exercise programme design with quizzes.",
+  "longDescription": "This subject teaches how to assess fitness and write safe exercise programmes. Learners cover health screening, cardiorespiratory and strength testing, VO2 estimation, heart-rate zones, FITT principles, progression and special populations.\n\nClassical view keeps things in textbook order with clear unit boundaries; Real-World view turns the same ideas into working tasks, among them a client profile where you choose a test and set an aerobic prescription.\n\nPractice adjusts to you: questions get harder as you succeed and loop back when you miss, which helps with applying maximal-heart-rate formulas without considering individual variation.",
+  "tags": [
+    "exercise prescription",
+    "exercise testing",
+    "fitness assessment",
+    "vo2 max",
+    "fitt principle",
+    "exercise physiology",
+    "kinesiology",
+    "health screening",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Exercise Physiology Testing",
+    "Fitness Assessment",
+    "Exercise Programming"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-kin-exercise-testing-prescription.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30cebc",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-kin-exercise-testing-prescription.app",
+    "appleId": "6843505960"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-kin-exercise-testing-prescription.app"
+  },
+  "developer": "EqualInformation"
+}

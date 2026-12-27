@@ -1,0 +1,49 @@
+{
+  "slug": "probability-intro-velquor",
+  "name": "Probability Intro: Velquor",
+  "subtitle": "Probability Intro study",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Probability Intro: work through counting, conditional probability and independence, with every answer explained step by step.",
+  "longDescription": "What do you actually do in Probability Intro? You work through counting, conditional probability and independence, one short quiz at a time, and see exactly how each correct answer is reached.\n\nClassical view keeps to textbook sequence, so counting and conditional probability come in their usual places. Real-World view starts from a situation, for example one that needs Bayes' rule, and asks what you would do.\n\nQuizzes in Probability Intro adapt: a miss on conditional probability sends you to a short refresher before the next set, and later questions return to first examples so it is not forgotten.",
+  "tags": [
+    "probability intro",
+    "probability and statistics",
+    "probability introduction to",
+    "counting",
+    "conditional probability",
+    "independence",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Probability Introduction To",
+    "Probability introduction to course",
+    "Probability and Statistics Probability Intro",
+    "Probability introduction to for beginners",
+    "Probability introduction to revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-velquor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30b0",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-math-probability-intro.app",
+    "appleId": "6852190598"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-math-probability-intro.app"
+  },
+  "developer": "EqualInformation"
+}

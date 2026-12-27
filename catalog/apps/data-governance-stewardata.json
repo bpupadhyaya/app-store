@@ -1,0 +1,50 @@
+{
+  "slug": "data-governance-stewardata",
+  "name": "Data Governance: Stewardata",
+  "subtitle": "Ownership, quality",
+  "categories": [
+    "statistics-data",
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Data governance (graduate-level): practise ownership, quality and privacy compliance with explained answers.",
+  "longDescription": "Work through data governance, from ownership to privacy compliance. Along the way: ownership, quality and privacy compliance. Assign data owners.\n\nIn the Classical view data governance is taught in standard syllabus order; the Real-World view starts from realistic situations involving ownership and works back to the ideas. Short adaptive quizzes notice where you slip on ownership in data governance and send you to the matching lesson before moving on.\n\nThis data governance app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "data governance",
+    "ownership",
+    "quality",
+    "privacy compliance",
+    "course",
+    "study",
+    "quiz",
+    "data governance course",
+    "data governance practice",
+    "learn data governance",
+    "study data governance",
+    "data governance quiz"
+  ],
+  "aliases": [
+    "Data Governance",
+    "Data governance",
+    "privacy compliance"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-mis-grad-data-management.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9128ad",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-mis-grad-data-management.app",
+    "appleId": "6843555339"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-mis-grad-data-management.app"
+  },
+  "developer": "EqualInformation"
+}

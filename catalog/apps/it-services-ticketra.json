@@ -1,0 +1,49 @@
+{
+  "slug": "it-services-ticketra",
+  "name": "IT Services: Ticketra",
+  "subtitle": "Service desks",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Adaptive undergraduate-level study of IT service management, covering service desks, incident handling and service levels.",
+  "longDescription": "A focused undergraduate-level study of IT service management: service desks, incident handling and service levels. Triage tickets.\n\nTwo ways in to IT service management: a Classical view that follows the subject in its usual order, and a Real-World view built around practical problems in service desks. Quizzes adjust to your level in IT service management, and each explanation walks through the reasoning rather than just the result.\n\nThis IT service management app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "it service management",
+    "it services",
+    "service desks",
+    "incident handling",
+    "service levels",
+    "course",
+    "study",
+    "quiz",
+    "it services course",
+    "it services practice",
+    "learn it services",
+    "study it services"
+  ],
+  "aliases": [
+    "IT Services",
+    "IT service management",
+    "service levels"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-mis-it-service-management.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d07f38",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-mis-it-service-management.app",
+    "appleId": "6843555853"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-mis-it-service-management.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "bioethics-principia",
+  "name": "Bioethics: Principia",
+  "subtitle": "Moral questions in health care",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise analysing consent, confidentiality, end-of-life and fairness dilemmas using ethical principles.",
+  "longDescription": "Bioethics asks what is right in medicine and the life sciences. Learners work with autonomy, beneficence, nonmaleficence, justice, informed consent, confidentiality, end-of-life decisions, genetics and research involving people.\n\nThe Classical view builds principles and frameworks in order. The Real-World view sets cases, such as advising on a request to withhold a diagnosis from a patient at a family's insistence.\n\nLearners often name a principle without weighing it. Adaptive quizzes challenge that, link you to review and give structured explanations.",
+  "tags": [
+    "bioethics",
+    "medical ethics",
+    "informed consent",
+    "confidentiality",
+    "autonomy",
+    "end of life",
+    "healthcare ethics",
+    "research ethics",
+    "justice",
+    "undergraduate"
+  ],
+  "aliases": [
+    "bioethics",
+    "introduction to bioethics",
+    "medical ethics",
+    "healthcare ethics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-hadm-bioethics-intro.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce77",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-hadm-bioethics-intro.app",
+    "appleId": "6843758599"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-hadm-bioethics-intro.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "acute-care-knowledge-arrestel",
+  "name": "Acute Care Knowledge: Arrestel",
+  "subtitle": "Rapid assessment, sepsis",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A medical school course on acute care medicine: rapid assessment, sepsis and shock, with adaptive quizzes.",
+  "longDescription": "This app teaches acute care medicine at medical school depth. Topics in acute care medicine include rapid assessment, sepsis and shock. Work through an unstable-patient scenario using an ABCDE approach.\n\nSwitch between the Classical view, which follows acute care medicine in its usual topic order, and the Real-World view, which poses the same ideas as practical problems. Every answer about sepsis in acute care medicine opens a full explanation, and the quiz adapts so repeated mistakes on rapid assessment get extra practice.\n\nThis acute care medicine app is an independent learning aid and does not replace instruction from a school, university or licensed professional.",
+  "tags": [
+    "acute care medicine",
+    "acute care knowledge",
+    "rapid assessment",
+    "sepsis",
+    "shock",
+    "course",
+    "study",
+    "quiz",
+    "acute care knowledge course",
+    "acute care knowledge practice",
+    "learn acute care knowledge",
+    "study acute care knowledge"
+  ],
+  "aliases": [
+    "Acute Care Knowledge",
+    "Acute care medicine",
+    "shock"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-med-grad-acute-care-protocols.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d9502f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-med-grad-acute-care-protocols.app",
+    "appleId": "6842780111"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-med-grad-acute-care-protocols.app"
+  },
+  "developer": "EqualInformation"
+}

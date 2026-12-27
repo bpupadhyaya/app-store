@@ -1,0 +1,50 @@
+{
+  "slug": "propellers-margate",
+  "name": "Propellers: Margate",
+  "subtitle": "Propellers quizzes",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study aircraft Propellers: blade angle, pitch change, governors and inspection.",
+  "longDescription": "Study aircraft Propellers: blade angle, pitch change, governors and inspection. Questions explain what a governor does when load changes and what damage on a blade means.\n\nCore themes are blade angle and pitch, governors and inspection and balance, each taught step by step in Classical form and then applied in Real-World Propellers cases.\n\nThe adaptive engine tracks which Propellers ideas are secure, repeats the shaky ones and explains each answer thoroughly. Propellers is pitched at the undergraduate level. This Propellers app is an independent study aid and is not affiliated with any licensing or accrediting body.",
+  "tags": [
+    "propellers",
+    "aviation maintenance",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "blade angle and pitch",
+    "governors",
+    "inspection and balance",
+    "propellers quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Propellers",
+    "Propellers course",
+    "Propellers study app",
+    "Aviation Maintenance Propellers"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-amt-propellers-rotors.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#be2c86",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-amt-propellers-rotors.app",
+    "appleId": "6843797883"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-amt-propellers-rotors.app"
+  },
+  "developer": "EqualInformation"
+}

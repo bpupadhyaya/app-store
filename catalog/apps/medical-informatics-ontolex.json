@@ -1,0 +1,49 @@
+{
+  "slug": "medical-informatics-ontolex",
+  "name": "Medical Informatics: Ontolex",
+  "subtitle": "Electronic records",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Medical Informatics (medical school): practise electronic records, decision support and privacy with explained answers.",
+  "longDescription": "Work through medical Informatics, from electronic records to privacy. Along the way: electronic records, decision support and privacy. Trace how a lab result flows into a record and triggers an alert.\n\nStudy medical Informatics in its conventional order in the Classical view, or take on realistic tasks around decision support in the Real-World view. Short adaptive quizzes notice where you slip on electronic records in medical Informatics and send you to the matching lesson before moving on.\n\nThis medical Informatics app is an independent learning aid and does not replace instruction from a school, university or licensed professional.",
+  "tags": [
+    "medical informatics",
+    "electronic records",
+    "decision support",
+    "privacy",
+    "course",
+    "study",
+    "quiz",
+    "medical informatics course",
+    "medical informatics practice",
+    "learn medical informatics",
+    "study medical informatics",
+    "medical informatics quiz"
+  ],
+  "aliases": [
+    "Medical Informatics",
+    "Medical informatics",
+    "privacy"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-med-grad-medical-informatics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#18bda8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-med-grad-medical-informatics.app",
+    "appleId": "6842780426"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-med-grad-medical-informatics.app"
+  },
+  "developer": "EqualInformation"
+}

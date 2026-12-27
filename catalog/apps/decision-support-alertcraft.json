@@ -1,0 +1,48 @@
+{
+  "slug": "decision-support-alertcraft",
+  "name": "Decision Support: Alertcraft",
+  "subtitle": "Software that guides care",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Practise rule-based alerts, order sets, predictive models, alert fatigue, workflow fit and evaluating clinical decision support.",
+  "longDescription": "Decision support embeds knowledge into clinical systems. Learners meet rule-based alerts, order sets, diagnostic aids, predictive models, alert fatigue, usability, workflow integration, standards and governance, and measuring effectiveness and safety.\n\nClassical view builds from concepts to implementation. Real-World view gives tasks like reducing noisy drug-interaction alerts.\n\nLearners mix up alert types and overlook alert fatigue; quizzes check both and link a review. Explanations weigh the safety benefit against the burden on clinicians.",
+  "tags": [
+    "clinical decision support",
+    "health informatics",
+    "ehr",
+    "alert fatigue",
+    "predictive models",
+    "usability",
+    "workflow",
+    "patient safety",
+    "evaluation",
+    "graduate"
+  ],
+  "aliases": [
+    "clinical decision support systems",
+    "cdss",
+    "health it decision support",
+    "medical informatics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-hadm-grad-clinical-decision-support.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30be",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-hadm-grad-clinical-decision-support.app",
+    "appleId": "6843758689"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-hadm-grad-clinical-decision-support.app"
+  },
+  "developer": "EqualInformation"
+}

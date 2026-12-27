@@ -1,0 +1,49 @@
+{
+  "slug": "patient-safety-nearmiss",
+  "name": "Patient Safety: Nearmiss",
+  "subtitle": "Error analysis, checklists",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn patient safety at medical school depth: error analysis, checklists and handovers.",
+  "longDescription": "Patient safety is explored here through error analysis, checklists and handovers. Investigate a near-miss and decide which safeguard would have caught it.\n\nIn the Classical view patient safety is taught in standard syllabus order; the Real-World view starts from realistic situations involving error analysis and works back to the ideas. Short adaptive quizzes notice where you slip on error analysis in patient safety and send you to the matching lesson before moving on.\n\nThis patient safety app is an independent learning aid and does not replace instruction from a school, university or licensed professional.",
+  "tags": [
+    "patient safety",
+    "error analysis",
+    "checklists",
+    "handovers",
+    "course",
+    "study",
+    "quiz",
+    "patient safety course",
+    "patient safety practice",
+    "learn patient safety",
+    "study patient safety",
+    "patient safety quiz"
+  ],
+  "aliases": [
+    "Patient Safety",
+    "Patient safety",
+    "handovers"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-med-grad-patient-safety-quality.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2f9ac9",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-med-grad-patient-safety-quality.app",
+    "appleId": "6842780335"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-med-grad-patient-safety-quality.app"
+  },
+  "developer": "EqualInformation"
+}

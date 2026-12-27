@@ -1,0 +1,47 @@
+{
+  "slug": "digital-health-telecura",
+  "name": "Digital Health: Telecura",
+  "subtitle": "Technology in Care",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Practise electronic records, telehealth, interoperability, privacy and evaluating digital health tools.",
+  "longDescription": "Digital health applies information technology to care and public health. Graduate learners cover electronic health records, telemedicine, mobile and wearable health, interoperability and standards, data privacy and security, clinical decision support, implementation and evaluation.\n\nClassical view follows textbook order, from foundations and standards, then tools and workflows, then evaluation and governance. Real-World view poses applied problems from practice; you assess a telehealth rollout, checking usability, privacy risks and measures of success.\n\nAdaptive quizzes catch slips such as confusing interoperability with integration, ignoring clinician workflow, and underrating privacy and consent issues, and linked remediation sends you back to exactly the right material before you move on.",
+  "tags": [
+    "digital health",
+    "health informatics",
+    "telemedicine",
+    "electronic health records",
+    "interoperability",
+    "health privacy",
+    "wearables",
+    "clinical decision support",
+    "health it",
+    "graduate"
+  ],
+  "aliases": [
+    "Health Informatics",
+    "Telehealth",
+    "Health Information Technology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-hadm-grad-digital-health.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3f30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-hadm-grad-digital-health.app",
+    "appleId": "6843758917"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-hadm-grad-digital-health.app"
+  },
+  "developer": "EqualInformation"
+}

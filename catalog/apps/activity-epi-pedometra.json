@@ -1,0 +1,46 @@
+{
+  "slug": "activity-epi-pedometra",
+  "name": "Activity Epi: Pedometra",
+  "subtitle": "Counting activity in people",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Measure activity, design cohort studies, interpret dose-response and link movement to chronic disease.",
+  "longDescription": "Physical activity epidemiology studies movement and health in populations. You cover measurement by accelerometer and questionnaire, study designs, confounding, dose-response, sedentary behaviour, guidelines, meta-analysis and causal reasoning.\n\nClassical view moves from measures to designs to findings. Real-World view poses tasks, such as critiquing an activity study's measurement error.\n\nBias and confounding are hard to spot. Quizzes adapt, and explanations reason through designs.",
+  "tags": [
+    "physical activity epidemiology",
+    "epidemiology",
+    "exercise",
+    "accelerometer",
+    "dose response",
+    "sedentary behavior",
+    "public health",
+    "cohort studies",
+    "graduate"
+  ],
+  "aliases": [
+    "Activity Epidemiology",
+    "Exercise Epidemiology",
+    "Physical Activity and Health"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-kin-grad-physical-activity-epidemiology.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce97",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-kin-grad-physical-activity-epidemiology.app",
+    "appleId": "6843507675"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-kin-grad-physical-activity-epidemiology.app"
+  },
+  "developer": "EqualInformation"
+}

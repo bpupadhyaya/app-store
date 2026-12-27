@@ -1,0 +1,47 @@
+{
+  "slug": "web-mapping-tilemalo",
+  "name": "Web Mapping: Tilemalo",
+  "subtitle": "Web Mapping · Undergraduate",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Tiles, web map services and more: Web Mapping adapts its questions to you and explains every answer.",
+  "longDescription": "This app gives undergraduate-level students a focused place to study tiles, web map services and interactive maps.\n\nQuestions are matched to your level and adjusted after each answer on tiles. Detailed explanations walk through the reasoning behind every result, including the trickier points on publishing spatial data online.\n\nUse Classical when you want the syllabus in order, with tiles early on. Use Real-World when you would rather meet tiles inside practical problems.",
+  "tags": [
+    "web mapping",
+    "geography and gis",
+    "tiles",
+    "web map services",
+    "interactive maps",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Web Mapping course",
+    "Geography and GIS Web Mapping",
+    "Web Mapping for beginners",
+    "Web Mapping revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-geo-web-mapping.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#50ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-geo-web-mapping.app",
+    "appleId": "6843566707"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-geo-web-mapping.app"
+  },
+  "developer": "EqualInformation"
+}

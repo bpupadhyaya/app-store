@@ -1,0 +1,51 @@
+{
+  "slug": "academic-libraries-acadiasa",
+  "name": "Academic Libraries: Acadiasa",
+  "subtitle": "Graduate: Academic Libraries",
+  "categories": [
+    "education-teaching",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Acadiasa: study Academic Libraries at graduate level through tasks such as supporting a thesis writer, or in classical syllabus order, with adaptive quizzes.",
+  "longDescription": "Acadiasa is a study app on Academic Libraries, at graduate level. Core themes: library services in colleges, research support, collections, and scholarly communication.\n\nTwo views, one subject. Classical lays Academic Libraries out in conventional order; Real-World drops you into tasks such as supporting a thesis writer.\n\nQuestions adapt to your results, so time goes to the topics that need it, and each answer carries a worked explanation.\n\nAcadiasa is on its way, free at the core with an optional monthly Plus plan for extra features.",
+  "tags": [
+    "academic libraries",
+    "academic libraries course",
+    "academic libraries practice",
+    "academic libraries quiz",
+    "library and information science",
+    "graduate academic libraries",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "library services in colleges",
+    "research support",
+    "collections"
+  ],
+  "aliases": [
+    "Academic Libraries",
+    "Academic Libraries course",
+    "Academic Libraries graduate",
+    "graduate Academic Libraries",
+    "Academic Libraries study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-lis-grad-academic-librarianship.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7b25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-lis-grad-academic-librarianship.app",
+    "appleId": "6843564843"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-lis-grad-academic-librarianship.app"
+  },
+  "developer": "EqualInformation"
+}

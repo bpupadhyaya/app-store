@@ -1,0 +1,48 @@
+{
+  "slug": "gis-for-decisions-sitingilo",
+  "name": "GIS for Decisions: Sitingilo",
+  "subtitle": "GIS for Decisions study",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Siting, suitability analysis and more: GIS for Decisions adapts its questions to you and explains every answer.",
+  "longDescription": "This app gives undergraduate-level students a focused place to study siting, suitability analysis and multi-criteria evaluation.\n\nQuestions are matched to your level and adjusted after each answer on siting. Detailed explanations walk through the reasoning behind every result, including the trickier points on mapping for planning.\n\nUse Classical when you want the syllabus in order, with siting early on. Use Real-World when you would rather meet siting inside practical problems.",
+  "tags": [
+    "gis for decisions",
+    "geography and gis",
+    "siting",
+    "suitability analysis",
+    "multi-criteria evaluation",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Geographic Information Systems For Decisions",
+    "Geographic information systems for Decisions course",
+    "Geography and GIS GIS for Decisions",
+    "Geographic information systems for Decisions for beginners",
+    "Geographic information systems for Decisions revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-geo-gis-decision-support.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3057ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-geo-gis-decision-support.app",
+    "appleId": "6843566349"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-geo-gis-decision-support.app"
+  },
+  "developer": "EqualInformation"
+}

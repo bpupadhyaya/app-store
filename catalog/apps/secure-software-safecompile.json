@@ -1,0 +1,50 @@
+{
+  "slug": "secure-software-safecompile",
+  "name": "Secure Software: Safecompile",
+  "subtitle": "Secure Software study",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Graduate secure software: threat modeling, code review and vulnerabilities.",
+  "longDescription": "Graduate secure software: threat modeling, code review and vulnerabilities. You find a vulnerability.\n\nThe material spans threat modeling; code review; and vulnerabilities. Each Secure Software topic is offered both as a structured Classical lesson and as a Real-World scenario.\n\nFrequent Secure Software quizzes decide what you see next, and explanations after each item show the reasoning rather than only the answer. Secure Software is pitched at the graduate level.",
+  "tags": [
+    "secure software",
+    "information technology",
+    "graduate course",
+    "study guide",
+    "practice quiz",
+    "threat modeling",
+    "code review",
+    "vulnerabilities",
+    "secure software quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Secure Software",
+    "Secure Software course",
+    "Secure Software study app",
+    "Information Technology Secure Software"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-itec-grad-secure-software.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2cbe2d",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-itec-grad-secure-software.app",
+    "appleId": "6843572607"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-itec-grad-secure-software.app"
+  },
+  "developer": "EqualInformation"
+}
