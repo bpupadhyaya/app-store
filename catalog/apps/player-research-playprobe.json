@@ -1,0 +1,46 @@
+{
+  "slug": "player-research-playprobe",
+  "name": "Player Research: Playprobe",
+  "subtitle": "Understanding players",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Plan playtests, write unbiased survey and interview questions, read telemetry and report findings that improve a game.",
+  "longDescription": "Player Research covers learning from players. You study playtest planning, surveys, interviews, telemetry, usability, bias, and reporting.\n\nReal-World view might ask you to plan a playtest for a tutorial.\n\nLeading questions are common, so quizzes spot them. Remediation revisits it, and explanations rewrite.",
+  "tags": [
+    "game user research",
+    "playtesting",
+    "ux",
+    "game design",
+    "usability",
+    "telemetry",
+    "interviews",
+    "games",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Games User Research",
+    "Playtesting",
+    "Player Experience Research"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-game-game-user-research.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce3b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-game-game-user-research.app",
+    "appleId": "6843573305"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-game-game-user-research.app"
+  },
+  "developer": "EqualInformation"
+}

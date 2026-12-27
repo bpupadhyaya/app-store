@@ -1,0 +1,46 @@
+{
+  "slug": "apparel-sourcing-vendorway",
+  "name": "Apparel Sourcing: Vendorway",
+  "subtitle": "Apparel Sourcing study",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A study companion for undergraduate-level students: supplier selection, costing, trade rules, and quizzes that adapt to what you know.",
+  "longDescription": "Start with supplier selection. Move on to costing, then compliance. Return to trade rules once the basics feel steady. That is the rhythm of Apparel Sourcing, a practice app for undergraduate-level students.\n\nEvery quiz item on supplier selection or costing comes with an explanation, and the app notes which ideas you handle well. If lead times is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving costing. Both views use the same adaptive engine, so your progress on compliance counts either way.",
+  "tags": [
+    "apparel sourcing",
+    "supplier selection",
+    "costing",
+    "trade rules",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Apparel Sourcing course",
+    "Fashion, apparel and textile merchandising Apparel Sourcing",
+    "Apparel Sourcing for beginners",
+    "Apparel Sourcing revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-fash-global-sourcing.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#307cce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-fash-global-sourcing.app",
+    "appleId": "6843754207"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-fash-global-sourcing.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "forensic-stats-likelihood",
+  "name": "Forensic Stats: Likelihood",
+  "subtitle": "Learn Forensic Stats",
+  "categories": [
+    "law-policy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study forensic statistics: probability of evidence, likelihood ratios and uncertainty.",
+  "longDescription": "Study forensic statistics: probability of evidence, likelihood ratios and uncertainty. You compute a likelihood ratio.\n\nProbability of evidence comes first, followed by likelihood ratios and uncertainty. Classical Forensic Stats lessons keep a textbook order; Real-World cases reuse the ideas in realistic settings.\n\nQuizzes adjust to your answers, so time goes to the gaps in forensic Stats rather than what you already know; each result is explained in detail. Forensic Stats is pitched at the undergraduate level.",
+  "tags": [
+    "forensic stats",
+    "forensic science",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "probability of evidence",
+    "likelihood ratios",
+    "uncertainty",
+    "forensic stats quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Forensic Stats",
+    "Forensic Stats course",
+    "Forensic Stats study app",
+    "Forensic Science Forensic Stats"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-frsc-forensic-statistics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#60be2c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-frsc-forensic-statistics.app",
+    "appleId": "6843763684"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-frsc-forensic-statistics.app"
+  },
+  "developer": "EqualInformation"
+}

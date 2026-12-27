@@ -1,0 +1,51 @@
+{
+  "slug": "reasoning-syllogita",
+  "name": "Reasoning: Syllogita",
+  "subtitle": "Undergraduate: Reasoning",
+  "categories": [
+    "neuroscience",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn Reasoning at undergraduate level with adaptive quizzes and explained answers: a Wason-task style experiment.",
+  "longDescription": "Syllogita is a study app on Reasoning, at undergraduate level. Core themes: deduction and induction, biases, heuristics, dual-process accounts, and testing reasoning in the lab.\n\nTwo views, one subject. Classical lays Reasoning out in conventional order; Real-World drops you into tasks such as a Wason-task style experiment.\n\nQuestions adapt to your results, so time goes to the topics that need it, and each answer carries a worked explanation.\n\nSyllogita is on its way, free at the core with an optional monthly Plus plan for extra features.",
+  "tags": [
+    "reasoning",
+    "reasoning course",
+    "reasoning practice",
+    "reasoning quiz",
+    "cognitive science",
+    "undergraduate reasoning",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "deduction and induction",
+    "biases",
+    "heuristics"
+  ],
+  "aliases": [
+    "Reasoning",
+    "Reasoning course",
+    "Reasoning undergraduate",
+    "undergraduate Reasoning",
+    "Reasoning study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cogsci-reasoning-problem-solving.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3125c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cogsci-reasoning-problem-solving.app",
+    "appleId": "6843800018"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cogsci-reasoning-problem-solving.app"
+  },
+  "developer": "EqualInformation"
+}

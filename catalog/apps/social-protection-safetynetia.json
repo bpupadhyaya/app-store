@@ -1,0 +1,51 @@
+{
+  "slug": "social-protection-safetynetia",
+  "name": "Social Protection: Safetynetia",
+  "subtitle": "Graduate: Social Protection",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Practise Social Protection at graduate level: pensions, fiscal sustainability and more, with Classical and Real-World views.",
+  "longDescription": "Safetynetia is a study app on Social Protection, at graduate level. Core themes: pensions, cash transfers, social insurance, targeting and conditionality, and fiscal sustainability.\n\nTwo views, one subject. Classical lays Social Protection out in conventional order; Real-World drops you into tasks such as comparing two cash-transfer designs.\n\nQuestions adapt to your results, so time goes to the topics that need it, and each answer carries a worked explanation.\n\nNot yet released: Safetynetia will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "social protection",
+    "social protection course",
+    "social protection practice",
+    "social protection quiz",
+    "development studies",
+    "graduate social protection",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "pensions",
+    "cash transfers",
+    "social insurance"
+  ],
+  "aliases": [
+    "Social Protection",
+    "Social Protection course",
+    "Social Protection graduate",
+    "graduate Social Protection",
+    "Social Protection study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-devs-grad-social-protection.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c58e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-devs-grad-social-protection.app",
+    "appleId": "6843801833"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-devs-grad-social-protection.app"
+  },
+  "developer": "EqualInformation"
+}

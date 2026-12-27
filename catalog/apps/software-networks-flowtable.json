@@ -1,0 +1,52 @@
+{
+  "slug": "software-networks-flowtable",
+  "name": "Software Networks: Flowtable",
+  "subtitle": "Software Networks",
+  "categories": [
+    "computer-science",
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Flowtable: study Software Networks at undergraduate level through tasks such as designing a flow rule set, or in classical syllabus order, with adaptive.",
+  "longDescription": "Studying Software Networks at undergraduate level? Flowtable works through software-defined networking, control and data planes, programmable switches, and orchestration.\n\nUse the Classical view when you want the topics in their conventional order, and the Real-World view when you would rather learn through tasks such as designing a flow rule set.\n\nFrequent checks keep the app honest about what you know. Missed questions lead to targeted practice, and explanations follow each answer so orchestration and the rest make sense.\n\nNot yet released: Flowtable will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "software networks",
+    "software networks course",
+    "software networks practice",
+    "software networks quiz",
+    "engineering and science",
+    "undergraduate software networks",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "software-defined networking",
+    "control and data planes",
+    "programmable switches"
+  ],
+  "aliases": [
+    "Software Networks",
+    "Software Networks course",
+    "Software Networks undergraduate",
+    "undergraduate Software Networks",
+    "Software Networks study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-tele-software-defined-networking.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#259bc5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-tele-software-defined-networking.app",
+    "appleId": "6843797337"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-tele-software-defined-networking.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "weld-metallurgy-fusionbead",
+  "name": "Weld Metallurgy: Fusionbead",
+  "subtitle": "Undergraduate: Weld Metallurgy",
+  "categories": [
+    "materials-science",
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Fusionbead: study Weld Metallurgy at undergraduate level through tasks such as diagnosing a failed weld, or in classical syllabus order, with adaptive quizzes.",
+  "longDescription": "Fusionbead is a study app on Weld Metallurgy, at undergraduate level. Core themes: welding processes and metallurgy, heat-affected zones, cracking, and weld inspection.\n\nTwo views, one subject. Classical lays Weld Metallurgy out in conventional order; Real-World drops you into tasks such as diagnosing a failed weld.\n\nQuestions adapt to your results, so time goes to the topics that need it, and each answer carries a worked explanation.\n\nWatch for Fusionbead: free to begin, with optional monthly Plus for those who want more.",
+  "tags": [
+    "weld metallurgy",
+    "weld metallurgy course",
+    "weld metallurgy practice",
+    "weld metallurgy quiz",
+    "engineering and science",
+    "undergraduate weld metallurgy",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "welding processes and metallurgy",
+    "heat-affected zones",
+    "cracking"
+  ],
+  "aliases": [
+    "Weld Metallurgy",
+    "Weld Metallurgy course",
+    "Weld Metallurgy undergraduate",
+    "undergraduate Weld Metallurgy",
+    "Weld Metallurgy study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-metal-welding-metallurgy.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a025c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-metal-welding-metallurgy.app",
+    "appleId": "6843793523"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-metal-welding-metallurgy.app"
+  },
+  "developer": "EqualInformation"
+}

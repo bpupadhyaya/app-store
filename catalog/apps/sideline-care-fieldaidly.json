@@ -1,0 +1,47 @@
+{
+  "slug": "sideline-care-fieldaidly",
+  "name": "Sideline Care: Fieldaidly",
+  "subtitle": "Sideline Care · Undergraduate",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn event coverage alongside emergency response; adaptive questions in Sideline Care find your weak spots and revisit them.",
+  "longDescription": "Made for undergraduate-level students, this app covers event coverage, emergency response, on-site triage and return-to-play decisions and event coverage.\n\nLessons on event coverage and emergency response are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on on-site triage and return-to-play decisions turns into something you can learn from.\n\nTwo ways to study emergency response: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to emergency response if that is where you need it.",
+  "tags": [
+    "sideline care",
+    "athletic training",
+    "event coverage",
+    "emergency response",
+    "on-site triage and",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Sideline Care course",
+    "Athletic Training Sideline Care",
+    "Sideline Care for beginners",
+    "Sideline Care revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-atr-acute-emergency-care.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce7f30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-atr-acute-emergency-care.app",
+    "appleId": "6843782263"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-atr-acute-emergency-care.app"
+  },
+  "developer": "EqualInformation"
+}

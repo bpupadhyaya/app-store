@@ -1,0 +1,47 @@
+{
+  "slug": "case-management-casetrail",
+  "name": "Case Management: Casetrail",
+  "subtitle": "Case Management study",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A study companion for undergraduate-level students: assessment to discharge, service coordination, resource navigation, and quizzes that adapt to what you know.",
+  "longDescription": "Start with assessment to discharge. Move on to service coordination, then service coordination. Return to resource navigation once the basics feel steady. That is the rhythm of Case Management, a practice app for undergraduate-level students.\n\nEvery quiz item on assessment to discharge or service coordination comes with an explanation, and the app notes which ideas you handle well. If assessment to discharge is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving service coordination. Both views use the same adaptive engine, so your progress on service coordination counts either way.",
+  "tags": [
+    "case management",
+    "rehabilitation services",
+    "assessment to discharge",
+    "service coordination",
+    "resource navigation",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Case Management course",
+    "Rehabilitation Services Case Management",
+    "Case Management for beginners",
+    "Case Management revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-rc-rehab-case-management.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#bb30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-rc-rehab-case-management.app",
+    "appleId": "6843785260"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-rc-rehab-case-management.app"
+  },
+  "developer": "EqualInformation"
+}

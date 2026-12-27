@@ -1,0 +1,51 @@
+{
+  "slug": "project-cycle-logframely",
+  "name": "Project Cycle: Logframely",
+  "subtitle": "Undergraduate: Project Cycle",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn Project Cycle at undergraduate level with adaptive quizzes and explained answers: writing a logframe for a water project.",
+  "longDescription": "What does Logframely cover? Identification, design, implementation, monitoring and evaluation, logframes, and learning from projects. All of it is Project Cycle at undergraduate level.\n\nLearning happens through two views: Classical for a structured, syllabus-style run, and Real-World for scenarios like writing a logframe for a water project.\n\nQuiz results steer the lessons. Anything you miss comes back in a different form, and every answer comes with an explanation you can read at your own pace.\n\nLogframely is on its way, free at the core with an optional monthly Plus plan for extra features.",
+  "tags": [
+    "project cycle",
+    "project cycle course",
+    "project cycle practice",
+    "project cycle quiz",
+    "development studies",
+    "undergraduate project cycle",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "identification",
+    "design",
+    "implementation"
+  ],
+  "aliases": [
+    "Project Cycle",
+    "Project Cycle course",
+    "Project Cycle undergraduate",
+    "undergraduate Project Cycle",
+    "Project Cycle study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-devs-project-cycle.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#48c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-devs-project-cycle.app",
+    "appleId": "6843802234"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-devs-project-cycle.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "development-studies-upliftara",
+  "name": "Development Studies: Upliftara",
+  "subtitle": "Development Studies",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise Development Studies at undergraduate level: what counts as development, the Human Development Index and more, with Classical and Real-World views.",
+  "longDescription": "Upliftara is a study app on Development Studies, at undergraduate level. Core themes: what counts as development, growth versus welfare measures, modernisation and dependency ideas, and the Human Development Index.\n\nTwo views, one subject. Classical lays Development Studies out in conventional order; Real-World drops you into tasks such as a country comparison for a development agency.\n\nQuestions adapt to your results, so time goes to the topics that need it, and each answer carries a worked explanation.\n\nUpliftara is coming soon. The core will be free to use, with an optional monthly Plus subscription adding more.",
+  "tags": [
+    "development studies",
+    "development studies course",
+    "development studies practice",
+    "development studies quiz",
+    "undergraduate development studies",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "what counts as development",
+    "growth versus welfare measures",
+    "the human development index"
+  ],
+  "aliases": [
+    "Development Studies",
+    "Development Studies course",
+    "Development Studies undergraduate",
+    "undergraduate Development Studies",
+    "Development Studies study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-devs-development-intro.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2cc525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-devs-development-intro.app",
+    "appleId": "6843801498"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-devs-development-intro.app"
+  },
+  "developer": "EqualInformation"
+}

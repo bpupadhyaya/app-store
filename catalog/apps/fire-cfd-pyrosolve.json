@@ -1,0 +1,51 @@
+{
+  "slug": "fire-cfd-pyrosolve",
+  "name": "Fire CFD: Pyrosolve",
+  "subtitle": "Graduate: Fire CFD",
+  "categories": [
+    "civil-engineering",
+    "engineering-practice",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Pyrosolve: study Fire CFD at graduate level through tasks such as setting up a fire plume simulation, or in classical syllabus order, with adaptive quizzes.",
+  "longDescription": "Pyrosolve is a study app on Fire CFD, at graduate level. Core themes: computational fluid dynamics for fires, turbulence and combustion models, and validation.\n\nTwo views, one subject. Classical lays Fire CFD out in conventional order; Real-World drops you into tasks such as setting up a fire plume simulation.\n\nQuestions adapt to your results, so time goes to the topics that need it, and each answer carries a worked explanation.\n\nPyrosolve is coming soon. The core will be free to use, with an optional monthly Plus subscription adding more.",
+  "tags": [
+    "fire cfd",
+    "fire cfd course",
+    "fire cfd practice",
+    "fire cfd quiz",
+    "engineering and science",
+    "graduate fire cfd",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "turbulence and combustion models",
+    "validation"
+  ],
+  "aliases": [
+    "Fire CFD",
+    "Fire CFD course",
+    "Fire CFD graduate",
+    "graduate Fire CFD",
+    "Fire CFD study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-fire-grad-fire-cfd-modelling.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#254ac5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-fire-grad-fire-cfd-modelling.app",
+    "appleId": "6843791114"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-fire-grad-fire-cfd-modelling.app"
+  },
+  "developer": "EqualInformation"
+}

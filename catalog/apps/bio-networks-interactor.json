@@ -1,0 +1,52 @@
+{
+  "slug": "bio-networks-interactor",
+  "name": "Bio Networks: Interactor",
+  "subtitle": "Undergraduate: Bio Networks",
+  "categories": [
+    "computer-science",
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Interactor: study Bio Networks at undergraduate level through tasks such as analysing a regulatory network, or in classical syllabus order, with adaptive.",
+  "longDescription": "Interactor teaches Bio Networks at undergraduate level. The material covers biological Networks, gene regulation, metabolic and interaction Networks, and analysis.\n\nClassical view walks through Bio Networks in textbook order. Real-World view turns the same material into situations such as analysing a regulatory network.\n\nShort adaptive quizzes check each idea, and every answer, right or wrong, is followed by a full explanation. When analysis proves tricky, more practice on it comes back until it is secure.\n\nNot yet released: Interactor will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "bio networks",
+    "bio networks course",
+    "bio networks practice",
+    "bio networks quiz",
+    "engineering and science",
+    "undergraduate bio networks",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "biological networks",
+    "gene regulation",
+    "analysis"
+  ],
+  "aliases": [
+    "Bio Networks",
+    "Bio Networks course",
+    "Bio Networks undergraduate",
+    "undergraduate Bio Networks",
+    "Bio Networks study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bioinf-biological-networks.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#259bc5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bioinf-biological-networks.app",
+    "appleId": "6843789979"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bioinf-biological-networks.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "remittances-remitrail",
+  "name": "Remittances: Remitrail",
+  "subtitle": "Undergraduate: Remittances",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Remitrail: study Remittances at undergraduate level through tasks such as a ministry briefing on lowering transfer fees, or in classical syllabus order, with.",
+  "longDescription": "Studying Remittances at undergraduate level? Remitrail works through remittance corridors and transfer costs, mobile money, how households spend inflows, and the macro effects on receiving countries.\n\nUse the Classical view when you want the topics in their conventional order, and the Real-World view when you would rather learn through tasks such as a ministry briefing on lowering transfer fees.\n\nFrequent checks keep the app honest about what you know. Missed questions lead to targeted practice, and explanations follow each answer so the macro effects on receiving countries and the rest make sense.\n\nRemitrail is coming soon. The core will be free to use, with an optional monthly Plus subscription adding more.",
+  "tags": [
+    "remittances",
+    "remittances course",
+    "remittances practice",
+    "remittances quiz",
+    "development studies",
+    "undergraduate remittances",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "mobile money",
+    "how households spend inflows"
+  ],
+  "aliases": [
+    "Remittances",
+    "Remittances course",
+    "Remittances undergraduate",
+    "undergraduate Remittances",
+    "Remittances study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-devs-migration-remittances.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c5aa",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-devs-migration-remittances.app",
+    "appleId": "6843801976"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-devs-migration-remittances.app"
+  },
+  "developer": "EqualInformation"
+}

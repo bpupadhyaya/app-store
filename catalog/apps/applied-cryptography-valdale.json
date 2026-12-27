@@ -1,0 +1,50 @@
+{
+  "slug": "applied-cryptography-valdale",
+  "name": "Applied Cryptography: Valdale",
+  "subtitle": "Applied Cryptography",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study how encryption works: symmetric and public-key schemes, hashing and the management of keys.",
+  "longDescription": "Study how encryption works: symmetric and public-key schemes, hashing and the management of keys. You choose the right primitive for a stated goal and spot a misuse that breaks it.\n\nExpect lessons on symmetric and public-key schemes and hashing, then key management. Two views let you take Applied Cryptography as a syllabus-style path or as problems framed the way they arise in practice.\n\nYour quiz results drive the order of Applied Cryptography material: weak spots come back sooner, strong ones are spaced out, and every answer is explained. Applied Cryptography is pitched at the undergraduate level. This Applied Cryptography app is an independent study aid and is not affiliated with any licensing or accrediting body.",
+  "tags": [
+    "applied cryptography",
+    "cybersecurity",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "symmetric and public-key schemes",
+    "hashing",
+    "key management",
+    "applied cryptography quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Applied Cryptography",
+    "Applied Cryptography course",
+    "Applied Cryptography study app",
+    "Cybersecurity Applied Cryptography"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cybt-applied-cryptography-tech.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2cbe4b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cybt-applied-cryptography-tech.app",
+    "appleId": "6843800602"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cybt-applied-cryptography-tech.app"
+  },
+  "developer": "EqualInformation"
+}

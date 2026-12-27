@@ -1,0 +1,52 @@
+{
+  "slug": "pattern-formation-turingrid",
+  "name": "Pattern Formation: Turingrid",
+  "subtitle": "Pattern Formation",
+  "categories": [
+    "physics",
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Turingrid: study Pattern Formation at undergraduate level through tasks such as simulating stripes and spots, or in classical syllabus order, with adaptive.",
+  "longDescription": "Turingrid is a study app on Pattern Formation, at undergraduate level. Core themes: Turing patterns, reaction-diffusion systems, instability, and biological patterning.\n\nTwo views, one subject. Classical lays Pattern Formation out in conventional order; Real-World drops you into tasks such as simulating stripes and spots.\n\nQuestions adapt to your results, so time goes to the topics that need it, and each answer carries a worked explanation.\n\nComing soon, Turingrid keeps its core free and offers Plus as an optional monthly subscription.",
+  "tags": [
+    "pattern formation",
+    "pattern formation course",
+    "pattern formation practice",
+    "pattern formation quiz",
+    "engineering and science",
+    "undergraduate pattern formation",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "turing patterns",
+    "reaction-diffusion systems",
+    "instability"
+  ],
+  "aliases": [
+    "Pattern Formation",
+    "Pattern Formation course",
+    "Pattern Formation undergraduate",
+    "undergraduate Pattern Formation",
+    "Pattern Formation study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-appm-pattern-formation.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25bcc5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-appm-pattern-formation.app",
+    "appleId": "6843789626"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-appm-pattern-formation.app"
+  },
+  "developer": "EqualInformation"
+}

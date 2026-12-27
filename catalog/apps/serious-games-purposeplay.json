@@ -1,0 +1,47 @@
+{
+  "slug": "serious-games-purposeplay",
+  "name": "Serious Games: Purposeplay",
+  "subtitle": "Games that teach",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Design Games that teach, train or change behaviour, set learning goals, playtest them and judge whether they work.",
+  "longDescription": "Serious Games are designed for goals beyond entertainment. You study learning objectives, game mechanics and feedback, motivation, narrative, simulation, balance, playtesting and evaluating outcomes.\n\nClassical view surveys design theory. Real-World view might ask you to sketch a game that teaches handwashing and define how to measure it.\n\nLearners put fun ahead of objectives.",
+  "tags": [
+    "serious games",
+    "game design",
+    "gamification",
+    "educational games",
+    "simulation",
+    "player motivation",
+    "playtesting",
+    "interactive media",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Serious Games",
+    "Educational Game Design",
+    "Games for Learning",
+    "Applied Games"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-game-serious-games.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce57",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-game-serious-games.app",
+    "appleId": "6843573811"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-game-serious-games.app"
+  },
+  "developer": "EqualInformation"
+}

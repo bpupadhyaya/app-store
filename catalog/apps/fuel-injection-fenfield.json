@@ -1,0 +1,50 @@
+{
+  "slug": "fuel-injection-fenfield",
+  "name": "Fuel Injection: Fenfield",
+  "subtitle": "Fuel Injection study",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study how diesel injectors meter and atomize fuel, and how pressure and timing shape power and smoke.",
+  "longDescription": "Study how diesel injectors meter and atomize fuel, and how pressure and timing shape power and smoke. Scenario questions describe a hard start or black smoke and ask which injection fault fits the symptoms.\n\nYou will work through injector types, fuel pressure and delivery and timing and spray patterns. Switch between the Classical sequence and Real-World Fuel Injection cases whenever it helps.\n\nFrequent Fuel Injection quizzes decide what you see next, and explanations after each item show the reasoning rather than only the answer. Fuel Injection is pitched at the undergraduate level.",
+  "tags": [
+    "fuel injection",
+    "diesel technology",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "injector types",
+    "fuel pressure and delivery",
+    "timing and spray patterns",
+    "fuel injection quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Fuel Injection",
+    "Fuel Injection course",
+    "Fuel Injection study app",
+    "Diesel Technology Fuel Injection"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-dsl-diesel-fuel-injection.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2ca5be",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-dsl-diesel-fuel-injection.app",
+    "appleId": "6843802677"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-dsl-diesel-fuel-injection.app"
+  },
+  "developer": "EqualInformation"
+}

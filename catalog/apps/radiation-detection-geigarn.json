@@ -1,0 +1,51 @@
+{
+  "slug": "radiation-detection-geigarn",
+  "name": "Radiation Detection: Geigarn",
+  "subtitle": "Radiation Detection",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise Radiation Detection at undergraduate level: detecting radiation: gas counters, calibration and more, with Classical and Real-World views.",
+  "longDescription": "Geigarn is a study app on Radiation Detection, at undergraduate level. Core themes: detecting radiation: gas counters, scintillators and semiconductors, electronics, and calibration.\n\nTwo views, one subject. Classical lays Radiation Detection out in conventional order; Real-World drops you into tasks such as selecting a detector.\n\nQuestions adapt to your results, so time goes to the topics that need it, and each answer carries a worked explanation.\n\nGeigarn is coming soon. The core will be free to use, with an optional monthly Plus subscription adding more.",
+  "tags": [
+    "radiation detection",
+    "radiation detection course",
+    "radiation detection practice",
+    "radiation detection quiz",
+    "nuclear engineering",
+    "undergraduate radiation detection",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "gas counters",
+    "scintillators and semiconductors",
+    "electronics"
+  ],
+  "aliases": [
+    "Radiation Detection",
+    "Radiation Detection course",
+    "Radiation Detection undergraduate",
+    "undergraduate Radiation Detection",
+    "Radiation Detection study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nuc-radiation-detection.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#90c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nuc-radiation-detection.app",
+    "appleId": "6842663678"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nuc-radiation-detection.app"
+  },
+  "developer": "EqualInformation"
+}

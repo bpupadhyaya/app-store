@@ -1,0 +1,48 @@
+{
+  "slug": "level-design-waygate",
+  "name": "Level Design: Waygate",
+  "subtitle": "Designing playable spaces",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise pacing, layout, flow, difficulty curves, blockouts, encounters and playtesting for game levels.",
+  "longDescription": "Level design shapes how players experience a game. Learners meet spatial layout, pacing, flow and difficulty curves, landmarks and guidance, encounters, puzzles, blockout and iteration, playtesting and documentation.\n\nClassical view moves through principles in order. Real-World view gives tasks like planning a tutorial level.\n\nBeginners often over-tune difficulty or hide the path forward; quizzes present layouts and ask what a player would do, linking a lesson on guidance. Explanations show the design reasoning.",
+  "tags": [
+    "level design",
+    "game design",
+    "pacing",
+    "difficulty curve",
+    "blockout",
+    "playtesting",
+    "encounters",
+    "puzzles",
+    "game development",
+    "undergraduate"
+  ],
+  "aliases": [
+    "game level design",
+    "level layout",
+    "game environment design",
+    "3d level design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-game-level-design.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce5e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-game-level-design.app",
+    "appleId": "6843573769"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-game-level-design.app"
+  },
+  "developer": "EqualInformation"
+}

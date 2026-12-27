@@ -1,0 +1,46 @@
+{
+  "slug": "game-systems-faucetsink",
+  "name": "Game Systems: Faucetsink",
+  "subtitle": "Mechanics, loops and balance",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Analyse game rules as Systems: feedback loops, resources, balance, economies and emergent play.",
+  "longDescription": "Game Systems treats a game as a designed system of rules. Learners study core mechanics, resource flows and sinks, feedback loops, game economy, balance and difficulty curves, probability, emergence, progression Systems, simulation of rule changes and playtesting data.\n\nFor example, a strategy game feels runaway for the leader, and you adjust one feedback loop and predict the effect on comeback chances.\n\nLearners tweak numbers without modelling the loop, so changes cause unintended exploits.",
+  "tags": [
+    "game systems",
+    "game design",
+    "game balance",
+    "feedback loops",
+    "game economy",
+    "mechanics",
+    "progression",
+    "playtesting",
+    "undergraduate"
+  ],
+  "aliases": [
+    "game mechanics design",
+    "systems design for games",
+    "ludology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-game-game-systems.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3081",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-game-game-systems.app",
+    "appleId": "6843573628"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-game-game-systems.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "term-structure-shortrix",
+  "name": "Term Structure: Shortrix",
+  "subtitle": "Term Structure",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Graduate term structure: yield curves, bond pricing and interest-rate models.",
+  "longDescription": "Graduate term structure: yield curves, bond pricing and interest-rate models. You bootstrap a zero curve.\n\nCore themes are yield curves, bond pricing and interest-rate models, each taught step by step in Classical form and then applied in Real-World Term Structure cases.\n\nYour quiz results drive the order of Term Structure material: weak spots come back sooner, strong ones are spaced out, and every answer is explained. Term Structure is pitched at the graduate level. This Term Structure app is an independent study aid and is not affiliated with any licensing or accrediting body.",
+  "tags": [
+    "term structure",
+    "finance",
+    "graduate course",
+    "study guide",
+    "practice quiz",
+    "yield curves",
+    "bond pricing",
+    "interest-rate models",
+    "term structure quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Term Structure",
+    "Term Structure course",
+    "Term Structure study app",
+    "Finance Term Structure"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-fin-grad-term-structure-models.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#be2c4d",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-fin-grad-term-structure-models.app",
+    "appleId": "6843100996"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-fin-grad-term-structure-models.app"
+  },
+  "developer": "EqualInformation"
+}

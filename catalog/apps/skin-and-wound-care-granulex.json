@@ -1,0 +1,47 @@
+{
+  "slug": "skin-and-wound-care-granulex",
+  "name": "Skin and Wound Care: Granulex",
+  "subtitle": "Skin and Wound Care study",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A study companion for undergraduate-level students: wound types, healing stages, dressings, and quizzes that adapt to what you know.",
+  "longDescription": "Start with wound types. Move on to healing stages, then wound types. Return to dressings once the basics feel steady. That is the rhythm of Skin and Wound Care, a practice app for undergraduate-level students.\n\nEvery quiz item on wound types or healing stages comes with an explanation, and the app notes which ideas you handle well. If pressure injury prevention is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving healing stages. Both views use the same adaptive engine, so your progress on wound types counts either way.",
+  "tags": [
+    "skin and wound care",
+    "physical therapy",
+    "wound types",
+    "healing stages",
+    "dressings",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Skin and Wound Care course",
+    "Physical Therapy Skin and Wound Care",
+    "Skin and Wound Care for beginners",
+    "Skin and Wound Care revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pt-wound-care-integument.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9230ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pt-wound-care-integument.app",
+    "appleId": "6843782234"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pt-wound-care-integument.app"
+  },
+  "developer": "EqualInformation"
+}

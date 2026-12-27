@@ -1,0 +1,52 @@
+{
+  "slug": "soft-robotics-pneumyra",
+  "name": "Soft Robotics: Pneumyra",
+  "subtitle": "Undergraduate: Soft Robotics",
+  "categories": [
+    "artificial-intelligence",
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn Soft Robotics at undergraduate level with adaptive quizzes and explained answers: designing a soft gripper.",
+  "longDescription": "Soft Robotics is the focus of Pneumyra, written at undergraduate level. Expect practice on soft actuators, elastomers, pneumatics, grasping, and modelling soft bodies.\n\nThe Real-World view frames the work around tasks such as designing a soft gripper. The Classical view keeps to the familiar order of a syllabus.\n\nQuizzes adapt as you go, spending time where you are weakest, and each one ends with explanations that show how an answer is reached.\n\nNot yet released: Pneumyra will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "soft robotics",
+    "soft robotics course",
+    "soft robotics practice",
+    "soft robotics quiz",
+    "engineering and science",
+    "undergraduate soft robotics",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "soft actuators",
+    "elastomers",
+    "pneumatics"
+  ],
+  "aliases": [
+    "Soft Robotics",
+    "Soft Robotics course",
+    "Soft Robotics undergraduate",
+    "undergraduate Soft Robotics",
+    "Soft Robotics study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-mecha-soft-robotics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#254ac5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-mecha-soft-robotics.app",
+    "appleId": "6843792761"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-mecha-soft-robotics.app"
+  },
+  "developer": "EqualInformation"
+}

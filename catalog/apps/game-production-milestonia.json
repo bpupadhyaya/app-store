@@ -1,0 +1,48 @@
+{
+  "slug": "game-production-milestonia",
+  "name": "Game Production: Milestonia",
+  "subtitle": "From pitch to shipped game",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise scoping, scheduling, team roles, milestones and risk management for game projects.",
+  "longDescription": "Game production is how games get finished. Topics include concept and pitch, scope and budget, team roles, agile and milestone planning, prototyping, playtesting cycles, quality assurance, risk management and release.\n\nThe Classical view follows the project life cycle. The Real-World view sets problems, like cutting scope for a late milestone by ranking features against the core experience and the remaining schedule.\n\nLearners often underestimate scope or mix up milestone definitions. Adaptive quizzes catch that, link you to review and explain each answer with practical reasoning.",
+  "tags": [
+    "game production",
+    "game development",
+    "project management",
+    "agile",
+    "milestones",
+    "playtesting",
+    "scope",
+    "prototyping",
+    "game design",
+    "undergraduate"
+  ],
+  "aliases": [
+    "game production",
+    "video game production",
+    "game project management",
+    "game development management"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-game-game-production.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30c8ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-game-game-production.app",
+    "appleId": "6843573426"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-game-game-production.app"
+  },
+  "developer": "EqualInformation"
+}

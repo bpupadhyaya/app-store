@@ -1,0 +1,50 @@
+{
+  "slug": "circulation-work-kellark",
+  "name": "Circulation Work: Kellark",
+  "subtitle": "Circulation Work quizzes",
+  "categories": [
+    "education-teaching",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn library circulation: checkout, returns, shelving and holds.",
+  "longDescription": "Learn library circulation: checkout, returns, shelving and holds. You handle a hold for a described patron.\n\nStart with checkout and returns, move through shelving, and finish with handling holds. Study Circulation Work in the Classical order or switch to Real-World problems at any point.\n\nThe adaptive engine tracks which circulation work ideas are secure, repeats the shaky ones and explains each answer thoroughly. Circulation Work is pitched at the undergraduate level.",
+  "tags": [
+    "circulation work",
+    "library technology",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "checkout and returns",
+    "shelving",
+    "handling holds",
+    "circulation work quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Circulation Work",
+    "Circulation Work course",
+    "Circulation Work study app",
+    "Library Technology Circulation Work"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-libt-circulation-collections.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2c5fbe",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-libt-circulation-collections.app",
+    "appleId": "6843811327"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-libt-circulation-collections.app"
+  },
+  "developer": "EqualInformation"
+}

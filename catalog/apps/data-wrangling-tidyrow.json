@@ -1,0 +1,47 @@
+{
+  "slug": "data-wrangling-tidyrow",
+  "name": "Data Wrangling: Tidyrow",
+  "subtitle": "Cleaning and joins",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the unglamorous skills that make analysis possible. Cleaning, joins and more.",
+  "longDescription": "Learn the unglamorous skills that make analysis possible. Clean messy data, join tables, handle missing values and reshape datasets for modelling.\n\nEach unit starts from a concrete problem about cleaning, then widens to joins, missing values and reshaping.\n\nClassical view gives a structured path through data Wrangling. Real-World view poses realistic problems, weakest topics first, perhaps cleaning before joins. Quizzes and explanations adjust to what you already know about data Wrangling.",
+  "tags": [
+    "data wrangling",
+    "data",
+    "wrangling",
+    "cleaning",
+    "joins",
+    "missing values",
+    "reshaping",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Data Wrangling",
+    "Data Wrangling course",
+    "Data Wrangling study",
+    "Data Wrangling lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-banal-data-wrangling.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#26b4d8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-banal-data-wrangling.app",
+    "appleId": "6843787630"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-banal-data-wrangling.app"
+  },
+  "developer": "EqualInformation"
+}

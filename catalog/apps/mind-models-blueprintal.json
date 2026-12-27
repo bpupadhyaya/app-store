@@ -1,0 +1,51 @@
+{
+  "slug": "mind-models-blueprintal",
+  "name": "Mind Models: Blueprintal",
+  "subtitle": "Undergraduate: Mind Models",
+  "categories": [
+    "neuroscience",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Blueprintal: study Mind Models at undergraduate level through tasks such as comparing two Models of one task, or in classical syllabus order, with adaptive.",
+  "longDescription": "Studying Mind Models at undergraduate level? Blueprintal works through computational and symbolic Models of cognition, neural networks, Bayesian accounts, and model evaluation.\n\nUse the Classical view when you want the topics in their conventional order, and the Real-World view when you would rather learn through tasks such as comparing two Models of one task.\n\nFrequent checks keep the app honest about what you know. Missed questions lead to targeted practice, and explanations follow each answer so model evaluation and the rest make sense.\n\nNot yet released: Blueprintal will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "mind models",
+    "mind models course",
+    "mind models practice",
+    "mind models quiz",
+    "cognitive science",
+    "undergraduate mind models",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "neural networks",
+    "bayesian accounts",
+    "model evaluation"
+  ],
+  "aliases": [
+    "Mind Models",
+    "Mind Models course",
+    "Mind Models undergraduate",
+    "undergraduate Mind Models",
+    "Mind Models study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cogsci-cognitive-architectures.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b3c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cogsci-cognitive-architectures.app",
+    "appleId": "6843799547"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cogsci-cognitive-architectures.app"
+  },
+  "developer": "EqualInformation"
+}

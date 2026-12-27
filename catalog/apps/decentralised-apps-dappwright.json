@@ -1,0 +1,52 @@
+{
+  "slug": "decentralised-apps-dappwright",
+  "name": "Decentralised Apps: Dappwright",
+  "subtitle": "Decentralised Apps",
+  "categories": [
+    "computer-science",
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn Decentralised Apps at undergraduate level with adaptive quizzes and explained answers: designing a dapp architecture.",
+  "longDescription": "Decentralised Apps at undergraduate level, from building Decentralised Apps onward: Dappwright gives you lessons, practice and quizzes in one place.\n\nYou can study it two ways. In the Classical view, topics run in syllabus order. In the Real-World view, you meet them in tasks such as designing a dapp architecture.\n\nEach quiz answer unlocks a step-by-step explanation, and the next set of questions leans toward whatever you got wrong. The list of topics includes building Decentralised Apps, wallets, oracles, storage, and user experience.\n\nNot yet released: Dappwright will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "decentralised apps",
+    "decentralised apps course",
+    "decentralised apps practice",
+    "decentralised apps quiz",
+    "engineering and science",
+    "undergraduate decentralised apps",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "building decentralised apps",
+    "wallets",
+    "oracles"
+  ],
+  "aliases": [
+    "Decentralised Apps",
+    "Decentralised Apps course",
+    "Decentralised Apps undergraduate",
+    "undergraduate Decentralised Apps",
+    "Decentralised Apps study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-chain-decentralized-applications.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25bcc5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-chain-decentralized-applications.app",
+    "appleId": "6843790342"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-chain-decentralized-applications.app"
+  },
+  "developer": "EqualInformation"
+}

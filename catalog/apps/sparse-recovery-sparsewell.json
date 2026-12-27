@@ -1,0 +1,52 @@
+{
+  "slug": "sparse-recovery-sparsewell",
+  "name": "Sparse Recovery: Sparsewell",
+  "subtitle": "Graduate: Sparse Recovery",
+  "categories": [
+    "mathematics",
+    "engineering-practice",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn Sparse Recovery at graduate level with adaptive quizzes and explained answers: recovering a signal from few samples.",
+  "longDescription": "A typical task: recovering a signal from few samples. That is the sort of problem Sparsewell builds Sparse Recovery skills with, at graduate level.\n\nAlongside it, the Classical view gives a textbook-ordered path through compressed sensing, sparsity, l1 minimisation, recovery guarantees, and applications.\n\nAdaptive quizzes return to applications and other weak spots until they are secure, and explanations after every answer show the steps.\n\nNot yet released: Sparsewell will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "sparse recovery",
+    "sparse recovery course",
+    "sparse recovery practice",
+    "sparse recovery quiz",
+    "engineering and science",
+    "graduate sparse recovery",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "compressed sensing",
+    "sparsity",
+    "l1 minimisation"
+  ],
+  "aliases": [
+    "Sparse Recovery",
+    "Sparse Recovery course",
+    "Sparse Recovery graduate",
+    "graduate Sparse Recovery",
+    "Sparse Recovery study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-appm-grad-compressed-sensing.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#58c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-appm-grad-compressed-sensing.app",
+    "appleId": "6843789017"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-appm-grad-compressed-sensing.app"
+  },
+  "developer": "EqualInformation"
+}

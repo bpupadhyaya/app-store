@@ -1,0 +1,51 @@
+{
+  "slug": "optimal-transport-earthmove",
+  "name": "Optimal Transport: Earthmove",
+  "subtitle": "Graduate: Optimal Transport",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Earthmove: study Optimal Transport at graduate level through tasks such as computing a transport plan, or in classical syllabus order, with adaptive quizzes.",
+  "longDescription": "Optimal Transport at graduate level, from optimal transport onward: Earthmove gives you lessons, practice and quizzes in one place.\n\nYou can study it two ways. In the Classical view, topics run in syllabus order. In the Real-World view, you meet them in tasks such as computing a transport plan.\n\nEach quiz answer unlocks a step-by-step explanation, and the next set of questions leans toward whatever you got wrong. The list of topics includes optimal transport, Monge and Kantorovich problems, Wasserstein distances, and applications.\n\nNot yet released: Earthmove will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "optimal transport",
+    "optimal transport course",
+    "optimal transport practice",
+    "optimal transport quiz",
+    "engineering and science",
+    "graduate optimal transport",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "monge and kantorovich problems",
+    "wasserstein distances",
+    "applications"
+  ],
+  "aliases": [
+    "Optimal Transport",
+    "Optimal Transport course",
+    "Optimal Transport graduate",
+    "graduate Optimal Transport",
+    "Optimal Transport study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-appm-grad-optimal-transport.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#85c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-appm-grad-optimal-transport.app",
+    "appleId": "6843789179"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-appm-grad-optimal-transport.app"
+  },
+  "developer": "EqualInformation"
+}

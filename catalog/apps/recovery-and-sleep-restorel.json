@@ -1,0 +1,47 @@
+{
+  "slug": "recovery-and-sleep-restorel",
+  "name": "Recovery and Sleep: Restorel",
+  "subtitle": "Recovery and Sleep study",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn sleep needs alongside recovery modalities; adaptive questions in Recovery and Sleep find your weak spots and revisit them.",
+  "longDescription": "Made for undergraduate-level students, this app covers sleep needs, recovery modalities, workload and adaptation and sleep needs.\n\nLessons on sleep needs and recovery modalities are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on workload and adaptation turns into something you can learn from.\n\nTwo ways to study recovery modalities: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to recovery modalities if that is where you need it.",
+  "tags": [
+    "recovery and sleep",
+    "sports science",
+    "sleep needs",
+    "recovery modalities",
+    "workload and adaptation",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Recovery and Sleep course",
+    "Sports Science Recovery and Sleep",
+    "Recovery and Sleep for beginners",
+    "Recovery and Sleep revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-spsci-recovery-sleep-sport.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce8d",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-spsci-recovery-sleep-sport.app",
+    "appleId": "6843783425"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-spsci-recovery-sleep-sport.app"
+  },
+  "developer": "EqualInformation"
+}

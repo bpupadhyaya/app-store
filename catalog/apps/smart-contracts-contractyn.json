@@ -1,0 +1,52 @@
+{
+  "slug": "smart-contracts-contractyn",
+  "name": "Smart Contracts: Contractyn",
+  "subtitle": "Undergraduate: Smart Contracts",
+  "categories": [
+    "computer-science",
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Smart Contracts at undergraduate level: smart contract languages, state and gas, common vulnerabilities, and testing. Adaptive quizzes with full explanations.",
+  "longDescription": "What does Contractyn cover? Smart contract languages, state and gas, common vulnerabilities, and testing. All of it is Smart Contracts at undergraduate level.\n\nLearning happens through two views: Classical for a structured, syllabus-style run, and Real-World for scenarios like auditing a simple contract.\n\nQuiz results steer the lessons. Anything you miss comes back in a different form, and every answer comes with an explanation you can read at your own pace.\n\nContractyn is coming soon. The core will be free to use, with an optional monthly Plus subscription adding more.",
+  "tags": [
+    "smart contracts",
+    "smart contracts course",
+    "smart contracts practice",
+    "smart contracts quiz",
+    "engineering and science",
+    "undergraduate smart contracts",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "smart contract languages",
+    "state and gas",
+    "common vulnerabilities"
+  ],
+  "aliases": [
+    "Smart Contracts",
+    "Smart Contracts course",
+    "Smart Contracts undergraduate",
+    "undergraduate Smart Contracts",
+    "Smart Contracts study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-chain-smart-contracts.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c54825",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-chain-smart-contracts.app",
+    "appleId": "6843790756"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-chain-smart-contracts.app"
+  },
+  "developer": "EqualInformation"
+}

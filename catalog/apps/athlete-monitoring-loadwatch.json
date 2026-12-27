@@ -1,0 +1,47 @@
+{
+  "slug": "athlete-monitoring-loadwatch",
+  "name": "Athlete Monitoring: Loadwatch",
+  "subtitle": "Athlete Monitoring · Graduate",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Build skill in wellness data, then readiness scores; short quizzes with detailed explanations steer you to what needs work.",
+  "longDescription": "Struggling with readiness scores? Curious about wellness data? Athlete Monitoring lets graduate-level students practise both, along with load tracking and injury-risk signals.\n\nAdaptive quizzes pay attention to your mistakes in wellness data, load tracking and the rest. Miss a question on wellness data and you will see an explanation, a related example and another try later on.\n\nSwitch between Classical, which follows the standard order from wellness data onward, and Real-World, which sets tasks around injury-risk signals the way they appear in daily life or work.",
+  "tags": [
+    "athlete monitoring",
+    "sports science",
+    "wellness data",
+    "readiness scores",
+    "load tracking",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Athlete Monitoring course",
+    "Sports Science Athlete Monitoring",
+    "Athlete Monitoring for beginners",
+    "Athlete Monitoring revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-spsci-grad-athlete-monitoring.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30aece",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-spsci-grad-athlete-monitoring.app",
+    "appleId": "6843783173"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-spsci-grad-athlete-monitoring.app"
+  },
+  "developer": "EqualInformation"
+}

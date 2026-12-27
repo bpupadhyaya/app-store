@@ -1,0 +1,49 @@
+{
+  "slug": "family-education-workshoply",
+  "name": "Family Education: Workshoply",
+  "subtitle": "Programme design",
+  "categories": [
+    "education-teaching",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Adaptive graduate-level study of family education and outreach, covering programme design, community needs and evaluation.",
+  "longDescription": "A focused graduate-level study of family education and outreach: programme design, community needs and evaluation. Design a workshop.\n\nSwitch between the Classical view, which follows family education and outreach in its usual topic order, and the Real-World view, which poses the same ideas as practical problems. Adaptive quizzes track what you have mastered in family education and outreach, then steer the next questions towards your weakest area, such as community needs.\n\nThis family education and outreach app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "family education and outreach",
+    "family education",
+    "programme design",
+    "community needs",
+    "evaluation",
+    "course",
+    "study",
+    "quiz",
+    "family education course",
+    "family education practice",
+    "learn family education",
+    "study family education"
+  ],
+  "aliases": [
+    "Family Education",
+    "Family education and outreach",
+    "evaluation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-fcs-grad-family-programs.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2fc96c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-fcs-grad-family-programs.app",
+    "appleId": "6843755072"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-fcs-grad-family-programs.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "tribology-lubrimar",
+  "name": "Tribology: Lubrimar",
+  "subtitle": "Undergraduate: Tribology",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn Tribology at undergraduate level with adaptive quizzes and explained answers: selecting a lubricant.",
+  "longDescription": "A typical task: selecting a lubricant. That is the sort of problem Lubrimar builds Tribology skills with, at undergraduate level.\n\nAlongside it, the Classical view gives a textbook-ordered path through friction, wear, lubrication regimes, bearings, and surface engineering.\n\nAdaptive quizzes return to surface engineering and other weak spots until they are secure, and explanations after every answer show the steps.\n\nNot yet released: Lubrimar will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "tribology",
+    "tribology course",
+    "tribology practice",
+    "tribology quiz",
+    "mechanical engineering",
+    "undergraduate tribology",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "friction",
+    "wear",
+    "lubrication regimes"
+  ],
+  "aliases": [
+    "Tribology",
+    "Tribology course",
+    "Tribology undergraduate",
+    "undergraduate Tribology",
+    "Tribology study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-me-tribology.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#53c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-me-tribology.app",
+    "appleId": "6842674030"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-me-tribology.app"
+  },
+  "developer": "EqualInformation"
+}

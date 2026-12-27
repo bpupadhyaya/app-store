@@ -1,0 +1,51 @@
+{
+  "slug": "nuclear-numerics-solvaro",
+  "name": "Nuclear Numerics: Solvaro",
+  "subtitle": "Graduate: Nuclear Numerics",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Solvaro: study Nuclear Numerics at graduate level through tasks such as solving a diffusion problem, or in classical syllabus order, with adaptive quizzes.",
+  "longDescription": "Solvaro teaches Nuclear Numerics at graduate level. The material covers numerical methods for nuclear problems, deterministic transport, discretisation, and solvers.\n\nClassical view walks through Nuclear Numerics in textbook order. Real-World view turns the same material into situations such as solving a diffusion problem.\n\nShort adaptive quizzes check each idea, and every answer, right or wrong, is followed by a full explanation. When solvers proves tricky, more practice on it comes back until it is secure.\n\nNot yet released: Solvaro will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "nuclear numerics",
+    "nuclear numerics course",
+    "nuclear numerics practice",
+    "nuclear numerics quiz",
+    "nuclear engineering",
+    "graduate nuclear numerics",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "deterministic transport",
+    "discretisation",
+    "solvers"
+  ],
+  "aliases": [
+    "Nuclear Numerics",
+    "Nuclear Numerics course",
+    "Nuclear Numerics graduate",
+    "graduate Nuclear Numerics",
+    "Nuclear Numerics study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nuc-grad-nuclear-numerics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#90c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nuc-grad-nuclear-numerics.app",
+    "appleId": "6842666680"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nuc-grad-nuclear-numerics.app"
+  },
+  "developer": "EqualInformation"
+}

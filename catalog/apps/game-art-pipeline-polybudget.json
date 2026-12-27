@@ -1,0 +1,47 @@
+{
+  "slug": "game-art-pipeline-polybudget",
+  "name": "Game Art Pipeline: Polybudget",
+  "subtitle": "From Concept to Game Asset",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise modelling, texturing, polygon budgets, rigging and engine-ready asset pipelines. Quizzes explain every answer.",
+  "longDescription": "The game art pipeline takes visual ideas through to assets that run in an engine. Learners practise concept art, modelling and topology, UV unwrapping, texturing and materials, normal maps, rigging and animation, level of detail and polygon budgets and exporting to an engine.\n\nClassical view follows textbook order, from concept and modelling, then texturing and materials, then rigging and optimisation. Real-World view poses applied problems from practice; you prepare a character model within a triangle budget and set up its textures for a mobile game.\n\nSince overspending polygons on invisible detail, bad UV layouts, and inconsistent texel density are common sticking points, the app tests often, steers you to targeted review on weak spots, and explains every answer step by step.",
+  "tags": [
+    "game art",
+    "3d modeling",
+    "texturing",
+    "uv mapping",
+    "rigging",
+    "polygon budget",
+    "game design",
+    "asset pipeline",
+    "real-time graphics",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Game Asset Pipeline",
+    "3D Game Art",
+    "Real-Time Art"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-game-game-art.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#306dce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-game-game-art.app",
+    "appleId": "6843573280"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-game-game-art.app"
+  },
+  "developer": "EqualInformation"
+}

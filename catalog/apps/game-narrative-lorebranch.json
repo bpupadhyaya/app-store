@@ -1,0 +1,47 @@
+{
+  "slug": "game-narrative-lorebranch",
+  "name": "Game Narrative: Lorebranch",
+  "subtitle": "Telling stories in games",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Craft stories that players shape through play. Topics include branching structure, character, world, pacing, dialogue, quests.",
+  "longDescription": "Craft stories that players shape through play. Topics include branching structure, character, world, pacing, dialogue, quests, environmental storytelling and player agency.\n\nChoose Classical view and the material proceeds from story basics to interactive structure; choose Real-World view and you get tasks such as this one, where you map a branching quest and decide which choices should change the ending.\n\nTypical stumbling blocks here are letting plot override play, and giving choices that make no difference; when one shows up, the app routes you to targeted review and explains each answer step by step.",
+  "tags": [
+    "game narrative",
+    "interactive storytelling",
+    "branching narrative",
+    "game writing",
+    "quests",
+    "character design",
+    "world building",
+    "game design",
+    "undergraduate"
+  ],
+  "aliases": [
+    "narrative design",
+    "game writing",
+    "interactive narrative",
+    "story in games"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-game-game-narrative.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7d30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-game-game-narrative.app",
+    "appleId": "6843573528"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-game-game-narrative.app"
+  },
+  "developer": "EqualInformation"
+}

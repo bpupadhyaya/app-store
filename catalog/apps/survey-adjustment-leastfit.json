@@ -1,0 +1,51 @@
+{
+  "slug": "survey-adjustment-leastfit",
+  "name": "Survey Adjustment: Leastfit",
+  "subtitle": "Survey Adjustment",
+  "categories": [
+    "engineering-practice",
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn Survey Adjustment at undergraduate level with adaptive quizzes and explained answers: adjusting a traverse.",
+  "longDescription": "Survey Adjustment is the focus of Leastfit, written at undergraduate level. Expect practice on least squares adjustment of survey observations, error propagation, and network design.\n\nThe Real-World view frames the work around tasks such as adjusting a traverse. The Classical view keeps to the familiar order of a syllabus.\n\nQuizzes adapt as you go, spending time where you are weakest, and each one ends with explanations that show how an answer is reached.\n\nComing soon, Leastfit keeps its core free and offers Plus as an optional monthly subscription.",
+  "tags": [
+    "survey adjustment",
+    "survey adjustment course",
+    "survey adjustment practice",
+    "survey adjustment quiz",
+    "engineering and science",
+    "undergraduate survey adjustment",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "error propagation",
+    "network design"
+  ],
+  "aliases": [
+    "Survey Adjustment",
+    "Survey Adjustment course",
+    "Survey Adjustment undergraduate",
+    "undergraduate Survey Adjustment",
+    "Survey Adjustment study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-geom-survey-adjustment.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52544",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-geom-survey-adjustment.app",
+    "appleId": "6843792100"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-geom-survey-adjustment.app"
+  },
+  "developer": "EqualInformation"
+}

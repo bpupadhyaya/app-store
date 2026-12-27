@@ -1,0 +1,51 @@
+{
+  "slug": "metagenomics-taxonera",
+  "name": "Metagenomics: Taxonera",
+  "subtitle": "Undergraduate: Metagenomics",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise Metagenomics at undergraduate level: sequencing environmental samples, community analysis and more, with Classical and Real-World views.",
+  "longDescription": "A typical task: profiling a gut microbiome sample. That is the sort of problem Taxonera builds Metagenomics skills with, at undergraduate level.\n\nAlongside it, the Classical view gives a textbook-ordered path through sequencing environmental samples, assembly and binning, taxonomic profiling, and community analysis.\n\nAdaptive quizzes return to community analysis and other weak spots until they are secure, and explanations after every answer show the steps.\n\nNot yet released: Taxonera will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "metagenomics",
+    "metagenomics course",
+    "metagenomics practice",
+    "metagenomics quiz",
+    "engineering and science",
+    "undergraduate metagenomics",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "sequencing environmental samples",
+    "assembly and binning",
+    "taxonomic profiling"
+  ],
+  "aliases": [
+    "Metagenomics",
+    "Metagenomics course",
+    "Metagenomics undergraduate",
+    "undergraduate Metagenomics",
+    "Metagenomics study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bioinf-metagenomics-microbiome.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c1c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bioinf-metagenomics-microbiome.app",
+    "appleId": "6843790129"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bioinf-metagenomics-microbiome.app"
+  },
+  "developer": "EqualInformation"
+}

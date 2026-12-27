@@ -1,0 +1,46 @@
+{
+  "slug": "or-modeling-modelsmith",
+  "name": "OR Modeling: Modelsmith",
+  "subtitle": "Model formulation",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to turn a business problem into a model. Model formulation, validation and more.",
+  "longDescription": "Learn to turn a business problem into a model.\n\nExpect questions on model formulation and validation early, then harder mixed problems that pull in solver use and interpretation.\n\nIn Classical view or modeling follows a standard teaching sequence; in Real-World view the same skills appear as practical jobs, starting where you are weakest, such as model formulation. Every answer on validation comes with a full explanation.",
+  "tags": [
+    "or modeling",
+    "modeling",
+    "model formulation",
+    "validation",
+    "solver use",
+    "interpretation",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "OR Modeling",
+    "OR Modeling course",
+    "OR Modeling study",
+    "OR Modeling lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-opres-modeling-practice.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6530ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-opres-modeling-practice.app",
+    "appleId": "6843787530"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-opres-modeling-practice.app"
+  },
+  "developer": "EqualInformation"
+}

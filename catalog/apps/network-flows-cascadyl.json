@@ -1,0 +1,47 @@
+{
+  "slug": "network-flows-cascadyl",
+  "name": "Network Flows: Cascadyl",
+  "subtitle": "Shortest paths",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how goods, data and traffic move through networks, and how to find the cheapest or fastest way. Shortest paths, maximum flow and more.",
+  "longDescription": "Learn how goods, data and traffic move through networks, and how to find the cheapest or fastest way. Solve shortest-path, maximum-flow and minimum-cost-flow problems and see how the same models plan real supply and communication networks.\n\nShort tasks build fluency in shortest paths and maximum flow; longer scenarios combine min-cost flow with network design.\n\nPick Classical for the syllabus order of network Flows or Real-World for applied scenarios involving shortest paths. Either way, quiz results on maximum flow decide what the app serves next, and explanations show every step. A undergraduate introduction to network Flows that adapts to what you answer, with step-by-step explanations after every item.",
+  "tags": [
+    "network flows",
+    "network",
+    "flows",
+    "shortest paths",
+    "maximum flow",
+    "min-cost flow",
+    "network design",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Network Flows",
+    "Network Flows course",
+    "Network Flows study",
+    "Network Flows lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-opres-network-optimization.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30b4",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-opres-network-optimization.app",
+    "appleId": "6843787391"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-opres-network-optimization.app"
+  },
+  "developer": "EqualInformation"
+}

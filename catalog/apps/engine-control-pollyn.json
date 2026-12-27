@@ -1,0 +1,50 @@
+{
+  "slug": "engine-control-pollyn",
+  "name": "Engine Control: Pollyn",
+  "subtitle": "Engine Control quizzes",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how an engine computer reads sensors and trims fuel and spark, and how to interpret performance data.",
+  "longDescription": "Learn how an engine computer reads sensors and trims fuel and spark, and how to interpret performance data. Questions show a fuel-trim reading or sensor graph and ask what fault would produce it.\n\nCore themes are sensor inputs, fuel and spark control and performance data interpretation, each taught step by step in Classical form and then applied in Real-World Engine Control cases.\n\nThe adaptive engine tracks which engine control ideas are secure, repeats the shaky ones and explains each answer thoroughly. Engine Control is pitched at the undergraduate level.",
+  "tags": [
+    "engine control",
+    "automotive technology",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "sensor inputs",
+    "fuel and spark control",
+    "performance data interpretation",
+    "engine control quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Engine Control",
+    "Engine Control course",
+    "Engine Control study app",
+    "Automotive Technology Engine Control"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-auto-engine-performance.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#632cbe",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-auto-engine-performance.app",
+    "appleId": "6843798307"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-auto-engine-performance.app"
+  },
+  "developer": "EqualInformation"
+}

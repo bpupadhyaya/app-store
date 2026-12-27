@@ -1,0 +1,46 @@
+{
+  "slug": "character-ai-behaviortree",
+  "name": "Character AI: Behaviortree",
+  "subtitle": "Smart characters in games",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Design behaviour trees, state machines, pathfinding, utility AI and believable game agents.",
+  "longDescription": "Character AI covers decision making for game agents. You study finite state machines, behaviour trees, utility systems, goal-oriented planning, A-star pathfinding, steering, perception models, difficulty tuning and debugging.\n\nClassical view builds architectures one by one. Real-World view gives design briefs, such as creating guard behaviour that feels fair.\n\nArchitecture choice and pathfinding errors occur. Quizzes adapt, and explanations show traces.",
+  "tags": [
+    "game ai",
+    "behavior trees",
+    "pathfinding",
+    "state machines",
+    "utility ai",
+    "npc",
+    "game design",
+    "interactive media",
+    "graduate"
+  ],
+  "aliases": [
+    "Game Artificial Intelligence",
+    "NPC Behavior Design",
+    "AI for Games"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-game-grad-game-ai-design.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30c4",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-game-grad-game-ai-design.app",
+    "appleId": "6843573701"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-game-grad-game-ai-design.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "microstructure-quotelin",
+  "name": "Microstructure: Quotelin",
+  "subtitle": "Microstructure study",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Graduate market microstructure: order books, liquidity and price discovery.",
+  "longDescription": "Graduate market microstructure: order books, liquidity and price discovery. You compute a bid-ask spread effect.\n\nTopics include order books, liquidity and price discovery. In Microstructure, the Classical view follows the usual teaching order while the Real-World view puts the same ideas into practical situations.\n\nFrequent Microstructure quizzes decide what you see next, and explanations after each item show the reasoning rather than only the answer. Microstructure is pitched at the graduate level. This Microstructure app is an independent study aid and is not affiliated with any licensing or accrediting body.",
+  "tags": [
+    "microstructure",
+    "finance",
+    "graduate course",
+    "study guide",
+    "practice quiz",
+    "order books",
+    "liquidity",
+    "price discovery",
+    "microstructure quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Microstructure",
+    "Microstructure course",
+    "Microstructure study app",
+    "Finance Microstructure"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-fin-grad-market-microstructure.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#53be2c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-fin-grad-market-microstructure.app",
+    "appleId": "6843099115"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-fin-grad-market-microstructure.app"
+  },
+  "developer": "EqualInformation"
+}

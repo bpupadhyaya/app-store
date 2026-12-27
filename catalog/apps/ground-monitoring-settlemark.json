@@ -1,0 +1,52 @@
+{
+  "slug": "ground-monitoring-settlemark",
+  "name": "Ground Monitoring: Settlemark",
+  "subtitle": "Ground Monitoring",
+  "categories": [
+    "civil-engineering",
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise Ground Monitoring at undergraduate level: Monitoring slopes, alarms and more, with Classical and Real-World views.",
+  "longDescription": "Settlemark is a study app on Ground Monitoring, at undergraduate level. Core themes: Monitoring slopes, settlement and groundwater, instruments, data interpretation, and alarms.\n\nTwo views, one subject. Classical lays Ground Monitoring out in conventional order; Real-World drops you into tasks such as interpreting inclinometer readings.\n\nQuestions adapt to your results, so time goes to the topics that need it, and each answer carries a worked explanation.\n\nNot yet released: Settlemark will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "ground monitoring",
+    "ground monitoring course",
+    "ground monitoring practice",
+    "ground monitoring quiz",
+    "engineering and science",
+    "undergraduate ground monitoring",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "monitoring slopes",
+    "settlement and groundwater",
+    "instruments"
+  ],
+  "aliases": [
+    "Ground Monitoring",
+    "Ground Monitoring course",
+    "Ground Monitoring undergraduate",
+    "undergraduate Ground Monitoring",
+    "Ground Monitoring study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-geom-deformation-monitoring.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c55025",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-geom-deformation-monitoring.app",
+    "appleId": "6843791487"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-geom-deformation-monitoring.app"
+  },
+  "developer": "EqualInformation"
+}

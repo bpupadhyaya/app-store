@@ -1,0 +1,52 @@
+{
+  "slug": "network-science-linkgrowth",
+  "name": "Network Science: Linkgrowth",
+  "subtitle": "Undergraduate: Network Science",
+  "categories": [
+    "computer-science",
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise Network Science at undergraduate level: graphs and degree distributions, spreading on networks and more, with Classical and Real-World views.",
+  "longDescription": "Linkgrowth is a study app on Network Science, at undergraduate level. Core themes: graphs and degree distributions, small-world and scale-free models, centrality, and spreading on networks.\n\nTwo views, one subject. Classical lays Network Science out in conventional order; Real-World drops you into tasks such as measuring a network from data.\n\nQuestions adapt to your results, so time goes to the topics that need it, and each answer carries a worked explanation.\n\nLinkgrowth is on its way, free at the core with an optional monthly Plus plan for extra features.",
+  "tags": [
+    "network science",
+    "network science course",
+    "network science practice",
+    "network science quiz",
+    "engineering and science",
+    "undergraduate network science",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "graphs and degree distributions",
+    "centrality",
+    "spreading on networks"
+  ],
+  "aliases": [
+    "Network Science",
+    "Network Science course",
+    "Network Science undergraduate",
+    "undergraduate Network Science",
+    "Network Science study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-appm-network-science.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c551",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-appm-network-science.app",
+    "appleId": "6843789655"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-appm-network-science.app"
+  },
+  "developer": "EqualInformation"
+}

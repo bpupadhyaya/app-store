@@ -1,0 +1,50 @@
+{
+  "slug": "endpoint-security-harvale",
+  "name": "Endpoint Security: Harvale",
+  "subtitle": "Learn Endpoint Security",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study Endpoint security: antivirus, detection and response, patching and device hardening.",
+  "longDescription": "Study Endpoint security: antivirus, detection and response, patching and device hardening. Scenarios choose a response to a flagged workstation.\n\nExpect lessons on antivirus and Endpoint detection and patching, then device hardening. Two views let you take Endpoint Security as a syllabus-style path or as problems framed the way they arise in practice.\n\nQuizzes adjust to your answers, so time goes to the gaps in Endpoint security rather than what you already know; each result is explained in detail. Endpoint Security is pitched at the undergraduate level. This Endpoint Security app is an independent study aid and is not affiliated with any licensing or accrediting body.",
+  "tags": [
+    "endpoint security",
+    "cybersecurity",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "antivirus and endpoint detection",
+    "patching",
+    "device hardening",
+    "endpoint security quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Endpoint Security",
+    "Endpoint Security course",
+    "Endpoint Security study app",
+    "Cybersecurity Endpoint Security"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cybt-endpoint-security.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7d2cbe",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cybt-endpoint-security.app",
+    "appleId": "6843801054"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cybt-endpoint-security.app"
+  },
+  "developer": "EqualInformation"
+}

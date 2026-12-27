@@ -1,0 +1,50 @@
+{
+  "slug": "volatility-exotics-skewmere",
+  "name": "Volatility Exotics: Skewmere",
+  "subtitle": "Volatility Exotics quizzes",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Graduate exotic options: barrier and Asian options, stochastic volatility and calibration.",
+  "longDescription": "Graduate exotic options: barrier and Asian options, stochastic volatility and calibration. You price a barrier option.\n\nBarrier and asian options comes first, followed by stochastic volatility and calibration. Classical Volatility Exotics lessons keep a textbook order; Real-World cases reuse the ideas in realistic settings.\n\nThe adaptive engine tracks which volatility Exotics ideas are secure, repeats the shaky ones and explains each answer thoroughly. Volatility Exotics is pitched at the graduate level. This Volatility Exotics app is an independent study aid and is not affiliated with any licensing or accrediting body.",
+  "tags": [
+    "volatility exotics",
+    "finance",
+    "graduate course",
+    "study guide",
+    "practice quiz",
+    "barrier and asian options",
+    "stochastic volatility",
+    "calibration",
+    "volatility exotics quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Volatility Exotics",
+    "Volatility Exotics course",
+    "Volatility Exotics study app",
+    "Finance Volatility Exotics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-fin-grad-volatility-exotics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a2be2c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-fin-grad-volatility-exotics.app",
+    "appleId": "6843101147"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-fin-grad-volatility-exotics.app"
+  },
+  "developer": "EqualInformation"
+}

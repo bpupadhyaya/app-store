@@ -1,0 +1,51 @@
+{
+  "slug": "reactor-physics-kefflo",
+  "name": "Reactor Physics: Kefflo",
+  "subtitle": "Undergraduate: Reactor Physics",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Kefflo: study Reactor Physics at undergraduate level through tasks such as computing a four-factor result, or in classical syllabus order, with adaptive.",
+  "longDescription": "Kefflo is a study app on Reactor Physics, at undergraduate level. Core themes: neutron life cycle, moderation, criticality, cross sections, and multiplication.\n\nTwo views, one subject. Classical lays Reactor Physics out in conventional order; Real-World drops you into tasks such as computing a four-factor result.\n\nQuestions adapt to your results, so time goes to the topics that need it, and each answer carries a worked explanation.\n\nNot yet released: Kefflo will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "reactor physics",
+    "reactor physics course",
+    "reactor physics practice",
+    "reactor physics quiz",
+    "nuclear engineering",
+    "undergraduate reactor physics",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "neutron life cycle",
+    "moderation",
+    "criticality"
+  ],
+  "aliases": [
+    "Reactor Physics",
+    "Reactor Physics course",
+    "Reactor Physics undergraduate",
+    "undergraduate Reactor Physics",
+    "Reactor Physics study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nuc-reactor-physics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52547",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nuc-reactor-physics.app",
+    "appleId": "6842663176"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nuc-reactor-physics.app"
+  },
+  "developer": "EqualInformation"
+}

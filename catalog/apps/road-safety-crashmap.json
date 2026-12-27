@@ -1,0 +1,51 @@
+{
+  "slug": "road-safety-crashmap",
+  "name": "Road Safety: Crashmap",
+  "subtitle": "Undergraduate: Road Safety",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Road Safety at undergraduate level: crash causes, countermeasures, black spots, audits, and speed management. Adaptive quizzes with full explanations.",
+  "longDescription": "Crashmap is a study app on Road Safety, at undergraduate level. Core themes: crash causes, countermeasures, black spots, audits, and speed management.\n\nTwo views, one subject. Classical lays Road Safety out in conventional order; Real-World drops you into tasks such as auditing a hazardous junction.\n\nQuestions adapt to your results, so time goes to the topics that need it, and each answer carries a worked explanation.\n\nCrashmap is on its way, free at the core with an optional monthly Plus plan for extra features.",
+  "tags": [
+    "road safety",
+    "road safety course",
+    "road safety practice",
+    "road safety quiz",
+    "engineering and science",
+    "undergraduate road safety",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "crash causes",
+    "countermeasures",
+    "black spots"
+  ],
+  "aliases": [
+    "Road Safety",
+    "Road Safety course",
+    "Road Safety undergraduate",
+    "undergraduate Road Safety",
+    "Road Safety study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-transp-transportation-safety.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52f25",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-transp-transportation-safety.app",
+    "appleId": "6843797504"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-transp-transportation-safety.app"
+  },
+  "developer": "EqualInformation"
+}

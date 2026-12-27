@@ -1,0 +1,51 @@
+{
+  "slug": "fin-inclusion-thriftwell",
+  "name": "Fin Inclusion: Thriftwell",
+  "subtitle": "Undergraduate: Fin Inclusion",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Thriftwell: study Fin Inclusion at undergraduate level through tasks such as designing a savings product for rural clients, or in classical syllabus order.",
+  "longDescription": "Thriftwell teaches Fin Inclusion at undergraduate level. The material covers savings, credit, mobile banking, microfinance debates, and who remains excluded from formal finance.\n\nClassical view walks through Fin Inclusion in textbook order. Real-World view turns the same material into situations such as designing a savings product for rural clients.\n\nShort adaptive quizzes check each idea, and every answer, right or wrong, is followed by a full explanation. When who remains excluded from formal finance proves tricky, more practice on it comes back until it is secure.\n\nThriftwell is on its way, free at the core with an optional monthly Plus plan for extra features.",
+  "tags": [
+    "fin inclusion",
+    "fin inclusion course",
+    "fin inclusion practice",
+    "fin inclusion quiz",
+    "development studies",
+    "undergraduate fin inclusion",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "savings",
+    "credit",
+    "mobile banking"
+  ],
+  "aliases": [
+    "Fin Inclusion",
+    "Fin Inclusion course",
+    "Fin Inclusion undergraduate",
+    "undergraduate Fin Inclusion",
+    "Fin Inclusion study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-devs-financial-inclusion.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c53225",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-devs-financial-inclusion.app",
+    "appleId": "6843801691"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-devs-financial-inclusion.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "stochastic-numerics-wienerup",
+  "name": "Stochastic Numerics: Wienerup",
+  "subtitle": "Graduate: Stochastic Numerics",
+  "categories": [
+    "statistics-data",
+    "engineering-practice",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Practise Stochastic Numerics at graduate level: stochastic differential equations, simulation and more, with Classical and Real-World views.",
+  "longDescription": "Stochastic Numerics is the focus of Wienerup, written at graduate level. Expect practice on stochastic differential equations, Euler-Maruyama, convergence, and simulation.\n\nThe Real-World view frames the work around tasks such as simulating a diffusion. The Classical view keeps to the familiar order of a syllabus.\n\nQuizzes adapt as you go, spending time where you are weakest, and each one ends with explanations that show how an answer is reached.\n\nComing soon, Wienerup keeps its core free and offers Plus as an optional monthly subscription.",
+  "tags": [
+    "stochastic numerics",
+    "stochastic numerics course",
+    "stochastic numerics practice",
+    "stochastic numerics quiz",
+    "engineering and science",
+    "graduate stochastic numerics",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "euler-maruyama",
+    "convergence",
+    "simulation"
+  ],
+  "aliases": [
+    "Stochastic Numerics",
+    "Stochastic Numerics course",
+    "Stochastic Numerics graduate",
+    "graduate Stochastic Numerics",
+    "Stochastic Numerics study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-appm-grad-sde-numerics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c5256d",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-appm-grad-sde-numerics.app",
+    "appleId": "6843789241"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-appm-grad-sde-numerics.app"
+  },
+  "developer": "EqualInformation"
+}

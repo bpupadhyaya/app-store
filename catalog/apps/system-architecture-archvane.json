@@ -1,0 +1,51 @@
+{
+  "slug": "system-architecture-archvane",
+  "name": "System Architecture: Archvane",
+  "subtitle": "System Architecture",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise System Architecture at undergraduate level: designing system architecture, evaluating alternatives and more, with Classical and Real-World views.",
+  "longDescription": "Archvane teaches System Architecture at undergraduate level. The material covers designing system architecture, decomposition, interfaces, modularity, and evaluating alternatives.\n\nClassical view walks through System Architecture in textbook order. Real-World view turns the same material into situations such as comparing two architectures.\n\nShort adaptive quizzes check each idea, and every answer, right or wrong, is followed by a full explanation. When evaluating alternatives proves tricky, more practice on it comes back until it is secure.\n\nArchvane is on its way, free at the core with an optional monthly Plus plan for extra features.",
+  "tags": [
+    "system architecture",
+    "system architecture course",
+    "system architecture practice",
+    "system architecture quiz",
+    "engineering and science",
+    "undergraduate system architecture",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "designing system architecture",
+    "decomposition",
+    "interfaces"
+  ],
+  "aliases": [
+    "System Architecture",
+    "System Architecture course",
+    "System Architecture undergraduate",
+    "undergraduate System Architecture",
+    "System Architecture study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-syse-system-architecture.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c5ac",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-syse-system-architecture.app",
+    "appleId": "6843796448"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-syse-system-architecture.app"
+  },
+  "developer": "EqualInformation"
+}

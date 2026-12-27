@@ -1,0 +1,51 @@
+{
+  "slug": "cheminformatics-smilesly",
+  "name": "Cheminformatics: Smilesly",
+  "subtitle": "Undergraduate: Cheminformatics",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn Cheminformatics at undergraduate level with adaptive quizzes and explained answers: searching a compound library.",
+  "longDescription": "Cheminformatics at undergraduate level, from representing molecules in software onward: Smilesly gives you lessons, practice and quizzes in one place.\n\nYou can study it two ways. In the Classical view, topics run in syllabus order. In the Real-World view, you meet them in tasks such as searching a compound library.\n\nEach quiz answer unlocks a step-by-step explanation, and the next set of questions leans toward whatever you got wrong. The list of topics includes representing molecules in software, fingerprints, similarity, QSAR, and databases.\n\nSmilesly is on its way, free at the core with an optional monthly Plus plan for extra features.",
+  "tags": [
+    "cheminformatics",
+    "cheminformatics course",
+    "cheminformatics practice",
+    "cheminformatics quiz",
+    "engineering and science",
+    "undergraduate cheminformatics",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "fingerprints",
+    "similarity",
+    "qsar"
+  ],
+  "aliases": [
+    "Cheminformatics",
+    "Cheminformatics course",
+    "Cheminformatics undergraduate",
+    "undergraduate Cheminformatics",
+    "Cheminformatics study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bioinf-cheminformatics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c57d25",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bioinf-cheminformatics.app",
+    "appleId": "6843790075"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bioinf-cheminformatics.app"
+  },
+  "developer": "EqualInformation"
+}

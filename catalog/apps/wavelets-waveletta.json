@@ -1,0 +1,51 @@
+{
+  "slug": "wavelets-waveletta",
+  "name": "Wavelets: Waveletta",
+  "subtitle": "Undergraduate: Wavelets",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Waveletta: study Wavelets at undergraduate level through tasks such as denoising a signal, or in classical syllabus order, with adaptive quizzes.",
+  "longDescription": "Waveletta is a study app on Wavelets, at undergraduate level. Core themes: wavelet transforms, multiresolution analysis, denoising, compression, and applications.\n\nTwo views, one subject. Classical lays Wavelets out in conventional order; Real-World drops you into tasks such as denoising a signal.\n\nQuestions adapt to your results, so time goes to the topics that need it, and each answer carries a worked explanation.\n\nWaveletta is coming soon. The core will be free to use, with an optional monthly Plus subscription adding more.",
+  "tags": [
+    "wavelets",
+    "wavelets course",
+    "wavelets practice",
+    "wavelets quiz",
+    "engineering and science",
+    "undergraduate wavelets",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "wavelet transforms",
+    "multiresolution analysis",
+    "denoising"
+  ],
+  "aliases": [
+    "Wavelets",
+    "Wavelets course",
+    "Wavelets undergraduate",
+    "undergraduate Wavelets",
+    "Wavelets study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-appm-wavelets-multiscale.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c53b25",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-appm-wavelets-multiscale.app",
+    "appleId": "6843789638"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-appm-wavelets-multiscale.app"
+  },
+  "developer": "EqualInformation"
+}

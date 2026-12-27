@@ -1,0 +1,47 @@
+{
+  "slug": "project-scheduling-critwick",
+  "name": "Project Scheduling: Critwick",
+  "subtitle": "Critical path and Gantt charts",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to schedule work against time. Critical path, Gantt charts and more.",
+  "longDescription": "Learn to schedule work against time. Find the critical path, draw Gantt charts, level resources and handle delays.\n\nEach unit starts from a concrete problem about critical path, then widens to Gantt charts, resource levelling and delays.\n\nClassical view gives a structured path through project Scheduling. Real-World view poses realistic problems, weakest topics first, perhaps critical path before Gantt charts. Quizzes and explanations adjust to what you already know about project Scheduling.",
+  "tags": [
+    "project scheduling",
+    "project",
+    "scheduling",
+    "critical path",
+    "gantt charts",
+    "resource levelling",
+    "delays",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Project Scheduling",
+    "Project Scheduling course",
+    "Project Scheduling study",
+    "Project Scheduling lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pjm-project-scheduling.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#263cd8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pjm-project-scheduling.app",
+    "appleId": "6843788432"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pjm-project-scheduling.app"
+  },
+  "developer": "EqualInformation"
+}

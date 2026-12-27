@@ -1,0 +1,47 @@
+{
+  "slug": "integer-programming-branchoro",
+  "name": "Integer Programming: Branchoro",
+  "subtitle": "Binary variables",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to model yes-or-no decisions. Binary variables, cutting planes and more.",
+  "longDescription": "Learn to model yes-or-no decisions.\n\nEach unit starts from a concrete problem about binary variables, then widens to cutting planes, branch and bound and scheduling.\n\nClassical view gives a structured path through integer Programming. Real-World view poses realistic problems, weakest topics first, perhaps binary variables before cutting planes. Quizzes and explanations adjust to what you already know about integer Programming.",
+  "tags": [
+    "integer programming",
+    "integer",
+    "programming",
+    "binary variables",
+    "cutting planes",
+    "branch and bound",
+    "scheduling",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Integer Programming",
+    "Integer Programming course",
+    "Integer Programming study",
+    "Integer Programming lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-opres-integer-programming.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c226d8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-opres-integer-programming.app",
+    "appleId": "6843787295"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-opres-integer-programming.app"
+  },
+  "developer": "EqualInformation"
+}

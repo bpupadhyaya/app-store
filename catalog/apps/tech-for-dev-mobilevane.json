@@ -1,0 +1,51 @@
+{
+  "slug": "tech-for-dev-mobilevane",
+  "name": "Tech for Dev: Mobilevane",
+  "subtitle": "Undergraduate: Tech for Dev",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Mobilevane: study Tech for Dev at undergraduate level through tasks such as assessing a mobile health app rollout, or in classical syllabus order, with.",
+  "longDescription": "Mobilevane teaches Tech for Dev at undergraduate level. The material covers mobile phones, digital identity, e-government, and appropriate technology for low-income settings.\n\nClassical view walks through Tech for Dev in textbook order. Real-World view turns the same material into situations such as assessing a mobile health app rollout.\n\nShort adaptive quizzes check each idea, and every answer, right or wrong, is followed by a full explanation. When appropriate technology for low-income settings proves tricky, more practice on it comes back until it is secure.\n\nNot yet released: Mobilevane will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "tech for dev",
+    "tech for dev course",
+    "tech for dev practice",
+    "tech for dev quiz",
+    "development studies",
+    "undergraduate tech for dev",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "mobile phones",
+    "digital identity",
+    "e-government"
+  ],
+  "aliases": [
+    "Tech for Dev",
+    "Tech for Dev course",
+    "Tech for Dev undergraduate",
+    "undergraduate Tech for Dev",
+    "Tech for Dev study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-devs-ict4d.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c525ac",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-devs-ict4d.app",
+    "appleId": "6843801943"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-devs-ict4d.app"
+  },
+  "developer": "EqualInformation"
+}

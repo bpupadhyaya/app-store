@@ -1,0 +1,47 @@
+{
+  "slug": "robust-optimization-hedgefold",
+  "name": "Robust Optimization: Hedgefold",
+  "subtitle": "Uncertainty sets",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to optimise for the worst case. Uncertainty sets, worst-case design and more.",
+  "longDescription": "Learn to optimise for the worst case. Define uncertainty sets, design for worst-case outcomes and use tractable reformulations.\n\nTopics include uncertainty sets, worst-case design and tractable forms, with applications as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in robust optimization. A slip on uncertainty sets returns as targeted practice, and you can read a complete explanation for every robust optimization item in either the Classical or the Real-World view, including worst-case design. A graduate introduction to robust optimization that adapts to what you answer, with step-by-step explanations after every item.",
+  "tags": [
+    "robust optimization",
+    "robust",
+    "optimization",
+    "uncertainty sets",
+    "worst-case design",
+    "tractable forms",
+    "applications",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Robust Optimization",
+    "Robust Optimization course",
+    "Robust Optimization study",
+    "Robust Optimization lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-opres-grad-robust-optimization.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3dce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-opres-grad-robust-optimization.app",
+    "appleId": "6843787066"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-opres-grad-robust-optimization.app"
+  },
+  "developer": "EqualInformation"
+}

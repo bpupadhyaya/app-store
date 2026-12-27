@@ -1,0 +1,47 @@
+{
+  "slug": "combinatorial-optim-polytopa",
+  "name": "Combinatorial Optim: Polytopa",
+  "subtitle": "Graph problems and cuts",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study optimisation over discrete structures such as graphs and sets. Graph problems, cuts and more.",
+  "longDescription": "Study optimisation over discrete structures such as graphs and sets. Work on cuts, graph problems and approximation algorithms with proofs and heuristics.\n\nShort tasks build fluency in graph problems and cuts; longer scenarios combine heuristics with approximation.\n\nPick Classical for the syllabus order of combinatorial Optim or Real-World for applied scenarios involving graph problems. Either way, quiz results on cuts decide what the app serves next, and explanations show every step.",
+  "tags": [
+    "combinatorial optim",
+    "combinatorial",
+    "optim",
+    "graph problems",
+    "cuts",
+    "heuristics",
+    "approximation",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Combinatorial Optim",
+    "Combinatorial Optim course",
+    "Combinatorial Optim study",
+    "Combinatorial Optim lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-opres-grad-combinatorial-optimization.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce307f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-opres-grad-combinatorial-optimization.app",
+    "appleId": "6843787225"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-opres-grad-combinatorial-optimization.app"
+  },
+  "developer": "EqualInformation"
+}

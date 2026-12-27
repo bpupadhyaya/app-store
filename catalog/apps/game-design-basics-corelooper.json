@@ -1,0 +1,46 @@
+{
+  "slug": "game-design-basics-corelooper",
+  "name": "Game Design Basics: Corelooper",
+  "subtitle": "Core loops and prototypes",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn game design Basics: core loop, player goals, prototyping, rules, playtesting and iteration.",
+  "longDescription": "Game design Basics is the starting point for designing playable games. Learners define core loops and player goals, write rules, create paper prototypes, design levels and challenge curves, shape feedback and player motivation, run playtests and iterate on what they find.\n\nA typical scenario: you paper-prototype a small puzzle game, run a playtest and decide what to change after players stall at one step.\n\nBeginners add features before the core loop is fun, and confuse what they enjoy with what players need.",
+  "tags": [
+    "game design",
+    "core loop",
+    "prototyping",
+    "playtesting",
+    "level design",
+    "player motivation",
+    "rules",
+    "interactive media",
+    "undergraduate"
+  ],
+  "aliases": [
+    "game design fundamentals",
+    "intro to game design",
+    "designing games"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-game-game-design-intro.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#41ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-game-game-design-intro.app",
+    "appleId": "6843573416"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-game-game-design-intro.app"
+  },
+  "developer": "EqualInformation"
+}

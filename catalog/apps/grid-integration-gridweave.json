@@ -1,0 +1,52 @@
+{
+  "slug": "grid-integration-gridweave",
+  "name": "Grid Integration: Gridweave",
+  "subtitle": "Grid Integration",
+  "categories": [
+    "electrical-engineering",
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise Grid Integration at undergraduate level: connecting renewables to the grid, storage and more, with Classical and Real-World views.",
+  "longDescription": "A typical task: assessing a wind farm connection. That is the sort of problem Gridweave builds Grid Integration skills with, at undergraduate level.\n\nAlongside it, the Classical view gives a textbook-ordered path through connecting renewables to the grid, grid codes, inverters, curtailment, and storage.\n\nAdaptive quizzes return to storage and other weak spots until they are secure, and explanations after every answer show the steps.\n\nNot yet released: Gridweave will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "grid integration",
+    "grid integration course",
+    "grid integration practice",
+    "grid integration quiz",
+    "engineering and science",
+    "undergraduate grid integration",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "grid codes",
+    "inverters",
+    "curtailment"
+  ],
+  "aliases": [
+    "Grid Integration",
+    "Grid Integration course",
+    "Grid Integration undergraduate",
+    "undergraduate Grid Integration",
+    "Grid Integration study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-renew-renewable-grid-integration.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7725c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-renew-renewable-grid-integration.app",
+    "appleId": "6843795620"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-renew-renewable-grid-integration.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "metaheuristics-annealwick",
+  "name": "Metaheuristics: Annealwick",
+  "subtitle": "Local search",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn general-purpose search methods for hard problems. Local search, genetic algorithms and more.",
+  "longDescription": "Learn general-purpose search methods for hard problems. Practise local search, genetic algorithms, simulated annealing and tabu search.\n\nEach unit starts from a concrete problem about local search, then widens to genetic algorithms, annealing and tabu search.\n\nClassical view gives a structured path through Metaheuristics. Real-World view poses realistic problems, weakest topics first, perhaps local search before genetic algorithms. Quizzes and explanations adjust to what you already know about Metaheuristics.",
+  "tags": [
+    "metaheuristics",
+    "local search",
+    "genetic algorithms",
+    "annealing",
+    "tabu search",
+    "undergraduate course",
+    "adaptive learning",
+    "practice quizzes"
+  ],
+  "aliases": [
+    "Metaheuristics",
+    "Metaheuristics course",
+    "Metaheuristics study",
+    "Metaheuristics lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-opres-metaheuristics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4b26d8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-opres-metaheuristics.app",
+    "appleId": "6843787524"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-opres-metaheuristics.app"
+  },
+  "developer": "EqualInformation"
+}

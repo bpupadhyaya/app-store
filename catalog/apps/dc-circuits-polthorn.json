@@ -1,0 +1,50 @@
+{
+  "slug": "dc-circuits-polthorn",
+  "name": "DC Circuits: Polthorn",
+  "subtitle": "DC Circuits quizzes",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn DC Circuits: Ohm's law, series and parallel networks and Kirchhoff's rules.",
+  "longDescription": "Learn DC Circuits: Ohm's law, series and parallel networks and Kirchhoff's rules. Solve for a missing voltage or current in a network.\n\nExpect lessons on Ohm's law and series and parallel networks, then Kirchhoff's rules. Two views let you take DC Circuits as a syllabus-style path or as problems framed the way they arise in practice.\n\nThe adaptive engine tracks which dc Circuits ideas are secure, repeats the shaky ones and explains each answer thoroughly. DC Circuits is pitched at the undergraduate level. This DC Circuits app is an independent study aid and is not affiliated with any licensing or accrediting body.",
+  "tags": [
+    "dc circuits",
+    "electrical trades",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "ohm's law",
+    "series and parallel networks",
+    "kirchhoff's rules",
+    "dc circuits quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "DC Circuits",
+    "DC Circuits course",
+    "DC Circuits study app",
+    "Electrical Trades DC Circuits"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-elec-dc-circuits.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#be2c3c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-elec-dc-circuits.app",
+    "appleId": "6843803625"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-elec-dc-circuits.app"
+  },
+  "developer": "EqualInformation"
+}

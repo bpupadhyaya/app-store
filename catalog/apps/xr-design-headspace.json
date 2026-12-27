@@ -1,0 +1,47 @@
+{
+  "slug": "xr-design-headspace",
+  "name": "XR Design: Headspace",
+  "subtitle": "Designing for immersive worlds",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Design VR and AR experiences that feel comfortable and clear. Topics include presence, locomotion, motion sickness, spatial interfaces, interaction design.",
+  "longDescription": "At undergraduate level: Design VR and AR experiences that feel comfortable and clear. Topics include presence, locomotion, motion sickness, spatial interfaces, interaction design, 3D audio, prototyping and testing.\n\nIn Classical view the study order proceeds from human factors to interaction design and prototyping. In Real-World view you work from practice instead: you redesign a teleport mechanic to cut discomfort for first-time users.\n\nAdaptive quizzes notice where you slip, such as designing for a flat screen, and ignoring comfort and frame rate, and link straight to short remediation before moving on.",
+  "tags": [
+    "virtual reality",
+    "augmented reality",
+    "xr design",
+    "interaction design",
+    "presence",
+    "motion sickness",
+    "spatial interface",
+    "game design",
+    "undergraduate"
+  ],
+  "aliases": [
+    "XR design",
+    "VR and AR design",
+    "immersive design",
+    "mixed reality design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-game-virtual-reality-design.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ceb6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-game-virtual-reality-design.app",
+    "appleId": "6843573609"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-game-virtual-reality-design.app"
+  },
+  "developer": "EqualInformation"
+}

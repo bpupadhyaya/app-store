@@ -1,0 +1,47 @@
+{
+  "slug": "analytics-research-thesisfold",
+  "name": "Analytics Research: Thesisfold",
+  "subtitle": "Study design",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Practise the full cycle of an analytics study. Study design, data pipelines and more.",
+  "longDescription": "Practise the full cycle of an analytics study. Design the study, build the data pipeline, report findings and make the work reproducible.\n\nThe syllabus-style path runs from study design through data pipelines to findings, finishing with reproducibility.\n\nBoth views of analytics research are adaptive. Do well on study design and the app moves on; struggle with data pipelines and it builds a short remedial path with worked explanations before you continue. This is a graduate subject app for analytics research: lessons, practice and quizzes with full explanations, in the Classical and Real-World views.",
+  "tags": [
+    "analytics research",
+    "analytics",
+    "research",
+    "study design",
+    "data pipelines",
+    "findings",
+    "reproducibility",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Analytics Research",
+    "Analytics Research course",
+    "Analytics Research study",
+    "Analytics Research lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-banal-grad-analytics-research.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4bd826",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-banal-grad-analytics-research.app",
+    "appleId": "6843787690"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-banal-grad-analytics-research.app"
+  },
+  "developer": "EqualInformation"
+}

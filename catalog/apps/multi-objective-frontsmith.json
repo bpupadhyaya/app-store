@@ -1,0 +1,46 @@
+{
+  "slug": "multi-objective-frontsmith",
+  "name": "Multi-Objective: Frontsmith",
+  "subtitle": "Pareto fronts",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to decide when goals conflict. Pareto fronts, weighted goals and more.",
+  "longDescription": "Learn to decide when goals conflict. Draw Pareto fronts, weight objectives, explore trade-offs and apply evolutionary search.\n\nTopics include Pareto fronts, weighted goals and trade-offs, with evolutionary methods as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in multi-objective. A slip on Pareto fronts returns as targeted practice, and you can read a complete explanation for every multi-objective item in either the Classical or the Real-World view, including weighted goals. A graduate introduction to multi-objective that adapts to what you answer, with step-by-step explanations after every item.",
+  "tags": [
+    "multi-objective",
+    "pareto fronts",
+    "weighted goals",
+    "trade-offs",
+    "evolutionary methods",
+    "graduate course",
+    "adaptive learning",
+    "practice quizzes"
+  ],
+  "aliases": [
+    "Multi-Objective",
+    "Multi-Objective course",
+    "Multi-Objective study",
+    "Multi-Objective lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-opres-grad-multiobjective.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#65ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-opres-grad-multiobjective.app",
+    "appleId": "6843786980"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-opres-grad-multiobjective.app"
+  },
+  "developer": "EqualInformation"
+}

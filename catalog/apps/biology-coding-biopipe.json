@@ -1,0 +1,51 @@
+{
+  "slug": "biology-coding-biopipe",
+  "name": "Biology Coding: Biopipe",
+  "subtitle": "Undergraduate: Biology Coding",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn Biology Coding at undergraduate level with adaptive quizzes and explained answers: automating a sequence analysis.",
+  "longDescription": "What does Biopipe cover? Programming for biologists, data wrangling, scripts and pipelines, and reproducibility. All of it is Biology Coding at undergraduate level.\n\nLearning happens through two views: Classical for a structured, syllabus-style run, and Real-World for scenarios like automating a sequence analysis.\n\nQuiz results steer the lessons. Anything you miss comes back in a different form, and every answer comes with an explanation you can read at your own pace.\n\nComing soon, Biopipe keeps its core free and offers Plus as an optional monthly subscription.",
+  "tags": [
+    "biology coding",
+    "biology coding course",
+    "biology coding practice",
+    "biology coding quiz",
+    "engineering and science",
+    "undergraduate biology coding",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "programming for biologists",
+    "data wrangling",
+    "scripts and pipelines"
+  ],
+  "aliases": [
+    "Biology Coding",
+    "Biology Coding course",
+    "Biology Coding undergraduate",
+    "undergraduate Biology Coding",
+    "Biology Coding study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bioinf-bio-data-programming.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4225c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bioinf-bio-data-programming.app",
+    "appleId": "6843789932"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bioinf-bio-data-programming.app"
+  },
+  "developer": "EqualInformation"
+}

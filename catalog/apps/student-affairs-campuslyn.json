@@ -1,0 +1,51 @@
+{
+  "slug": "student-affairs-campuslyn",
+  "name": "Student Affairs: Campuslyn",
+  "subtitle": "Undergraduate: Student Affairs",
+  "categories": [
+    "education-teaching",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn Student Affairs at undergraduate level with adaptive quizzes and explained answers: designing a first-week programme.",
+  "longDescription": "Campuslyn is a study app on Student Affairs, at undergraduate level. Core themes: the structure of student Affairs: housing, orientation, counselling, conduct and student activities.\n\nTwo views, one subject. Classical lays Student Affairs out in conventional order; Real-World drops you into tasks such as designing a first-week programme.\n\nQuestions adapt to your results, so time goes to the topics that need it, and each answer carries a worked explanation.\n\nNot yet released: Campuslyn will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "student affairs",
+    "student affairs course",
+    "student affairs practice",
+    "student affairs quiz",
+    "higher education and student affairs",
+    "undergraduate student affairs",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "housing",
+    "orientation",
+    "counselling"
+  ],
+  "aliases": [
+    "Student Affairs",
+    "Student Affairs course",
+    "Student Affairs undergraduate",
+    "undergraduate Student Affairs",
+    "Student Affairs study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-hied-student-affairs-intro.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c558",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-hied-student-affairs-intro.app",
+    "appleId": "6843806565"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-hied-student-affairs-intro.app"
+  },
+  "developer": "EqualInformation"
+}

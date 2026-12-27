@@ -1,0 +1,47 @@
+{
+  "slug": "stochastic-programs-scenaro",
+  "name": "Stochastic Programs: Scenaro",
+  "subtitle": "Two-stage models and recourse",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to optimise under uncertainty with scenarios. Two-stage models, recourse and more.",
+  "longDescription": "Learn to optimise under uncertainty with scenarios. Build two-stage models with recourse and use sampling to solve them.\n\nExpect questions on two-stage models and recourse early, then harder mixed problems that pull in scenarios and sampling.\n\nIn Classical view stochastic Programs follows a standard teaching sequence; in Real-World view the same skills appear as practical jobs, starting where you are weakest, such as two-stage models. Every answer on recourse comes with a full explanation.",
+  "tags": [
+    "stochastic programs",
+    "stochastic",
+    "programs",
+    "two-stage models",
+    "recourse",
+    "scenarios",
+    "sampling",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Stochastic Programs",
+    "Stochastic Programs course",
+    "Stochastic Programs study",
+    "Stochastic Programs lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-opres-grad-stochastic-programming.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30cece",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-opres-grad-stochastic-programming.app",
+    "appleId": "6843787073"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-opres-grad-stochastic-programming.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "computational-finance-quadrix",
+  "name": "Computational Finance: Quadrix",
+  "subtitle": "Computational Finance quizzes",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn computational finance: numerical methods, Monte Carlo and option pricing.",
+  "longDescription": "Learn computational finance: numerical methods, Monte Carlo and option pricing. You price an option by simulation.\n\nStart with numerical methods, move through Monte Carlo, and finish with option pricing. Study Computational Finance in the Classical order or switch to Real-World problems at any point.\n\nThe adaptive engine tracks which computational finance ideas are secure, repeats the shaky ones and explains each answer thoroughly. Computational Finance is pitched at the undergraduate level. This Computational Finance app is an independent study aid and is not affiliated with any licensing or accrediting body.",
+  "tags": [
+    "computational finance",
+    "finance",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "numerical methods",
+    "monte carlo",
+    "option pricing",
+    "computational finance quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Computational Finance",
+    "Computational Finance course",
+    "Computational Finance study app",
+    "Computational Finance review"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-fin-computational-finance.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#902cbe",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-fin-computational-finance.app",
+    "appleId": "6843097233"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-fin-computational-finance.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "adv-game-design-metagame",
+  "name": "Adv Game Design: Metagame",
+  "subtitle": "Systems and Meaning in Games",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Practise systemic design, balance, economies, player psychology and playtest analysis. Quizzes explain every answer.",
+  "longDescription": "Advanced game design looks at how rules produce play and meaning. Graduate learners cover game systems and feedback loops, balance, economies, difficulty curves, player motivation, narrative and mechanics, prototyping and structured playtesting.\n\nStudy in syllabus sequence with Classical view, moving from frameworks and analysis, then systems and balance, then production and evaluation. Real-World view instead sets practical cases: you analyse playtest data to adjust an economy that lets players progress too quickly.\n\nSince tuning by feel without data, mixing mechanics with theme, and ignoring emergent behaviour in rule interactions are common sticking points, the app tests often, steers you to targeted review on weak spots, and explains every answer step by step.",
+  "tags": [
+    "game design",
+    "game systems",
+    "balance",
+    "game economy",
+    "player psychology",
+    "playtesting",
+    "prototyping",
+    "interactive media",
+    "mechanics",
+    "graduate"
+  ],
+  "aliases": [
+    "Game Design Theory",
+    "Systems Design for Games",
+    "Advanced Game Design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-game-grad-advanced-game-design.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce306a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-game-grad-advanced-game-design.app",
+    "appleId": "6843573309"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-game-grad-advanced-game-design.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "general-medical-wellscan",
+  "name": "General Medical: Wellscan",
+  "subtitle": "General Medical study",
+  "categories": [
+    "health-medicine",
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn common illnesses in athletes alongside vital signs; adaptive questions in General Medical find your weak spots and revisit them.",
+  "longDescription": "Made for undergraduate-level students, this app covers common illnesses in athletes, vital signs, referral and clinical screening and common illnesses in athletes.\n\nLessons on common illnesses in athletes and vital signs are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on referral and clinical screening turns into something you can learn from.\n\nTwo ways to study vital signs: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to vital signs if that is where you need it.",
+  "tags": [
+    "general medical",
+    "athletic training",
+    "common illnesses in",
+    "vital signs",
+    "referral and clinical",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "General Medical course",
+    "Athletic Training General Medical",
+    "General Medical for beginners",
+    "General Medical revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-atr-general-medical-conditions.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8630ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-atr-general-medical-conditions.app",
+    "appleId": "6843782584"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-atr-general-medical-conditions.app"
+  },
+  "developer": "EqualInformation"
+}

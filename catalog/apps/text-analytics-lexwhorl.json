@@ -1,0 +1,47 @@
+{
+  "slug": "text-analytics-lexwhorl",
+  "name": "Text Analytics: Lexwhorl",
+  "subtitle": "Tokenisation and sentiment",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to extract meaning from text. Tokenisation, sentiment and more.",
+  "longDescription": "Learn to extract meaning from text.\n\nExpect questions on tokenisation and sentiment early, then harder mixed problems that pull in topic models and classification.\n\nIn Classical view text analytics follows a standard teaching sequence; in Real-World view the same skills appear as practical jobs, starting where you are weakest, such as tokenisation. Every answer on sentiment comes with a full explanation. A undergraduate introduction to text analytics that adapts to what you answer, with step-by-step explanations after every item.",
+  "tags": [
+    "text analytics",
+    "text",
+    "analytics",
+    "tokenisation",
+    "sentiment",
+    "topic models",
+    "classification",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Text Analytics",
+    "Text Analytics course",
+    "Text Analytics study",
+    "Text Analytics lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-banal-text-analytics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3064ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-banal-text-analytics.app",
+    "appleId": "6843787843"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-banal-text-analytics.app"
+  },
+  "developer": "EqualInformation"
+}

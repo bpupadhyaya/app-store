@@ -1,0 +1,47 @@
+{
+  "slug": "exam-measures-goniolark",
+  "name": "Exam Measures: Goniolark",
+  "subtitle": "Exam Measures · Undergraduate",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise goniometry and manual muscle testing with adaptive quizzes and full explanations in Exam Measures.",
+  "longDescription": "Exam Measures is a study app for undergraduate-level students. You practise goniometry, manual muscle testing and special tests, with questions that become harder or easier as the app learns where you are strong and where you slip.\n\nIn the Classical view the material follows a familiar syllabus order, so the syllabus order puts goniometry ahead of structured physical examination. The Real-World view instead sets problems the way they turn up outside the classroom, such as a task built around manual muscle testing.\n\nAfter each answer on goniometry or manual muscle testing, a full explanation shows why it works. Weak areas such as goniometry are brought back in later quizzes until they stick.",
+  "tags": [
+    "exam measures",
+    "physical therapy",
+    "goniometry",
+    "manual muscle testing",
+    "special tests",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Exam Measures course",
+    "Physical Therapy Exam Measures",
+    "Exam Measures for beginners",
+    "Exam Measures revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pt-clinical-examination.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#306cce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pt-clinical-examination.app",
+    "appleId": "6843781646"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pt-clinical-examination.app"
+  },
+  "developer": "EqualInformation"
+}

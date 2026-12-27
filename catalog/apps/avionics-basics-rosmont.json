@@ -1,0 +1,50 @@
+{
+  "slug": "avionics-basics-rosmont",
+  "name": "Avionics Basics: Rosmont",
+  "subtitle": "Avionics Basics quizzes",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Introduce Avionics: communication and navigation systems, instruments and wiring checks.",
+  "longDescription": "Introduce Avionics: communication and navigation systems, instruments and wiring checks. Questions relate an instrument error to its source.\n\nCommunication and navigation systems comes first, followed by instruments and wiring checks. Classical Avionics Basics lessons keep a textbook order; Real-World cases reuse the ideas in realistic settings.\n\nThe adaptive engine tracks which Avionics Basics ideas are secure, repeats the shaky ones and explains each answer thoroughly. Avionics Basics is pitched at the undergraduate level. This Avionics Basics app is an independent study aid and is not affiliated with any licensing or accrediting body.",
+  "tags": [
+    "avionics basics",
+    "aviation maintenance",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "communication and navigation systems",
+    "instruments",
+    "wiring checks",
+    "avionics basics quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Avionics Basics",
+    "Avionics Basics course",
+    "Avionics Basics study app",
+    "Aviation Maintenance Avionics Basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-amt-avionics-basics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#412cbe",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-amt-avionics-basics.app",
+    "appleId": "6843797540"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-amt-avionics-basics.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "game-audio-stemcue",
+  "name": "Game Audio: Stemcue",
+  "subtitle": "Sound for games",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise sound effects, adaptive music, spatial audio, mixing, middleware and audio memory budgets in games.",
+  "longDescription": "Game audio covers sound design and implementation. Learners meet sound effects, adaptive and interactive music, dialogue, spatial audio, middleware, mixing, loudness, memory budgets and testing.\n\nClassical view follows the audio pipeline. Real-World view gives tasks like designing footsteps for varied surfaces.\n\nMix balance, looping and memory limits are common problems; quizzes test your choices and link a review. Explanations show why a technique suits a given game situation.",
+  "tags": [
+    "game audio",
+    "sound design",
+    "adaptive music",
+    "spatial audio",
+    "mixing",
+    "middleware",
+    "interactive audio",
+    "sound effects",
+    "game development",
+    "undergraduate"
+  ],
+  "aliases": [
+    "audio for games",
+    "interactive audio",
+    "game sound design",
+    "video game audio"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-game-game-audio.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3049",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-game-game-audio.app",
+    "appleId": "6843573554"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-game-game-audio.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "cognitive-language-thinkspeak",
+  "name": "Cognitive Language: Thinkspeak",
+  "subtitle": "Cognitive Language study",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A study companion for undergraduate-level students: memory, attention, aphasia, and quizzes that adapt to what you know.",
+  "longDescription": "Start with memory. Move on to attention, then memory. Return to aphasia once the basics feel steady. That is the rhythm of Cognitive Language, a practice app for undergraduate-level students.\n\nEvery quiz item on memory or attention comes with an explanation, and the app notes which ideas you handle well. If cognitive-communication disorders is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving attention. Both views use the same adaptive engine, so your progress on memory counts either way.",
+  "tags": [
+    "cognitive language",
+    "speech and hearing",
+    "memory",
+    "attention",
+    "aphasia",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Cognitive Language course",
+    "Speech and Hearing Cognitive Language",
+    "Cognitive Language for beginners",
+    "Cognitive Language revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-slp-cognitive-communication.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30cead",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-slp-cognitive-communication.app",
+    "appleId": "6843785006"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-slp-cognitive-communication.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "rna-seq-analysis-readcount",
+  "name": "RNA Seq Analysis: Readcount",
+  "subtitle": "RNA Seq Analysis",
+  "categories": [
+    "computer-science",
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise RNA Seq Analysis at undergraduate level: RNA-Seq workflows, interpretation and more, with Classical and Real-World views.",
+  "longDescription": "Readcount is a study app on RNA Seq Analysis, at undergraduate level. Core themes: RNA-Seq workflows, alignment, counts, normalisation, differential expression, and interpretation.\n\nTwo views, one subject. Classical lays RNA Seq Analysis out in conventional order; Real-World drops you into tasks such as analysing a differential expression result.\n\nQuestions adapt to your results, so time goes to the topics that need it, and each answer carries a worked explanation.\n\nReadcount is on its way, free at the core with an optional monthly Plus plan for extra features.",
+  "tags": [
+    "rna seq analysis",
+    "rna seq analysis course",
+    "rna seq analysis practice",
+    "rna seq analysis quiz",
+    "engineering and science",
+    "undergraduate rna seq analysis",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "rna-seq workflows",
+    "alignment",
+    "counts"
+  ],
+  "aliases": [
+    "RNA Seq Analysis",
+    "RNA Seq Analysis course",
+    "RNA Seq Analysis undergraduate",
+    "undergraduate RNA Seq Analysis",
+    "RNA Seq Analysis study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bioinf-transcriptomics-analysis.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c57125",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bioinf-transcriptomics-analysis.app",
+    "appleId": "6843790070"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bioinf-transcriptomics-analysis.app"
+  },
+  "developer": "EqualInformation"
+}

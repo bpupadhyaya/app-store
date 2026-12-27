@@ -1,0 +1,50 @@
+{
+  "slug": "cloud-security-normere",
+  "name": "Cloud Security: Normere",
+  "subtitle": "Adaptive Cloud Security",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn cloud security: the shared-responsibility model, identity in the cloud and data protection.",
+  "longDescription": "Learn cloud security: the shared-responsibility model, identity in the cloud and data protection. You decide who is responsible for a given control in a described deployment.\n\nYou will work through shared responsibility, identity in the cloud and data protection. Switch between the Classical sequence and Real-World Cloud Security cases whenever it helps.\n\nCloud Security tests adapt as you go and send you back to the specific idea you missed, with worked explanations after every question. Cloud Security is pitched at the undergraduate level. This Cloud Security app is an independent study aid and is not affiliated with any licensing or accrediting body.",
+  "tags": [
+    "cloud security",
+    "cybersecurity",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "shared responsibility",
+    "identity in the cloud",
+    "data protection",
+    "cloud security quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Cloud Security",
+    "Cloud Security course",
+    "Cloud Security study app",
+    "Cybersecurity Cloud Security"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cybt-cloud-security-tech.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#be2c43",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cybt-cloud-security-tech.app",
+    "appleId": "6843800968"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cybt-cloud-security-tech.app"
+  },
+  "developer": "EqualInformation"
+}

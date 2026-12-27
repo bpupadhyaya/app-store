@@ -1,0 +1,52 @@
+{
+  "slug": "well-testing-pressurewave",
+  "name": "Well Testing: Pressurewave",
+  "subtitle": "Undergraduate: Well Testing",
+  "categories": [
+    "civil-engineering",
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise Well Testing at undergraduate level: pressure transient analysis, reservoir properties and more, with Classical and Real-World views.",
+  "longDescription": "Pressurewave is a study app on Well Testing, at undergraduate level. Core themes: pressure transient analysis, drawdown and buildup tests, diagnostic plots, and reservoir properties.\n\nTwo views, one subject. Classical lays Well Testing out in conventional order; Real-World drops you into tasks such as interpreting a buildup test.\n\nQuestions adapt to your results, so time goes to the topics that need it, and each answer carries a worked explanation.\n\nPressurewave is coming soon. The core will be free to use, with an optional monthly Plus subscription adding more.",
+  "tags": [
+    "well testing",
+    "well testing course",
+    "well testing practice",
+    "well testing quiz",
+    "engineering and science",
+    "undergraduate well testing",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "pressure transient analysis",
+    "drawdown and buildup tests",
+    "diagnostic plots"
+  ],
+  "aliases": [
+    "Well Testing",
+    "Well Testing course",
+    "Well Testing undergraduate",
+    "undergraduate Well Testing",
+    "Well Testing study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-petr-well-testing.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c56425",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-petr-well-testing.app",
+    "appleId": "6843795046"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-petr-well-testing.app"
+  },
+  "developer": "EqualInformation"
+}

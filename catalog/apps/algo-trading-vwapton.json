@@ -1,0 +1,50 @@
+{
+  "slug": "algo-trading-vwapton",
+  "name": "Algo Trading: Vwapton",
+  "subtitle": "Algo Trading quizzes",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Graduate algorithmic trading: execution algorithms, signals and backtesting.",
+  "longDescription": "Graduate algorithmic trading: execution algorithms, signals and backtesting. You find the bias in a backtest.\n\nCore themes are execution algorithms, signals and backtesting, each taught step by step in Classical form and then applied in Real-World Algo Trading cases.\n\nThe adaptive engine tracks which Algo trading ideas are secure, repeats the shaky ones and explains each answer thoroughly. Algo Trading is pitched at the graduate level. This Algo Trading app is an independent study aid and is not affiliated with any licensing or accrediting body.",
+  "tags": [
+    "algo trading",
+    "finance",
+    "graduate course",
+    "study guide",
+    "practice quiz",
+    "execution algorithms",
+    "signals",
+    "backtesting",
+    "algo trading quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Algo Trading",
+    "Algo Trading course",
+    "Algo Trading study app",
+    "Finance Algo Trading"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-fin-grad-algorithmic-trading.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#be2c7e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-fin-grad-algorithmic-trading.app",
+    "appleId": "6843099594"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-fin-grad-algorithmic-trading.app"
+  },
+  "developer": "EqualInformation"
+}

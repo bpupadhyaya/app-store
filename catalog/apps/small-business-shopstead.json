@@ -1,0 +1,47 @@
+{
+  "slug": "small-business-shopstead",
+  "name": "Small Business: Shopstead",
+  "subtitle": "Business plans and cash flow",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to start and run a small business. Business plans, cash flow and more.",
+  "longDescription": "Learn to start and run a small business.\n\nTopics include business plans, cash flow and marketing, with owner skills as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in small business. A slip on business plans returns as targeted practice, and you can read a complete explanation for every small business item in either the Classical or the Real-World view, including cash flow.",
+  "tags": [
+    "small business",
+    "small",
+    "business",
+    "business plans",
+    "cash flow",
+    "marketing",
+    "owner skills",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Small Business",
+    "Small Business course",
+    "Small Business study",
+    "Small Business lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bmgt-small-business-management.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30a6ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bmgt-small-business-management.app",
+    "appleId": "6843789084"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bmgt-small-business-management.app"
+  },
+  "developer": "EqualInformation"
+}
