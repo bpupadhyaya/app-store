@@ -1,0 +1,49 @@
+{
+  "slug": "queueing-theory-prism",
+  "name": "Queueing Theory: Prism",
+  "subtitle": "Waiting lines and networks",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study the mathematics of waiting: queues, service systems and networks, with applications to communication and operations.",
+  "longDescription": "Study the mathematics of waiting: queues, service systems and networks, with applications to communication and operations. Subjects covered include Poisson processes, Markov chains, M/M/1 queues, Little's law and Queueing networks.\n\nIn the Classical view you move unit by unit in the traditional order, starting from Poisson processes, reaching Markov chains, and finishing with Queueing networks; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to work out the average wait when customers arrive faster than one server can handle.\n\nThe app adapts to you: short quizzes find the gaps in Queueing theory and steer you to the material and problems that fill them. The content is aimed at graduate level study of Queueing theory, from Poisson processes onward.",
+  "tags": [
+    "poisson processes",
+    "markov chains",
+    "m/m/1 queues",
+    "little's law",
+    "queueing networks",
+    "queueing theory",
+    "waiting lines",
+    "stochastic processes",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "queueing theory",
+    "waiting lines",
+    "markov chains",
+    "stochastic processes"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sakalex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#94c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sakalex.app",
+    "appleId": "6852354135"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sakalex.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "quantum-field-theory-i-prism",
+  "name": "Quantum Field Theory I: Prism",
+  "subtitle": "Fields and Feynman rules",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Meet the language of modern particle physics: quantized fields, propagators and Feynman diagrams, introduced step by step.",
+  "longDescription": "Meet the language of modern particle physics: quantized fields, propagators and Feynman diagrams, introduced step by step. Subjects covered include canonical quantization of fields, the Klein-Gordon and Dirac equations, propagators, Feynman diagrams and scattering cross sections.\n\nIn the Classical view you move unit by unit in the traditional order, starting from canonical quantization of fields, reaching the Klein-Gordon and Dirac equations, and finishing with scattering cross sections; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to turn a diagram for electron-photon scattering into a calculable amplitude.\n\nThe app adapts to you: short quizzes find the gaps in quantum field theory and steer you to the material and problems that fill them. Suited to graduate level study of quantum field theory, with explanations that start from first principles in canonical quantization of fields.",
+  "tags": [
+    "canonical quantization of fields",
+    "the klein-gordon and dirac equations",
+    "propagators",
+    "feynman diagrams",
+    "scattering cross sections",
+    "quantum field theory",
+    "qft",
+    "relativistic quantum field theory",
+    "quantum electrodynamics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "qft",
+    "relativistic quantum field theory",
+    "quantum electrodynamics",
+    "feynman diagrams"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zibizan.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5d25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zibizan.app",
+    "appleId": "6852330433"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zibizan.app"
+  },
+  "developer": "EqualInformation"
+}

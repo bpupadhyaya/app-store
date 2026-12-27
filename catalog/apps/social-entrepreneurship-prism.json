@@ -1,0 +1,46 @@
+{
+  "slug": "social-entrepreneurship-prism",
+  "name": "Social Entrepreneurship: Prism",
+  "subtitle": "Building ventures for impact",
+  "categories": [
+    "engineering-practice",
+    "business-management",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how to start ventures that address social problems, with graduate-level adaptive quizzes on models, funding and impact.",
+  "longDescription": "Social enterprises aim to solve a problem and sustain themselves. You study opportunity, business models, funding and measuring impact.\n\nIn the Classical view you take business models, funding and impact measurement in a clear textbook order. The Real-World view recasts business models and impact measurement as practical problems. You act as a founder choosing a revenue model for a program that serves low-income customers.\n\nShort adaptive quizzes on business models and funding give a full explanation after every answer, then point you to what to study next. Social Entrepreneurship is pitched at graduate level.",
+  "tags": [
+    "social entrepreneurship",
+    "social enterprise",
+    "business models",
+    "impact",
+    "development",
+    "funding",
+    "startups",
+    "graduate business"
+  ],
+  "aliases": [
+    "developmental entrepreneurship",
+    "social ventures",
+    "entrepreneurship for impact"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vapubar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d630",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vapubar.app",
+    "appleId": "6852556481"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vapubar.app"
+  },
+  "developer": "EqualInformation"
+}

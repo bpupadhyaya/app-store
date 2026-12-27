@@ -1,0 +1,50 @@
+{
+  "slug": "petrology-prism",
+  "name": "Petrology: Prism",
+  "subtitle": "Origins of igneous rocks",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study how rocks form from melts and from heat and pressure, using phase diagrams and textures to read their history.",
+  "longDescription": "Study how rocks form from melts and from heat and pressure, using phase diagrams and textures to read their history. Subjects covered include magma generation, crystallization, metamorphic facies, textures and phase diagrams.\n\nIn the Classical view you move unit by unit in the traditional order, starting from magma generation, reaching crystallization, and finishing with phase diagrams; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to use a phase diagram to say which mineral crystallizes first.\n\nThe app adapts to you: short quizzes find the gaps in Petrology and steer you to the material and problems that fill them. Written for undergraduate level work in Petrology, starting with magma generation.",
+  "tags": [
+    "magma generation",
+    "crystallization",
+    "metamorphic facies",
+    "textures",
+    "phase diagrams",
+    "petrology",
+    "igneous rocks",
+    "metamorphic rocks",
+    "rock formation",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "petrology",
+    "igneous rocks",
+    "metamorphic rocks",
+    "rock formation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gamuze.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52527",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gamuze.app",
+    "appleId": "6852346678"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gamuze.app"
+  },
+  "developer": "EqualInformation"
+}

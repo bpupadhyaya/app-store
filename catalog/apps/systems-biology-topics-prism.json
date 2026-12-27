@@ -1,0 +1,46 @@
+{
+  "slug": "systems-biology-topics-prism",
+  "name": "Systems Biology Topics: Prism",
+  "subtitle": "Topics in systems biology",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Computational Systems Biology: network inference, ODE models and stochastic gene expression, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Systems Biology Topics is a hands-on way to study computational Systems biology at graduate level. You work through network inference, ODE models and stochastic gene expression, then build on that with omics data and model fitting.\n\nSystems Biology Topics: two views, one subject. In Classical you study network inference and ODE models unit by unit; in Real-World you tackle tasks that involve stochastic gene expression, starting with the areas where you are weakest.\n\nAfter each quiz the app adjusts what you see: more work on stochastic gene expression if that area is shaky, a move forward if it is solid. In Systems Biology Topics, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "systems biology",
+    "network inference",
+    "gene expression",
+    "omics",
+    "modeling",
+    "computational systems biology",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Topics in Systems Biology",
+    "Computational Systems Biology Topics",
+    "Systems Biology Research"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kiponil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c52f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kiponil.app",
+    "appleId": "6852329271"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kiponil.app"
+  },
+  "developer": "EqualInformation"
+}

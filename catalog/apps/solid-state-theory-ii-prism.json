@@ -1,0 +1,50 @@
+{
+  "slug": "solid-state-theory-ii-prism",
+  "name": "Solid State Theory II: Prism",
+  "subtitle": "Magnetism, superconductivity",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Dig deeper into collective behavior in solids: magnetic order, superconductors and the topological ideas that now shape materials research.",
+  "longDescription": "Dig deeper into collective behavior in solids: magnetic order, superconductors and the topological ideas that now shape materials research. Expect to spend time on exchange interactions, spin waves, BCS theory, Landau levels and topological insulators.\n\nTake the Classical view to follow the field in its usual teaching order, from exchange interactions through spin waves, with explanations after each quiz answer. In the Real-World view you apply the ideas to tasks that look like real work: work out how a magnetic ordering shows up in a measured excitation spectrum.\n\nStudy of condensed matter physics here is personalised: the app reads your quiz answers and chooses follow-up material to match. The content is aimed at graduate level study of condensed matter physics, from exchange interactions onward.",
+  "tags": [
+    "exchange interactions",
+    "spin waves",
+    "bcs theory",
+    "landau levels",
+    "topological insulators",
+    "condensed matter physics",
+    "solid state theory",
+    "superconductivity",
+    "magnetism",
+    "topological matter",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "solid state theory",
+    "superconductivity",
+    "magnetism",
+    "topological matter"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tutapir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c5257f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tutapir.app",
+    "appleId": "6852330872"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tutapir.app"
+  },
+  "developer": "EqualInformation"
+}

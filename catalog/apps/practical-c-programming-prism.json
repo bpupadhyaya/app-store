@@ -1,0 +1,45 @@
+{
+  "slug": "practical-c-programming-prism",
+  "name": "Practical C Programming: Prism",
+  "subtitle": "Practical C",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "C Programming: pointers, arrays and strings and structs, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Learn c Programming by doing. In Practical C Programming you move from pointers to arrays and strings, then take on structs, memory and compiling and debugging.\n\nThe Classical view follows the usual textbook order, so pointers comes before structs. The Real-World view turns the same material into practical problems in which arrays and strings must be applied, not just recited.\n\nAfter each quiz the app adjusts what you see: more work on structs if that area is shaky, a move forward if it is solid. In Practical C Programming, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "c programming",
+    "pointers",
+    "memory",
+    "structs",
+    "debugging",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Practical Programming in C",
+    "C Language",
+    "Intro C"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nogerux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#53c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nogerux.app",
+    "appleId": "6852321309"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nogerux.app"
+  },
+  "developer": "EqualInformation"
+}

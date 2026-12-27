@@ -1,0 +1,45 @@
+{
+  "slug": "scuba-diving-prism",
+  "name": "Scuba Diving: Prism",
+  "subtitle": "Learn the science of diving",
+  "categories": [
+    "transport-logistics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how Scuba diving works, from equipment and pressure to safety, with adaptive quizzes.",
+  "longDescription": "Diving relies on understanding pressure, buoyancy and breathing gas. You study equipment, dive planning, hand signals and how to prevent common problems.\n\nTwo views, one subject: Classical lays out pressure and gases, buoyancy and safety like a good course, while Real-World frames them as problems from practice. You act as a dive buddy checking gear and planning a safe depth and time for a shallow dive.\n\nShort adaptive quizzes on pressure and gases and buoyancy give a full explanation after every answer, then point you to what to study next. Scuba Diving is pitched at undergraduate level.",
+  "tags": [
+    "scuba diving",
+    "diving",
+    "buoyancy",
+    "pressure",
+    "dive safety",
+    "equipment",
+    "underwater",
+    "sport"
+  ],
+  "aliases": [
+    "learn scuba",
+    "diving basics",
+    "scuba training"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vekubar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2870d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vekubar.app",
+    "appleId": "6852557648"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vekubar.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "paleoceanography-prism",
+  "name": "Paleoceanography: Prism",
+  "subtitle": "Reading the oceans of the past",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how sediments and fossils reveal past ocean temperature, circulation and chemistry, and what they say about climate change.",
+  "longDescription": "Learn how sediments and fossils reveal past ocean temperature, circulation and chemistry, and what they say about climate change. Core ideas include sediment cores, isotope proxies, ocean circulation history, ice ages and proxy uncertainty.\n\nThe Classical view follows a syllabus-style order, so sediment cores comes before isotope proxies, and each unit ends with quiz questions that explain every answer. Switch to the Real-World view and the concepts show up as situations to solve, one of which asks you to estimate an ancient temperature from a shell's isotope ratio.\n\nPractice questions on paleoceanography adjust to your performance, so time goes where it helps most. Written for graduate level work in paleoceanography, starting with sediment cores.",
+  "tags": [
+    "sediment cores",
+    "isotope proxies",
+    "ocean circulation history",
+    "ice ages",
+    "proxy uncertainty",
+    "paleoceanography",
+    "paleoclimate",
+    "ocean history",
+    "climate proxies",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "paleoceanography",
+    "paleoclimate",
+    "ocean history",
+    "climate proxies"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dedalin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c55e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dedalin.app",
+    "appleId": "6852348276"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dedalin.app"
+  },
+  "developer": "EqualInformation"
+}

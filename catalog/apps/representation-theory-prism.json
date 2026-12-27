@@ -1,0 +1,47 @@
+{
+  "slug": "representation-theory-prism",
+  "name": "Representation Theory: Prism",
+  "subtitle": "Symmetry as matrices",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Understand how groups act by matrices: characters, irreducibles, induced representations and applications to physics and chemistry.",
+  "longDescription": "Understand how groups act by matrices: characters, irreducibles, induced representations and applications to physics and chemistry. Content sits at the graduate level, with prerequisites for induction in Representation Theory are revisited when you need them.\n\nTopics include characters, irreducible representations, Schur's lemma and induction.\n\nSwitch between the Classical view, which follows a textbook-style order through representation theory (characters, induction and more), and the Real-World view, which poses problems the way they turn up in practice. Short adaptive quizzes on characters adjust what comes next, and every answer comes with a full explanation.",
+  "tags": [
+    "representation theory",
+    "group representations",
+    "characters",
+    "irreducible",
+    "symmetry",
+    "algebra",
+    "quantum physics",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Group Representations",
+    "Representations of Groups",
+    "Character Theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-levopir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3040ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.levopir.app",
+    "appleId": "6852383277"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.levopir.app"
+  },
+  "developer": "EqualInformation"
+}

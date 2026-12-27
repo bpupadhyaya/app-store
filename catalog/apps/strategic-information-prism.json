@@ -1,0 +1,48 @@
+{
+  "slug": "strategic-information-prism",
+  "name": "Strategic Information: Prism",
+  "subtitle": "Information as a resource",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how information changes strategy, from advertising and secrets to signaling, screening and competitive intelligence.",
+  "longDescription": "Learn how information changes strategy, from advertising and secrets to signaling, screening and competitive intelligence. Core ideas include asymmetric information, signaling, screening, value of information and strategic disclosure.\n\nThe Classical view follows a syllabus-style order, so asymmetric information comes before signaling, and each unit ends with quiz questions that explain every answer. Switch to the Real-World view and the concepts show up as situations to solve, one of which asks you to work out when a seller gains by revealing quality and when not.\n\nPractice questions on strategic information adjust to your performance, so time goes where it helps most. Suited to undergraduate level study of strategic information, with explanations that start from first principles in asymmetric information.",
+  "tags": [
+    "asymmetric information",
+    "signaling",
+    "screening",
+    "value of information",
+    "strategic disclosure",
+    "strategic information",
+    "information economics",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "information economics",
+    "strategic information",
+    "signaling",
+    "screening"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-defemon.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8dc525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.defemon.app",
+    "appleId": "6852350726"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.defemon.app"
+  },
+  "developer": "EqualInformation"
+}

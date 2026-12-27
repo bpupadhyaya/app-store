@@ -1,0 +1,47 @@
+{
+  "slug": "thermal-energy-prism",
+  "name": "Thermal Energy: Prism",
+  "subtitle": "Heat, work and energy cycles",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Build intuition for energy, entropy, heat engines and refrigerators, with worked cycles from steam plants to jet engines.",
+  "longDescription": "Build intuition for energy, entropy, heat engines and refrigerators, with worked cycles from steam plants to jet engines. Work on heat exchangers in Thermal Energy is pitched at the undergraduate level.\n\nTypical stops on the path: first and second law, entropy, Brayton cycle and heat exchangers.\n\nPractice is adaptive: get first and second law right and the app moves on, miss it and you get a clearer explanation and a fresh related question. You can study thermodynamics in Classical order or take on Real-World problems whenever you prefer.",
+  "tags": [
+    "thermodynamics",
+    "heat transfer",
+    "entropy",
+    "energy",
+    "heat engines",
+    "cycles",
+    "enthalpy",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Thermal Sciences",
+    "Engineering Thermodynamics",
+    "Energy Systems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-monamer.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5830ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.monamer.app",
+    "appleId": "6852366124"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.monamer.app"
+  },
+  "developer": "EqualInformation"
+}

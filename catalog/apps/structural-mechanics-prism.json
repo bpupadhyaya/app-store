@@ -1,0 +1,46 @@
+{
+  "slug": "structural-mechanics-prism",
+  "name": "Structural Mechanics: Prism",
+  "subtitle": "Analysis of structures",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Structural Mechanics: trusses, frames and energy theorems, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Structural Mechanics is a hands-on way to study structural mechanics at undergraduate level. You work through trusses, frames and energy theorems, then build on that with stiffness method and plates and beams.\n\nStructural Mechanics: two views, one subject. In Classical you study trusses and frames unit by unit; in Real-World you tackle tasks that involve energy theorems, starting with the areas where you are weakest.\n\nFrequent checks in Structural Mechanics keep you honest. If you need another pass at trusses, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "structural analysis",
+    "trusses",
+    "stiffness method",
+    "frames",
+    "energy theorems",
+    "structural mechanics",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Structural Analysis",
+    "Mechanics of Structures",
+    "Structural Theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tamuzir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c57725",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tamuzir.app",
+    "appleId": "6852308290"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tamuzir.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "number-theory-prism",
+  "name": "Number Theory: Prism",
+  "subtitle": "Integers and their secrets",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Meet the central objects of number theory: primes, congruences, quadratic reciprocity and Diophantine equations.",
+  "longDescription": "Meet the central objects of number theory: primes, congruences, quadratic reciprocity and Diophantine equations. Work on continued fractions in Number Theory is pitched at the graduate level.\n\nAlong the way you will meet congruences, quadratic reciprocity, Diophantine equations and continued fractions.\n\nQuizzes and checkpoints respond to what you know, so time goes to the parts of number theory that need it, such as quadratic reciprocity. Every answer is explained, and you can flip between Classical and Real-World views while working on congruences.",
+  "tags": [
+    "number theory",
+    "primes",
+    "congruences",
+    "diophantine equations",
+    "quadratic reciprocity",
+    "modular arithmetic",
+    "cryptography",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Elementary Number Theory",
+    "Theory of Numbers",
+    "Arithmetic"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bizurin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce5530",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bizurin.app",
+    "appleId": "6852383779"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bizurin.app"
+  },
+  "developer": "EqualInformation"
+}

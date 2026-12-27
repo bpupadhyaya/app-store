@@ -1,0 +1,50 @@
+{
+  "slug": "transport-and-land-use-prism",
+  "name": "Transport and Land Use: Prism",
+  "subtitle": "Where we live and how we move",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how transportation and land use shape each other, from sprawl and transit to accessibility and travel behavior.",
+  "longDescription": "Study how transportation and land use shape each other, from sprawl and transit to accessibility and travel behavior. Subjects covered include accessibility, travel demand, transit-oriented development, parking and pricing and land use models.\n\nIn the Classical view you move unit by unit in the traditional order, starting from accessibility, reaching travel demand, and finishing with land use models; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to predict how a new rail station affects nearby development.\n\nThe app adapts to you: short quizzes find the gaps in transport and land use and steer you to the material and problems that fill them. The content is aimed at graduate level study of transport and land use, from accessibility onward.",
+  "tags": [
+    "accessibility",
+    "travel demand",
+    "transit-oriented development",
+    "parking and pricing",
+    "land use models",
+    "transport and land use",
+    "transportation planning",
+    "transit oriented development",
+    "urban mobility",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "transport and land use",
+    "transportation planning",
+    "transit oriented development",
+    "urban mobility"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kisona.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5cc525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kisona.app",
+    "appleId": "6852344239"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kisona.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "structure-of-materials-prism",
+  "name": "Structure of Materials: Prism",
+  "subtitle": "Crystals and diffraction",
+  "categories": [
+    "materials-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Structure of Materials: lattices, symmetry and Miller indices, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Structure of Materials follows the ideas that matter most in structure of Materials at undergraduate level: lattices, symmetry and Miller indices, and later X-ray diffraction and defects.\n\nChoose your path through Structure of Materials. Classical lays the topics out in syllabus order, from lattices to X-ray diffraction; Real-World presents them as situations you might meet in practice, such as a decision involving symmetry.\n\nAfter each quiz the app adjusts what you see: more work on Miller indices if that area is shaky, a move forward if it is solid. In Structure of Materials, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "crystallography",
+    "x-ray diffraction",
+    "lattices",
+    "symmetry",
+    "miller indices",
+    "structure of materials",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Crystal Structure",
+    "Materials Structure",
+    "Structure and Diffraction"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-peguzum.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c58c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.peguzum.app",
+    "appleId": "6852313294"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.peguzum.app"
+  },
+  "developer": "EqualInformation"
+}

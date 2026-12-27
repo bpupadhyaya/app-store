@@ -1,0 +1,50 @@
+{
+  "slug": "optimization-readings-prism",
+  "name": "Optimization Readings: Prism",
+  "subtitle": "Readings in current research",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A reading-based seminar on optimization topics, including recent algorithms and applications from operations and analytics.",
+  "longDescription": "A reading-based seminar on optimization topics, including recent algorithms and applications from operations and analytics. Along the way the material covers research papers, algorithm design, modeling, applications and open problems.\n\nThe Classical view is the ordered route, so research papers is where you begin and open problems is where you end up, with explained quiz answers throughout. With the Real-World view you learn by doing, for instance when you read a recent paper and restate its main idea in your own words.\n\nAs you answer questions on optimization seminar, the app notes where you slip and shapes your next steps around those weak spots. Suited to graduate level study of optimization seminar, with explanations that start from first principles in research papers.",
+  "tags": [
+    "research papers",
+    "algorithm design",
+    "modeling",
+    "applications",
+    "open problems",
+    "optimization seminar",
+    "optimization research",
+    "operations research seminar",
+    "algorithms",
+    "mathematical programming",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "optimization research",
+    "operations research seminar",
+    "algorithms",
+    "mathematical programming"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lamitam.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a8c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lamitam.app",
+    "appleId": "6852354362"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lamitam.app"
+  },
+  "developer": "EqualInformation"
+}

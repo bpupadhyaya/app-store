@@ -1,0 +1,45 @@
+{
+  "slug": "user-friendly-teaching-prism",
+  "name": "User-Friendly Teaching: Prism",
+  "subtitle": "The user-friendly classroom",
+  "categories": [
+    "education-teaching",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn practical methods to make teaching clear and welcoming, with graduate-level adaptive quizzes on design, feedback and inclusion.",
+  "longDescription": "Student-friendly teaching starts with clear goals and good feedback. You study lesson design, active learning, assessment and how to make classes inclusive.\n\nClassical view: a syllabus-style path through learning goals, active learning and inclusion. Real-World view: active learning and learning goals as tasks you might face in practice. As an instructor you redesign a lecture so students practice rather than just listen.\n\nShort adaptive quizzes on learning goals and active learning give a full explanation after every answer, then point you to what to study next. Classroom Teaching is pitched at graduate level.",
+  "tags": [
+    "teaching",
+    "pedagogy",
+    "higher education",
+    "active learning",
+    "assessment",
+    "inclusive teaching",
+    "lesson design",
+    "graduate teaching"
+  ],
+  "aliases": [
+    "user-friendly classroom",
+    "teaching methods",
+    "college teaching"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-potagu.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#52d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.potagu.app",
+    "appleId": "6852561113"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.potagu.app"
+  },
+  "developer": "EqualInformation"
+}

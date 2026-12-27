@@ -1,0 +1,46 @@
+{
+  "slug": "visual-navigation-prism",
+  "name": "Visual Navigation: Prism",
+  "subtitle": "Finding your way by sight",
+  "categories": [
+    "transport-logistics",
+    "education"
+  ],
+  "shortDescription": "Learn how cameras and vision algorithms let vehicles and robots locate themselves, avoid obstacles and map surroundings.",
+  "longDescription": "Learn how cameras and vision algorithms let vehicles and robots locate themselves, avoid obstacles and map surroundings. Written for learners at both levels, the path through obstacle avoidance in Visual Navigation starts gently and goes as far as you want to take it.\n\nYou will practise feature tracking early, and return to visual odometry, camera models and obstacle avoidance as your skills grow.\n\nLearn visual navigation in the Classical view for clear structure, or in the Real-World view when you want to see how feature tracking gets used outside the classroom. Frequent adaptive quizzes on visual odometry and obstacle avoidance, with full explanations, keep you moving forward.",
+  "tags": [
+    "visual navigation",
+    "computer vision",
+    "visual odometry",
+    "robot navigation",
+    "mapping",
+    "cameras",
+    "localization",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Vision-Based Navigation",
+    "Robot Vision",
+    "Visual SLAM"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fubutol.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce3e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fubutol.app",
+    "appleId": "6852367430"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fubutol.app"
+  },
+  "developer": "EqualInformation"
+}

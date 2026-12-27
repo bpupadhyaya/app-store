@@ -1,0 +1,45 @@
+{
+  "slug": "quantum-information-prism",
+  "name": "Quantum Information: Prism",
+  "subtitle": "Qubits, gates, entanglement",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn the foundations of quantum information, with graduate-level adaptive quizzes on qubits, gates and entanglement.",
+  "longDescription": "Quantum information uses qubits and superposition to process data in new ways. You study gates, measurement, entanglement and simple algorithms and protocols.\n\nIn the Classical view you take qubits, entanglement and quantum gates in a clear textbook order. The Real-World view recasts qubits and quantum gates as practical problems. You act as a researcher tracing how a small circuit transforms a qubit state step by step.\n\nEvery quiz item, from qubits to quantum gates, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Quantum Information is pitched at graduate level.",
+  "tags": [
+    "quantum information",
+    "quantum computing",
+    "qubits",
+    "entanglement",
+    "quantum gates",
+    "superposition",
+    "quantum algorithms",
+    "graduate physics"
+  ],
+  "aliases": [
+    "quantum information science",
+    "quantum computing basics",
+    "qubit theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kebidar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d66a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kebidar.app",
+    "appleId": "6852557180"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kebidar.app"
+  },
+  "developer": "EqualInformation"
+}

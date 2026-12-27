@@ -1,0 +1,47 @@
+{
+  "slug": "plasma-physics-i-prism",
+  "name": "Plasma Physics I: Prism",
+  "subtitle": "Introduction to plasmas",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Develop the fundamentals of plasmas: single-particle motion, kinetic theory, fluid models and waves in magnetised plasma.",
+  "longDescription": "Develop the fundamentals of plasmas: single-particle motion, kinetic theory, fluid models and waves in magnetised plasma. Work on magnetohydrodynamics in Plasma Physics I is pitched at the graduate level.\n\nYou will practise particle orbits early, and return to Vlasov equation, plasma waves and magnetohydrodynamics as your skills grow.\n\nEach quiz question on particle orbits is followed by a worked explanation, and the app notices which ideas in plasma physics are still shaky so it can serve more of exactly those. Choose Classical for a steady syllabus order or Real-World for practical scenarios involving Vlasov equation.",
+  "tags": [
+    "plasma physics",
+    "vlasov",
+    "magnetohydrodynamics",
+    "mhd",
+    "plasma waves",
+    "kinetic theory",
+    "fusion",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Plasma Fundamentals",
+    "Plasma Kinetic Theory",
+    "Introduction to Plasmas"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-reraka.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce43",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.reraka.app",
+    "appleId": "6852509931"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.reraka.app"
+  },
+  "developer": "EqualInformation"
+}

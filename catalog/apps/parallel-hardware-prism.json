@@ -1,0 +1,45 @@
+{
+  "slug": "parallel-hardware-prism",
+  "name": "Parallel Hardware: Prism",
+  "subtitle": "Designing parallel machines",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Parallel Hardware: interconnection networks, multiprocessors and routing, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Parallel Hardware follows the ideas that matter most in parallel hardware at graduate level: interconnection networks, multiprocessors and routing, and later layouts and VLSI models.\n\nChoose your path through Parallel Hardware. Classical lays the topics out in syllabus order, from interconnection networks to layouts; Real-World presents them as situations you might meet in practice, such as a decision involving multiprocessors.\n\nAdaptive quizzes follow your progress through multiprocessors and layouts, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "parallel hardware",
+    "interconnection networks",
+    "multiprocessor",
+    "vlsi",
+    "routing",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Theory of Parallel Hardware",
+    "Parallel Machine Design",
+    "Parallel Architecture Theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kokover.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c592",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kokover.app",
+    "appleId": "6852327495"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kokover.app"
+  },
+  "developer": "EqualInformation"
+}

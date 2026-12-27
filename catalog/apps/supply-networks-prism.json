@@ -1,0 +1,51 @@
+{
+  "slug": "supply-networks-prism",
+  "name": "Supply Networks: Prism",
+  "subtitle": "Connections among firms",
+  "categories": [
+    "transport-logistics",
+    "business-management",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study the structure of supply Networks, how risk spreads through them and how firms coordinate with suppliers and customers.",
+  "longDescription": "Study the structure of supply Networks, how risk spreads through them and how firms coordinate with suppliers and customers. Along the way the material covers network structure, supplier relationships, risk propagation, coordination and resilience.\n\nThe Classical view is the ordered route, so network structure is where you begin and resilience is where you end up, with explained quiz answers throughout. With the Real-World view you learn by doing, for instance when you find the single supplier whose failure would halt the most production.\n\nAs you answer questions on supply Networks, the app notes where you slip and shapes your next steps around those weak spots. The content is aimed at graduate level study of supply Networks, from network structure onward.",
+  "tags": [
+    "network structure",
+    "supplier relationships",
+    "risk propagation",
+    "coordination",
+    "resilience",
+    "supply networks",
+    "supply chain resilience",
+    "supplier management",
+    "supply chain risk",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "supply networks",
+    "supply chain resilience",
+    "supplier management",
+    "supply chain risk"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-buperer.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2575c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.buperer.app",
+    "appleId": "6852362911"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.buperer.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "numerical-simulation-prism",
+  "name": "Numerical Simulation: Prism",
+  "subtitle": "Simulation methods",
+  "categories": [
+    "mathematics",
+    "computer-science",
+    "education"
+  ],
+  "shortDescription": "Numerical Simulation: ODE solvers, stiff systems and sparse linear algebra, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "This app explores ODE solvers and what comes after it: sparse linear algebra, Monte Carlo and model reduction. It is written for for learners at both levels study of numerical simulation.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on stiff systems, sparse linear algebra and Monte Carlo.\n\nFrequent checks in Numerical Simulation keep you honest. If you need another pass at ODE solvers, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "numerical simulation",
+    "ode",
+    "sparse matrices",
+    "monte carlo",
+    "model reduction",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Intro to Numerical Simulation",
+    "Simulation Methods",
+    "Scientific Simulation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pigugox.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8ec525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pigugox.app",
+    "appleId": "6852322233"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pigugox.app"
+  },
+  "developer": "EqualInformation"
+}

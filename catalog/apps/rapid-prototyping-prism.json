@@ -1,0 +1,48 @@
+{
+  "slug": "rapid-prototyping-prism",
+  "name": "Rapid Prototyping: Prism",
+  "subtitle": "From idea to a physical part",
+  "categories": [
+    "mechanical-engineering",
+    "arts-design",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn additive manufacturing, quick machining and testing loops that turn designs into working parts in days, not months.",
+  "longDescription": "Learn additive manufacturing, quick machining and testing loops that turn designs into working parts in days, not months. It is designed for the graduate level, and it quietly fills gaps in earlier material needed for test fixtures in Rapid Prototyping.\n\nAlong the way you will meet 3D printing, CNC machining, design iteration and test fixtures.\n\nThe Classical view walks through rapid Prototyping unit by unit, while the Real-World view starts from realistic situations and pulls in CNC machining when the problem demands it. Adaptive quizzes keep the pace right for you, with step-by-step explanations after every item on 3D printing.",
+  "tags": [
+    "rapid prototyping",
+    "3d printing",
+    "additive manufacturing",
+    "cad",
+    "machining",
+    "product development",
+    "fabrication",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Additive Manufacturing",
+    "3D Printing Design",
+    "Prototype Fabrication"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ronirul.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7930ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ronirul.app",
+    "appleId": "6852368346"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ronirul.app"
+  },
+  "developer": "EqualInformation"
+}

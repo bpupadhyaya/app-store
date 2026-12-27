@@ -1,0 +1,45 @@
+{
+  "slug": "shakespeare-prism",
+  "name": "Shakespeare: Prism",
+  "subtitle": "Plays, poems and stagecraft",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Read major plays and poems with attention to language, stage and context, using adaptive quizzes and explanations.",
+  "longDescription": "Shakespeare's work spans comedies, histories, tragedies and sonnets. You study verse, characters, themes and how the plays worked in the theatre of their time.\n\nWork through tragedies, comedies and verse and prose the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. As an assistant director you choose a cut for a long scene and justify what you keep.\n\nQuizzes adapt as you answer: miss a question on comedies and you get a clear explanation and more practice there before moving on from tragedies. Shakespeare is pitched at undergraduate level.",
+  "tags": [
+    "shakespeare",
+    "elizabethan theatre",
+    "tragedy",
+    "comedy",
+    "sonnets",
+    "hamlet",
+    "macbeth",
+    "english literature"
+  ],
+  "aliases": [
+    "the plays of shakespeare",
+    "shakespearean drama",
+    "shakespeare studies"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pebonix.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7228d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pebonix.app",
+    "appleId": "6852532858"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pebonix.app"
+  },
+  "developer": "EqualInformation"
+}

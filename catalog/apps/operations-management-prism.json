@@ -1,0 +1,50 @@
+{
+  "slug": "operations-management-prism",
+  "name": "Operations Management: Prism",
+  "subtitle": "Designing and running process",
+  "categories": [
+    "business-management",
+    "transport-logistics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how organizations deliver goods and services efficiently, from process design and quality to inventory and capacity.",
+  "longDescription": "Learn how organizations deliver goods and services efficiently, from process design and quality to inventory and capacity. Along the way the material covers process analysis, capacity, inventory, quality and lean Operations.\n\nThe Classical view is the ordered route, so process analysis is where you begin and lean Operations is where you end up, with explained quiz answers throughout. With the Real-World view you learn by doing, for instance when you find the bottleneck in a process and estimate how much output rises if you fix it.\n\nAs you answer questions on Operations management, the app notes where you slip and shapes your next steps around those weak spots. Written for graduate level work in Operations management, starting with process analysis.",
+  "tags": [
+    "process analysis",
+    "capacity",
+    "inventory",
+    "quality",
+    "lean operations",
+    "operations management",
+    "process improvement",
+    "quality management",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "operations management",
+    "process improvement",
+    "lean operations",
+    "quality management"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-setikin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9d25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.setikin.app",
+    "appleId": "6852362288"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.setikin.app"
+  },
+  "developer": "EqualInformation"
+}

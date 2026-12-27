@@ -1,0 +1,46 @@
+{
+  "slug": "random-matrix-theory-prism",
+  "name": "Random Matrix Theory: Prism",
+  "subtitle": "Large random matrices",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "Discover universal laws for eigenvalues of big random matrices, with links to physics, number theory and statistics.",
+  "longDescription": "Discover universal laws for eigenvalues of big random matrices, with links to physics, number theory and statistics. Written for learners at both levels, the path through universality in Random Matrix Theory starts gently and goes as far as you want to take it.\n\nTopics include eigenvalue spectra, semicircle law, Wigner matrices and universality.\n\nLearn random matrix theory in the Classical view for clear structure, or in the Real-World view when you want to see how eigenvalue spectra gets used outside the classroom. Frequent adaptive quizzes on semicircle law and universality, with full explanations, keep you moving forward.",
+  "tags": [
+    "random matrix theory",
+    "eigenvalues",
+    "wigner",
+    "semicircle law",
+    "probability",
+    "statistical physics",
+    "linear algebra",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Random Matrices",
+    "Eigenvalue Statistics",
+    "Matrix Ensembles"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kuvupal.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3430",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kuvupal.app",
+    "appleId": "6852381896"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kuvupal.app"
+  },
+  "developer": "EqualInformation"
+}

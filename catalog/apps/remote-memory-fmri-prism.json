@@ -1,0 +1,49 @@
+{
+  "slug": "remote-memory-fmri-prism",
+  "name": "Remote Memory fMRI: Prism",
+  "subtitle": "Old memories in the brain",
+  "categories": [
+    "neuroscience",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how very old memories are stored and retrieved, and what brain imaging can show about memory for the distant past.",
+  "longDescription": "Learn how very old memories are stored and retrieved, and what brain imaging can show about memory for the distant past. The sequence takes in consolidation theories, hippocampal involvement, autobiographical memory, fMRI design and patient evidence.\n\nClassical view lays the material out the way a textbook would, with consolidation theories first and patient evidence later, and it checks your understanding with quizzes that explain each answer in detail. Prefer practice first? The Real-World view gives you jobs to do, such as how to compare what two theories predict for an older versus a recent memory scan.\n\nQuizzes along the way measure what you know about remote memory, then the app points you to the next topics and extra practice where you are weakest. The content is aimed at undergraduate level study of remote memory, from consolidation theories onward.",
+  "tags": [
+    "consolidation theories",
+    "hippocampal involvement",
+    "autobiographical memory",
+    "fmri design",
+    "patient evidence",
+    "remote memory",
+    "memory consolidation",
+    "fmri",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "remote memory",
+    "autobiographical memory",
+    "memory consolidation",
+    "fmri"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mitavar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c525a2",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mitavar.app",
+    "appleId": "6852333609"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mitavar.app"
+  },
+  "developer": "EqualInformation"
+}

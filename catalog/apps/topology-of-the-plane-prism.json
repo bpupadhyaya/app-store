@@ -1,0 +1,47 @@
+{
+  "slug": "topology-of-the-plane-prism",
+  "name": "Topology of the Plane: Prism",
+  "subtitle": "Curves, surfaces and the plane",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study the topology of the plane and surfaces: Jordan curves, the classification of surfaces and fixed-point theorems.",
+  "longDescription": "Study the topology of the plane and surfaces: Jordan curves, the classification of surfaces and fixed-point theorems. Work on mapping degree in Topology of the Plane is pitched at the graduate level.\n\nTypical stops on the path: Jordan curve theorem, surfaces, fixed-point theorems and mapping degree.\n\nThe app learns from each answer you give in plane topology, steering you to the next best question about Jordan curve theorem or surfaces and explaining the reasoning in full. Classical view for the usual order of plane topology (mapping degree included), Real-World view for applied problems; the choice is yours.",
+  "tags": [
+    "plane topology",
+    "jordan curve",
+    "surfaces",
+    "fixed point theorem",
+    "topology",
+    "brouwer",
+    "classification of surfaces",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Topology of the Plane",
+    "Plane Curves",
+    "Planar Topology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-koruker.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3032ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.koruker.app",
+    "appleId": "6852384254"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.koruker.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "tissue-biomechanics-prism",
+  "name": "Tissue Biomechanics: Prism",
+  "subtitle": "How tissues bear loads",
+  "categories": [
+    "biomedical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Apply mechanics to soft and hard tissues: stress, strain, viscoelasticity, bone, cartilage and blood vessels.",
+  "longDescription": "Apply mechanics to soft and hard tissues: stress, strain, viscoelasticity, bone, cartilage and blood vessels. Content sits at the undergraduate level, with prerequisites for vessel walls in Tissue Biomechanics are revisited when you need them.\n\nExpect to spend time on stress and strain and viscoelasticity, then move on to bone mechanics and vessel walls.\n\nExpect plenty of short, adaptive questions on stress and strain and viscoelasticity, each explained in detail afterwards. The Classical view gives you the traditional order for biomechanics; the Real-World view gives you problems in the form they appear in practice.",
+  "tags": [
+    "biomechanics",
+    "tissue mechanics",
+    "viscoelasticity",
+    "bone",
+    "cartilage",
+    "stress strain",
+    "biomedical engineering",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Tissue Mechanics",
+    "Mechanics of Tissues",
+    "Soft Tissue Biomechanics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fidovur.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4930ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fidovur.app",
+    "appleId": "6852507579"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fidovur.app"
+  },
+  "developer": "EqualInformation"
+}

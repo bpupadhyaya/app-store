@@ -1,0 +1,45 @@
+{
+  "slug": "unity-game-development-prism",
+  "name": "Unity Game Development: Prism",
+  "subtitle": "Building your own video game",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn game development in Unity, with adaptive quizzes on scenes, scripting, physics and design.",
+  "longDescription": "Unity is a popular tool for making 2D and 3D games. You learn scenes and objects, simple C# scripts, physics and how to design and polish a small game.\n\nWork through scenes and objects, scripts and physics the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. As a developer you script a character that jumps, collects items and keeps score.\n\nShort adaptive quizzes on scenes and objects and scripts give a full explanation after every answer, then point you to what to study next. Unity Game Development is pitched at undergraduate level.",
+  "tags": [
+    "unity",
+    "game development",
+    "c#",
+    "2d games",
+    "3d games",
+    "scripting",
+    "game engines",
+    "programming"
+  ],
+  "aliases": [
+    "learn unity",
+    "build video games unity",
+    "unity basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-basobim.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#282dd6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.basobim.app",
+    "appleId": "6852561939"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.basobim.app"
+  },
+  "developer": "EqualInformation"
+}

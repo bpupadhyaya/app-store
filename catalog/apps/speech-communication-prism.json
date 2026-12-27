@@ -1,0 +1,47 @@
+{
+  "slug": "speech-communication-prism",
+  "name": "Speech Communication: Prism",
+  "subtitle": "How speech works",
+  "categories": [
+    "computer-science",
+    "social-sciences",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Speech Communication: vocal tract, phonetics and acoustic cues, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Speech Communication follows the ideas that matter most in speech communication at graduate level: vocal tract, phonetics and acoustic cues, and later speech production models and perception.\n\nSpeech Communication: two views, one subject. In Classical you study vocal tract and phonetics unit by unit; in Real-World you tackle tasks that involve acoustic cues, starting with the areas where you are weakest.\n\nAfter each quiz the app adjusts what you see: more work on acoustic cues if that area is shaky, a move forward if it is solid. In Speech Communication, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "speech",
+    "phonetics",
+    "acoustics",
+    "vocal tract",
+    "speech perception",
+    "speech communication",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Speech Science",
+    "Speech Production",
+    "Speech and Communication"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zezufam.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#81c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zezufam.app",
+    "appleId": "6852322780"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zezufam.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "the-film-experience-prism",
+  "name": "The Film Experience: Prism",
+  "subtitle": "How movies make meaning",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how to watch films analytically, from shots and editing to sound and genre, with adaptive quizzes.",
+  "longDescription": "Film is a language of framing, movement, cutting and sound. You build vocabulary for describing scenes and connect style to meaning and history.\n\nIn the Classical view you take shots and framing, editing and sound in a clear textbook order. The Real-World view recasts shots and framing and sound as practical problems. As a film critic you describe how one sequence directs attention and builds suspense.\n\nEvery quiz item, from shots and framing to sound, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Film Studies is pitched at undergraduate level.",
+  "tags": [
+    "film studies",
+    "cinema",
+    "film analysis",
+    "editing",
+    "cinematography",
+    "genre",
+    "film history",
+    "media"
+  ],
+  "aliases": [
+    "the film experience",
+    "film analysis",
+    "introduction to cinema"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-saferin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d4d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.saferin.app",
+    "appleId": "6852533276"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.saferin.app"
+  },
+  "developer": "EqualInformation"
+}

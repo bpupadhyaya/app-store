@@ -1,0 +1,50 @@
+{
+  "slug": "quantum-field-theory-3-prism",
+  "name": "Quantum Field Theory 3: Prism",
+  "subtitle": "Gauge theory, Standard Model",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study non-abelian gauge theories, symmetry breaking and the structure behind the Standard Model of particle physics.",
+  "longDescription": "Study non-abelian gauge theories, symmetry breaking and the structure behind the Standard Model of particle physics. Expect to spend time on yang-mills theory, spontaneous symmetry breaking, the Higgs mechanism, asymptotic freedom and anomalies.\n\nTake the Classical view to follow the field in its usual teaching order, from yang-mills theory through spontaneous symmetry breaking, with explanations after each quiz answer. In the Real-World view you apply the ideas to tasks that look like real work: trace how a gauge boson acquires mass and what that predicts for a decay rate.\n\nStudy of quantum field theory here is personalised: the app reads your quiz answers and chooses follow-up material to match. Written for graduate level work in quantum field theory, starting with yang-mills theory.",
+  "tags": [
+    "yang-mills theory",
+    "spontaneous symmetry breaking",
+    "the higgs mechanism",
+    "asymptotic freedom",
+    "anomalies",
+    "quantum field theory",
+    "gauge theory",
+    "standard model",
+    "yang-mills",
+    "higgs mechanism",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "gauge theory",
+    "standard model",
+    "yang-mills",
+    "higgs mechanism"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-relimun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c5254a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.relimun.app",
+    "appleId": "6852330601"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.relimun.app"
+  },
+  "developer": "EqualInformation"
+}

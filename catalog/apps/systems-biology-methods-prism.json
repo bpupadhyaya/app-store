@@ -1,0 +1,47 @@
+{
+  "slug": "systems-biology-methods-prism",
+  "name": "Systems Biology Methods: Prism",
+  "subtitle": "Quantitative methods for cells",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Analyse complex biological Systems with models, sensitivity analysis, parameter estimation and high-throughput data.",
+  "longDescription": "Analyse complex biological Systems with models, sensitivity analysis, parameter estimation and high-throughput data. Content sits at the graduate level, with prerequisites for omics data in Systems Biology Methods are revisited when you need them.\n\nTopics include parameter estimation, sensitivity analysis, ODE models and omics data.\n\nLearn Systems biology in the Classical view for clear structure, or in the Real-World view when you want to see how parameter estimation gets used outside the classroom. Frequent adaptive quizzes on sensitivity analysis and omics data, with full explanations, keep you moving forward.",
+  "tags": [
+    "systems biology",
+    "computational modeling",
+    "parameter estimation",
+    "omics",
+    "ode models",
+    "quantitative biology",
+    "bioinformatics",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Systems Biology Methods",
+    "Quantitative Systems Biology",
+    "Cellular Modeling"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sizukem.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#cd30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sizukem.app",
+    "appleId": "6852508206"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sizukem.app"
+  },
+  "developer": "EqualInformation"
+}

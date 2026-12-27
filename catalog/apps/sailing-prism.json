@@ -1,0 +1,45 @@
+{
+  "slug": "sailing-prism",
+  "name": "Sailing: Prism",
+  "subtitle": "Wind, boat and sail",
+  "categories": [
+    "transport-logistics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn sailing fundamentals, from points of sail to knots and safety, with adaptive quizzes.",
+  "longDescription": "Sailing uses wind to move a boat in almost any direction. You study points of sail, sail trim, tacking, rules of the road and basic knots.\n\nClassical view: a syllabus-style path through points of sail, sail trim and knots. Real-World view: sail trim and points of sail as tasks you might face in practice. You act as a skipper deciding when to tack to reach a mark upwind.\n\nEvery quiz item, from points of sail to knots, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Sailing is pitched at undergraduate level.",
+  "tags": [
+    "sailing",
+    "sailboat",
+    "points of sail",
+    "tacking",
+    "knots",
+    "navigation",
+    "water sports",
+    "seamanship"
+  ],
+  "aliases": [
+    "learn to sail",
+    "sailing basics",
+    "sailing lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zinili.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d6289b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zinili.app",
+    "appleId": "6852558035"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zinili.app"
+  },
+  "developer": "EqualInformation"
+}

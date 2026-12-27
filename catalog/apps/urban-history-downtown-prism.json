@@ -1,0 +1,46 @@
+{
+  "slug": "urban-history-downtown-prism",
+  "name": "Urban History Downtown: Prism",
+  "subtitle": "Downtown and city centers",
+  "categories": [
+    "social-sciences",
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Look at how downtowns rose, declined and were rebuilt, with adaptive quizzes on urban history and planning.",
+  "longDescription": "The city center has been a market, an office district, a ruin and a renewal project. You study transit, zoning, commerce and how people use shared urban space.\n\nIn the Classical view you take city centers, urban renewal and transit in a clear textbook order. The Real-World view recasts city centers and transit as practical problems. You play an urban planner deciding how to revive a struggling main street using the lessons of earlier redevelopment efforts.\n\nThe app watches how you do on city centers, urban renewal and transit and adjusts the next questions, always explaining the answer in full. Urban History is pitched at undergraduate level.",
+  "tags": [
+    "urban history",
+    "downtown",
+    "city planning",
+    "urban renewal",
+    "zoning",
+    "public space",
+    "cities",
+    "american history"
+  ],
+  "aliases": [
+    "history of cities",
+    "downtown studies",
+    "city centers history"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bedulor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#287fd6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bedulor.app",
+    "appleId": "6852528339"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bedulor.app"
+  },
+  "developer": "EqualInformation"
+}

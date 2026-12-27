@@ -1,0 +1,50 @@
+{
+  "slug": "statistical-mechanics-i-prism",
+  "name": "Statistical Mechanics I: Prism",
+  "subtitle": "Microstates to thermodynamics",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Build thermodynamics from probability: ensembles, partition functions and the behavior of gases, magnets and quantum systems.",
+  "longDescription": "Build thermodynamics from probability: ensembles, partition functions and the behavior of gases, magnets and quantum systems. The path runs through ensembles and partition functions, ideal quantum gases, phase transitions, mean-field theory and fluctuations and response.\n\nClassical view mirrors a standard syllabus, taking ensembles and partition functions before fluctuations and response, and each quiz you finish includes a step-by-step explanation of the answers. The Real-World view turns the same ideas into practical problems, such as when you predict the heat capacity of a gas from its energy levels.\n\nAdaptive quizzes on statistical mechanics watch your progress and recommend what to revisit and what to try next. Suited to graduate level study of statistical mechanics, with explanations that start from first principles in ensembles and partition functions.",
+  "tags": [
+    "ensembles and partition functions",
+    "ideal quantum gases",
+    "phase transitions",
+    "mean-field theory",
+    "fluctuations and response",
+    "statistical mechanics",
+    "statistical physics",
+    "thermal physics",
+    "partition function",
+    "ensembles",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "statistical physics",
+    "thermal physics",
+    "partition function",
+    "ensembles"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-liturul.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2579c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.liturul.app",
+    "appleId": "6852330488"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.liturul.app"
+  },
+  "developer": "EqualInformation"
+}

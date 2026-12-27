@@ -1,0 +1,45 @@
+{
+  "slug": "sensor-technologies-prism",
+  "name": "Sensor Technologies: Prism",
+  "subtitle": "Sensors for interaction",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn about sensors and how they enable interaction, with graduate-level adaptive quizzes on physics, circuits and use.",
+  "longDescription": "Sensors turn physical phenomena into signals computers can use. You study accelerometers, light and touch sensing, signal conditioning and calibration.\n\nClassical view: a syllabus-style path through signal conditioning, calibration and wearables. Real-World view: calibration and signal conditioning as tasks you might face in practice. As a prototyper you choose a sensor and calibrate it for a wearable gesture controller.\n\nQuizzes adapt as you answer: miss a question on calibration and you get a clear explanation and more practice there before moving on from signal conditioning. Sensor Technologies is pitched at graduate level.",
+  "tags": [
+    "sensors",
+    "sensor technology",
+    "interaction design",
+    "accelerometers",
+    "signal conditioning",
+    "electronics",
+    "wearables",
+    "graduate engineering"
+  ],
+  "aliases": [
+    "sensor technologies for interactive environments",
+    "sensing and interaction",
+    "interactive sensors"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dagukex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7ed628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dagukex.app",
+    "appleId": "6852556878"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dagukex.app"
+  },
+  "developer": "EqualInformation"
+}

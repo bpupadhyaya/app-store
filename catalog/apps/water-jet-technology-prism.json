@@ -1,0 +1,46 @@
+{
+  "slug": "water-jet-technology-prism",
+  "name": "Water Jet Technology: Prism",
+  "subtitle": "Cutting with water",
+  "categories": [
+    "mechanical-engineering",
+    "civil-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how high-pressure water jets work and where they are used, with adaptive quizzes at undergraduate level.",
+  "longDescription": "Water jets cut materials using fast, focused streams. You study pumps, nozzles, abrasives and applications from manufacturing to medicine.\n\nIn the Classical view you take pumps, nozzles and abrasives in a clear textbook order. The Real-World view recasts pumps and abrasives as practical problems. As a process engineer you pick jet pressure and nozzle size for a new cutting job.\n\nEvery quiz item, from pumps to abrasives, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Water Jet Technology is pitched at undergraduate level.",
+  "tags": [
+    "water jet",
+    "waterjet cutting",
+    "fluid mechanics",
+    "manufacturing",
+    "pressure",
+    "nozzles",
+    "machining",
+    "engineering"
+  ],
+  "aliases": [
+    "waterjet technology",
+    "high pressure water",
+    "water jet cutting"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dinikul.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#285dd6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dinikul.app",
+    "appleId": "6852548610"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dinikul.app"
+  },
+  "developer": "EqualInformation"
+}

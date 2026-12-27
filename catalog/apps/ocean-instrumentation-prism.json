@@ -1,0 +1,46 @@
+{
+  "slug": "ocean-instrumentation-prism",
+  "name": "Ocean Instrumentation: Prism",
+  "subtitle": "Tools for ocean measurement",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Ocean Instrumentation: sensors, buoys and moorings, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "If you want to really understand sensors, Ocean Instrumentation lets you practise it rather than just read about it. Along the way you meet data loggers and calibration and error.\n\nOcean Instrumentation: two views, one subject. In Classical you study sensors and buoys unit by unit; in Real-World you tackle tasks that involve moorings, starting with the areas where you are weakest.\n\nQuick quizzes and tests in Ocean Instrumentation tune the path for you. When you stumble on data loggers, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "ocean instruments",
+    "sensors",
+    "moorings",
+    "measurement",
+    "oceanography",
+    "ocean instrumentation",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Oceanographic Instruments",
+    "Marine Instrumentation",
+    "Ocean Observing Systems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gogisan.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2565c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gogisan.app",
+    "appleId": "6852312059"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gogisan.app"
+  },
+  "developer": "EqualInformation"
+}

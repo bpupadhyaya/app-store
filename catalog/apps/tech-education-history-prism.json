@@ -1,0 +1,45 @@
+{
+  "slug": "tech-education-history-prism",
+  "name": "Tech Education History: Prism",
+  "subtitle": "Universities and engineering",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study the history of technical education and engineering schools, with adaptive quizzes on curricula, institutions and change.",
+  "longDescription": "Engineering schools developed alongside industry and government. You study how curricula, laboratories and ideas about practice changed.\n\nTwo views, one subject: Classical lays out curricula, laboratories and industry ties like a good course, while Real-World frames them as problems from practice. You act as an education historian comparing early and recent engineering curricula.\n\nShort adaptive quizzes on curricula and laboratories give a full explanation after every answer, then point you to what to study next. History of Technical Education is pitched at undergraduate level.",
+  "tags": [
+    "history of education",
+    "engineering education",
+    "technical education",
+    "curriculum",
+    "institutions",
+    "universities",
+    "science policy",
+    "history"
+  ],
+  "aliases": [
+    "history of technical schools",
+    "engineering school history",
+    "technical education history"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mibopim.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d657",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mibopim.app",
+    "appleId": "6852565823"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mibopim.app"
+  },
+  "developer": "EqualInformation"
+}

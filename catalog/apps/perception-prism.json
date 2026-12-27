@@ -1,0 +1,49 @@
+{
+  "slug": "perception-prism",
+  "name": "Perception: Prism",
+  "subtitle": "Making sense of sight, sound",
+  "categories": [
+    "neuroscience",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn why perception is more than passive reception, through illusions, psychophysics and models of how the brain infers the world.",
+  "longDescription": "Learn why perception is more than passive reception, through illusions, psychophysics and models of how the brain infers the world. The sequence takes in psychophysics, visual illusions, depth and motion perception, auditory perception and Bayesian inference.\n\nClassical view lays the material out the way a textbook would, with psychophysics first and Bayesian inference later, and it checks your understanding with quizzes that explain each answer in detail. Prefer practice first? The Real-World view gives you jobs to do, such as how to use a threshold measurement to estimate how sensitive a viewer is.\n\nQuizzes along the way measure what you know about perception, then the app points you to the next topics and extra practice where you are weakest. Written for undergraduate level work in perception, starting with psychophysics.",
+  "tags": [
+    "psychophysics",
+    "visual illusions",
+    "depth and motion perception",
+    "auditory perception",
+    "bayesian inference",
+    "perception",
+    "visual perception",
+    "sensation and perception",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "perception",
+    "psychophysics",
+    "visual perception",
+    "sensation and perception"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lorito.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8b25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lorito.app",
+    "appleId": "6852333344"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lorito.app"
+  },
+  "developer": "EqualInformation"
+}

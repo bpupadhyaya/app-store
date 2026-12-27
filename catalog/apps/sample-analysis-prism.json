@@ -1,0 +1,50 @@
+{
+  "slug": "sample-analysis-prism",
+  "name": "Sample Analysis: Prism",
+  "subtitle": "Rock and mineral chemistry",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Get to know the main tools used to analyze geological samples and how to judge the quality of the numbers they produce.",
+  "longDescription": "Get to know the main tools used to analyze geological samples and how to judge the quality of the numbers they produce. Typical topics are sample preparation, mass spectrometry, X-ray methods, precision and accuracy and calibration.\n\nChoose the Classical view if you like a conventional sequence; sample preparation and mass spectrometry are early stops, and every quiz item is followed by a worked explanation. Real-World problems in this view are set up as realistic tasks; one example is to decide which instrument suits a sample with very low concentrations.\n\nYour results shape what comes next: weaker areas of sample analysis return with new questions and explanations until they firm up. Suited to undergraduate level study of sample analysis, with explanations that start from first principles in sample preparation.",
+  "tags": [
+    "sample preparation",
+    "mass spectrometry",
+    "x-ray methods",
+    "precision and accuracy",
+    "calibration",
+    "sample analysis",
+    "geochemical analysis",
+    "analytical methods",
+    "geochemistry",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "geochemical analysis",
+    "analytical methods",
+    "mass spectrometry",
+    "geochemistry"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tikesur.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c5a8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tikesur.app",
+    "appleId": "6852347131"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tikesur.app"
+  },
+  "developer": "EqualInformation"
+}

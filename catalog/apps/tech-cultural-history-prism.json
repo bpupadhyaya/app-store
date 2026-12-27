@@ -1,0 +1,46 @@
+{
+  "slug": "tech-cultural-history-prism",
+  "name": "Tech Cultural History: Prism",
+  "subtitle": "Cultural history",
+  "categories": [
+    "history-humanities",
+    "social-sciences",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study the relationship between technology and literature, with graduate-level adaptive quizzes on machines in writing and media.",
+  "longDescription": "Writers have long reacted to machines, media and science. You read texts that respond to new technologies and study how technology shapes writing itself.\n\nIn the Classical view you take machines in fiction, media and authorship in a clear textbook order. The Real-World view recasts machines in fiction and authorship as practical problems. As a critic you analyze how a novel represents a new machine and what it reveals about its time.\n\nQuizzes adapt as you answer: miss a question on media and you get a clear explanation and more practice there before moving on from machines in fiction. Technology and Literature is pitched at graduate level.",
+  "tags": [
+    "literature and technology",
+    "cultural history",
+    "science fiction",
+    "media",
+    "authorship",
+    "history of technology",
+    "graduate seminar",
+    "humanities"
+  ],
+  "aliases": [
+    "technology and the literary imagination",
+    "technology in literature",
+    "literary technology studies"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-duvasi.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d628ae",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.duvasi.app",
+    "appleId": "6852566666"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.duvasi.app"
+  },
+  "developer": "EqualInformation"
+}

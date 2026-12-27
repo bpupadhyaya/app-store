@@ -1,0 +1,46 @@
+{
+  "slug": "solar-pv-systems-prism",
+  "name": "Solar PV Systems: Prism",
+  "subtitle": "Photovoltaic energy",
+  "categories": [
+    "electrical-engineering",
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how solar photovoltaic Systems work and are sized, with adaptive quizzes and calculation practice.",
+  "longDescription": "Solar panels convert sunlight to electricity through semiconductor cells. You study cell behavior, system components, sizing and basic economics.\n\nWork through solar cells, inverters and system sizing the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. You act as a system designer sizing a rooftop array and battery for a small home.\n\nEvery quiz item, from solar cells to system sizing, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Solar PV Systems is pitched at undergraduate level.",
+  "tags": [
+    "solar pv",
+    "photovoltaics",
+    "solar energy",
+    "renewable energy",
+    "inverters",
+    "battery storage",
+    "energy systems",
+    "engineering"
+  ],
+  "aliases": [
+    "photovoltaic systems",
+    "solar power systems",
+    "solar panels"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-torulum.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d659",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.torulum.app",
+    "appleId": "6852548921"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.torulum.app"
+  },
+  "developer": "EqualInformation"
+}

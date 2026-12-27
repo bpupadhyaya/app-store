@@ -1,0 +1,46 @@
+{
+  "slug": "user-interface-design-prism",
+  "name": "User Interface Design: Prism",
+  "subtitle": "Building usable interfaces",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "User Interface Design: task analysis, prototyping and usability testing, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "If you want to really understand task analysis, User Interface Design lets you practise it rather than just read about it. Along the way you meet event-driven programming and design patterns.\n\nPrefer theory first in User Interface Design? The Classical view builds up from task analysis. Prefer problems first in User Interface Design? The Real-World view poses realistic tasks involving prototyping and event-driven programming and lets the theory follow.\n\nAfter each quiz the app adjusts what you see: more work on usability testing if that area is shaky, a move forward if it is solid. In User Interface Design, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "user interface",
+    "ux",
+    "usability",
+    "prototyping",
+    "human-computer interaction",
+    "user interface design",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "UI Design",
+    "HCI",
+    "User Interface Implementation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-beligux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52587",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.beligux.app",
+    "appleId": "6852326049"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.beligux.app"
+  },
+  "developer": "EqualInformation"
+}

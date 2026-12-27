@@ -1,0 +1,50 @@
+{
+  "slug": "system-dynamics-apps-prism",
+  "name": "System Dynamics Apps: Prism",
+  "subtitle": "Models of real problems",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Apply system dynamics to real issues in business, health, energy and environment, and learn how to build useful models.",
+  "longDescription": "Apply system dynamics to real issues in business, health, energy and environment, and learn how to build useful models. Expect to spend time on case modeling, problem definition, data and structure, scenarios and communication of results.\n\nTake the Classical view to follow the field in its usual teaching order, from case modeling through problem definition, with explanations after each quiz answer. In the Real-World view you apply the ideas to tasks that look like real work: choose the boundary of a model so it explains the problem and no more.\n\nStudy of system dynamics applications here is personalised: the app reads your quiz answers and chooses follow-up material to match. Written for graduate level work in system dynamics applications, starting with case modeling.",
+  "tags": [
+    "case modeling",
+    "problem definition",
+    "data and structure",
+    "scenarios",
+    "communication of results",
+    "system dynamics applications",
+    "policy simulation",
+    "business dynamics",
+    "systems thinking",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "system dynamics applications",
+    "policy simulation",
+    "business dynamics",
+    "systems thinking"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sizidex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8825c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sizidex.app",
+    "appleId": "6852363902"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sizidex.app"
+  },
+  "developer": "EqualInformation"
+}

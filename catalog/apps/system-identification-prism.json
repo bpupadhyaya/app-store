@@ -1,0 +1,44 @@
+{
+  "slug": "system-identification-prism",
+  "name": "System Identification: Prism",
+  "subtitle": "Learning models from data",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "shortDescription": "System Identification: least squares, parameter estimation and Kalman filtering, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "System Identification is a hands-on way to study system identification for learners at both undergraduate and graduate levels. You work through least squares, parameter estimation and Kalman filtering, then build on that with model selection and learning from noisy signals.\n\nClassical keeps things in clear teaching order, with least squares early and model selection later. Real-World reframes the same content as jobs and problems, so you meet Kalman filtering as it would arise on the ground.\n\nFrequent checks in System Identification keep you honest. If you need another pass at least squares, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "system identification",
+    "estimation",
+    "kalman filter",
+    "least squares",
+    "machine learning",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Identification and Estimation",
+    "System ID",
+    "Estimation and Learning"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fabera.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2725c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fabera.app",
+    "appleId": "6852311103"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fabera.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "topology-seminar-prism",
+  "name": "Topology Seminar: Prism",
+  "subtitle": "Frontiers of topology",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Explore selected advanced themes in topology through rotating topics such as knots, manifolds and low-dimensional spaces.",
+  "longDescription": "Explore selected advanced themes in topology through rotating topics such as knots, manifolds and low-dimensional spaces. It is designed for the graduate level, and it quietly fills gaps in earlier material needed for cobordism in Topology Seminar.\n\nYou will practise knot invariants early, and return to manifolds, low-dimensional topology and cobordism as your skills grow.\n\nSwitch between the Classical view, which follows a textbook-style order through topology topics (knot invariants, cobordism and more), and the Real-World view, which poses problems the way they turn up in practice. Short adaptive quizzes on knot invariants adjust what comes next, and every answer comes with a full explanation.",
+  "tags": [
+    "topology",
+    "knot theory",
+    "manifolds",
+    "low-dimensional topology",
+    "cobordism",
+    "research topics",
+    "seminar",
+    "topology topics",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Topology Seminar",
+    "Advanced Topology Topics",
+    "Geometric Topology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zisirem.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30a9ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zisirem.app",
+    "appleId": "6852384322"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zisirem.app"
+  },
+  "developer": "EqualInformation"
+}

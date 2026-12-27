@@ -1,0 +1,45 @@
+{
+  "slug": "rock-climbing-physics-prism",
+  "name": "Rock Climbing Physics: Prism",
+  "subtitle": "Forces on the wall",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the physics of rock climbing, from friction and forces to rope behavior, with adaptive quizzes.",
+  "longDescription": "Climbing is a living physics problem. You study friction, torque, center of mass and how ropes absorb energy in a fall.\n\nTwo views, one subject: Classical lays out friction, torque and rope dynamics like a good course, while Real-World frames them as problems from practice. You act as a safety analyst computing the force on a climber and anchor in a fall.\n\nEvery quiz item, from friction to rope dynamics, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Rock Climbing Physics is pitched at undergraduate level.",
+  "tags": [
+    "rock climbing",
+    "physics",
+    "friction",
+    "forces",
+    "torque",
+    "sports physics",
+    "ropes",
+    "mechanics"
+  ],
+  "aliases": [
+    "physics of climbing",
+    "climbing science",
+    "sports physics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-venelox.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d62838",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.venelox.app",
+    "appleId": "6852551729"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.venelox.app"
+  },
+  "developer": "EqualInformation"
+}

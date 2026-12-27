@@ -1,0 +1,45 @@
+{
+  "slug": "world-popular-music-prism",
+  "name": "World Popular Music: Prism",
+  "subtitle": "Pop around the globe",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study popular music styles from many regions and how they travel, with adaptive listening quizzes.",
+  "longDescription": "Popular music crosses borders through radio, records and the internet. You study how local styles blend with global trends in genres across several continents.\n\nTwo views, one subject: Classical lays out local styles, global flows and fusion like a good course, while Real-World frames them as problems from practice. You act as a record producer shaping a track that blends local and international sounds.\n\nEvery quiz item, from local styles to fusion, comes with a step-by-step explanation, and your results decide which topic appears next. Here, World Popular Music is pitched at undergraduate level.",
+  "tags": [
+    "popular music",
+    "world pop",
+    "global music",
+    "music industry",
+    "genres",
+    "ethnomusicology",
+    "media",
+    "culture"
+  ],
+  "aliases": [
+    "popular musics of the world",
+    "global pop",
+    "world pop culture"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-buzifi.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d68928",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.buzifi.app",
+    "appleId": "6852537387"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.buzifi.app"
+  },
+  "developer": "EqualInformation"
+}

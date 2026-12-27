@@ -1,0 +1,45 @@
+{
+  "slug": "nyc-history-prism",
+  "name": "NYC History: Prism",
+  "subtitle": "The story of a metropolis",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Trace New York City from trading post to global metropolis, with adaptive quizzes covering people, places and policy.",
+  "longDescription": "New York grew through harbors, immigration, finance and bold building. You explore neighborhoods, infrastructure, crises and the politics of a very large city.\n\nClassical view: a syllabus-style path through harbor and trade, immigrant neighborhoods and infrastructure. Real-World view: immigrant neighborhoods and harbor and trade as tasks you might face in practice. Acting as a city archivist, you explain how a subway line or bridge changed which neighborhoods grew.\n\nThe app watches how you do on harbor and trade, immigrant neighborhoods and infrastructure and adjusts the next questions, always explaining the answer in full. New York City History is pitched at undergraduate level.",
+  "tags": [
+    "new york city",
+    "nyc history",
+    "urban history",
+    "immigration",
+    "infrastructure",
+    "metropolis",
+    "american history",
+    "city politics"
+  ],
+  "aliases": [
+    "history of new york",
+    "nyc urban history",
+    "new york metropolis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mutubo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d6284c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mutubo.app",
+    "appleId": "6852528354"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mutubo.app"
+  },
+  "developer": "EqualInformation"
+}

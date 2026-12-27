@@ -1,0 +1,50 @@
+{
+  "slug": "statistical-thinking-prism",
+  "name": "Statistical Thinking: Prism",
+  "subtitle": "Reasoning with data",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Build an intuitive and practical grasp of statistics: variation, uncertainty and how to draw sound conclusions from data.",
+  "longDescription": "Build an intuitive and practical grasp of statistics: variation, uncertainty and how to draw sound conclusions from data. Core ideas include variation, sampling, confidence intervals, hypothesis tests and regression.\n\nThe Classical view follows a syllabus-style order, so variation comes before sampling, and each unit ends with quiz questions that explain every answer. Switch to the Real-World view and the concepts show up as situations to solve, one of which asks you to read a poll's margin of error and say what it does and does not cover.\n\nPractice questions on statistical thinking adjust to your performance, so time goes where it helps most. Written for undergraduate level work in statistical thinking, starting with variation.",
+  "tags": [
+    "variation",
+    "sampling",
+    "confidence intervals",
+    "hypothesis tests",
+    "regression",
+    "statistical thinking",
+    "introductory statistics",
+    "data literacy",
+    "inference",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "statistical thinking",
+    "introductory statistics",
+    "data literacy",
+    "inference"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-puguzir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5c25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.puguzir.app",
+    "appleId": "6852353982"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.puguzir.app"
+  },
+  "developer": "EqualInformation"
+}

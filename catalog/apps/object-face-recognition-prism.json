@@ -1,0 +1,51 @@
+{
+  "slug": "object-face-recognition-prism",
+  "name": "Object Face Recognition: Prism",
+  "subtitle": "How we recognize what we see",
+  "categories": [
+    "neuroscience",
+    "artificial-intelligence",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study how the visual system identifies objects and faces despite changes in view, light and context.",
+  "longDescription": "Study how the visual system identifies objects and faces despite changes in view, light and context. Expect to spend time on invariant recognition, face-selective regions, holistic processing, prosopagnosia and computational models.\n\nTake the Classical view to follow the field in its usual teaching order, from invariant recognition through face-selective regions, with explanations after each quiz answer. In the Real-World view you apply the ideas to tasks that look like real work: explain why a familiar face is easy to recognize even in poor light.\n\nStudy of object and face recognition here is personalised: the app reads your quiz answers and chooses follow-up material to match. Suited to undergraduate level study of object and face recognition, with explanations that start from first principles in invariant recognition.",
+  "tags": [
+    "invariant recognition",
+    "face-selective regions",
+    "holistic processing",
+    "prosopagnosia",
+    "computational models",
+    "object and face recognition",
+    "face recognition",
+    "object recognition",
+    "visual neuroscience",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "face recognition",
+    "object recognition",
+    "visual neuroscience",
+    "prosopagnosia"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tumefex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25b6c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tumefex.app",
+    "appleId": "6852334347"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tumefex.app"
+  },
+  "developer": "EqualInformation"
+}

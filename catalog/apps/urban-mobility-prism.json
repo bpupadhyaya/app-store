@@ -1,0 +1,45 @@
+{
+  "slug": "urban-mobility-prism",
+  "name": "Urban Mobility: Prism",
+  "subtitle": "Rethinking city transport",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how new mobility services are changing cities, with graduate-level adaptive quizzes on policy and planning.",
+  "longDescription": "Ride-hailing, bikes and autonomous vehicles are disrupting urban transport. You study data, regulation, equity and how cities can steer outcomes.\n\nWork through ride-hailing, transit and regulation the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. As a transport planner you evaluate a proposal for a new shared-mobility service.\n\nQuizzes adapt as you answer: miss a question on transit and you get a clear explanation and more practice there before moving on from ride-hailing. Urban Mobility is pitched at graduate level.",
+  "tags": [
+    "urban mobility",
+    "transportation planning",
+    "ride-hailing",
+    "transit",
+    "smart cities",
+    "policy",
+    "equity",
+    "graduate planning"
+  ],
+  "aliases": [
+    "mobility disruption",
+    "urban transport",
+    "transportation planning topics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sovofum.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d628bf",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sovofum.app",
+    "appleId": "6852559283"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sovofum.app"
+  },
+  "developer": "EqualInformation"
+}

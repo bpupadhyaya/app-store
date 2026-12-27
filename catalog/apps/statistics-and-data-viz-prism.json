@@ -1,0 +1,45 @@
+{
+  "slug": "statistics-and-data-viz-prism",
+  "name": "Statistics and Data Viz: Prism",
+  "subtitle": "Data analysis in pictures",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn statistics and data visualization together, with adaptive quizzes on distributions, inference and charts.",
+  "longDescription": "Statistics comes alive when data are plotted well. You study summaries, distributions, confidence intervals, hypothesis tests and charts that tell the truth.\n\nWork through distributions, inference and charts the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. As an analyst you choose a plot that shows both the typical value and the spread.\n\nEvery quiz item, from distributions to charts, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Statistics and Visualization is pitched at undergraduate level.",
+  "tags": [
+    "statistics",
+    "data visualization",
+    "inference",
+    "confidence intervals",
+    "hypothesis testing",
+    "charts",
+    "data analysis",
+    "probability"
+  ],
+  "aliases": [
+    "statistics and data visualization",
+    "stats and charts",
+    "data analysis basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zefiger.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d128d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zefiger.app",
+    "appleId": "6852563789"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zefiger.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "systems-design-models-prism",
+  "name": "Systems Design Models: Prism",
+  "subtitle": "Frameworks in engineering",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "shortDescription": "Learn frameworks and Models for engineering Systems, with adaptive quizzes at both levels.",
+  "longDescription": "Models help engineers reason about complex design problems before they build. You compare frameworks for architecture, decision making and system behavior.\n\nClassical view: a syllabus-style path through architecture, decision frameworks and system behavior. Real-World view: decision frameworks and architecture as tasks you might face in practice. As an architect you choose a framework to compare two designs against cost, risk and performance.\n\nThe app watches how you do on architecture, decision frameworks and system behavior and adjusts the next questions, always explaining the answer in full. Systems Design Models is suited to learners at both undergraduate and graduate levels.",
+  "tags": [
+    "systems models",
+    "systems engineering",
+    "architecture",
+    "decision analysis",
+    "modeling",
+    "frameworks",
+    "complex systems",
+    "design"
+  ],
+  "aliases": [
+    "frameworks and models in engineering",
+    "system models",
+    "engineering frameworks"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-domerux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28bbd6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.domerux.app",
+    "appleId": "6852549281"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.domerux.app"
+  },
+  "developer": "EqualInformation"
+}

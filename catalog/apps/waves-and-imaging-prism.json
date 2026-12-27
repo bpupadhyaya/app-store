@@ -1,0 +1,46 @@
+{
+  "slug": "waves-and-imaging-prism",
+  "name": "Waves and Imaging: Prism",
+  "subtitle": "Seeing inside with waves",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "shortDescription": "Study how Waves scatter and travel, and how that lets us image the earth, the body and materials without cutting them open.",
+  "longDescription": "Study how Waves scatter and travel, and how that lets us image the earth, the body and materials without cutting them open. Written for learners at both levels, the path through seismic Imaging in Waves and Imaging starts gently and goes as far as you want to take it.\n\nTypical stops on the path: wave equation, scattering, inverse problems and seismic Imaging.\n\nPractice is adaptive: get wave equation right and the app moves on, miss it and you get a clearer explanation and a fresh related question. You can study wave propagation and Imaging in Classical order or take on Real-World problems whenever you prefer.",
+  "tags": [
+    "wave propagation",
+    "imaging",
+    "inverse problems",
+    "scattering",
+    "seismic",
+    "tomography",
+    "applied mathematics",
+    "pdes",
+    "wave propagation and imaging",
+    "undergraduate and graduate"
+  ],
+  "aliases": [
+    "Inverse Problems",
+    "Wave Imaging",
+    "Scattering Theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lifitil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce4e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lifitil.app",
+    "appleId": "6852381624"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lifitil.app"
+  },
+  "developer": "EqualInformation"
+}

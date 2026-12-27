@@ -1,0 +1,45 @@
+{
+  "slug": "technology-and-policy-prism",
+  "name": "Technology and Policy: Prism",
+  "subtitle": "Where technology meets law",
+  "categories": [
+    "engineering-practice",
+    "social-sciences",
+    "education"
+  ],
+  "shortDescription": "Learn how technology and public policy shape each other, with adaptive quizzes at both levels.",
+  "longDescription": "New technologies raise questions about safety, privacy, competition and fairness. You study how policy is made and how engineers can contribute.\n\nTwo views, one subject: Classical lays out regulation, stakeholders and risk like a good course, while Real-World frames them as problems from practice. As a policy advisor you outline options for regulating a new technology and the trade-offs of each.\n\nThe app watches how you do on regulation, stakeholders and risk and adjusts the next questions, always explaining the answer in full. Technology and Policy is suited to learners at both undergraduate and graduate levels.",
+  "tags": [
+    "technology policy",
+    "public policy",
+    "regulation",
+    "innovation",
+    "privacy",
+    "safety",
+    "stakeholders",
+    "engineering"
+  ],
+  "aliases": [
+    "introduction to technology and policy",
+    "tech policy",
+    "policy and technology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vobozin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#55d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vobozin.app",
+    "appleId": "6852549320"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vobozin.app"
+  },
+  "developer": "EqualInformation"
+}

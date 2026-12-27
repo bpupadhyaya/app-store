@@ -1,0 +1,45 @@
+{
+  "slug": "waste-management-prism",
+  "name": "Waste Management: Prism",
+  "subtitle": "Solid waste solutions",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study waste collection, recycling and disposal, with adaptive quizzes on technology and community systems.",
+  "longDescription": "Waste systems protect health and recover resources. You compare landfill, composting, recycling and waste-to-energy and the economics of each.\n\nWork through collection, recycling and composting the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. As a municipal planner you design a collection route and a sorting plan for a growing town.\n\nShort adaptive quizzes on collection and recycling give a full explanation after every answer, then point you to what to study next. Waste Management is pitched at undergraduate level.",
+  "tags": [
+    "waste management",
+    "recycling",
+    "composting",
+    "landfill",
+    "solid waste",
+    "circular economy",
+    "environmental engineering",
+    "sustainability"
+  ],
+  "aliases": [
+    "solid waste engineering",
+    "waste systems",
+    "recycling and disposal"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sofimor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#32d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sofimor.app",
+    "appleId": "6852548151"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sofimor.app"
+  },
+  "developer": "EqualInformation"
+}

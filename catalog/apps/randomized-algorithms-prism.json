@@ -1,0 +1,45 @@
+{
+  "slug": "randomized-algorithms-prism",
+  "name": "Randomized Algorithms: Prism",
+  "subtitle": "Using randomness well",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Randomized Algorithms: probabilistic analysis, hashing and random walks, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Randomized Algorithms is a hands-on way to study Randomized Algorithms at graduate level. You work through probabilistic analysis, hashing and random walks, then build on that with Chernoff bounds and derandomization.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on hashing, random walks and Chernoff bounds.\n\nQuick quizzes and tests in Randomized Algorithms tune the path for you. When you stumble on Chernoff bounds, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "randomized algorithms",
+    "probabilistic method",
+    "hashing",
+    "random walks",
+    "chernoff bound",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Probabilistic Algorithms",
+    "Randomness in Computing",
+    "Randomized Computation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nofuron.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5625c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nofuron.app",
+    "appleId": "6852326439"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nofuron.app"
+  },
+  "developer": "EqualInformation"
+}

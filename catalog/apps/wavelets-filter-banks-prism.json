@@ -1,0 +1,46 @@
+{
+  "slug": "wavelets-filter-banks-prism",
+  "name": "Wavelets Filter Banks: Prism",
+  "subtitle": "Multi-scale signal tools",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "Learn Wavelets, filter Banks and multiresolution analysis for compressing, denoising and analysing signals and images.",
+  "longDescription": "Learn Wavelets, filter Banks and multiresolution analysis for compressing, denoising and analysing signals and images. This app suits learners at both levels: newcomers can build up steadily toward image compression in Wavelets Filter Banks, while advanced learners can jump ahead.\n\nExpect to spend time on multiresolution analysis and filter Banks, then move on to wavelet transforms and image compression.\n\nThe app learns from each answer you give in Wavelets, steering you to the next best question about multiresolution analysis or filter Banks and explaining the reasoning in full. Classical view for the usual order of Wavelets (image compression included), Real-World view for applied problems; the choice is yours.",
+  "tags": [
+    "wavelets",
+    "filter banks",
+    "signal processing",
+    "image compression",
+    "multiresolution",
+    "fourier analysis",
+    "time-frequency",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Wavelet Analysis",
+    "Wavelet Transforms",
+    "Signal Analysis Tools"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vibazul.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7c30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vibazul.app",
+    "appleId": "6852381608"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vibazul.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "superconducting-magnets-prism",
+  "name": "Superconducting Magnets: Prism",
+  "subtitle": "Magnets that carry current",
+  "categories": [
+    "physics",
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Understand superconductivity, magnet design, stability and quench protection for fusion, accelerators and medical devices.",
+  "longDescription": "Understand superconductivity, magnet design, stability and quench protection for fusion, accelerators and medical devices. Content sits at the graduate level, with prerequisites for cryogenics in Superconducting Magnets are revisited when you need them.\n\nExpect to spend time on critical current and quench protection, then move on to cable design and cryogenics.\n\nPractice is adaptive: get critical current right and the app moves on, miss it and you get a clearer explanation and a fresh related question. You can study Superconducting Magnets in Classical order or take on Real-World problems whenever you prefer.",
+  "tags": [
+    "superconducting magnets",
+    "superconductivity",
+    "quench",
+    "cryogenics",
+    "magnet design",
+    "fusion",
+    "mri",
+    "critical current",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Superconductivity",
+    "Magnet Engineering",
+    "Cryogenic Magnets"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-befoga.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3037",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.befoga.app",
+    "appleId": "6852510258"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.befoga.app"
+  },
+  "developer": "EqualInformation"
+}

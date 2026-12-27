@@ -1,0 +1,47 @@
+{
+  "slug": "optimal-control-prism",
+  "name": "Optimal Control: Prism",
+  "subtitle": "Best possible control",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Find controls that minimise cost, from calculus of variations to linear-quadratic regulators and dynamic programming.",
+  "longDescription": "Find controls that minimise cost, from calculus of variations to linear-quadratic regulators and dynamic programming. Work on dynamic programming in Optimal Control is pitched at the undergraduate level.\n\nTypical stops on the path: calculus of variations, LQR, Pontryagin principle and dynamic programming.\n\nTwo ways to study optimal control: a Classical sequence that mirrors how the subject is usually taught, and a Real-World sequence built around applied problems. Quizzes adapt to your answers, and detailed explanations show the reasoning behind LQR and the rest.",
+  "tags": [
+    "optimal control",
+    "lqr",
+    "calculus of variations",
+    "dynamic programming",
+    "trajectory",
+    "optimization",
+    "control theory",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Optimal Control Theory",
+    "LQR Control",
+    "Trajectory Optimization"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mozugom.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3078ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mozugom.app",
+    "appleId": "6852366921"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mozugom.app"
+  },
+  "developer": "EqualInformation"
+}

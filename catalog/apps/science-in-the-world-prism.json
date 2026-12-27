@@ -1,0 +1,46 @@
+{
+  "slug": "science-in-the-world-prism",
+  "name": "Science in the World: Prism",
+  "subtitle": "Science, technology, the globe",
+  "categories": [
+    "social-sciences",
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study how science and technology interact with global history and politics, with adaptive quizzes.",
+  "longDescription": "Science and technology have spread across empires, wars and markets. You examine exchange, exploitation and the shaping of knowledge by place.\n\nWork through exchange, empire and knowledge and place the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. As a historian you trace how a technology moved between regions and changed on the way.\n\nQuizzes adapt as you answer: miss a question on empire and you get a clear explanation and more practice there before moving on from exchange. Science in the World is pitched at undergraduate level.",
+  "tags": [
+    "science and technology studies",
+    "global history",
+    "empire",
+    "knowledge",
+    "colonial science",
+    "history of technology",
+    "politics",
+    "society"
+  ],
+  "aliases": [
+    "science technology and world affairs",
+    "global science history",
+    "science and society global"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-solirux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d67b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.solirux.app",
+    "appleId": "6852564762"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.solirux.app"
+  },
+  "developer": "EqualInformation"
+}

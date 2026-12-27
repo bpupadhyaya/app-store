@@ -1,0 +1,46 @@
+{
+  "slug": "turbulent-flow-prism",
+  "name": "Turbulent Flow: Prism",
+  "subtitle": "Turbulence and mixing",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Turbulent Flow: Reynolds averaging, energy cascade and closure models, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Learn turbulent flow by doing. In Turbulent Flow you move from Reynolds averaging to energy cascade, then take on closure models, turbulent diffusion and wall flows.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on energy cascade, closure models and turbulent diffusion.\n\nShort adaptive quizzes notice where you are unsure, perhaps on energy cascade, and steer you to the right material next. Every answer in Turbulent Flow comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "turbulence",
+    "reynolds stress",
+    "energy cascade",
+    "rans",
+    "mixing",
+    "turbulent flow",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Turbulent Transport",
+    "Turbulence Theory",
+    "Turbulent Flows"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nalane.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c5ba",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nalane.app",
+    "appleId": "6852311547"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nalane.app"
+  },
+  "developer": "EqualInformation"
+}

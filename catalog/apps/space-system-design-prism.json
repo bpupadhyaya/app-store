@@ -1,0 +1,48 @@
+{
+  "slug": "space-system-design-prism",
+  "name": "Space System Design: Prism",
+  "subtitle": "Design a space system",
+  "categories": [
+    "astronomy",
+    "aerospace-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Run a full conceptual design of a space mission, balancing performance, cost, risk and schedule in team trades.",
+  "longDescription": "Run a full conceptual design of a space mission, balancing performance, cost, risk and schedule in team trades. Work on design reviews in Space System Design is pitched at the graduate level.\n\nTypical stops on the path: concept trades, cost models, risk registers and design reviews.\n\nThe app learns from each answer you give in space systems design, steering you to the next best question about concept trades or cost models and explaining the reasoning in full. Classical view for the usual order of space systems design (design reviews included), Real-World view for applied problems; the choice is yours.",
+  "tags": [
+    "space systems",
+    "mission design",
+    "concept design",
+    "cost estimation",
+    "risk",
+    "spacecraft",
+    "systems engineering",
+    "space systems design",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Space Mission Architecture",
+    "Spacecraft Concept Design",
+    "Space System Architecture"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fugeren.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3830",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fugeren.app",
+    "appleId": "6852369349"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fugeren.app"
+  },
+  "developer": "EqualInformation"
+}

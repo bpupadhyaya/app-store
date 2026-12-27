@@ -1,0 +1,47 @@
+{
+  "slug": "pilot-ground-school-prism",
+  "name": "Pilot Ground School: Prism",
+  "subtitle": "Learn the pilot's knowledge",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Cover the theory behind flying: weather, navigation, regulations, aircraft systems and the decisions a pilot makes before takeoff.",
+  "longDescription": "Cover the theory behind flying: weather, navigation, regulations, aircraft systems and the decisions a pilot makes before takeoff. It is designed for the graduate level, and it quietly fills gaps in earlier material needed for flight planning in Pilot Ground School.\n\nTypical stops on the path: weather charts, navigation, aircraft systems and flight planning.\n\nQuizzes and checkpoints respond to what you know, so time goes to the parts of aviation that need it, such as navigation. Every answer is explained, and you can flip between Classical and Real-World views while working on weather charts.",
+  "tags": [
+    "pilot training",
+    "ground school",
+    "aviation",
+    "aviation weather",
+    "flight planning",
+    "navigation",
+    "regulations",
+    "private pilot",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Private Pilot Theory",
+    "Flight Training",
+    "Aviation Ground School"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mimanen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30cec2",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mimanen.app",
+    "appleId": "6852368299"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mimanen.app"
+  },
+  "developer": "EqualInformation"
+}

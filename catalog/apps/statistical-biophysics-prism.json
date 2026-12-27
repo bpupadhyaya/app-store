@@ -1,0 +1,50 @@
+{
+  "slug": "statistical-biophysics-prism",
+  "name": "Statistical Biophysics: Prism",
+  "subtitle": "Physics of living matter",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Apply statistical physics to biology: polymers, membranes, molecular motors and the noisy chemistry inside cells.",
+  "longDescription": "Apply statistical physics to biology: polymers, membranes, molecular motors and the noisy chemistry inside cells. Along the way the material covers random walks and diffusion, polymer elasticity, membrane mechanics, molecular motors and gene expression noise.\n\nThe Classical view is the ordered route, so random walks and diffusion is where you begin and gene expression noise is where you end up, with explained quiz answers throughout. With the Real-World view you learn by doing, for instance when you estimate how far a protein diffuses inside a cell before it finds its target.\n\nAs you answer questions on biophysics, the app notes where you slip and shapes your next steps around those weak spots. The content is aimed at graduate level study of biophysics, from random walks and diffusion onward.",
+  "tags": [
+    "random walks and diffusion",
+    "polymer elasticity",
+    "membrane mechanics",
+    "molecular motors",
+    "gene expression noise",
+    "biophysics",
+    "statistical biophysics",
+    "biological physics",
+    "cell physics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "statistical biophysics",
+    "biological physics",
+    "molecular motors",
+    "cell physics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ladodil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7e25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ladodil.app",
+    "appleId": "6852331030"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ladodil.app"
+  },
+  "developer": "EqualInformation"
+}

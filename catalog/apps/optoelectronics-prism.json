@@ -1,0 +1,46 @@
+{
+  "slug": "optoelectronics-prism",
+  "name": "Optoelectronics: Prism",
+  "subtitle": "Ultrafast light",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Optoelectronics: mode locking, femtosecond pulses and dispersion, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "If you want to really understand mode locking, Optoelectronics lets you practise it rather than just read about it. Along the way you meet pulse measurement and nonlinear effects.\n\nPrefer theory first in Optoelectronics? The Classical view builds up from mode locking. Prefer problems first in Optoelectronics? The Real-World view poses realistic tasks involving femtosecond pulses and pulse measurement and lets the theory follow.\n\nFrequent checks in Optoelectronics keep you honest. If you need another pass at mode locking, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "ultrafast optics",
+    "femtosecond",
+    "mode locking",
+    "dispersion",
+    "nonlinear optics",
+    "optoelectronics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Ultrafast Optics",
+    "Ultrashort Pulses",
+    "Ultrafast Photonics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-setodex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2536c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.setodex.app",
+    "appleId": "6852328245"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.setodex.app"
+  },
+  "developer": "EqualInformation"
+}

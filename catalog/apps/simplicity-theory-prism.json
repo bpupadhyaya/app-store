@@ -1,0 +1,47 @@
+{
+  "slug": "simplicity-theory-prism",
+  "name": "Simplicity Theory: Prism",
+  "subtitle": "Stable theories in logic",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how mathematical logic classifies structures: simple and stable theories, independence and the geometry of definable sets.",
+  "longDescription": "Learn how mathematical logic classifies structures: simple and stable theories, independence and the geometry of definable sets. It is designed for the graduate level, and it quietly fills gaps in earlier material needed for forking in Simplicity Theory.\n\nYou will practise definable sets early, and return to stability, independence relations and forking as your skills grow.\n\nEach quiz question on definable sets is followed by a worked explanation, and the app notices which ideas in model theory are still shaky so it can serve more of exactly those. Choose Classical for a steady syllabus order or Real-World for practical scenarios involving stability.",
+  "tags": [
+    "model theory",
+    "simple theories",
+    "stability theory",
+    "logic",
+    "independence",
+    "definable sets",
+    "mathematical logic",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Stability Theory",
+    "Mathematical Logic Topics",
+    "Simple Theories"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rufepor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce84",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rufepor.app",
+    "appleId": "6852384900"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rufepor.app"
+  },
+  "developer": "EqualInformation"
+}

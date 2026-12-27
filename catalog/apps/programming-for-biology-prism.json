@@ -1,0 +1,48 @@
+{
+  "slug": "programming-for-biology-prism",
+  "name": "Programming for Biology: Prism",
+  "subtitle": "Code for the life sciences",
+  "categories": [
+    "biology",
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn Programming through biological problems: handling sequences, simulating populations and plotting experimental data.",
+  "longDescription": "Learn Programming through biological problems: handling sequences, simulating populations and plotting experimental data. Work on automation in Programming for Biology is pitched at the undergraduate level.\n\nYou will practise sequence handling early, and return to simulation, data plotting and automation as your skills grow.\n\nQuizzes and checkpoints respond to what you know, so time goes to the parts of bioinformatics Programming that need it, such as simulation. Every answer is explained, and you can flip between Classical and Real-World views while working on sequence handling.",
+  "tags": [
+    "programming",
+    "bioinformatics",
+    "python",
+    "computational biology",
+    "sequence analysis",
+    "data analysis",
+    "biology",
+    "bioinformatics programming",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Computational Biology Programming",
+    "Python for Biology",
+    "Coding for Life Science"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lifiban.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3066",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lifiban.app",
+    "appleId": "6852507368"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lifiban.app"
+  },
+  "developer": "EqualInformation"
+}

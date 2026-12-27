@@ -1,0 +1,46 @@
+{
+  "slug": "quantum-complexity-prism",
+  "name": "Quantum Complexity: Prism",
+  "subtitle": "Complexity of quantum",
+  "categories": [
+    "physics",
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Quantum Complexity: qubits and circuits, BQP and quantum algorithms, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Start with qubits and circuits and keep going until you are comfortable with query bounds. Quantum Complexity covers quantum complexity at graduate level, one practical step at a time.\n\nClassical keeps things in clear teaching order, with qubits and circuits early and query bounds later. Real-World reframes the same content as jobs and problems, so you meet quantum algorithms as it would arise on the ground.\n\nShort adaptive quizzes notice where you are unsure, perhaps on BQP, and steer you to the right material next. Every answer in Quantum Complexity comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "quantum computing",
+    "bqp",
+    "quantum complexity",
+    "quantum algorithms",
+    "qma",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Quantum Complexity Theory",
+    "Quantum Computing Theory",
+    "Quantum Computational Complexity"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fobere.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ac25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fobere.app",
+    "appleId": "6852326357"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fobere.app"
+  },
+  "developer": "EqualInformation"
+}

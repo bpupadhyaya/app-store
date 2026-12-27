@@ -1,0 +1,46 @@
+{
+  "slug": "probabilistic-proofs-prism",
+  "name": "Probabilistic Proofs: Prism",
+  "subtitle": "Proofs checked by sampling",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "Learn how short random checks can verify long Proofs, with interactive Proofs, PCP theorems and hardness of approximation.",
+  "longDescription": "Learn how short random checks can verify long Proofs, with interactive Proofs, PCP theorems and hardness of approximation. This app suits learners at both levels: newcomers can build up steadily toward hardness of approximation in Probabilistic Proofs, while advanced learners can jump ahead.\n\nTopics include interactive Proofs, PCP theorem, zero knowledge and hardness of approximation.\n\nExpect plenty of short, adaptive questions on interactive Proofs and PCP theorem, each explained in detail afterwards. The Classical view gives you the traditional order for interactive Proofs; the Real-World view gives you problems in the form they appear in practice.",
+  "tags": [
+    "probabilistic proofs",
+    "pcp",
+    "interactive proofs",
+    "zero knowledge",
+    "complexity theory",
+    "cryptography",
+    "approximation",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Probabilistically Checkable Proofs",
+    "Zero-Knowledge Proofs",
+    "PCP Theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sodegum.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce309c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sodegum.app",
+    "appleId": "6852382324"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sodegum.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "quantum-mechanics-ii-prism",
+  "name": "Quantum Mechanics II: Prism",
+  "subtitle": "Approximations and spectra",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "shortDescription": "Quantum Mechanics II: perturbation theory, variational method and spin, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "Quantum Mechanics II is a hands-on way to study quantum mechanics ii for learners at both undergraduate and graduate levels. You work through perturbation theory, variational method and spin, then build on that with many-electron atoms and transitions.\n\nChoose your path through Quantum Mechanics II. Classical lays the topics out in syllabus order, from perturbation theory to many-electron atoms; Real-World presents them as situations you might meet in practice, such as a decision involving variational method.\n\nFrequent checks in Quantum Mechanics II keep you honest. If you need another pass at perturbation theory, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "quantum mechanics",
+    "perturbation theory",
+    "variational method",
+    "spin",
+    "spectra",
+    "quantum mechanics ii",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Quantum Chemistry II",
+    "Introductory Quantum II",
+    "Quantum Approximation Methods"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tilegox.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#47c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tilegox.app",
+    "appleId": "6852319268"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tilegox.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "paths-to-peace-design-prism",
+  "name": "Paths to Peace Design: Prism",
+  "subtitle": "Engineering with purpose",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Design for Peace: conflict contexts, humanitarian needs and low-cost devices, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "This app explores conflict contexts and what comes after it: low-cost devices, ethics and community co-design. It is written for graduate level study of design for peace.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on humanitarian needs, low-cost devices and ethics.\n\nFrequent checks in Paths to Peace Design keep you honest. If you need another pass at conflict contexts, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "humanitarian engineering",
+    "social impact",
+    "ethics",
+    "community design",
+    "appropriate technology",
+    "design for peace",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Peace Engineering",
+    "Humanitarian Design",
+    "Engineering for Peace"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kubedor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2551c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kubedor.app",
+    "appleId": "6852312991"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kubedor.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "spanish-language-i-prism",
+  "name": "Spanish Language I: Prism",
+  "subtitle": "Beginning Spanish",
+  "categories": [
+    "languages-linguistics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Begin speaking Spanish with greetings, pronunciation, present-tense verbs, gender and everyday vocabulary.",
+  "longDescription": "Begin speaking Spanish with greetings, pronunciation, present-tense verbs, gender and everyday vocabulary. It is designed for the undergraduate level, and it quietly fills gaps in earlier material needed for pronunciation in Spanish Language I.\n\nTypical stops on the path: greetings, gender, present tense and pronunciation.\n\nThe app learns from each answer you give in spanish, steering you to the next best question about greetings or gender and explaining the reasoning in full. Classical view for the usual order of spanish (pronunciation included), Real-World view for applied problems; the choice is yours.",
+  "tags": [
+    "spanish",
+    "learn spanish",
+    "beginner spanish",
+    "pronunciation",
+    "verbs",
+    "vocabulary",
+    "language learning",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Spanish Beginner",
+    "Spanish 1",
+    "Elementary Spanish"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-basibon.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce6130",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.basibon.app",
+    "appleId": "6852524302"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.basibon.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "secure-hardware-design-prism",
+  "name": "Secure Hardware Design: Prism",
+  "subtitle": "Security in chips and devices",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Secure Hardware: side channels, trusted execution and hardware roots of trust, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Secure Hardware Design follows the ideas that matter most in secure hardware at graduate level: side channels, trusted execution and hardware roots of trust, and later fault attacks and secure design.\n\nPrefer theory first in Secure Hardware Design? The Classical view builds up from side channels. Prefer problems first in Secure Hardware Design? The Real-World view poses realistic tasks involving trusted execution and fault attacks and lets the theory follow.\n\nAfter each quiz the app adjusts what you see: more work on hardware roots of trust if that area is shaky, a move forward if it is solid. In Secure Hardware Design, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "hardware security",
+    "side channels",
+    "trusted execution",
+    "secure processors",
+    "embedded security",
+    "secure hardware",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Hardware Security",
+    "Trusted Hardware",
+    "Hardware Security Design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nikose.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25a9c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nikose.app",
+    "appleId": "6852323763"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nikose.app"
+  },
+  "developer": "EqualInformation"
+}

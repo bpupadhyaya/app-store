@@ -1,0 +1,45 @@
+{
+  "slug": "speech-hearing-modeling-prism",
+  "name": "Speech Hearing Modeling: Prism",
+  "subtitle": "Computational modeling",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to model speech and hearing computationally, with graduate-level adaptive quizzes on assumptions and fit.",
+  "longDescription": "Models make explicit what we think a system does. You study auditory models, speech recognition ideas and how to test model assumptions against data.\n\nIn the Classical view you take filterbanks, model assumptions and data fitting in a clear textbook order. The Real-World view recasts filterbanks and data fitting as practical problems. You act as a modeler deciding if a simple filterbank is good enough or if you need a richer model.\n\nQuizzes adapt as you answer: miss a question on model assumptions and you get a clear explanation and more practice there before moving on from filterbanks. Speech and Hearing Models is pitched at graduate level.",
+  "tags": [
+    "speech modeling",
+    "hearing models",
+    "computational neuroscience",
+    "auditory models",
+    "signal processing",
+    "speech recognition",
+    "perception",
+    "graduate engineering"
+  ],
+  "aliases": [
+    "modeling issues in speech and hearing",
+    "auditory modeling",
+    "computational speech models"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sosurin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#283ed6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sosurin.app",
+    "appleId": "6852554855"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sosurin.app"
+  },
+  "developer": "EqualInformation"
+}

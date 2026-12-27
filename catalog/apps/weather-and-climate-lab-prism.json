@@ -1,0 +1,50 @@
+{
+  "slug": "weather-and-climate-lab-prism",
+  "name": "Weather and Climate Lab: Prism",
+  "subtitle": "Observing the atmosphere",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn hands-on ways of observing and analyzing weather, from measuring instruments to reading charts and checking forecasts.",
+  "longDescription": "Learn hands-on ways of observing and analyzing weather, from measuring instruments to reading charts and checking forecasts. Expect to spend time on measurement instruments, weather maps, radar and satellite, data analysis and forecast evaluation.\n\nTake the Classical view to follow the field in its usual teaching order, from measurement instruments through weather maps, with explanations after each quiz answer. In the Real-World view you apply the ideas to tasks that look like real work: read a surface map to tell where a front is passing.\n\nStudy of weather and climate laboratory here is personalised: the app reads your quiz answers and chooses follow-up material to match. Suited to undergraduate level study of weather and climate laboratory, with explanations that start from first principles in measurement instruments.",
+  "tags": [
+    "measurement instruments",
+    "weather maps",
+    "radar and satellite",
+    "data analysis",
+    "forecast evaluation",
+    "weather and climate laboratory",
+    "weather laboratory",
+    "meteorology",
+    "weather observation",
+    "climate data",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "weather laboratory",
+    "meteorology",
+    "weather observation",
+    "climate data"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mezoli.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4fc525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mezoli.app",
+    "appleId": "6852347300"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mezoli.app"
+  },
+  "developer": "EqualInformation"
+}

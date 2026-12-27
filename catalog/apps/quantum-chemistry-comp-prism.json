@@ -1,0 +1,51 @@
+{
+  "slug": "quantum-chemistry-comp-prism",
+  "name": "Quantum Chemistry Comp: Prism",
+  "subtitle": "Calculating molecules",
+  "categories": [
+    "computer-science",
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how computers solve for the electronic structure of molecules, and when to trust the answer.",
+  "longDescription": "Learn how computers solve for the electronic structure of molecules, and when to trust the answer. The sequence takes in Hartree-Fock theory, density functional theory, basis sets, potential energy surfaces and choosing a method.\n\nClassical view lays the material out the way a textbook would, with Hartree-Fock theory first and choosing a method later, and it checks your understanding with quizzes that explain each answer in detail. Prefer practice first? The Real-World view gives you jobs to do, such as how to decide which method is accurate enough to predict a reaction energy.\n\nQuizzes along the way measure what you know about computational quantum chemistry, then the app points you to the next topics and extra practice where you are weakest. The content is aimed at graduate level study of computational quantum chemistry, from Hartree-Fock theory onward.",
+  "tags": [
+    "hartree-fock theory",
+    "density functional theory",
+    "basis sets",
+    "potential energy surfaces",
+    "choosing a method",
+    "computational quantum chemistry",
+    "quantum chemistry",
+    "computational chemistry",
+    "electronic structure",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "quantum chemistry",
+    "computational chemistry",
+    "electronic structure",
+    "density functional theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fokogo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c554",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fokogo.app",
+    "appleId": "6852336542"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fokogo.app"
+  },
+  "developer": "EqualInformation"
+}

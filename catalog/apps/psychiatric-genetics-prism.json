@@ -1,0 +1,48 @@
+{
+  "slug": "psychiatric-genetics-prism",
+  "name": "Psychiatric Genetics: Prism",
+  "subtitle": "Genes and mental illness",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how genes contribute to psychiatric conditions, from twin studies to large genome-wide analyses.",
+  "longDescription": "Learn how genes contribute to psychiatric conditions, from twin studies to large genome-wide analyses. Along the way the material covers heritability, twin and family studies, genome-wide association, gene-environment interaction and polygenic scores.\n\nThe Classical view is the ordered route, so heritability is where you begin and polygenic scores is where you end up, with explained quiz answers throughout. With the Real-World view you learn by doing, for instance when you read a heritability estimate without over-reading it.\n\nAs you answer questions on psychiatric genetics, the app notes where you slip and shapes your next steps around those weak spots. Written for graduate level work in psychiatric genetics, starting with heritability.",
+  "tags": [
+    "heritability",
+    "twin and family studies",
+    "genome-wide association",
+    "gene-environment interaction",
+    "polygenic scores",
+    "psychiatric genetics",
+    "behavioral genetics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "psychiatric genetics",
+    "behavioral genetics",
+    "genome-wide association",
+    "heritability"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-forezil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#38c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.forezil.app",
+    "appleId": "6852334837"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.forezil.app"
+  },
+  "developer": "EqualInformation"
+}

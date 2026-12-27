@@ -1,0 +1,46 @@
+{
+  "slug": "spreading-innovations-prism",
+  "name": "Spreading Innovations: Prism",
+  "subtitle": "WASH engineering",
+  "categories": [
+    "earth-environment",
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the engineering of water, sanitation and hygiene for communities, with adaptive quizzes and cases.",
+  "longDescription": "Safe water and sanitation prevent disease and save time. You study treatment, storage, latrine design and how programs spread good practices.\n\nClassical view: a syllabus-style path through water treatment, sanitation and hygiene. Real-World view: sanitation and water treatment as tasks you might face in practice. You act as a WASH engineer choosing a treatment method for a village with limited power.\n\nShort adaptive quizzes on water treatment and sanitation give a full explanation after every answer, then point you to what to study next. Water and Sanitation is pitched at undergraduate level.",
+  "tags": [
+    "wash",
+    "water treatment",
+    "sanitation",
+    "hygiene",
+    "public health",
+    "development",
+    "engineering",
+    "drinking water"
+  ],
+  "aliases": [
+    "water sanitation and hygiene",
+    "wash engineering",
+    "water and sanitation development"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lagolun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d62864",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lagolun.app",
+    "appleId": "6852548086"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lagolun.app"
+  },
+  "developer": "EqualInformation"
+}

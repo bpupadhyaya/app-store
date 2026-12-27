@@ -1,0 +1,47 @@
+{
+  "slug": "radiation-interactions-prism",
+  "name": "Radiation Interactions: Prism",
+  "subtitle": "How radiation deposits energy",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn the processes by which ionising radiation interacts with matter: charged particles, photons, neutrons and absorbed dose.",
+  "longDescription": "Learn the processes by which ionising radiation interacts with matter: charged particles, photons, neutrons and absorbed dose. Content sits at the graduate level, with prerequisites for absorbed dose in Radiation Interactions are revisited when you need them.\n\nTopics include stopping power, photoelectric effect, Compton scattering and absorbed dose.\n\nSwitch between the Classical view, which follows a textbook-style order through radiation physics (stopping power, absorbed dose and more), and the Real-World view, which poses problems the way they turn up in practice. Short adaptive quizzes on stopping power adjust what comes next, and every answer comes with a full explanation.",
+  "tags": [
+    "radiation physics",
+    "ionizing radiation",
+    "dosimetry",
+    "stopping power",
+    "compton",
+    "gamma rays",
+    "radiation protection",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Radiation Interactions",
+    "Ionizing Radiation",
+    "Radiation Protection Physics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zosotim.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ceba",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zosotim.app",
+    "appleId": "6852509753"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zosotim.app"
+  },
+  "developer": "EqualInformation"
+}

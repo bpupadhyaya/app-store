@@ -1,0 +1,47 @@
+{
+  "slug": "structural-analysis-prism",
+  "name": "Structural Analysis: Prism",
+  "subtitle": "Loads, beams and stresses",
+  "categories": [
+    "civil-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "See how thin-walled structures carry loads, using beams, trusses, shells and energy methods to predict stress and deflection.",
+  "longDescription": "See how thin-walled structures carry loads, using beams, trusses, shells and energy methods to predict stress and deflection. It is designed for the undergraduate level, and it quietly fills gaps in earlier material needed for energy methods in Structural Analysis.\n\nTypical stops on the path: beam bending, torsion, buckling and energy methods.\n\nThe Classical view walks through structural analysis unit by unit, while the Real-World view starts from realistic situations and pulls in torsion when the problem demands it. Adaptive quizzes keep the pace right for you, with step-by-step explanations after every item on beam bending.",
+  "tags": [
+    "structural analysis",
+    "beams",
+    "trusses",
+    "stress",
+    "buckling",
+    "deflection",
+    "mechanics of materials",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Aircraft Structures",
+    "Structural Mechanics",
+    "Strength of Structures"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zazonex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30c7",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zazonex.app",
+    "appleId": "6852366684"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zazonex.app"
+  },
+  "developer": "EqualInformation"
+}

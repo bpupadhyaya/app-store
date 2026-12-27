@@ -1,0 +1,50 @@
+{
+  "slug": "process-control-design-prism",
+  "name": "Process Control Design: Prism",
+  "subtitle": "Designing control systems",
+  "categories": [
+    "chemical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to design control structures for real processes, including multivariable systems and the trade-offs between performance and robustness.",
+  "longDescription": "Learn to design control structures for real processes, including multivariable systems and the trade-offs between performance and robustness. Core ideas include control structure selection, multivariable control, model-based design, robustness and digital implementation.\n\nThe Classical view follows a syllabus-style order, so control structure selection comes before multivariable control, and each unit ends with quiz questions that explain every answer. Switch to the Real-World view and the concepts show up as situations to solve, one of which asks you to choose which measurement should drive which valve in a distillation unit.\n\nPractice questions on process control design adjust to your performance, so time goes where it helps most. The content is aimed at undergraduate level study of process control design, from control structure selection onward.",
+  "tags": [
+    "control structure selection",
+    "multivariable control",
+    "model-based design",
+    "robustness",
+    "digital implementation",
+    "process control design",
+    "control system design",
+    "process control",
+    "model predictive control",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "control system design",
+    "process control",
+    "multivariable control",
+    "model predictive control"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-detulor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#bf25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.detulor.app",
+    "appleId": "6852335915"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.detulor.app"
+  },
+  "developer": "EqualInformation"
+}

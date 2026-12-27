@@ -1,0 +1,50 @@
+{
+  "slug": "numerical-methods-cheme-prism",
+  "name": "Numerical Methods ChemE: Prism",
+  "subtitle": "Computing for chem engineers",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to solve engineering equations on a computer: linear systems, nonlinear equations, ODEs and PDEs, with attention to accuracy.",
+  "longDescription": "Learn to solve engineering equations on a computer: linear systems, nonlinear equations, ODEs and PDEs, with attention to accuracy. Subjects covered include linear systems, root finding, ODE solvers, finite differences and optimization.\n\nIn the Classical view you move unit by unit in the traditional order, starting from linear systems, reaching root finding, and finishing with optimization; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to choose a solver and step size that keeps a stiff reactor model stable.\n\nThe app adapts to you: short quizzes find the gaps in numerical Methods and steer you to the material and problems that fill them. The content is aimed at graduate level study of numerical Methods, from linear systems onward.",
+  "tags": [
+    "linear systems",
+    "root finding",
+    "ode solvers",
+    "finite differences",
+    "optimization",
+    "numerical methods",
+    "scientific computing",
+    "computational engineering",
+    "numerical analysis",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "numerical methods",
+    "scientific computing",
+    "computational engineering",
+    "numerical analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zogitun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8ec525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zogitun.app",
+    "appleId": "6852335489"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zogitun.app"
+  },
+  "developer": "EqualInformation"
+}

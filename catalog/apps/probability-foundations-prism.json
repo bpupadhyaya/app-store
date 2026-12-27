@@ -1,0 +1,46 @@
+{
+  "slug": "probability-foundations-prism",
+  "name": "Probability Foundations: Prism",
+  "subtitle": "The base for probability",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "shortDescription": "Put probability on firm ground with measure theory: random variables, independence, laws of large numbers and the central limit theorem.",
+  "longDescription": "Put probability on firm ground with measure theory: random variables, independence, laws of large numbers and the central limit theorem. Written for learners at both levels, the path through central limit theorem in Probability Foundations starts gently and goes as far as you want to take it.\n\nTypical stops on the path: probability spaces, independence, law of large numbers and central limit theorem.\n\nQuizzes and checkpoints respond to what you know, so time goes to the parts of probability theory that need it, such as independence. Every answer is explained, and you can flip between Classical and Real-World views while working on probability spaces.",
+  "tags": [
+    "probability theory",
+    "measure theoretic probability",
+    "central limit theorem",
+    "law of large numbers",
+    "random variables",
+    "martingales",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app",
+    "quiz practice"
+  ],
+  "aliases": [
+    "Measure-Theoretic Probability",
+    "Advanced Probability",
+    "Probability I"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bamitor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce4130",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bamitor.app",
+    "appleId": "6852382507"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bamitor.app"
+  },
+  "developer": "EqualInformation"
+}

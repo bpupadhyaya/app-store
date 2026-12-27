@@ -1,0 +1,47 @@
+{
+  "slug": "plasma-transport-theory-prism",
+  "name": "Plasma Transport Theory: Prism",
+  "subtitle": "How plasma heat escapes",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study collisional and turbulent transport in magnetised plasmas, and why confinement is so hard to achieve.",
+  "longDescription": "Study collisional and turbulent transport in magnetised plasmas, and why confinement is so hard to achieve. It is designed for the graduate level, and it quietly fills gaps in earlier material needed for confinement time in Plasma Transport Theory.\n\nAlong the way you will meet collisional transport, neoclassical theory, turbulence and confinement time.\n\nThe Classical view walks through plasma transport unit by unit, while the Real-World view starts from realistic situations and pulls in neoclassical theory when the problem demands it. Adaptive quizzes keep the pace right for you, with step-by-step explanations after every item on collisional transport.",
+  "tags": [
+    "plasma transport",
+    "neoclassical",
+    "turbulence",
+    "confinement",
+    "fusion",
+    "kinetic theory",
+    "tokamak",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Transport in Plasmas",
+    "Neoclassical Transport",
+    "Turbulent Transport"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zodipam.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#93ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zodipam.app",
+    "appleId": "6852509856"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zodipam.app"
+  },
+  "developer": "EqualInformation"
+}

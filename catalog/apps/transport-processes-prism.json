@@ -1,0 +1,50 @@
+{
+  "slug": "transport-processes-prism",
+  "name": "Transport Processes: Prism",
+  "subtitle": "Momentum, heat, mass transfer",
+  "categories": [
+    "transport-logistics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the shared mathematics of how momentum, heat and mass move, and how engineers use it to size equipment.",
+  "longDescription": "Learn the shared mathematics of how momentum, heat and mass move, and how engineers use it to size equipment. You will meet conservation laws, diffusion and conduction, convection, boundary layers and dimensionless numbers.\n\nWork through the Classical view for a structured tour: conservation laws, then diffusion and conduction, then on to dimensionless numbers, with an explanation after every question you answer. The Real-World view frames the material around concrete tasks, among them: estimate how long it takes heat to reach the center of a thick slab.\n\nAn adaptive loop of quick quizzes and targeted follow-up keeps your study of transport phenomena focused on what you have not yet mastered. Written for undergraduate level work in transport phenomena, starting with conservation laws.",
+  "tags": [
+    "conservation laws",
+    "diffusion and conduction",
+    "convection",
+    "boundary layers",
+    "dimensionless numbers",
+    "transport phenomena",
+    "heat and mass transfer",
+    "fluid mechanics",
+    "chemical engineering",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "transport phenomena",
+    "heat and mass transfer",
+    "fluid mechanics",
+    "chemical engineering"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-talipur.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c5259c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.talipur.app",
+    "appleId": "6852335172"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.talipur.app"
+  },
+  "developer": "EqualInformation"
+}

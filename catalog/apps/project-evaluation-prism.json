@@ -1,0 +1,47 @@
+{
+  "slug": "project-evaluation-prism",
+  "name": "Project Evaluation: Prism",
+  "subtitle": "Judging costs and benefits",
+  "categories": [
+    "earth-environment",
+    "civil-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Project Evaluation: cash flow, discounting and benefit-cost ratios, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Project Evaluation follows the ideas that matter most in project evaluation at undergraduate level: cash flow, discounting and benefit-cost ratios, and later sensitivity checks and case studies of public works.\n\nThe Classical view follows the usual textbook order, so cash flow comes before benefit-cost ratios. The Real-World view turns the same material into practical problems in which discounting must be applied, not just recited.\n\nAdaptive quizzes follow your progress through discounting and sensitivity checks, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "engineering economics",
+    "cost benefit analysis",
+    "npv",
+    "investment appraisal",
+    "feasibility",
+    "project evaluation",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Engineering Economics",
+    "Project Appraisal",
+    "Cost-Benefit Analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-noderem.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7bc525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.noderem.app",
+    "appleId": "6852304936"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.noderem.app"
+  },
+  "developer": "EqualInformation"
+}

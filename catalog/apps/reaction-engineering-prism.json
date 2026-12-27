@@ -1,0 +1,50 @@
+{
+  "slug": "reaction-engineering-prism",
+  "name": "Reaction Engineering: Prism",
+  "subtitle": "Reactors and kinetics",
+  "categories": [
+    "chemical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Understand how reaction rates and reactor design combine, from rate laws to batch, flow and catalytic reactors.",
+  "longDescription": "Understand how reaction rates and reactor design combine, from rate laws to batch, flow and catalytic reactors. Core ideas include rate laws, batch and CSTR design, plug-flow reactors, catalysis and non-ideal flow.\n\nThe Classical view follows a syllabus-style order, so rate laws comes before batch and CSTR design, and each unit ends with quiz questions that explain every answer. Switch to the Real-World view and the concepts show up as situations to solve, one of which asks you to size a reactor to reach a required conversion.\n\nPractice questions on chemical reaction engineering adjust to your performance, so time goes where it helps most. Written for undergraduate level work in chemical reaction engineering, starting with rate laws.",
+  "tags": [
+    "rate laws",
+    "batch and cstr design",
+    "plug-flow reactors",
+    "catalysis",
+    "non-ideal flow",
+    "chemical reaction engineering",
+    "reaction engineering",
+    "chemical kinetics",
+    "reactor design",
+    "cstr and pfr",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "reaction engineering",
+    "chemical kinetics",
+    "reactor design",
+    "cstr and pfr"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lofipin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6225c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lofipin.app",
+    "appleId": "6852335518"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lofipin.app"
+  },
+  "developer": "EqualInformation"
+}

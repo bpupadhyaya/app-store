@@ -1,0 +1,45 @@
+{
+  "slug": "programming-languages-prism",
+  "name": "Programming Languages: Prism",
+  "subtitle": "Design of languages",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Programming Languages: lambda calculus, type systems and semantics, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Programming Languages is a hands-on way to study Programming Languages at graduate level. You work through lambda calculus, type systems and semantics, then build on that with functional and imperative styles and proofs.\n\nProgramming Languages: two views, one subject. In Classical you study lambda calculus and type systems unit by unit; in Real-World you tackle tasks that involve semantics, starting with the areas where you are weakest.\n\nQuick quizzes and tests in Programming Languages tune the path for you. When you stumble on functional and imperative styles, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "programming languages",
+    "lambda calculus",
+    "type systems",
+    "semantics",
+    "functional programming",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "PL Theory",
+    "Language Design",
+    "Programming Language Theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nugutax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c525bc",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nugutax.app",
+    "appleId": "6852325349"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nugutax.app"
+  },
+  "developer": "EqualInformation"
+}

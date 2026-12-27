@@ -1,0 +1,46 @@
+{
+  "slug": "probability-theory-prism",
+  "name": "Probability Theory: Prism",
+  "subtitle": "Measure and probability",
+  "categories": [
+    "mathematics",
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Probability Theory: probability spaces, random variables and convergence, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Probability Theory is a hands-on way to study probability theory at graduate level. You work through probability spaces, random variables and convergence, then build on that with laws of large numbers and characteristic functions.\n\nChoose your path through Probability Theory. Classical lays the topics out in syllabus order, from probability spaces to laws of large numbers; Real-World presents them as situations you might meet in practice, such as a decision involving random variables.\n\nQuestions get easier or harder depending on how you do on convergence, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "probability theory",
+    "measure",
+    "convergence",
+    "laws of large numbers",
+    "characteristic function",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Fundamentals of Probability",
+    "Advanced Probability",
+    "Probability Foundations"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bibokux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a425c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bibokux.app",
+    "appleId": "6852322732"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bibokux.app"
+  },
+  "developer": "EqualInformation"
+}

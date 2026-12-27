@@ -1,0 +1,45 @@
+{
+  "slug": "optics-prism",
+  "name": "Optics: Prism",
+  "subtitle": "Light and optical systems",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Optics: geometric optics, lenses and interference, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Learn optics by doing. In Optics you move from geometric optics to lenses, then take on interference, diffraction and polarization.\n\nOptics: two views, one subject. In Classical you study geometric optics and lenses unit by unit; in Real-World you tackle tasks that involve interference, starting with the areas where you are weakest.\n\nAfter each quiz the app adjusts what you see: more work on interference if that area is shaky, a move forward if it is solid. In Optics, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "optics",
+    "lenses",
+    "interference",
+    "diffraction",
+    "polarization",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Physical Optics",
+    "Geometric Optics",
+    "Optical Systems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bovuzol.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c542",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bovuzol.app",
+    "appleId": "6852312269"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bovuzol.app"
+  },
+  "developer": "EqualInformation"
+}

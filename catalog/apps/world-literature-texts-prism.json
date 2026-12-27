@@ -1,0 +1,45 @@
+{
+  "slug": "world-literature-texts-prism",
+  "name": "World Literature Texts: Prism",
+  "subtitle": "Modern world texts",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Read modern world literature across regions and languages in translation, with adaptive quizzes and explanations.",
+  "longDescription": "Modern writers around the world use fiction, poetry and essays to explore colonialism, identity and change. You compare how different traditions answer similar questions.\n\nClassical view: a syllabus-style path through colonial experience, identity and translation. Real-World view: identity and colonial experience as tasks you might face in practice. As a translator's assistant you note which words and images are hardest to carry between languages.\n\nThe app watches how you do on colonial experience, identity and translation and adjusts the next questions, always explaining the answer in full. World Literature is pitched at undergraduate level.",
+  "tags": [
+    "world literature",
+    "modern fiction",
+    "translation",
+    "postcolonial literature",
+    "comparative literature",
+    "short stories",
+    "humanities",
+    "essays"
+  ],
+  "aliases": [
+    "world literary texts",
+    "modern world culture",
+    "global literature"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gunuzu.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4bd628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gunuzu.app",
+    "appleId": "6852532227"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gunuzu.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "street-fighting-math-prism",
+  "name": "Street Fighting Math: Prism",
+  "subtitle": "Quick estimates, clever tricks",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to get answers fast and roughly right: dimensional analysis, scaling, lumping and reasoning by analogy.",
+  "longDescription": "Learn to get answers fast and roughly right: dimensional analysis, scaling, lumping and reasoning by analogy. Content sits at the undergraduate level, with prerequisites for scaling arguments in Street Fighting Math are revisited when you need them.\n\nThe syllabus of ideas runs through dimensional analysis, order of magnitude, lumping and scaling arguments.\n\nThe app learns from each answer you give in estimation and approximation, steering you to the next best question about dimensional analysis or order of magnitude and explaining the reasoning in full. Classical view for the usual order of estimation and approximation (scaling arguments included), Real-World view for applied problems; the choice is yours.",
+  "tags": [
+    "estimation",
+    "approximation",
+    "dimensional analysis",
+    "fermi problems",
+    "mental math",
+    "scaling",
+    "problem solving",
+    "estimation and approximation",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Back-of-Envelope Maths",
+    "Fermi Estimation",
+    "Approximate Reasoning"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bemapo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bemapo.app",
+    "appleId": "6852378852"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bemapo.app"
+  },
+  "developer": "EqualInformation"
+}

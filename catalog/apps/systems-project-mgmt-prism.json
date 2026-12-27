@@ -1,0 +1,45 @@
+{
+  "slug": "systems-project-mgmt-prism",
+  "name": "Systems Project Mgmt: Prism",
+  "subtitle": "Managing complex projects",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to plan and manage complex system projects, with graduate-level adaptive quizzes.",
+  "longDescription": "Complex projects succeed through scope control, scheduling and risk management. You study work breakdown structures, critical paths and team coordination.\n\nIn the Classical view you take scheduling, risk and scope in a clear textbook order. The Real-World view recasts scheduling and scope as practical problems. As a project manager you rebuild a schedule after a key subsystem slips by a month.\n\nEvery quiz item, from scheduling to scope, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Systems Project Management is pitched at graduate level.",
+  "tags": [
+    "project management",
+    "systems engineering",
+    "scheduling",
+    "critical path",
+    "risk management",
+    "scope",
+    "graduate engineering",
+    "teams"
+  ],
+  "aliases": [
+    "system project management",
+    "managing engineering projects",
+    "project management for systems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kuduler.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6828d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kuduler.app",
+    "appleId": "6852550027"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kuduler.app"
+  },
+  "developer": "EqualInformation"
+}

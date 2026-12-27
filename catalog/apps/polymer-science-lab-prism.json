@@ -1,0 +1,50 @@
+{
+  "slug": "polymer-science-lab-prism",
+  "name": "Polymer Science Lab: Prism",
+  "subtitle": "Making and testing polymers",
+  "categories": [
+    "chemical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A hands-on style course on making polymers and measuring their behavior: molecular weight, viscosity and thermal properties.",
+  "longDescription": "A hands-on style course on making polymers and measuring their behavior: molecular weight, viscosity and thermal properties. You will meet polymerization methods, molecular weight distribution, rheology, thermal analysis and mechanical testing.\n\nWork through the Classical view for a structured tour: polymerization methods, then molecular weight distribution, then on to mechanical testing, with an explanation after every question you answer. The Real-World view frames the material around concrete tasks, among them: interpret a measurement to explain why two samples of one polymer behave differently.\n\nAn adaptive loop of quick quizzes and targeted follow-up keeps your study of polymer science laboratory focused on what you have not yet mastered. The content is aimed at undergraduate level study of polymer science laboratory, from polymerization methods onward.",
+  "tags": [
+    "polymerization methods",
+    "molecular weight distribution",
+    "rheology",
+    "thermal analysis",
+    "mechanical testing",
+    "polymer science laboratory",
+    "polymer science",
+    "polymer laboratory",
+    "polymer chemistry",
+    "materials testing",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "polymer science",
+    "polymer laboratory",
+    "polymer chemistry",
+    "materials testing"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tirumo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b825c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tirumo.app",
+    "appleId": "6852336106"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tirumo.app"
+  },
+  "developer": "EqualInformation"
+}

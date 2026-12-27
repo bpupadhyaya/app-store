@@ -1,0 +1,46 @@
+{
+  "slug": "solid-state-properties-prism",
+  "name": "Solid State Properties: Prism",
+  "subtitle": "Electronic, mechanical traits",
+  "categories": [
+    "materials-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Solid State Properties: band structure, transport and lattice vibrations, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "This app explores band structure and what comes after it: lattice vibrations, elastic constants and defect effects. It is written for graduate level study of solid state Properties.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on transport, lattice vibrations and elastic constants.\n\nAdaptive quizzes follow your progress through transport and elastic constants, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "solid state physics",
+    "band structure",
+    "phonons",
+    "elastic constants",
+    "transport",
+    "solid state properties",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Properties of Solids",
+    "Solid State Materials Properties",
+    "Electronic Properties of Materials"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kevupem.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c54a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kevupem.app",
+    "appleId": "6852314285"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kevupem.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "protein-folding-disease-prism",
+  "name": "Protein Folding Disease: Prism",
+  "subtitle": "When proteins misfold",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Protein Folding and Disease: folding pathways, chaperones and aggregation, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "This app explores folding pathways and what comes after it: aggregation, prion and amyloid diseases and therapies. It is written for graduate level study of protein folding and disease.\n\nChoose your path through Protein Folding Disease. Classical lays the topics out in syllabus order, from folding pathways to prion and amyloid diseases; Real-World presents them as situations you might meet in practice, such as a decision involving chaperones.\n\nShort adaptive quizzes notice where you are unsure, perhaps on chaperones, and steer you to the right material next. Every answer in Protein Folding Disease comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "protein folding",
+    "misfolding",
+    "amyloid",
+    "chaperones",
+    "neurodegeneration",
+    "protein folding and disease",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Protein Misfolding Disease",
+    "Protein Folding",
+    "Folding Diseases"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tarirox.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52549",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tarirox.app",
+    "appleId": "6852329171"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tarirox.app"
+  },
+  "developer": "EqualInformation"
+}

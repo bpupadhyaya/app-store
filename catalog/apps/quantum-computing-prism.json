@@ -1,0 +1,47 @@
+{
+  "slug": "quantum-computing-prism",
+  "name": "Quantum Computing: Prism",
+  "subtitle": "Qubits, gates and algorithms",
+  "categories": [
+    "physics",
+    "computer-science",
+    "education"
+  ],
+  "shortDescription": "Learn the model of quantum computation: qubits, entanglement, circuits and the algorithms of Shor and Grover.",
+  "longDescription": "Learn the model of quantum computation: qubits, entanglement, circuits and the algorithms of Shor and Grover. This app suits learners at both levels: newcomers can build up steadily toward Grover search in Quantum Computing, while advanced learners can jump ahead.\n\nAlong the way you will meet qubits, quantum gates, Shor's algorithm and Grover search.\n\nSwitch between the Classical view, which follows a textbook-style order through quantum Computing (qubits, Grover search and more), and the Real-World view, which poses problems the way they turn up in practice. Short adaptive quizzes on qubits adjust what comes next, and every answer comes with a full explanation.",
+  "tags": [
+    "quantum computing",
+    "qubits",
+    "quantum algorithms",
+    "entanglement",
+    "quantum gates",
+    "shor",
+    "grover",
+    "quantum information",
+    "undergraduate and graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Quantum Information",
+    "Quantum Algorithms",
+    "Quantum Computation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nelovax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#304dce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nelovax.app",
+    "appleId": "6852382475"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nelovax.app"
+  },
+  "developer": "EqualInformation"
+}

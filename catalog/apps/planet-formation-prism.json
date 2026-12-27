@@ -1,0 +1,49 @@
+{
+  "slug": "planet-formation-prism",
+  "name": "Planet Formation: Prism",
+  "subtitle": "How planets are built",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate course on how planetary systems form: disks, dust growth, planetesimals, giant planets and migration.",
+  "longDescription": "A graduate course on how planetary systems form: disks, dust growth, planetesimals, giant planets and migration. The path runs through protoplanetary disks, dust growth, planetesimal accretion, gas giants and orbital migration.\n\nClassical view mirrors a standard syllabus, taking protoplanetary disks before orbital migration, and each quiz you finish includes a step-by-step explanation of the answers. The Real-World view turns the same ideas into practical problems, such as when you estimate the time it takes dust to grow into pebbles in a disk.\n\nAdaptive quizzes on planet formation watch your progress and recommend what to revisit and what to try next. Suited to graduate level study of planet formation, with explanations that start from first principles in protoplanetary disks.",
+  "tags": [
+    "protoplanetary disks",
+    "dust growth",
+    "planetesimal accretion",
+    "gas giants",
+    "orbital migration",
+    "planet formation",
+    "accretion",
+    "planetary systems",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "planet formation",
+    "protoplanetary disks",
+    "accretion",
+    "planetary systems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-litida.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6b25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.litida.app",
+    "appleId": "6852347639"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.litida.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "organic-biomaterials-prism",
+  "name": "Organic Biomaterials: Prism",
+  "subtitle": "Chemistry of soft materials",
+  "categories": [
+    "materials-science",
+    "biomedical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Organic Biomaterials: polymers, proteins and hydrogels, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Organic Biomaterials follows the ideas that matter most in organic Biomaterials at undergraduate level: polymers, proteins and hydrogels, and later degradation and surface chemistry.\n\nOrganic Biomaterials: two views, one subject. In Classical you study polymers and proteins unit by unit; in Real-World you tackle tasks that involve hydrogels, starting with the areas where you are weakest.\n\nAfter each quiz the app adjusts what you see: more work on hydrogels if that area is shaky, a move forward if it is solid. In Organic Biomaterials, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "biomaterials",
+    "polymers",
+    "hydrogels",
+    "organic chemistry",
+    "surface chemistry",
+    "organic biomaterials",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Organic and Biomaterials Chemistry",
+    "Polymer Biomaterials",
+    "Bio-Organic Materials"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mipodan.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6425c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mipodan.app",
+    "appleId": "6852313478"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mipodan.app"
+  },
+  "developer": "EqualInformation"
+}

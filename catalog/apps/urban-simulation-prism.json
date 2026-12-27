@@ -1,0 +1,45 @@
+{
+  "slug": "urban-simulation-prism",
+  "name": "Urban Simulation: Prism",
+  "subtitle": "Simulating cities",
+  "categories": [
+    "social-sciences",
+    "arts-design",
+    "education"
+  ],
+  "shortDescription": "Urban Simulation: agent-based models, land use maps and stakeholder tools, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "If you want to really understand agent-based models, Urban Simulation lets you practise it rather than just read about it. Along the way you meet rebuilding scenarios and data dashboards.\n\nUrban Simulation: two views, one subject. In Classical you study agent-based models and land use maps unit by unit; in Real-World you tackle tasks that involve stakeholder tools, starting with the areas where you are weakest.\n\nAfter each quiz the app adjusts what you see: more work on stakeholder tools if that area is shaky, a move forward if it is solid. In Urban Simulation, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "urban simulation",
+    "agent-based modeling",
+    "urban planning",
+    "gis",
+    "city science",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "City Simulation",
+    "Urban Modeling",
+    "Urban Analytics Studio"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-letamom.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a6c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.letamom.app",
+    "appleId": "6852315227"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.letamom.app"
+  },
+  "developer": "EqualInformation"
+}

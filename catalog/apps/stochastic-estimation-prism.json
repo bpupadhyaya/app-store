@@ -1,0 +1,47 @@
+{
+  "slug": "stochastic-estimation-prism",
+  "name": "Stochastic Estimation: Prism",
+  "subtitle": "Filtering noisy signals",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to estimate hidden states from noisy measurements with random processes, Kalman filters and smoothing.",
+  "longDescription": "Learn to estimate hidden states from noisy measurements with random processes, Kalman filters and smoothing. It is designed for the undergraduate level, and it quietly fills gaps in earlier material needed for covariance in Stochastic Estimation.\n\nAlong the way you will meet random processes, Kalman filter, Wiener filter and covariance.\n\nThe app learns from each answer you give in estimation theory, steering you to the next best question about random processes or Kalman filter and explaining the reasoning in full. Classical view for the usual order of estimation theory (covariance included), Real-World view for applied problems; the choice is yours.",
+  "tags": [
+    "estimation",
+    "kalman filter",
+    "stochastic processes",
+    "signal processing",
+    "noise",
+    "state estimation",
+    "filtering",
+    "estimation theory",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Kalman Filtering",
+    "State Estimation",
+    "Random Signals"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tesisir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a6ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tesisir.app",
+    "appleId": "6852366753"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tesisir.app"
+  },
+  "developer": "EqualInformation"
+}

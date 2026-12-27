@@ -1,0 +1,45 @@
+{
+  "slug": "robocraft-programming-prism",
+  "name": "Robocraft Programming: Prism",
+  "subtitle": "Programming a game-playing AI",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "shortDescription": "Programming Contest: strategy, resource planning and pathfinding, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "If you want to really understand strategy, Robocraft Programming lets you practise it rather than just read about it. Along the way you meet code optimization and tournament play.\n\nThe Classical view follows the usual textbook order, so strategy comes before pathfinding. The Real-World view turns the same material into practical problems in which resource planning must be applied, not just recited.\n\nShort adaptive quizzes notice where you are unsure, perhaps on resource planning, and steer you to the right material next. Every answer in Robocraft Programming comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "programming competition",
+    "game ai",
+    "pathfinding",
+    "optimization",
+    "strategy",
+    "programming contest",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Battlecode",
+    "AI Programming Competition",
+    "Game AI Contest"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nazorux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#60c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nazorux.app",
+    "appleId": "6852322580"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nazorux.app"
+  },
+  "developer": "EqualInformation"
+}

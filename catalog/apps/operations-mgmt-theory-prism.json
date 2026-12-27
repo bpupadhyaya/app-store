@@ -1,0 +1,51 @@
+{
+  "slug": "operations-mgmt-theory-prism",
+  "name": "Operations Mgmt Theory: Prism",
+  "subtitle": "Models for operations",
+  "categories": [
+    "business-management",
+    "transport-logistics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate treatment of the theory behind Operations: queueing, inventory, scheduling and optimization models.",
+  "longDescription": "A graduate treatment of the theory behind Operations: queueing, inventory, scheduling and optimization models. Subjects covered include queueing models, inventory models, scheduling, capacity and mathematical modeling.\n\nIn the Classical view you move unit by unit in the traditional order, starting from queueing models, reaching inventory models, and finishing with mathematical modeling; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to decide how many servers a call center needs to keep waits short.\n\nThe app adapts to you: short quizzes find the gaps in Operations management theory and steer you to the material and problems that fill them. Written for graduate level work in Operations management theory, starting with queueing models.",
+  "tags": [
+    "queueing models",
+    "inventory models",
+    "scheduling",
+    "capacity",
+    "mathematical modeling",
+    "operations management theory",
+    "operations theory",
+    "operations research",
+    "inventory theory",
+    "queueing",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "operations theory",
+    "operations research",
+    "inventory theory",
+    "queueing"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ragomo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c5be",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ragomo.app",
+    "appleId": "6852362113"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ragomo.app"
+  },
+  "developer": "EqualInformation"
+}

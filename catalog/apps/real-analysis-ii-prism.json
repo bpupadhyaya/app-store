@@ -1,0 +1,46 @@
+{
+  "slug": "real-analysis-ii-prism",
+  "name": "Real Analysis II: Prism",
+  "subtitle": "Analysis in higher dimensions",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "Carry rigorous analysis into metric spaces and several variables, covering inverse functions and the theory of integration.",
+  "longDescription": "Carry rigorous analysis into metric spaces and several variables, covering inverse functions and the theory of integration. Content sits at the undergraduate level, with prerequisites for integration theory in Real Analysis II are revisited when you need them.\n\nExpect to spend time on metric spaces and Lebesgue measure, then move on to inverse function theorem and integration theory.\n\nQuizzes and checkpoints respond to what you know, so time goes to the parts of real analysis that need it, such as Lebesgue measure. Every answer is explained, and you can flip between Classical and Real-World views while working on metric spaces.",
+  "tags": [
+    "real analysis",
+    "metric space",
+    "lebesgue integral",
+    "multivariable analysis",
+    "measure theory",
+    "graduate analysis",
+    "proofs",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Analysis III",
+    "Real Analysis Part Two",
+    "Advanced Analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tevovar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a4ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tevovar.app",
+    "appleId": "6852379021"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tevovar.app"
+  },
+  "developer": "EqualInformation"
+}

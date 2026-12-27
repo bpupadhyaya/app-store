@@ -1,0 +1,45 @@
+{
+  "slug": "statistical-physics-prism",
+  "name": "Statistical Physics: Prism",
+  "subtitle": "From atoms to heat",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn statistical physics, with adaptive practice on microstates, entropy and distributions.",
+  "longDescription": "Statistical physics derives thermodynamics from the behavior of many particles. You study microstates, entropy, the Boltzmann distribution and simple models.\n\nClassical view: a syllabus-style path through microstates, entropy and Boltzmann distribution. Real-World view: entropy and microstates as tasks you might face in practice. You act as a physicist computing the probability a molecule is in an excited state at a given temperature.\n\nEvery quiz item, from microstates to Boltzmann distribution, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Statistical Physics is pitched at undergraduate level.",
+  "tags": [
+    "statistical physics",
+    "statistical mechanics",
+    "entropy",
+    "boltzmann distribution",
+    "thermodynamics",
+    "partition function",
+    "physics",
+    "probability"
+  ],
+  "aliases": [
+    "intro to statistical physics",
+    "statistical mechanics",
+    "stat mech"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pafamam.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d69f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pafamam.app",
+    "appleId": "6852563700"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pafamam.app"
+  },
+  "developer": "EqualInformation"
+}

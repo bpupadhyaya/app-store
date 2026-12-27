@@ -1,0 +1,50 @@
+{
+  "slug": "tax-strategy-prism",
+  "name": "Tax Strategy: Prism",
+  "subtitle": "Taxes and business decisions",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how taxes affect business and investment choices, and how to plan around them in lawful and sensible ways.",
+  "longDescription": "Learn how taxes affect business and investment choices, and how to plan around them in lawful and sensible ways. Along the way the material covers corporate taxation, deductions, timing, organizational form and international tax.\n\nThe Classical view is the ordered route, so corporate taxation is where you begin and international tax is where you end up, with explained quiz answers throughout. With the Real-World view you learn by doing, for instance when you compare the after-tax return of two investments with different tax treatment.\n\nAs you answer questions on tax strategy, the app notes where you slip and shapes your next steps around those weak spots. Written for graduate level work in tax strategy, starting with corporate taxation.",
+  "tags": [
+    "corporate taxation",
+    "deductions",
+    "timing",
+    "organizational form",
+    "international tax",
+    "tax strategy",
+    "corporate tax",
+    "tax planning",
+    "taxation",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "tax strategy",
+    "corporate tax",
+    "tax planning",
+    "taxation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dukinen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#aa25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dukinen.app",
+    "appleId": "6852359465"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dukinen.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "prosthetics-design-prism",
+  "name": "Prosthetics Design: Prism",
+  "subtitle": "Assistive limb design",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the basics of prosthetic design, from sockets to joints, with adaptive quizzes on mechanics and users.",
+  "longDescription": "Prosthetics combine biomechanics, materials and user feedback. You study socket fit, joint mechanisms and low-cost design approaches.\n\nWork through sockets, joints and materials the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. As a prosthetist's assistant you choose materials for a socket that is light, strong and comfortable.\n\nQuizzes adapt as you answer: miss a question on joints and you get a clear explanation and more practice there before moving on from sockets. Prosthetics Design is pitched at undergraduate level.",
+  "tags": [
+    "prosthetics",
+    "assistive technology",
+    "biomechanics",
+    "materials",
+    "design",
+    "rehabilitation",
+    "medical devices",
+    "engineering"
+  ],
+  "aliases": [
+    "prosthetic design",
+    "artificial limbs",
+    "assistive limb engineering"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kafinul.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d628c2",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kafinul.app",
+    "appleId": "6852548565"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kafinul.app"
+  },
+  "developer": "EqualInformation"
+}

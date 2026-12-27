@@ -1,0 +1,48 @@
+{
+  "slug": "service-management-prism",
+  "name": "Service Management: Prism",
+  "subtitle": "Delivering services well",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how to design and manage service operations, where customers take part in the process and quality is experienced.",
+  "longDescription": "Learn how to design and manage service operations, where customers take part in the process and quality is experienced. Core ideas include service design, customer experience, capacity and waiting, quality and service recovery.\n\nThe Classical view follows a syllabus-style order, so service design comes before customer experience, and each unit ends with quiz questions that explain every answer. Switch to the Real-World view and the concepts show up as situations to solve, one of which asks you to redesign a waiting experience to feel shorter without changing real wait times.\n\nPractice questions on service management adjust to your performance, so time goes where it helps most. Suited to graduate level study of service management, with explanations that start from first principles in service design.",
+  "tags": [
+    "service design",
+    "customer experience",
+    "capacity and waiting",
+    "quality",
+    "service recovery",
+    "service management",
+    "service operations",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "service management",
+    "service operations",
+    "customer experience",
+    "service design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vuvefun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8fc525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vuvefun.app",
+    "appleId": "6852362663"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vuvefun.app"
+  },
+  "developer": "EqualInformation"
+}

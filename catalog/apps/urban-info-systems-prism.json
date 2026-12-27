@@ -1,0 +1,50 @@
+{
+  "slug": "urban-info-systems-prism",
+  "name": "Urban Info Systems: Prism",
+  "subtitle": "Data systems for cities",
+  "categories": [
+    "social-sciences",
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how cities collect, store and use data, from administrative records to open data portals and decision-support tools.",
+  "longDescription": "Learn how cities collect, store and use data, from administrative records to open data portals and decision-support tools. The sequence takes in administrative data, databases, data quality, open data and decision support.\n\nClassical view lays the material out the way a textbook would, with administrative data first and decision support later, and it checks your understanding with quizzes that explain each answer in detail. Prefer practice first? The Real-World view gives you jobs to do, such as how to decide how to link two city datasets that use different address formats.\n\nQuizzes along the way measure what you know about urban information Systems, then the app points you to the next topics and extra practice where you are weakest. The content is aimed at graduate level study of urban information Systems, from administrative data onward.",
+  "tags": [
+    "administrative data",
+    "databases",
+    "data quality",
+    "open data",
+    "decision support",
+    "urban information systems",
+    "urban data",
+    "city data systems",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "urban information systems",
+    "urban data",
+    "open data",
+    "city data systems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sivola.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c525a5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sivola.app",
+    "appleId": "6852343653"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sivola.app"
+  },
+  "developer": "EqualInformation"
+}

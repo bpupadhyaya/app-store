@@ -1,0 +1,47 @@
+{
+  "slug": "pathophysiology-prism",
+  "name": "Pathophysiology: Prism",
+  "subtitle": "How disease changes the body",
+  "categories": [
+    "health-medicine",
+    "biology",
+    "education"
+  ],
+  "shortDescription": "Trace how normal physiology goes wrong in disease, from inflammation and cancer to cardiovascular and metabolic illness.",
+  "longDescription": "Trace how normal physiology goes wrong in disease, from inflammation and cancer to cardiovascular and metabolic illness. Written for learners at both levels, the path through metabolic disorders in Pathophysiology starts gently and goes as far as you want to take it.\n\nExpect to spend time on inflammation and tumour biology, then move on to cardiovascular disease and metabolic disorders.\n\nThe app learns from each answer you give in Pathophysiology, steering you to the next best question about inflammation or tumour biology and explaining the reasoning in full. Classical view for the usual order of Pathophysiology (metabolic disorders included), Real-World view for applied problems; the choice is yours.",
+  "tags": [
+    "pathophysiology",
+    "physiology",
+    "disease mechanisms",
+    "inflammation",
+    "cancer",
+    "cardiovascular",
+    "medicine",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Disease Mechanisms",
+    "Pathology Basics",
+    "Physiology of Disease"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pikerer.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3087ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pikerer.app",
+    "appleId": "6852508135"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pikerer.app"
+  },
+  "developer": "EqualInformation"
+}

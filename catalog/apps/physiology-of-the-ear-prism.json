@@ -1,0 +1,45 @@
+{
+  "slug": "physiology-of-the-ear-prism",
+  "name": "Physiology of the Ear: Prism",
+  "subtitle": "How the ear works",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study the physiology of the ear, with graduate-level adaptive quizzes on hearing, balance and mechanics.",
+  "longDescription": "The ear transforms sound into neural signals and senses head motion. You study the middle ear, the cochlea, hair cells and the vestibular system.\n\nWork through middle ear, cochlea and hair cells the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. You act as an audiologist linking a hearing test pattern to the part of the ear involved.\n\nThe app watches how you do on middle ear, cochlea and hair cells and adjusts the next questions, always explaining the answer in full. Ear Physiology is pitched at graduate level.",
+  "tags": [
+    "ear physiology",
+    "hearing",
+    "cochlea",
+    "vestibular system",
+    "hair cells",
+    "auditory system",
+    "audiology",
+    "graduate neuroscience"
+  ],
+  "aliases": [
+    "physiology of the ear",
+    "auditory physiology",
+    "cochlear mechanics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zitagil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d63e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zitagil.app",
+    "appleId": "6852554578"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zitagil.app"
+  },
+  "developer": "EqualInformation"
+}

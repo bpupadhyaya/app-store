@@ -1,0 +1,47 @@
+{
+  "slug": "quantum-radiation-prism",
+  "name": "Quantum Radiation: Prism",
+  "subtitle": "Radiation, quantum style",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Use quantum mechanics to explain how radiation is emitted, absorbed and detected, with applications to nuclear systems.",
+  "longDescription": "Use quantum mechanics to explain how radiation is emitted, absorbed and detected, with applications to nuclear systems. It is designed for the graduate level, and it quietly fills gaps in earlier material needed for photon statistics in Quantum Radiation.\n\nYou will practise quantum states early, and return to transition rates, selection rules and photon statistics as your skills grow.\n\nExpect plenty of short, adaptive questions on quantum states and transition rates, each explained in detail afterwards. The Classical view gives you the traditional order for quantum radiation physics; the Real-World view gives you problems in the form they appear in practice.",
+  "tags": [
+    "quantum mechanics",
+    "radiation",
+    "nuclear physics",
+    "transition rates",
+    "photons",
+    "atomic physics",
+    "perturbation theory",
+    "quantum radiation physics",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Quantum Theory of Radiation",
+    "Radiation Quantum Mechanics",
+    "Quantum Interactions"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-morarer.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#306cce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.morarer.app",
+    "appleId": "6852509802"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.morarer.app"
+  },
+  "developer": "EqualInformation"
+}

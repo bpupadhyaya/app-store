@@ -1,0 +1,45 @@
+{
+  "slug": "tribology-prism",
+  "name": "Tribology: Prism",
+  "subtitle": "Friction, wear and lubrication",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Tribology: contact mechanics, friction laws and wear modes, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "If you want to really understand contact mechanics, Tribology lets you practise it rather than just read about it. Along the way you meet lubricant films and surface topography.\n\nClassical keeps things in clear teaching order, with contact mechanics early and lubricant films later. Real-World reframes the same content as jobs and problems, so you meet wear modes as it would arise on the ground.\n\nQuick quizzes and tests in Tribology tune the path for you. When you stumble on lubricant films, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "tribology",
+    "friction",
+    "wear",
+    "lubrication",
+    "contact mechanics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Friction and Wear",
+    "Lubrication Science",
+    "Surface Interactions"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-felevo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b4c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.felevo.app",
+    "appleId": "6852312511"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.felevo.app"
+  },
+  "developer": "EqualInformation"
+}

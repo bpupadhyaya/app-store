@@ -1,0 +1,47 @@
+{
+  "slug": "numerical-pde-methods-prism",
+  "name": "Numerical PDE Methods: Prism",
+  "subtitle": "Solving equations on a grid",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how to turn partial differential equations into stable, accurate algorithms using finite differences, volumes and spectral ideas.",
+  "longDescription": "Learn how to turn partial differential equations into stable, accurate algorithms using finite differences, volumes and spectral ideas. Content sits at the graduate level, with prerequisites for spectral Methods in Numerical PDE Methods are revisited when you need them.\n\nExpect to spend time on finite differences and stability analysis, then move on to finite volume and spectral Methods.\n\nTwo ways to study numerical Methods for pdes: a Classical sequence that mirrors how the subject is usually taught, and a Real-World sequence built around applied problems. Quizzes adapt to your answers, and detailed explanations show the reasoning behind stability analysis and the rest.",
+  "tags": [
+    "pde",
+    "numerical methods",
+    "finite difference",
+    "finite volume",
+    "stability",
+    "simulation",
+    "scientific computing",
+    "cfd",
+    "numerical methods for pdes",
+    "graduate"
+  ],
+  "aliases": [
+    "Numerical PDEs",
+    "Computational PDEs",
+    "Scientific Computing"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nefalun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30cdce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nefalun.app",
+    "appleId": "6852369406"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nefalun.app"
+  },
+  "developer": "EqualInformation"
+}

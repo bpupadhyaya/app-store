@@ -1,0 +1,47 @@
+{
+  "slug": "rational-choice-games-prism",
+  "name": "Rational Choice Games: Prism",
+  "subtitle": "Strategy, choice, cooperation",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Use rational choice and game theory to analyse how people decide, bargain and cooperate when outcomes depend on others.",
+  "longDescription": "Use rational choice and game theory to analyse how people decide, bargain and cooperate when outcomes depend on others. Work on coordination in Rational Choice Games is pitched at the undergraduate level.\n\nTypical stops on the path: prisoner's dilemma, Nash equilibrium, expected utility and coordination.\n\nEach quiz question on prisoner's dilemma is followed by a worked explanation, and the app notices which ideas in decision theory are still shaky so it can serve more of exactly those. Choose Classical for a steady syllabus order or Real-World for practical scenarios involving Nash equilibrium.",
+  "tags": [
+    "game theory",
+    "rational choice",
+    "decision theory",
+    "nash equilibrium",
+    "prisoners dilemma",
+    "utility",
+    "cooperation",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Rational Choice",
+    "Game Theory",
+    "Strategic Reasoning"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-matelax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#78ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.matelax.app",
+    "appleId": "6852511975"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.matelax.app"
+  },
+  "developer": "EqualInformation"
+}

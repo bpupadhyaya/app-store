@@ -1,0 +1,47 @@
+{
+  "slug": "numerical-methods-prism",
+  "name": "Numerical Methods: Prism",
+  "subtitle": "Computing for nuclear problems",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Use numerical Methods suited to nuclear science: solving transport, diffusion and heat equations with attention to error.",
+  "longDescription": "Use numerical Methods suited to nuclear science: solving transport, diffusion and heat equations with attention to error. Content sits at the graduate level, with prerequisites for error control in Numerical Methods are revisited when you need them.\n\nTopics include discretisation, iterative solvers, Monte Carlo sampling and error control.\n\nThe app learns from each answer you give in numerical Methods, steering you to the next best question about discretisation or iterative solvers and explaining the reasoning in full. Classical view for the usual order of numerical Methods (error control included), Real-World view for applied problems; the choice is yours.",
+  "tags": [
+    "numerical methods",
+    "nuclear computation",
+    "diffusion",
+    "transport",
+    "monte carlo",
+    "finite differences",
+    "scientific computing",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Nuclear Computing",
+    "Computational Nuclear Science",
+    "Numerical Reactor Analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kazuke.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3073ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kazuke.app",
+    "appleId": "6852509501"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kazuke.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "robust-system-design-prism",
+  "name": "Robust System Design: Prism",
+  "subtitle": "Designs that survive variation",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Make products and systems that keep working despite variation, using experiments, tolerances and the Taguchi mindset.",
+  "longDescription": "Make products and systems that keep working despite variation, using experiments, tolerances and the Taguchi mindset. It is designed for the graduate level, and it quietly fills gaps in earlier material needed for sensitivity in Robust System Design.\n\nTypical stops on the path: design of experiments, signal-to-noise ratio, tolerance design and sensitivity.\n\nLearn robust design in the Classical view for clear structure, or in the Real-World view when you want to see how design of experiments gets used outside the classroom. Frequent adaptive quizzes on signal-to-noise ratio and sensitivity, with full explanations, keep you moving forward.",
+  "tags": [
+    "robust design",
+    "taguchi",
+    "design of experiments",
+    "quality engineering",
+    "tolerance",
+    "reliability",
+    "variation",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Taguchi Methods",
+    "Robust Engineering",
+    "Design of Experiments"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-linagar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce52",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.linagar.app",
+    "appleId": "6852369131"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.linagar.app"
+  },
+  "developer": "EqualInformation"
+}

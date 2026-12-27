@@ -1,0 +1,50 @@
+{
+  "slug": "team-building-prism",
+  "name": "Team Building: Prism",
+  "subtitle": "Making groups work",
+  "categories": [
+    "civil-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn what makes teams effective, and practice forming, running and repairing teams in realistic settings.",
+  "longDescription": "Learn what makes teams effective, and practice forming, running and repairing teams in realistic settings. Subjects covered include team formation, roles, trust, conflict and performance.\n\nIn the Classical view you move unit by unit in the traditional order, starting from team formation, reaching roles, and finishing with performance; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to diagnose why a talented team keeps missing its deadlines.\n\nThe app adapts to you: short quizzes find the gaps in team building and steer you to the material and problems that fill them. The content is aimed at graduate level study of team building, from team formation onward.",
+  "tags": [
+    "team formation",
+    "roles",
+    "trust",
+    "conflict",
+    "performance",
+    "team building",
+    "teamwork",
+    "team effectiveness",
+    "group dynamics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "team building",
+    "teamwork",
+    "team effectiveness",
+    "group dynamics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-numupon.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52560",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.numupon.app",
+    "appleId": "6852355773"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.numupon.app"
+  },
+  "developer": "EqualInformation"
+}

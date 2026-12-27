@@ -1,0 +1,45 @@
+{
+  "slug": "program-analysis-prism",
+  "name": "Program Analysis: Prism",
+  "subtitle": "Reasoning about programs",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Program Analysis: abstract interpretation, dataflow and type systems, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "This app explores abstract interpretation and what comes after it: type systems, pointer analysis and soundness. It is written for graduate level study of program analysis.\n\nChoose your path through Program Analysis. Classical lays the topics out in syllabus order, from abstract interpretation to pointer analysis; Real-World presents them as situations you might meet in practice, such as a decision involving dataflow.\n\nQuestions get easier or harder depending on how you do on type systems, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "program analysis",
+    "static analysis",
+    "abstract interpretation",
+    "dataflow",
+    "type systems",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Fundamentals of Program Analysis",
+    "Static Analysis",
+    "Program Verification Basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kitakal.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c59f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kitakal.app",
+    "appleId": "6852325268"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kitakal.app"
+  },
+  "developer": "EqualInformation"
+}

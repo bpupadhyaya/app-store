@@ -1,0 +1,46 @@
+{
+  "slug": "summer-design-intro-prism",
+  "name": "Summer Design Intro: Prism",
+  "subtitle": "A first design sprint",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Design Foundations: ideation, sketch models and making, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Learn design foundations by doing. In Summer Design Intro you move from ideation to sketch models, then take on making, critique and iteration.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on sketch models, making and critique.\n\nAfter each quiz the app adjusts what you see: more work on making if that area is shaky, a move forward if it is solid. In Summer Design Intro, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "design thinking",
+    "prototyping",
+    "ideation",
+    "making",
+    "critique",
+    "design foundations",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Intro to Design",
+    "Summer Design Introduction",
+    "Design Sprint"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zarulen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7fc525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zarulen.app",
+    "appleId": "6852313042"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zarulen.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "precision-machines-prism",
+  "name": "Precision Machines: Prism",
+  "subtitle": "Machines accurate to microns",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Precision Machines: error budgets, kinematic couplings and flexures, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "If you want to really understand error budgets, Precision Machines lets you practise it rather than just read about it. Along the way you meet metrology and thermal effects.\n\nPrefer theory first in Precision Machines? The Classical view builds up from error budgets. Prefer problems first in Precision Machines? The Real-World view poses realistic tasks involving kinematic couplings and metrology and lets the theory follow.\n\nQuick quizzes and tests in Precision Machines tune the path for you. When you stumble on metrology, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "precision engineering",
+    "flexures",
+    "metrology",
+    "error budget",
+    "machine design",
+    "precision machines",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Precision Machine Design",
+    "Precision Engineering",
+    "Ultra-Precision Machines"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gokogur.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c5258d",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gokogur.app",
+    "appleId": "6852312210"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gokogur.app"
+  },
+  "developer": "EqualInformation"
+}

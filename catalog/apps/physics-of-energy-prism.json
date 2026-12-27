@@ -1,0 +1,46 @@
+{
+  "slug": "physics-of-energy-prism",
+  "name": "Physics of Energy: Prism",
+  "subtitle": "Energy from the physics view",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Physics of Energy: heat engines, fossil and nuclear power and solar and wind, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "This app explores heat engines and what comes after it: solar and wind, storage and climate links. It is written for undergraduate level study of physics of energy.\n\nClassical keeps things in clear teaching order, with heat engines early and storage later. Real-World reframes the same content as jobs and problems, so you meet solar and wind as it would arise on the ground.\n\nShort adaptive quizzes notice where you are unsure, perhaps on fossil and nuclear power, and steer you to the right material next. Every answer in Physics of Energy comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "energy physics",
+    "thermodynamics",
+    "renewable energy",
+    "nuclear power",
+    "energy storage",
+    "physics of energy",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Energy Physics",
+    "Energy Science",
+    "Physics of Energy Systems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kamegen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c525c1",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kamegen.app",
+    "appleId": "6852330165"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kamegen.app"
+  },
+  "developer": "EqualInformation"
+}

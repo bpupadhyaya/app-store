@@ -1,0 +1,45 @@
+{
+  "slug": "risk-decision-analysis-prism",
+  "name": "Risk Decision Analysis: Prism",
+  "subtitle": "Choosing under uncertainty",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to analyze risk and make decisions under uncertainty, with graduate-level adaptive quizzes and calculations.",
+  "longDescription": "Decision analysis uses probability and value to compare options. You study decision trees, utility, value of information and sensitivity analysis.\n\nClassical view: a syllabus-style path through decision trees, utility and value of information. Real-World view: utility and decision trees as tasks you might face in practice. As an analyst you compute whether paying for extra information is worth the cost.\n\nShort adaptive quizzes on decision trees and utility give a full explanation after every answer, then point you to what to study next. Risk and Decision Analysis is pitched at graduate level.",
+  "tags": [
+    "risk analysis",
+    "decision analysis",
+    "probability",
+    "utility",
+    "decision trees",
+    "uncertainty",
+    "sensitivity analysis",
+    "graduate engineering"
+  ],
+  "aliases": [
+    "risk and decision analysis",
+    "decision making under uncertainty",
+    "decision science"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pekevix.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2862d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pekevix.app",
+    "appleId": "6852555749"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pekevix.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "photonic-materials-prism",
+  "name": "Photonic Materials: Prism",
+  "subtitle": "Materials that guide light",
+  "categories": [
+    "materials-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Photonic Materials: refractive index, waveguides and Photonic crystals, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Learn Photonic Materials by doing. In Photonic Materials you move from refractive index to waveguides, then take on Photonic crystals, lasers and optical fibres.\n\nThe Classical view follows the usual textbook order, so refractive index comes before Photonic crystals. The Real-World view turns the same material into practical problems in which waveguides must be applied, not just recited.\n\nAdaptive quizzes follow your progress through waveguides and lasers, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "photonics",
+    "photonic crystals",
+    "waveguides",
+    "optical fibers",
+    "lasers",
+    "photonic materials",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Photonic Devices",
+    "Materials for Photonics",
+    "Optical Materials"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tasomin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#56c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tasomin.app",
+    "appleId": "6852314645"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tasomin.app"
+  },
+  "developer": "EqualInformation"
+}

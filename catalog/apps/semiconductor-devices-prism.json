@@ -1,0 +1,45 @@
+{
+  "slug": "semiconductor-devices-prism",
+  "name": "Semiconductor Devices: Prism",
+  "subtitle": "Device physics",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Semiconductor Devices: carrier transport, p-n junction and MOS capacitor, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "If you want to really understand carrier transport, Semiconductor Devices lets you practise it rather than just read about it. Along the way you meet MOSFET and bipolar Devices.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on p-n junction, MOS capacitor and MOSFET.\n\nShort adaptive quizzes notice where you are unsure, perhaps on p-n junction, and steer you to the right material next. Every answer in Semiconductor Devices comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "semiconductor devices",
+    "mosfet",
+    "pn junction",
+    "carrier transport",
+    "bipolar transistor",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Integrated Microelectronic Devices",
+    "Microelectronic Device Physics",
+    "Device Physics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fugatir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6325c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fugatir.app",
+    "appleId": "6852324309"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fugatir.app"
+  },
+  "developer": "EqualInformation"
+}

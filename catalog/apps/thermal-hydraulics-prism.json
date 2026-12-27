@@ -1,0 +1,47 @@
+{
+  "slug": "thermal-hydraulics-prism",
+  "name": "Thermal Hydraulics: Prism",
+  "subtitle": "Heat and flow in reactors",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Analyse heat generation, boiling, two-phase flow and cooling in nuclear systems, in normal and accident conditions.",
+  "longDescription": "Analyse heat generation, boiling, two-phase flow and cooling in nuclear systems, in normal and accident conditions. Content sits at the graduate level, with prerequisites for pressure drop in Thermal Hydraulics are revisited when you need them.\n\nThe syllabus of ideas runs through boiling heat transfer, two-phase flow, critical heat flux and pressure drop.\n\nQuizzes and checkpoints respond to what you know, so time goes to the parts of thermal hydraulics that need it, such as two-phase flow. Every answer is explained, and you can flip between Classical and Real-World views while working on boiling heat transfer.",
+  "tags": [
+    "thermal hydraulics",
+    "heat transfer",
+    "two-phase flow",
+    "boiling",
+    "critical heat flux",
+    "nuclear reactor cooling",
+    "fluid mechanics",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Nuclear Thermal Hydraulics",
+    "Two-Phase Flow",
+    "Reactor Cooling"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-revadox.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30bb",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.revadox.app",
+    "appleId": "6852509547"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.revadox.app"
+  },
+  "developer": "EqualInformation"
+}

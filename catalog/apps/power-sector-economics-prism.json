@@ -1,0 +1,45 @@
+{
+  "slug": "power-sector-economics-prism",
+  "name": "Power Sector Economics: Prism",
+  "subtitle": "Electricity markets",
+  "categories": [
+    "economics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study the economics of the electricity sector, with graduate-level adaptive quizzes on markets, regulation and investment.",
+  "longDescription": "Electricity systems combine physics, markets and regulation. You study generation costs, pricing, capacity and how policy affects investment.\n\nIn the Classical view you take generation costs, market design and regulation in a clear textbook order. The Real-World view recasts generation costs and regulation as practical problems. You act as a market analyst explaining why prices spike when demand and supply tighten.\n\nQuizzes adapt as you answer: miss a question on market design and you get a clear explanation and more practice there before moving on from generation costs. Power Sector Economics is pitched at graduate level.",
+  "tags": [
+    "power sector",
+    "electricity markets",
+    "energy economics",
+    "regulation",
+    "generation",
+    "pricing",
+    "energy policy",
+    "graduate energy"
+  ],
+  "aliases": [
+    "engineering economics and regulation of the power sector",
+    "electricity economics",
+    "energy markets"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-karinox.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8628d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.karinox.app",
+    "appleId": "6852555949"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.karinox.app"
+  },
+  "developer": "EqualInformation"
+}

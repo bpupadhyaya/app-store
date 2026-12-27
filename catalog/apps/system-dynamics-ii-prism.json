@@ -1,0 +1,50 @@
+{
+  "slug": "system-dynamics-ii-prism",
+  "name": "System Dynamics II: Prism",
+  "subtitle": "Part two: modeling practice",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Continue system dynamics with more complex models, testing and calibration, and using models to improve real decisions.",
+  "longDescription": "Continue system dynamics with more complex models, testing and calibration, and using models to improve real decisions. Core ideas include nonlinear models, model testing, calibration, policy design and sensitivity analysis.\n\nThe Classical view follows a syllabus-style order, so nonlinear models comes before model testing, and each unit ends with quiz questions that explain every answer. Switch to the Real-World view and the concepts show up as situations to solve, one of which asks you to test a model against history and decide whether to trust it.\n\nPractice questions on system dynamics adjust to your performance, so time goes where it helps most. The content is aimed at graduate level study of system dynamics, from nonlinear models onward.",
+  "tags": [
+    "nonlinear models",
+    "model testing",
+    "calibration",
+    "policy design",
+    "sensitivity analysis",
+    "system dynamics",
+    "system dynamics ii",
+    "simulation modeling",
+    "policy modeling",
+    "dynamic modeling",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "system dynamics ii",
+    "simulation modeling",
+    "policy modeling",
+    "dynamic modeling"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tufugom.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tufugom.app",
+    "appleId": "6852363752"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tufugom.app"
+  },
+  "developer": "EqualInformation"
+}

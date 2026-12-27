@@ -1,0 +1,46 @@
+{
+  "slug": "wastewater-treatment-prism",
+  "name": "Wastewater Treatment: Prism",
+  "subtitle": "Treating water and wastewater",
+  "categories": [
+    "earth-environment",
+    "civil-engineering",
+    "education"
+  ],
+  "shortDescription": "Wastewater Treatment: screening and settling, activated sludge and disinfection, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "Wastewater Treatment is a hands-on way to study Wastewater treatment for learners at both undergraduate and graduate levels. You work through screening and settling, activated sludge and disinfection, then build on that with nutrient removal and reactor design.\n\nPrefer theory first in Wastewater Treatment? The Classical view builds up from screening and settling. Prefer problems first in Wastewater Treatment? The Real-World view poses realistic tasks involving activated sludge and nutrient removal and lets the theory follow.\n\nAfter each quiz the app adjusts what you see: more work on disinfection if that area is shaky, a move forward if it is solid. In Wastewater Treatment, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "wastewater",
+    "activated sludge",
+    "water treatment",
+    "disinfection",
+    "reactor design",
+    "wastewater treatment",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Water and Wastewater Engineering",
+    "Sewage Treatment",
+    "Water Treatment Engineering"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nisagum.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#254cc5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nisagum.app",
+    "appleId": "6852307460"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nisagum.app"
+  },
+  "developer": "EqualInformation"
+}

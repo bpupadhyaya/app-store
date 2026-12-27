@@ -1,0 +1,47 @@
+{
+  "slug": "satellite-engineering-prism",
+  "name": "Satellite Engineering: Prism",
+  "subtitle": "Building satellites that work",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Follow a satellite from requirements through structure, attitude control, power, thermal control and operations.",
+  "longDescription": "Follow a satellite from requirements through structure, attitude control, power, thermal control and operations. Work on ground segment in Satellite Engineering is pitched at the graduate level.\n\nAlong the way you will meet attitude control, solar arrays, thermal control and ground segment.\n\nQuizzes and checkpoints respond to what you know, so time goes to the parts of satellite engineering that need it, such as solar arrays. Every answer is explained, and you can flip between Classical and Real-World views while working on attitude control.",
+  "tags": [
+    "satellites",
+    "spacecraft",
+    "attitude control",
+    "power systems",
+    "thermal design",
+    "space engineering",
+    "payload",
+    "satellite engineering",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Spacecraft Design",
+    "Satellite Design",
+    "Small Satellites"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nukuvi.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30cec8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nukuvi.app",
+    "appleId": "6852368965"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nukuvi.app"
+  },
+  "developer": "EqualInformation"
+}

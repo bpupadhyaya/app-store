@@ -1,0 +1,50 @@
+{
+  "slug": "spatial-analysis-intro-prism",
+  "name": "Spatial Analysis Intro: Prism",
+  "subtitle": "Introduction to geo tools",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn the basics of working with spatial data, from coordinate systems to overlays, patterns and simple models.",
+  "longDescription": "Learn the basics of working with spatial data, from coordinate systems to overlays, patterns and simple models. Subjects covered include coordinate systems, vector and raster data, spatial joins, pattern analysis and cartographic design.\n\nIn the Classical view you move unit by unit in the traditional order, starting from coordinate systems, reaching vector and raster data, and finishing with cartographic design; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to find which neighborhoods lie within a half-mile of a transit stop.\n\nThe app adapts to you: short quizzes find the gaps in spatial analysis and steer you to the material and problems that fill them. The content is aimed at graduate level study of spatial analysis, from coordinate systems onward.",
+  "tags": [
+    "coordinate systems",
+    "vector and raster data",
+    "spatial joins",
+    "pattern analysis",
+    "cartographic design",
+    "spatial analysis",
+    "gis",
+    "geographic data",
+    "mapping",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "spatial analysis",
+    "gis",
+    "geographic data",
+    "mapping"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gikuga.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8f25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gikuga.app",
+    "appleId": "6852337902"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gikuga.app"
+  },
+  "developer": "EqualInformation"
+}

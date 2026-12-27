@@ -1,0 +1,50 @@
+{
+  "slug": "synaptic-transmission-prism",
+  "name": "Synaptic Transmission: Prism",
+  "subtitle": "How neurons talk to each other",
+  "categories": [
+    "neuroscience",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Dive into the machinery of synapses: vesicle release, receptor kinetics and how connections strengthen or weaken over time.",
+  "longDescription": "Dive into the machinery of synapses: vesicle release, receptor kinetics and how connections strengthen or weaken over time. The sequence takes in vesicle release, excitatory and inhibitory receptors, short-term plasticity, long-term plasticity and neuromodulators.\n\nClassical view lays the material out the way a textbook would, with vesicle release first and neuromodulators later, and it checks your understanding with quizzes that explain each answer in detail. Prefer practice first? The Real-World view gives you jobs to do, such as how to predict how a drug that blocks one receptor will change a synaptic response.\n\nQuizzes along the way measure what you know about synaptic transmission, then the app points you to the next topics and extra practice where you are weakest. Suited to undergraduate level study of synaptic transmission, with explanations that start from first principles in vesicle release.",
+  "tags": [
+    "vesicle release",
+    "excitatory and inhibitory receptors",
+    "short-term plasticity",
+    "long-term plasticity",
+    "neuromodulators",
+    "synaptic transmission",
+    "synapses",
+    "neurotransmission",
+    "synaptic plasticity",
+    "neurophysiology",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "synapses",
+    "neurotransmission",
+    "synaptic plasticity",
+    "neurophysiology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-badefir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c025c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.badefir.app",
+    "appleId": "6852332739"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.badefir.app"
+  },
+  "developer": "EqualInformation"
+}

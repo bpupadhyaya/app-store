@@ -1,0 +1,46 @@
+{
+  "slug": "western-culture-ii-prism",
+  "name": "Western Culture II: Prism",
+  "subtitle": "Medieval to modern thought",
+  "categories": [
+    "social-sciences",
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Follow Western literature and ideas from the medieval period to modernity, with adaptive quizzes.",
+  "longDescription": "From cathedral-building to scientific revolutions and modern novels, Western culture has debated faith, reason and the individual. You read representative texts and track recurring questions.\n\nIn the Classical view you take medieval poetry, the scientific revolution and the novel in a clear textbook order. The Real-World view recasts medieval poetry and the novel as practical problems. As a curator you arrange texts in an exhibition that shows how an idea changed from one century to the next.\n\nThe app watches how you do on medieval poetry, the scientific revolution and the novel and adjusts the next questions, always explaining the answer in full. Western Culture II is pitched at undergraduate level.",
+  "tags": [
+    "western culture",
+    "humanities",
+    "medieval literature",
+    "enlightenment",
+    "modern literature",
+    "intellectual history",
+    "great books",
+    "core curriculum"
+  ],
+  "aliases": [
+    "western civilization II",
+    "great books modern",
+    "western literary tradition"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tepiman.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d6287e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tepiman.app",
+    "appleId": "6852532248"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tepiman.app"
+  },
+  "developer": "EqualInformation"
+}

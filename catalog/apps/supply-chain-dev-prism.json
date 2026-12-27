@@ -1,0 +1,50 @@
+{
+  "slug": "supply-chain-dev-prism",
+  "name": "Supply Chain Dev: Prism",
+  "subtitle": "Improving supply chains",
+  "categories": [
+    "transport-logistics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how to analyze and improve real supply chains, especially in settings with limited resources or infrastructure.",
+  "longDescription": "Learn how to analyze and improve real supply chains, especially in settings with limited resources or infrastructure. The path runs through supply chain mapping, bottlenecks, partnerships, cost reduction and implementation.\n\nClassical view mirrors a standard syllabus, taking supply chain mapping before implementation, and each quiz you finish includes a step-by-step explanation of the answers. The Real-World view turns the same ideas into practical problems, such as when you map a product's journey and find the step that causes most delay.\n\nAdaptive quizzes on supply chain development watch your progress and recommend what to revisit and what to try next. Written for undergraduate level work in supply chain development, starting with supply chain mapping.",
+  "tags": [
+    "supply chain mapping",
+    "bottlenecks",
+    "partnerships",
+    "cost reduction",
+    "implementation",
+    "supply chain development",
+    "supply chain improvement",
+    "logistics",
+    "supply chain management",
+    "development logistics",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "supply chain improvement",
+    "logistics",
+    "supply chain management",
+    "development logistics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tadizam.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c532",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tadizam.app",
+    "appleId": "6852362754"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tadizam.app"
+  },
+  "developer": "EqualInformation"
+}

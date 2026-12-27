@@ -1,0 +1,50 @@
+{
+  "slug": "polymer-synthesis-prism",
+  "name": "Polymer Synthesis: Prism",
+  "subtitle": "Building macromolecules",
+  "categories": [
+    "chemical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how polymers are made, from chain and step growth to controlled radical methods, and how structure sets properties.",
+  "longDescription": "Learn how polymers are made, from chain and step growth to controlled radical methods, and how structure sets properties. Along the way the material covers step-growth polymerization, free radical polymerization, living polymerization, copolymers and network formation.\n\nThe Classical view is the ordered route, so step-growth polymerization is where you begin and network formation is where you end up, with explained quiz answers throughout. With the Real-World view you learn by doing, for instance when you predict how chain length changes if you add a chain-transfer agent.\n\nAs you answer questions on polymer synthesis, the app notes where you slip and shapes your next steps around those weak spots. Written for graduate level work in polymer synthesis, starting with step-growth polymerization.",
+  "tags": [
+    "step-growth polymerization",
+    "free radical polymerization",
+    "living polymerization",
+    "copolymers",
+    "network formation",
+    "polymer synthesis",
+    "polymer chemistry",
+    "polymerization",
+    "macromolecules",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "polymer synthesis",
+    "polymer chemistry",
+    "polymerization",
+    "macromolecules"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ketekun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6dc525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ketekun.app",
+    "appleId": "6852336624"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ketekun.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "ocean-atmosphere-waves-prism",
+  "name": "Ocean Atmosphere Waves: Prism",
+  "subtitle": "Waves in a rotating fluid",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn about the Waves that carry energy through ocean and atmosphere, such as gravity, Rossby and Kelvin Waves.",
+  "longDescription": "Learn about the Waves that carry energy through ocean and atmosphere, such as gravity, Rossby and Kelvin Waves. Core ideas include gravity Waves, Rossby Waves, Kelvin Waves, dispersion relations and wave-mean flow interaction.\n\nThe Classical view follows a syllabus-style order, so gravity Waves comes before Rossby Waves, and each unit ends with quiz questions that explain every answer. Switch to the Real-World view and the concepts show up as situations to solve, one of which asks you to find a wave's speed from its dispersion relation.\n\nPractice questions on ocean and atmosphere Waves adjust to your performance, so time goes where it helps most. The content is aimed at graduate level study of ocean and atmosphere Waves, from gravity Waves onward.",
+  "tags": [
+    "gravity waves",
+    "rossby waves",
+    "kelvin waves",
+    "dispersion relations",
+    "wave-mean flow interaction",
+    "ocean and atmosphere waves",
+    "atmospheric waves",
+    "ocean waves",
+    "wave dynamics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "rossby waves",
+    "atmospheric waves",
+    "ocean waves",
+    "wave dynamics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gekiril.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c529",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gekiril.app",
+    "appleId": "6852348701"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gekiril.app"
+  },
+  "developer": "EqualInformation"
+}

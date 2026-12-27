@@ -1,0 +1,45 @@
+{
+  "slug": "risk-benefit-analysis-prism",
+  "name": "Risk Benefit Analysis: Prism",
+  "subtitle": "Weighing risk and benefit",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to analyze risks and benefits of engineering projects, with graduate-level adaptive quizzes.",
+  "longDescription": "Risk analysis estimates likelihood and consequence, then compares costs with benefits. You study probabilistic methods, decision trees and communicating risk.\n\nWork through probability, decision trees and risk communication the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. As a risk analyst you compare two safety measures and justify which one is worth the cost.\n\nThe app watches how you do on probability, decision trees and risk communication and adjusts the next questions, always explaining the answer in full. Risk and Benefit Analysis is pitched at graduate level.",
+  "tags": [
+    "risk analysis",
+    "benefit cost analysis",
+    "probability",
+    "decision trees",
+    "safety",
+    "engineering",
+    "uncertainty",
+    "graduate engineering"
+  ],
+  "aliases": [
+    "engineering risk-benefit analysis",
+    "risk assessment",
+    "risk benefit"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lofarim.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d63d28",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lofarim.app",
+    "appleId": "6852550584"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lofarim.app"
+  },
+  "developer": "EqualInformation"
+}

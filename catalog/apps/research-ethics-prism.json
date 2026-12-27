@@ -1,0 +1,45 @@
+{
+  "slug": "research-ethics-prism",
+  "name": "Research Ethics: Prism",
+  "subtitle": "Responsible research skills",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn the practices of responsible research, with graduate-level adaptive quizzes on integrity, authorship and mentoring.",
+  "longDescription": "Researchers face recurring decisions about data, credit and conflicts. You study responsible conduct, authorship, peer review and managing a research career.\n\nClassical view: a syllabus-style path through integrity, authorship and peer review. Real-World view: authorship and integrity as tasks you might face in practice. You act as a lab member deciding what to do when you notice a mistake in published data.\n\nQuizzes adapt as you answer: miss a question on authorship and you get a clear explanation and more practice there before moving on from integrity. Research Ethics is pitched at graduate level.",
+  "tags": [
+    "research ethics",
+    "responsible conduct of research",
+    "scientific integrity",
+    "authorship",
+    "peer review",
+    "graduate skills",
+    "data management",
+    "academic careers"
+  ],
+  "aliases": [
+    "research integrity",
+    "survival skills for researchers",
+    "ethics for scientists"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dabodax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d6287f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dabodax.app",
+    "appleId": "6852554118"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dabodax.app"
+  },
+  "developer": "EqualInformation"
+}

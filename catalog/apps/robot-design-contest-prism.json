@@ -1,0 +1,46 @@
+{
+  "slug": "robot-design-contest-prism",
+  "name": "Robot Design Contest: Prism",
+  "subtitle": "Designing a competition robot",
+  "categories": [
+    "artificial-intelligence",
+    "computer-science",
+    "education"
+  ],
+  "shortDescription": "Robot Design Contest: mechanism design, sensors and control code, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "Robot Design Contest is a hands-on way to study robot design contest for learners at both undergraduate and graduate levels. You work through mechanism design, sensors and control code, then build on that with strategy and testing.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on sensors, control code and strategy.\n\nAdaptive quizzes follow your progress through sensors and strategy, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "robotics",
+    "robot competition",
+    "design",
+    "control",
+    "mechanisms",
+    "robot design contest",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Autonomous Robot Design Competition",
+    "Robot Competition",
+    "Competitive Robot Design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bakilil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#95c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bakilil.app",
+    "appleId": "6852322180"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bakilil.app"
+  },
+  "developer": "EqualInformation"
+}

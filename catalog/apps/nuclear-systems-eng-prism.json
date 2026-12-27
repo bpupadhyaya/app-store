@@ -1,0 +1,48 @@
+{
+  "slug": "nuclear-systems-eng-prism",
+  "name": "Nuclear Systems Eng: Prism",
+  "subtitle": "Engineering a nuclear plant",
+  "categories": [
+    "mechanical-engineering",
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Integrate reactor, steam cycle, instrumentation and safety Systems into a view of how a complete plant is engineered.",
+  "longDescription": "Integrate reactor, steam cycle, instrumentation and safety Systems into a view of how a complete plant is engineered. It is designed for the undergraduate level, and it quietly fills gaps in earlier material needed for integration in Nuclear Systems Eng.\n\nTypical stops on the path: plant cycles, instrumentation, safety Systems and integration.\n\nPractice is adaptive: get plant cycles right and the app moves on, miss it and you get a clearer explanation and a fresh related question. You can study nuclear Systems engineering in Classical order or take on Real-World problems whenever you prefer.",
+  "tags": [
+    "nuclear power plant",
+    "systems engineering",
+    "reactor",
+    "steam cycle",
+    "instrumentation",
+    "safety systems",
+    "nuclear engineering",
+    "nuclear systems engineering",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Nuclear Plant Engineering",
+    "Nuclear Power Systems",
+    "Power Plant Systems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sivagal.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a8ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sivagal.app",
+    "appleId": "6852508924"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sivagal.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "project-management-prism",
+  "name": "Project Management: Prism",
+  "subtitle": "Planning and running projects",
+  "categories": [
+    "earth-environment",
+    "civil-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Project Management: work breakdown, critical path and scheduling, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Learn project management by doing. In Project Management you move from work breakdown to critical path, then take on scheduling, resource leveling and risk registers.\n\nChoose your path through Project Management. Classical lays the topics out in syllabus order, from work breakdown to resource leveling; Real-World presents them as situations you might meet in practice, such as a decision involving critical path.\n\nIn Project Management, questions get easier or harder depending on how you do on scheduling, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "project management",
+    "critical path",
+    "scheduling",
+    "pert",
+    "gantt",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Engineering Project Management",
+    "Project Planning",
+    "Managing Projects"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zukubix.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b725c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zukubix.app",
+    "appleId": "6852305846"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zukubix.app"
+  },
+  "developer": "EqualInformation"
+}

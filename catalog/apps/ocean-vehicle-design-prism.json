@@ -1,0 +1,46 @@
+{
+  "slug": "ocean-vehicle-design-prism",
+  "name": "Ocean Vehicle Design: Prism",
+  "subtitle": "Designing ships, submersibles",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Ocean Vehicle Design: hull form, stability and weight estimates, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "This app explores hull form and what comes after it: weight estimates, powering and design spiral. It is written for graduate level study of ocean vehicle design.\n\nClassical keeps things in clear teaching order, with hull form early and powering later. Real-World reframes the same content as jobs and problems, so you meet weight estimates as it would arise on the ground.\n\nAfter each quiz the app adjusts what you see: more work on weight estimates if that area is shaky, a move forward if it is solid. In Ocean Vehicle Design, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "naval architecture",
+    "ship design",
+    "stability",
+    "powering",
+    "submarines",
+    "ocean vehicle design",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Ship Design",
+    "Design Principles for Ocean Vehicles",
+    "Naval Vessel Design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rokuzul.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2579c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rokuzul.app",
+    "appleId": "6852311312"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rokuzul.app"
+  },
+  "developer": "EqualInformation"
+}

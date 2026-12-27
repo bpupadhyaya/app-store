@@ -1,0 +1,44 @@
+{
+  "slug": "reproductive-biology-prism",
+  "name": "Reproductive Biology: Prism",
+  "subtitle": "Human reproduction",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "shortDescription": "Study the biology of human reproduction, with adaptive quizzes on hormones, development and health at both levels.",
+  "longDescription": "Reproductive biology covers hormones, gametes, fertilization, pregnancy and common disorders. You learn how cycles are regulated and how development begins.\n\nIn the Classical view you take hormones, fertilization and pregnancy in a clear textbook order. The Real-World view recasts hormones and pregnancy as practical problems. As a student clinician you interpret a hormone profile and place a patient in the menstrual cycle.\n\nShort adaptive quizzes on hormones and fertilization give a full explanation after every answer, then point you to what to study next. Reproductive Biology is suited to learners at both undergraduate and graduate levels.",
+  "tags": [
+    "reproductive biology",
+    "endocrinology",
+    "fertilization",
+    "pregnancy",
+    "hormones",
+    "embryology",
+    "physiology",
+    "biology"
+  ],
+  "aliases": [
+    "human reproductive biology",
+    "reproductive physiology",
+    "reproduction"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-govepem.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d62f28",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.govepem.app",
+    "appleId": "6852553673"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.govepem.app"
+  },
+  "developer": "EqualInformation"
+}

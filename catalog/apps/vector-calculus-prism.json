@@ -1,0 +1,47 @@
+{
+  "slug": "vector-calculus-prism",
+  "name": "Vector Calculus: Prism",
+  "subtitle": "Fields, flux and circulation",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to measure how vector fields flow and swirl, culminating in the great theorems of Green, Stokes and Gauss.",
+  "longDescription": "Learn to measure how vector fields flow and swirl, culminating in the great theorems of Green, Stokes and Gauss. Work on curl in Vector Calculus is pitched at the undergraduate level.\n\nAlong the way you will meet line integrals, surface integrals, divergence and curl.\n\nQuizzes and checkpoints respond to what you know, so time goes to the parts of vector calculus that need it, such as surface integrals. Every answer is explained, and you can flip between Classical and Real-World views while working on line integrals.",
+  "tags": [
+    "vector calculus",
+    "divergence",
+    "curl",
+    "stokes theorem",
+    "green's theorem",
+    "line integrals",
+    "vector fields",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Vector Analysis",
+    "Calculus of Vector Fields",
+    "Div Grad Curl"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bakodor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3ace30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bakodor.app",
+    "appleId": "6852376922"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bakodor.app"
+  },
+  "developer": "EqualInformation"
+}

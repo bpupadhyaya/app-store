@@ -1,0 +1,48 @@
+{
+  "slug": "optimization-methods-prism",
+  "name": "Optimization Methods: Prism",
+  "subtitle": "Linear and network models",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "Learn to formulate and solve optimization problems, from linear programs to networks, with applications to operations and finance.",
+  "longDescription": "Learn to formulate and solve optimization problems, from linear programs to networks, with applications to operations and finance. The sequence takes in linear programming, the simplex method, duality, network flows and sensitivity analysis.\n\nClassical view lays the material out the way a textbook would, with linear programming first and sensitivity analysis later, and it checks your understanding with quizzes that explain each answer in detail. Prefer practice first? The Real-World view gives you jobs to do, such as how to set up a model to ship goods from several depots at the lowest cost.\n\nQuizzes along the way measure what you know about optimization Methods, then the app points you to the next topics and extra practice where you are weakest. The optimization Methods material works for learners at both undergraduate and graduate level, with room to go deeper.",
+  "tags": [
+    "linear programming",
+    "the simplex method",
+    "duality",
+    "network flows",
+    "sensitivity analysis",
+    "optimization methods",
+    "optimization",
+    "operations research",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "optimization",
+    "linear programming",
+    "operations research",
+    "network flows"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-futogox.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#259bc5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.futogox.app",
+    "appleId": "6852353509"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.futogox.app"
+  },
+  "developer": "EqualInformation"
+}

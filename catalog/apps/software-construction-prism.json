@@ -1,0 +1,47 @@
+{
+  "slug": "software-construction-prism",
+  "name": "Software Construction: Prism",
+  "subtitle": "Building larger programs",
+  "categories": [
+    "computer-science",
+    "civil-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Software Construction: specifications, testing and abstract data types, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Software Construction follows the ideas that matter most in software construction at undergraduate level: specifications, testing and abstract data types, and later concurrency and design for change.\n\nSoftware Construction: two views, one subject. In Classical you study specifications and testing unit by unit; in Real-World you tackle tasks that involve abstract data types, starting with the areas where you are weakest.\n\nQuick quizzes and tests in Software Construction tune the path for you. When you stumble on concurrency, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "software engineering",
+    "testing",
+    "java",
+    "abstract data types",
+    "concurrency",
+    "software construction",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Software Design",
+    "Software Development",
+    "Building Software"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-makafe.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6725c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.makafe.app",
+    "appleId": "6852319744"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.makafe.app"
+  },
+  "developer": "EqualInformation"
+}

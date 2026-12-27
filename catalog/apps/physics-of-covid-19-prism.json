@@ -1,0 +1,44 @@
+{
+  "slug": "physics-of-covid-19-prism",
+  "name": "Physics of COVID-19: Prism",
+  "subtitle": "Modeling transmission",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "shortDescription": "Learn the physics of how respiratory diseases spread, with adaptive quizzes on aerosols, airflow and models.",
+  "longDescription": "Respiratory infections spread through droplets and aerosols moved by air. You study particle behavior, ventilation and simple transmission models.\n\nIn the Classical view you take aerosols, ventilation and transmission models in a clear textbook order. The Real-World view recasts aerosols and transmission models as practical problems. As a building engineer you estimate how improving ventilation reduces risk in a classroom.\n\nShort adaptive quizzes on aerosols and ventilation give a full explanation after every answer, then point you to what to study next. Physics of Disease Spread is suited to learners at both undergraduate and graduate levels.",
+  "tags": [
+    "physics of covid-19",
+    "aerosols",
+    "airflow",
+    "ventilation",
+    "epidemiology",
+    "fluid dynamics",
+    "disease transmission",
+    "public health"
+  ],
+  "aliases": [
+    "covid-19 transmission physics",
+    "aerosol physics",
+    "infection transmission"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-timukix.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2893d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.timukix.app",
+    "appleId": "6852558713"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.timukix.app"
+  },
+  "developer": "EqualInformation"
+}

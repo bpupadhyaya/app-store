@@ -1,0 +1,46 @@
+{
+  "slug": "numerical-analysis-eng-prism",
+  "name": "Numerical Analysis Eng: Prism",
+  "subtitle": "Numerical methods",
+  "categories": [
+    "mechanical-engineering",
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Numerical Analysis: floating point, linear systems and interpolation, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Numerical Analysis Eng is a hands-on way to study numerical analysis at graduate level. You work through floating point, linear systems and interpolation, then build on that with quadrature and differential equations.\n\nThe Classical view follows the usual textbook order, so floating point comes before interpolation. The Real-World view turns the same material into practical problems in which linear systems must be applied, not just recited.\n\nQuestions get easier or harder depending on how you do on interpolation, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "numerical analysis",
+    "numerical methods",
+    "quadrature",
+    "interpolation",
+    "linear systems",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Numerical Methods",
+    "Computational Methods",
+    "Numerical Analysis for Engineers"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rukukul.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52825",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rukukul.app",
+    "appleId": "6852313221"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rukukul.app"
+  },
+  "developer": "EqualInformation"
+}

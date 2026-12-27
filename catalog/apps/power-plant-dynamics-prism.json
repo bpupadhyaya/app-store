@@ -1,0 +1,47 @@
+{
+  "slug": "power-plant-dynamics-prism",
+  "name": "Power Plant Dynamics: Prism",
+  "subtitle": "Controlling a power plant",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Model and control how power plants respond to disturbances, combining thermal systems, feedback and operating limits.",
+  "longDescription": "Model and control how power plants respond to disturbances, combining thermal systems, feedback and operating limits. It is designed for the graduate level, and it quietly fills gaps in earlier material needed for transients in Power Plant Dynamics.\n\nTypical stops on the path: plant models, feedback control, load following and transients.\n\nLearn power plant dynamics in the Classical view for clear structure, or in the Real-World view when you want to see how plant models gets used outside the classroom. Frequent adaptive quizzes on feedback control and transients, with full explanations, keep you moving forward.",
+  "tags": [
+    "power plant",
+    "plant dynamics",
+    "control systems",
+    "nuclear power",
+    "transients",
+    "thermal systems",
+    "load following",
+    "power plant dynamics",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Plant Control",
+    "Power Plant Control",
+    "Dynamics and Control of Power Plants"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lusisal.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7830ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lusisal.app",
+    "appleId": "6852510410"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lusisal.app"
+  },
+  "developer": "EqualInformation"
+}

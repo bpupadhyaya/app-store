@@ -1,0 +1,44 @@
+{
+  "slug": "power-electronics-prism",
+  "name": "Power Electronics: Prism",
+  "subtitle": "Converting electrical power",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "shortDescription": "Power Electronics: buck and boost converters, rectifiers and inverters, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "Learn power electronics by doing. In Power Electronics you move from buck and boost converters to rectifiers, then take on inverters, switching losses and magnetics.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on rectifiers, inverters and switching losses.\n\nAfter each quiz the app adjusts what you see: more work on inverters if that area is shaky, a move forward if it is solid. In Power Electronics, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "power electronics",
+    "dc-dc converter",
+    "inverter",
+    "rectifier",
+    "switching",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Power Converters",
+    "Switching Power Supplies",
+    "Power Conversion"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lekefam.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6f25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lekefam.app",
+    "appleId": "6852322396"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lekefam.app"
+  },
+  "developer": "EqualInformation"
+}

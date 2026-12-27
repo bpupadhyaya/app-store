@@ -1,0 +1,45 @@
+{
+  "slug": "system-architecture-prism",
+  "name": "System Architecture: Prism",
+  "subtitle": "Designing complex systems",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to architect complex engineered systems, with graduate-level adaptive quizzes on structure, modularity and decisions.",
+  "longDescription": "System architecture defines how components are arranged to meet goals. You study decomposition, modularity, interfaces and evaluating architectures.\n\nWork through decomposition, modularity and evaluation the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. As an architect you compare two layouts for a satellite and decide which is easier to upgrade.\n\nQuizzes adapt as you answer: miss a question on modularity and you get a clear explanation and more practice there before moving on from decomposition. System Architecture is pitched at graduate level.",
+  "tags": [
+    "system architecture",
+    "systems engineering",
+    "modularity",
+    "decomposition",
+    "complex systems",
+    "design",
+    "graduate engineering",
+    "trade studies"
+  ],
+  "aliases": [
+    "architecting systems",
+    "engineering system architecture",
+    "complex system design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-labunim.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d6284e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.labunim.app",
+    "appleId": "6852550005"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.labunim.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "reactor-design-safety-prism",
+  "name": "Reactor Design Safety: Prism",
+  "subtitle": "Designing reactors for safety",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study the design rules and safety analyses behind reactors: licensing, transients, containment and emergency cooling.",
+  "longDescription": "Study the design rules and safety analyses behind reactors: licensing, transients, containment and emergency cooling. Content sits at the graduate level, with prerequisites for licensing in Reactor Design Safety are revisited when you need them.\n\nExpect to spend time on design basis accidents and containment, then move on to emergency cooling and licensing.\n\nThe Classical view walks through reactor safety design unit by unit, while the Real-World view starts from realistic situations and pulls in containment when the problem demands it. Adaptive quizzes keep the pace right for you, with step-by-step explanations after every item on design basis accidents.",
+  "tags": [
+    "reactor safety",
+    "design basis",
+    "containment",
+    "licensing",
+    "transients",
+    "emergency core cooling",
+    "nuclear regulation",
+    "reactor safety design",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Nuclear Safety Design",
+    "Safety Analysis",
+    "Reactor Licensing"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kozodu.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9ace30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kozodu.app",
+    "appleId": "6852509660"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kozodu.app"
+  },
+  "developer": "EqualInformation"
+}

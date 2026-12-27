@@ -1,0 +1,47 @@
+{
+  "slug": "performance-engineering-prism",
+  "name": "Performance Engineering: Prism",
+  "subtitle": "Making software fast",
+  "categories": [
+    "computer-science",
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Performance Engineering: profiling, caches and vectorization, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "This app explores profiling and what comes after it: vectorization, parallelism and algorithmic speedups. It is written for undergraduate level study of performance engineering.\n\nPerformance Engineering: two views, one subject. In Classical you study profiling and caches unit by unit; in Real-World you tackle tasks that involve vectorization, starting with the areas where you are weakest.\n\nFrequent checks in Performance Engineering keep you honest. If you need another pass at profiling, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "performance",
+    "profiling",
+    "parallelism",
+    "caches",
+    "optimization",
+    "performance engineering",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Software Performance",
+    "Performance Engineering of Software",
+    "High-Performance Software"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vabilex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#74c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vabilex.app",
+    "appleId": "6852321828"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vabilex.app"
+  },
+  "developer": "EqualInformation"
+}

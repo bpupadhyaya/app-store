@@ -1,0 +1,50 @@
+{
+  "slug": "solid-state-theory-i-prism",
+  "name": "Solid State Theory I: Prism",
+  "subtitle": "Electrons in crystals",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Understand why solids conduct, insulate or magnetize, starting with bands, lattices and the behavior of electrons in periodic potentials.",
+  "longDescription": "Understand why solids conduct, insulate or magnetize, starting with bands, lattices and the behavior of electrons in periodic potentials. Core ideas include crystal structure and reciprocal space, Bloch's theorem, energy bands, phonons and Fermi surfaces.\n\nThe Classical view follows a syllabus-style order, so crystal structure and reciprocal space comes before Bloch's theorem, and each unit ends with quiz questions that explain every answer. Switch to the Real-World view and the concepts show up as situations to solve, one of which asks you to decide from a band diagram whether a material will conduct.\n\nPractice questions on condensed matter physics adjust to your performance, so time goes where it helps most. Suited to graduate level study of condensed matter physics, with explanations that start from first principles in crystal structure and reciprocal space.",
+  "tags": [
+    "crystal structure and reciprocal space",
+    "bloch's theorem",
+    "energy bands",
+    "phonons",
+    "fermi surfaces",
+    "condensed matter physics",
+    "solid state physics",
+    "band theory",
+    "crystal lattice",
+    "condensed matter",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "solid state physics",
+    "band theory",
+    "crystal lattice",
+    "condensed matter"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lidakum.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#51c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lidakum.app",
+    "appleId": "6852330930"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lidakum.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "organic-synthesis-lab-prism",
+  "name": "Organic Synthesis Lab: Prism",
+  "subtitle": "Making molecules",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Organic Synthesis Lab: reaction setup, extraction and recrystallization, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "This app explores reaction setup and what comes after it: recrystallization, TLC and characterization. It is written for undergraduate level study of organic synthesis lab.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on extraction, recrystallization and TLC.\n\nShort adaptive quizzes notice where you are unsure, perhaps on extraction, and steer you to the right material next. Every answer in Organic Synthesis Lab comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "organic synthesis",
+    "recrystallization",
+    "tlc",
+    "extraction",
+    "lab",
+    "organic synthesis lab",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Organic Chemistry Lab",
+    "Synthesis Laboratory",
+    "Organic Lab"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-renedul.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#254dc5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.renedul.app",
+    "appleId": "6852318819"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.renedul.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "physical-chemistry-prism",
+  "name": "Physical Chemistry: Prism",
+  "subtitle": "Thermodynamics and kinetics",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "shortDescription": "Physical Chemistry: laws of thermodynamics, equilibrium and rate laws, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "If you want to really understand laws of thermodynamics, Physical Chemistry lets you practise it rather than just read about it. Along the way you meet statistical ideas and electrochemistry.\n\nThe Classical view follows the usual textbook order, so laws of thermodynamics comes before rate laws. The Real-World view turns the same material into practical problems in which equilibrium must be applied, not just recited.\n\nQuestions get easier or harder depending on how you do on rate laws, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "physical chemistry",
+    "thermodynamics",
+    "kinetics",
+    "equilibrium",
+    "electrochemistry",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "P-Chem",
+    "Physical Chemistry I",
+    "Chemical Thermodynamics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zelalin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8825c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zelalin.app",
+    "appleId": "6852319075"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zelalin.app"
+  },
+  "developer": "EqualInformation"
+}

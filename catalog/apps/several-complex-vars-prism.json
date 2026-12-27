@@ -1,0 +1,47 @@
+{
+  "slug": "several-complex-vars-prism",
+  "name": "Several Complex Vars: Prism",
+  "subtitle": "Complex analysis, higher dims",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Discover how complex functions behave in higher dimensions, with domains of holomorphy and the phenomena that one variable misses.",
+  "longDescription": "Discover how complex functions behave in higher dimensions, with domains of holomorphy and the phenomena that one variable misses. Work on complex manifolds in Several Complex Vars is pitched at the undergraduate level.\n\nYou will practise domains of holomorphy early, and return to Hartogs phenomenon, plurisubharmonic functions and complex manifolds as your skills grow.\n\nTwo ways to study several complex variables: a Classical sequence that mirrors how the subject is usually taught, and a Real-World sequence built around applied problems. Quizzes adapt to your answers, and detailed explanations show the reasoning behind Hartogs phenomenon and the rest.",
+  "tags": [
+    "several complex variables",
+    "holomorphic functions",
+    "complex geometry",
+    "analysis",
+    "hartogs",
+    "complex manifolds",
+    "undergraduate",
+    "adaptive learning",
+    "study app",
+    "quiz practice"
+  ],
+  "aliases": [
+    "Multivariable Complex Analysis",
+    "Complex Geometry Basics",
+    "SCV"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kigaker.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce3a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kigaker.app",
+    "appleId": "6852379847"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kigaker.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "structural-control-prism",
+  "name": "Structural Control: Prism",
+  "subtitle": "Controlling building response",
+  "categories": [
+    "civil-engineering",
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Structural Control: active control, tuned mass dampers and feedback, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "If you want to really understand active control, Structural Control lets you practise it rather than just read about it. Along the way you meet earthquake response and sensors.\n\nChoose your path through Structural Control. Classical lays the topics out in syllabus order, from active control to earthquake response; Real-World presents them as situations you might meet in practice, such as a decision involving tuned mass dampers.\n\nAdaptive quizzes follow your progress through tuned mass dampers and earthquake response, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "structural control",
+    "tuned mass damper",
+    "earthquake engineering",
+    "feedback",
+    "vibration",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Structural Analysis and Control",
+    "Vibration Control",
+    "Active Structural Control"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rasetix.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ab25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rasetix.app",
+    "appleId": "6852307194"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rasetix.app"
+  },
+  "developer": "EqualInformation"
+}

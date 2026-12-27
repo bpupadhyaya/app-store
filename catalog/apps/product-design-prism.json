@@ -1,0 +1,51 @@
+{
+  "slug": "product-design-prism",
+  "name": "Product Design: Prism",
+  "subtitle": "From concept to product",
+  "categories": [
+    "arts-design",
+    "business-management",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how products are designed and developed, balancing customer needs, engineering constraints, cost and manufacturability.",
+  "longDescription": "Learn how products are designed and developed, balancing customer needs, engineering constraints, cost and manufacturability. You will meet customer needs, concept generation, prototyping, design for manufacture and cost targets.\n\nWork through the Classical view for a structured tour: customer needs, then concept generation, then on to cost targets, with an explanation after every question you answer. The Real-World view frames the material around concrete tasks, among them: turn a list of user complaints into a short list of design requirements.\n\nAn adaptive loop of quick quizzes and targeted follow-up keeps your study of product design focused on what you have not yet mastered. Written for graduate level work in product design, starting with customer needs.",
+  "tags": [
+    "customer needs",
+    "concept generation",
+    "prototyping",
+    "design for manufacture",
+    "cost targets",
+    "product design",
+    "product development",
+    "design engineering",
+    "industrial design",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "product design",
+    "product development",
+    "design engineering",
+    "industrial design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vovore.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a4c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vovore.app",
+    "appleId": "6852363138"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vovore.app"
+  },
+  "developer": "EqualInformation"
+}

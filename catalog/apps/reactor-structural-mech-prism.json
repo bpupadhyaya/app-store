@@ -1,0 +1,47 @@
+{
+  "slug": "reactor-structural-mech-prism",
+  "name": "Reactor Structural Mech: Prism",
+  "subtitle": "Structures under radiation",
+  "categories": [
+    "vocational-skills",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Assess stresses in fuel, vessels and piping with thermal loads, creep, fracture and radiation effects.",
+  "longDescription": "Assess stresses in fuel, vessels and piping with thermal loads, creep, fracture and radiation effects. It is designed for the graduate level, and it quietly fills gaps in earlier material needed for vessel integrity in Reactor Structural Mech.\n\nAlong the way you will meet thermal stress, creep, fracture mechanics and vessel integrity.\n\nEach quiz question on thermal stress is followed by a worked explanation, and the app notices which ideas in reactor structural mechanics are still shaky so it can serve more of exactly those. Choose Classical for a steady syllabus order or Real-World for practical scenarios involving creep.",
+  "tags": [
+    "structural mechanics",
+    "reactor structures",
+    "creep",
+    "fracture",
+    "thermal stress",
+    "pressure vessel",
+    "nuclear engineering",
+    "reactor structural mechanics",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Nuclear Structural Analysis",
+    "Reactor Components",
+    "Pressure Vessel Integrity"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bopapem.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce3c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bopapem.app",
+    "appleId": "6852509553"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bopapem.app"
+  },
+  "developer": "EqualInformation"
+}

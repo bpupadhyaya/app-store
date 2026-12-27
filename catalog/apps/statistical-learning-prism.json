@@ -1,0 +1,49 @@
+{
+  "slug": "statistical-learning-prism",
+  "name": "Statistical Learning: Prism",
+  "subtitle": "Finding structure in data",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate treatment of learning from data in brain science and machine learning: probability, inference and generalization.",
+  "longDescription": "A graduate treatment of learning from data in brain science and machine learning: probability, inference and generalization. Subjects covered include probabilistic models, Bayesian inference, regularization, cross-validation and generative and discriminative models.\n\nIn the Classical view you move unit by unit in the traditional order, starting from probabilistic models, reaching Bayesian inference, and finishing with generative and discriminative models; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to choose a model that generalizes from a small sample without overfitting.\n\nThe app adapts to you: short quizzes find the gaps in statistical learning and steer you to the material and problems that fill them. Written for graduate level work in statistical learning, starting with probabilistic models.",
+  "tags": [
+    "probabilistic models",
+    "bayesian inference",
+    "regularization",
+    "cross-validation",
+    "generative and discriminative models",
+    "statistical learning",
+    "machine learning",
+    "computational learning",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "statistical learning",
+    "machine learning",
+    "bayesian inference",
+    "computational learning"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zarilan.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c527",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zarilan.app",
+    "appleId": "6852333739"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zarilan.app"
+  },
+  "developer": "EqualInformation"
+}

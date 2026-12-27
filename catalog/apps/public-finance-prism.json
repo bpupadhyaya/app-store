@@ -1,0 +1,49 @@
+{
+  "slug": "public-finance-prism",
+  "name": "Public Finance: Prism",
+  "subtitle": "Taxes and government spending",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study how governments raise and spend money, and how taxes and programs affect behavior, efficiency and fairness.",
+  "longDescription": "Study how governments raise and spend money, and how taxes and programs affect behavior, efficiency and fairness. Along the way the material covers taxation, public goods, social insurance, tax incidence and deficits and debt.\n\nThe Classical view is the ordered route, so taxation is where you begin and deficits and debt is where you end up, with explained quiz answers throughout. With the Real-World view you learn by doing, for instance when you work out who really bears the burden of a tax on a product.\n\nAs you answer questions on public finance, the app notes where you slip and shapes your next steps around those weak spots. Suited to undergraduate level study of public finance, with explanations that start from first principles in taxation.",
+  "tags": [
+    "taxation",
+    "public goods",
+    "social insurance",
+    "tax incidence",
+    "deficits and debt",
+    "public finance",
+    "public economics",
+    "government spending",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "public finance",
+    "public economics",
+    "taxation",
+    "government spending"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-genorux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25a7c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.genorux.app",
+    "appleId": "6852351531"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.genorux.app"
+  },
+  "developer": "EqualInformation"
+}

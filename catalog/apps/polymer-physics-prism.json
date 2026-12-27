@@ -1,0 +1,45 @@
+{
+  "slug": "polymer-physics-prism",
+  "name": "Polymer Physics: Prism",
+  "subtitle": "Physics of long molecules",
+  "categories": [
+    "materials-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Polymer Physics: chain statistics, glass transition and rubber elasticity, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Polymer Physics follows the ideas that matter most in polymer physics at undergraduate level: chain statistics, glass transition and rubber elasticity, and later viscoelasticity and crystallinity.\n\nPrefer theory first in Polymer Physics? The Classical view builds up from chain statistics. Prefer problems first in Polymer Physics? The Real-World view poses realistic tasks involving glass transition and viscoelasticity and lets the theory follow.\n\nAfter each quiz the app adjusts what you see: more work on rubber elasticity if that area is shaky, a move forward if it is solid. In Polymer Physics, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "polymer physics",
+    "glass transition",
+    "rubber elasticity",
+    "viscoelasticity",
+    "polymers",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Polymer Science",
+    "Physics of Polymers",
+    "Macromolecular Physics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mesogan.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c53c25",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mesogan.app",
+    "appleId": "6852313711"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mesogan.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "system-safety-prism",
+  "name": "System Safety: Prism",
+  "subtitle": "Why systems fail, and fixes",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn hazard analysis, fault trees and safety culture through the accidents that changed how complex systems are built.",
+  "longDescription": "Learn hazard analysis, fault trees and safety culture through the accidents that changed how complex systems are built. It is designed for the undergraduate level, and it quietly fills gaps in earlier material needed for safety culture in System Safety.\n\nYou will practise hazard analysis early, and return to fault trees, FMEA and safety culture as your skills grow.\n\nExpect plenty of short, adaptive questions on hazard analysis and fault trees, each explained in detail afterwards. The Classical view gives you the traditional order for system safety; the Real-World view gives you problems in the form they appear in practice.",
+  "tags": [
+    "system safety",
+    "hazard analysis",
+    "risk",
+    "fault tree",
+    "fmea",
+    "reliability",
+    "accident analysis",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Safety Engineering",
+    "Hazard Analysis",
+    "Safety-Critical Systems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mufure.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#92ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mufure.app",
+    "appleId": "6852367969"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mufure.app"
+  },
+  "developer": "EqualInformation"
+}

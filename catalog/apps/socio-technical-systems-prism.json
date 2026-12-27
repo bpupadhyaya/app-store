@@ -1,0 +1,45 @@
+{
+  "slug": "socio-technical-systems-prism",
+  "name": "Socio-Technical Systems: Prism",
+  "subtitle": "Data and models for society",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study models and data for Systems that mix people and technology, with graduate-level adaptive quizzes.",
+  "longDescription": "Socio-technical Systems include transport, energy and health networks where human behavior matters. You use data and models to infer how they respond to changes.\n\nTwo views, one subject: Classical lays out agent models, inference and data like a good course, while Real-World frames them as problems from practice. You act as a modeler testing how a new transit fare would change ridership.\n\nThe app watches how you do on agent models, inference and data and adjusts the next questions, always explaining the answer in full. Socio-Technical Systems is pitched at graduate level.",
+  "tags": [
+    "socio-technical systems",
+    "modeling",
+    "data analysis",
+    "inference",
+    "complex systems",
+    "transportation",
+    "policy",
+    "graduate engineering"
+  ],
+  "aliases": [
+    "models data and inference for society",
+    "socio-technical modeling",
+    "society and technology models"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bekalux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d66f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bekalux.app",
+    "appleId": "6852550565"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bekalux.app"
+  },
+  "developer": "EqualInformation"
+}

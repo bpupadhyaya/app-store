@@ -1,0 +1,47 @@
+{
+  "slug": "personal-genomics-prism",
+  "name": "Personal Genomics: Prism",
+  "subtitle": "Images, models and genomes",
+  "categories": [
+    "computer-science",
+    "biology",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Personal Genomics: image analysis, statistical models and genetic variation, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Personal Genomics follows the ideas that matter most in personal Genomics at graduate level: image analysis, statistical models and genetic variation, and later visualization and interpretation.\n\nThe Classical view follows the usual textbook order, so image analysis comes before genetic variation. The Real-World view turns the same material into practical problems in which statistical models must be applied, not just recited.\n\nAdaptive quizzes follow your progress through statistical models and visualization, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "genomics",
+    "image analysis",
+    "statistical modeling",
+    "genetic variation",
+    "bioinformatics",
+    "personal genomics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Image Analysis Modeling",
+    "Genome Imaging",
+    "Personal Genomics Methods"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-malufil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#72c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.malufil.app",
+    "appleId": "6852327204"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.malufil.app"
+  },
+  "developer": "EqualInformation"
+}

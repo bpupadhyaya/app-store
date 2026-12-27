@@ -1,0 +1,45 @@
+{
+  "slug": "systems-biology-prism",
+  "name": "Systems Biology: Prism",
+  "subtitle": "Foundations of systems biology",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Systems Biology: biochemical networks, kinetics and genetic circuits, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "If you want to really understand biochemical networks, Systems Biology lets you practise it rather than just read about it. Along the way you meet modelling cells and quantitative methods.\n\nSystems Biology: two views, one subject. In Classical you study biochemical networks and kinetics unit by unit; in Real-World you tackle tasks that involve genetic circuits, starting with the areas where you are weakest.\n\nAdaptive quizzes follow your progress through kinetics and modelling cells, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "systems biology",
+    "biochemical networks",
+    "genetic circuits",
+    "kinetics",
+    "mathematical modeling",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Computational Systems Biology",
+    "Foundations of Systems Biology",
+    "Quantitative Biology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ruzupim.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a0c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ruzupim.app",
+    "appleId": "6852329425"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ruzupim.app"
+  },
+  "developer": "EqualInformation"
+}

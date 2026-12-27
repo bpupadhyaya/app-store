@@ -1,0 +1,48 @@
+{
+  "slug": "viscous-aerodynamics-prism",
+  "name": "Viscous Aerodynamics: Prism",
+  "subtitle": "Friction and boundary layers",
+  "categories": [
+    "aerospace-engineering",
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Dig into viscosity, laminar and turbulent boundary layers, skin friction and the way separation changes a vehicle's drag.",
+  "longDescription": "Dig into viscosity, laminar and turbulent boundary layers, skin friction and the way separation changes a vehicle's drag. Content sits at the undergraduate level, with prerequisites for flow separation in Viscous Aerodynamics are revisited when you need them.\n\nTopics include Navier-Stokes, laminar flow, turbulence and flow separation.\n\nLearn fluid mechanics in the Classical view for clear structure, or in the Real-World view when you want to see how Navier-Stokes gets used outside the classroom. Frequent adaptive quizzes on laminar flow and flow separation, with full explanations, keep you moving forward.",
+  "tags": [
+    "viscous flow",
+    "boundary layer",
+    "turbulence",
+    "navier-stokes",
+    "skin friction",
+    "fluid mechanics",
+    "separation",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Boundary Layer Theory",
+    "Viscous Fluid Flow",
+    "Turbulent Flow"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mitogen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30cea7",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mitogen.app",
+    "appleId": "6852366511"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mitogen.app"
+  },
+  "developer": "EqualInformation"
+}

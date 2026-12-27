@@ -1,0 +1,46 @@
+{
+  "slug": "water-desalination-prism",
+  "name": "Water Desalination: Prism",
+  "subtitle": "Making fresh water",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Water Desalination: reverse osmosis, distillation and electrodialysis, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "If you want to really understand reverse osmosis, Water Desalination lets you practise it rather than just read about it. Along the way you meet energy use and fouling.\n\nThe Classical view follows the usual textbook order, so reverse osmosis comes before electrodialysis. The Real-World view turns the same material into practical problems in which distillation must be applied, not just recited.\n\nQuick quizzes and tests in Water Desalination tune the path for you. When you stumble on energy use, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "desalination",
+    "reverse osmosis",
+    "water purification",
+    "membranes",
+    "distillation",
+    "water desalination",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Water Purification",
+    "Desalination Engineering",
+    "Seawater Desalination"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pulemir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c53525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pulemir.app",
+    "appleId": "6852311622"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pulemir.app"
+  },
+  "developer": "EqualInformation"
+}

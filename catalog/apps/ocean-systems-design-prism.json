@@ -1,0 +1,46 @@
+{
+  "slug": "ocean-systems-design-prism",
+  "name": "Ocean Systems Design: Prism",
+  "subtitle": "Designing ocean platforms",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Ocean Systems Design: loads from waves and currents, moorings and buoyancy, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "If you want to really understand loads from waves and currents, Ocean Systems Design lets you practise it rather than just read about it. Along the way you meet materials and system trade-offs.\n\nThe Classical view follows the usual textbook order, so loads from waves and currents comes before buoyancy. The Real-World view turns the same material into practical problems in which moorings must be applied, not just recited.\n\nQuestions get easier or harder depending on how you do on buoyancy, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "ocean engineering",
+    "offshore",
+    "mooring",
+    "buoyancy",
+    "marine design",
+    "ocean systems design",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Ocean Platform Design",
+    "Offshore Systems Design",
+    "Marine Systems Design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rutimix.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#66c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rutimix.app",
+    "appleId": "6852308149"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rutimix.app"
+  },
+  "developer": "EqualInformation"
+}

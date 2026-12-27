@@ -1,0 +1,45 @@
+{
+  "slug": "stochastic-processes-prism",
+  "name": "Stochastic Processes: Prism",
+  "subtitle": "Random processes over time",
+  "categories": [
+    "mathematics",
+    "statistics-data",
+    "education"
+  ],
+  "shortDescription": "Stochastic Processes: Poisson Processes, Markov chains and renewal theory, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "Learn stochastic Processes by doing. In Stochastic Processes you move from Poisson Processes to Markov chains, then take on renewal theory, queues and martingales.\n\nClassical keeps things in clear teaching order, with Poisson Processes early and queues later. Real-World reframes the same content as jobs and problems, so you meet renewal theory as it would arise on the ground.\n\nAfter each quiz the app adjusts what you see: more work on renewal theory if that area is shaky, a move forward if it is solid. In Stochastic Processes, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "stochastic processes",
+    "markov chain",
+    "poisson process",
+    "queueing",
+    "renewal",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Discrete Stochastic Processes",
+    "Random Processes",
+    "Stochastic Models"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bagapam.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c597",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bagapam.app",
+    "appleId": "6852322051"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bagapam.app"
+  },
+  "developer": "EqualInformation"
+}

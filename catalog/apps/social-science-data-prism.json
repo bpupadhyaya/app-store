@@ -1,0 +1,50 @@
+{
+  "slug": "social-science-data-prism",
+  "name": "Social Science Data: Prism",
+  "subtitle": "Working with real datasets",
+  "categories": [
+    "statistics-data",
+    "social-sciences",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to find, clean, analyze and present data from surveys and administrative records in the social sciences.",
+  "longDescription": "Learn to find, clean, analyze and present data from surveys and administrative records in the social sciences. The sequence takes in survey data, data cleaning, merging datasets, descriptive analysis and reproducible work.\n\nClassical view lays the material out the way a textbook would, with survey data first and reproducible work later, and it checks your understanding with quizzes that explain each answer in detail. Prefer practice first? The Real-World view gives you jobs to do, such as how to combine two files to find a pattern and document every step.\n\nQuizzes along the way measure what you know about social science data, then the app points you to the next topics and extra practice where you are weakest. Suited to graduate level study of social science data, with explanations that start from first principles in survey data.",
+  "tags": [
+    "survey data",
+    "data cleaning",
+    "merging datasets",
+    "descriptive analysis",
+    "reproducible work",
+    "social science data",
+    "data analysis",
+    "empirical research",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "social science data",
+    "data analysis",
+    "survey data",
+    "empirical research"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lisadol.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ba25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lisadol.app",
+    "appleId": "6852351047"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lisadol.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "one-variable-calculus-prism",
+  "name": "One-Variable Calculus: Prism",
+  "subtitle": "A fresh look",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Revisit single-variable calculus with a careful approach to limits, derivatives and integrals, with adaptive practice.",
+  "longDescription": "This route returns to the main topics of single-variable calculus with an emphasis on understanding and technique. You practice series, integration methods and approximations.\n\nClassical view: a syllabus-style path through series, integration methods and approximation. Real-World view: integration methods and series as tasks you might face in practice. As a problem solver you pick the best integration technique for a messy integral and verify your answer.\n\nEvery quiz item, from series to approximation, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Single-Variable Calculus is pitched at undergraduate level.",
+  "tags": [
+    "single-variable calculus",
+    "calculus",
+    "integration techniques",
+    "series",
+    "taylor series",
+    "derivatives",
+    "mathematics",
+    "limits"
+  ],
+  "aliases": [
+    "calculus revisited",
+    "one-variable calculus",
+    "calculus 2"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-botorar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8cd628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.botorar.app",
+    "appleId": "6852560727"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.botorar.app"
+  },
+  "developer": "EqualInformation"
+}

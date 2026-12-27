@@ -1,0 +1,45 @@
+{
+  "slug": "reading-fiction-prism",
+  "name": "Reading Fiction: Prism",
+  "subtitle": "Close reading of novels",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Build close-reading skills for novels and stories with adaptive quizzes on narration, theme and style.",
+  "longDescription": "Reading fiction well means noticing what a story does as well as what it says. You practice tracking theme, imagery and the choices behind sentences.\n\nIn the Classical view you take theme, imagery and narrative voice in a clear textbook order. The Real-World view recasts theme and narrative voice as practical problems. You are a literary editor judging which scene is essential and which could be trimmed.\n\nShort adaptive quizzes on theme and imagery give a full explanation after every answer, then point you to what to study next. Reading Fiction is pitched at undergraduate level.",
+  "tags": [
+    "fiction reading",
+    "close reading",
+    "theme",
+    "narrative voice",
+    "style",
+    "novels",
+    "literary analysis",
+    "literature"
+  ],
+  "aliases": [
+    "how to read fiction",
+    "fiction analysis",
+    "novel reading"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nenisar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d69d",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nenisar.app",
+    "appleId": "6852532521"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nenisar.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "operating-systems-eng-prism",
+  "name": "Operating Systems Eng: Prism",
+  "subtitle": "Inside an operating system",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Operating Systems Engineering: processes, virtual memory and file Systems, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Operating Systems Eng is a hands-on way to study operating Systems engineering at undergraduate level. You work through processes, virtual memory and file Systems, then build on that with system calls and concurrency.\n\nPrefer theory first in Operating Systems Eng? The Classical view builds up from processes. Prefer problems first in Operating Systems Eng? The Real-World view poses realistic tasks involving virtual memory and system calls and lets the theory follow.\n\nAdaptive quizzes follow your progress through virtual memory and system calls, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "operating systems",
+    "processes",
+    "virtual memory",
+    "file systems",
+    "kernel",
+    "operating systems engineering",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "OS Engineering",
+    "Operating Systems",
+    "Kernel Design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-novorax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2546c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.novorax.app",
+    "appleId": "6852321832"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.novorax.app"
+  },
+  "developer": "EqualInformation"
+}

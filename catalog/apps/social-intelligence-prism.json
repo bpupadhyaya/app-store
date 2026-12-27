@@ -1,0 +1,45 @@
+{
+  "slug": "social-intelligence-prism",
+  "name": "Social Intelligence: Prism",
+  "subtitle": "Reading people and situations",
+  "categories": [
+    "law-policy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Build social and emotional awareness, with adaptive quizzes on body language, empathy and communication.",
+  "longDescription": "Social intelligence is the skill of understanding others and responding well. You study nonverbal cues, listening, empathy and how to handle conflict.\n\nClassical view: a syllabus-style path through nonverbal cues, empathy and conflict. Real-World view: empathy and nonverbal cues as tasks you might face in practice. You act as a team member interpreting a tense meeting and choosing a constructive reply.\n\nThe app watches how you do on nonverbal cues, empathy and conflict and adjusts the next questions, always explaining the answer in full. Social Intelligence is pitched at undergraduate level.",
+  "tags": [
+    "social intelligence",
+    "emotional intelligence",
+    "communication",
+    "empathy",
+    "body language",
+    "interpersonal skills",
+    "psychology",
+    "soft skills"
+  ],
+  "aliases": [
+    "increasing social intelligence",
+    "interpersonal skills",
+    "people skills"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vuraze.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d628b9",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vuraze.app",
+    "appleId": "6852553379"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vuraze.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "scattering-spectroscopy-prism",
+  "name": "Scattering Spectroscopy: Prism",
+  "subtitle": "Probing matter with scattering",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how neutron, X-ray and other scattering probe structure and motion of materials, and how to interpret spectra.",
+  "longDescription": "Learn how neutron, X-ray and other scattering probe structure and motion of materials, and how to interpret spectra. Work on inelastic scattering in Scattering Spectroscopy is pitched at the graduate level.\n\nAlong the way you will meet scattering cross section, structure factor, diffraction and inelastic scattering.\n\nQuizzes and checkpoints respond to what you know, so time goes to the parts of scattering and spectroscopy that need it, such as structure factor. Every answer is explained, and you can flip between Classical and Real-World views while working on scattering cross section.",
+  "tags": [
+    "scattering",
+    "spectroscopy",
+    "neutron scattering",
+    "x-ray diffraction",
+    "structure factor",
+    "materials characterization",
+    "condensed matter",
+    "scattering and spectroscopy",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Neutron Scattering",
+    "Diffraction Methods",
+    "Spectroscopy Methods"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lavinan.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30ae",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lavinan.app",
+    "appleId": "6852510293"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lavinan.app"
+  },
+  "developer": "EqualInformation"
+}

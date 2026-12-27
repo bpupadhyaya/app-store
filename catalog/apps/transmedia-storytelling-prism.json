@@ -1,0 +1,45 @@
+{
+  "slug": "transmedia-storytelling-prism",
+  "name": "Transmedia Storytelling: Prism",
+  "subtitle": "Stories across media",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how stories are told across games, video and social media, with adaptive quizzes and design exercises.",
+  "longDescription": "Transmedia stories spread across platforms, each adding something new. You study world design, audience participation and consistency across media.\n\nWork through world design, audience participation and platforms the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. You act as a story producer planning how a short series expands into a game and a comic.\n\nThe app watches how you do on world design, audience participation and platforms and adjusts the next questions, always explaining the answer in full. Transmedia Storytelling is pitched at undergraduate level.",
+  "tags": [
+    "transmedia",
+    "storytelling",
+    "media design",
+    "games",
+    "social media",
+    "worldbuilding",
+    "narrative",
+    "digital media"
+  ],
+  "aliases": [
+    "transmedia storytelling",
+    "cross-media narrative",
+    "multi-platform stories"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nagodar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2889d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nagodar.app",
+    "appleId": "6852542582"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nagodar.app"
+  },
+  "developer": "EqualInformation"
+}

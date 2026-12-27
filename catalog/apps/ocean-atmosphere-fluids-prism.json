@@ -1,0 +1,50 @@
+{
+  "slug": "ocean-atmosphere-fluids-prism",
+  "name": "Ocean Atmosphere Fluids: Prism",
+  "subtitle": "Dynamics of geophysical flow",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate course on the fluid dynamics of the ocean and atmosphere: equations of motion, scaling and balanced flows.",
+  "longDescription": "A graduate course on the fluid dynamics of the ocean and atmosphere: equations of motion, scaling and balanced flows. Subjects covered include equations of motion, scale analysis, vorticity, stratified flow and boundary layers.\n\nIn the Classical view you move unit by unit in the traditional order, starting from equations of motion, reaching scale analysis, and finishing with boundary layers; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to use scaling to show which terms matter in large-scale flow.\n\nThe app adapts to you: short quizzes find the gaps in ocean and atmosphere Fluids and steer you to the material and problems that fill them. Suited to graduate level study of ocean and atmosphere Fluids, with explanations that start from first principles in equations of motion.",
+  "tags": [
+    "equations of motion",
+    "scale analysis",
+    "vorticity",
+    "stratified flow",
+    "boundary layers",
+    "ocean and atmosphere fluids",
+    "geophysical fluid dynamics",
+    "fluid dynamics",
+    "ocean dynamics",
+    "atmosphere dynamics",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "geophysical fluid dynamics",
+    "fluid dynamics",
+    "ocean dynamics",
+    "atmosphere dynamics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-figepir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c525a0",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.figepir.app",
+    "appleId": "6852348859"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.figepir.app"
+  },
+  "developer": "EqualInformation"
+}

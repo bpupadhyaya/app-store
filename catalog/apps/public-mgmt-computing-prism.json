@@ -1,0 +1,51 @@
+{
+  "slug": "public-mgmt-computing-prism",
+  "name": "Public Mgmt Computing: Prism",
+  "subtitle": "Software for public problems",
+  "categories": [
+    "computer-science",
+    "business-management",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn practical Computing skills for public sector work: working with data, spreadsheets, databases and simple automation.",
+  "longDescription": "Learn practical Computing skills for public sector work: working with data, spreadsheets, databases and simple automation. Core ideas include spreadsheets, databases, data cleaning, simple scripts and reporting.\n\nThe Classical view follows a syllabus-style order, so spreadsheets comes before databases, and each unit ends with quiz questions that explain every answer. Switch to the Real-World view and the concepts show up as situations to solve, one of which asks you to clean a messy budget file so it can be summarized correctly.\n\nPractice questions on Computing for public management adjust to your performance, so time goes where it helps most. Written for graduate level work in Computing for public management, starting with spreadsheets.",
+  "tags": [
+    "spreadsheets",
+    "databases",
+    "data cleaning",
+    "simple scripts",
+    "reporting",
+    "computing for public management",
+    "public management computing",
+    "data skills",
+    "public administration",
+    "data management",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "public management computing",
+    "data skills",
+    "public administration",
+    "data management"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kuloke.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c561",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kuloke.app",
+    "appleId": "6852337842"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kuloke.app"
+  },
+  "developer": "EqualInformation"
+}

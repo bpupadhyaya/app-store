@@ -1,0 +1,47 @@
+{
+  "slug": "systems-microbiology-prism",
+  "name": "Systems Microbiology: Prism",
+  "subtitle": "Microbes as systems",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Treat microbial communities as engineered and natural Systems: growth, metabolism, genetics and interactions.",
+  "longDescription": "Treat microbial communities as engineered and natural Systems: growth, metabolism, genetics and interactions. Content sits at the undergraduate level, with prerequisites for biofilms in Systems Microbiology are revisited when you need them.\n\nTopics include growth kinetics, metabolic pathways, microbial genetics and biofilms.\n\nTwo ways to study microbiology: a Classical sequence that mirrors how the subject is usually taught, and a Real-World sequence built around applied problems. Quizzes adapt to your answers, and detailed explanations show the reasoning behind metabolic pathways and the rest.",
+  "tags": [
+    "microbiology",
+    "microbes",
+    "bacteria",
+    "metabolism",
+    "microbial ecology",
+    "biofilms",
+    "systems biology",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Systems Microbiology",
+    "Microbial Systems",
+    "Bacterial Physiology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vakove.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce7030",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vakove.app",
+    "appleId": "6852507239"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vakove.app"
+  },
+  "developer": "EqualInformation"
+}

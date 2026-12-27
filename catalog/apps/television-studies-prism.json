@@ -1,0 +1,45 @@
+{
+  "slug": "television-studies-prism",
+  "name": "Television Studies: Prism",
+  "subtitle": "Understanding TV",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how television works as a medium, from genres and schedules to streaming, with adaptive quizzes.",
+  "longDescription": "Television shapes news, entertainment and shared culture. You study sitcoms, dramas, advertising, audience research and how streaming has changed viewing.\n\nTwo views, one subject: Classical lays out genres, scheduling and streaming like a good course, while Real-World frames them as problems from practice. You play a programmer scheduling a channel and predicting which audience each slot reaches.\n\nQuizzes adapt as you answer: miss a question on scheduling and you get a clear explanation and more practice there before moving on from genres. Television Studies is pitched at undergraduate level.",
+  "tags": [
+    "television studies",
+    "tv history",
+    "media studies",
+    "streaming",
+    "genres",
+    "audience",
+    "broadcasting",
+    "popular culture"
+  ],
+  "aliases": [
+    "understanding tv",
+    "television analysis",
+    "tv studies"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-molirox.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#93d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.molirox.app",
+    "appleId": "6852534050"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.molirox.app"
+  },
+  "developer": "EqualInformation"
+}

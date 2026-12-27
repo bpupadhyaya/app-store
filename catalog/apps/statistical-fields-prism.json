@@ -1,0 +1,50 @@
+{
+  "slug": "statistical-fields-prism",
+  "name": "Statistical Fields: Prism",
+  "subtitle": "Critical phenomena and scaling",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how Fields describe systems near a phase transition: scaling, universality and the renormalization group in action.",
+  "longDescription": "Learn how Fields describe systems near a phase transition: scaling, universality and the renormalization group in action. Typical topics are landau theory, scaling and universality, renormalization group flow, critical exponents and the ising model.\n\nChoose the Classical view if you like a conventional sequence; landau theory and scaling and universality are early stops, and every quiz item is followed by a worked explanation. Real-World problems in this view are set up as realistic tasks; one example is to estimate how a magnet's order vanishes as it nears its critical temperature.\n\nYour results shape what comes next: weaker areas of statistical field theory return with new questions and explanations until they firm up. The content is aimed at graduate level study of statistical field theory, from landau theory onward.",
+  "tags": [
+    "landau theory",
+    "scaling and universality",
+    "renormalization group flow",
+    "critical exponents",
+    "the ising model",
+    "statistical field theory",
+    "critical phenomena",
+    "renormalization group",
+    "phase transitions",
+    "field theory",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "critical phenomena",
+    "renormalization group",
+    "phase transitions",
+    "field theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-velevax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a7c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.velevax.app",
+    "appleId": "6852330720"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.velevax.app"
+  },
+  "developer": "EqualInformation"
+}

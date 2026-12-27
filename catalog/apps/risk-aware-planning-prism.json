@@ -1,0 +1,47 @@
+{
+  "slug": "risk-aware-planning-prism",
+  "name": "Risk-Aware Planning: Prism",
+  "subtitle": "Planning when things go wrong",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Plan paths, schedules and actions for robots and vehicles that must stay safe despite uncertainty and imperfect models.",
+  "longDescription": "Plan paths, schedules and actions for robots and vehicles that must stay safe despite uncertainty and imperfect models. Content sits at the graduate level, with prerequisites for safe sets in Risk-Aware Planning are revisited when you need them.\n\nTopics include chance constraints, Markov decision processes, probabilistic Planning and safe sets.\n\nThe Classical view walks through risk-aware Planning unit by unit, while the Real-World view starts from realistic situations and pulls in Markov decision processes when the problem demands it. Adaptive quizzes keep the pace right for you, with step-by-step explanations after every item on chance constraints.",
+  "tags": [
+    "risk-aware planning",
+    "robotics",
+    "planning under uncertainty",
+    "mdp",
+    "safety",
+    "optimization",
+    "autonomy",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Planning Under Uncertainty",
+    "Probabilistic Planning",
+    "Safe Autonomy"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vidorun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8730ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vidorun.app",
+    "appleId": "6852369535"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vidorun.app"
+  },
+  "developer": "EqualInformation"
+}

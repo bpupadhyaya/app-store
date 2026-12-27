@@ -1,0 +1,47 @@
+{
+  "slug": "water-resource-systems-prism",
+  "name": "Water Resource Systems: Prism",
+  "subtitle": "Managing water supply systems",
+  "categories": [
+    "civil-engineering",
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Water Resource Systems: reservoir operation, optimization and demand forecasting, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Water Resource Systems is a hands-on way to study water resource Systems at graduate level. You work through reservoir operation, optimization and demand forecasting, then build on that with drought and multi-objective trade-offs.\n\nWater Resource Systems: two views, one subject. In Classical you study reservoir operation and optimization unit by unit; in Real-World you tackle tasks that involve demand forecasting, starting with the areas where you are weakest.\n\nAfter each quiz the app adjusts what you see: more work on demand forecasting if that area is shaky, a move forward if it is solid. In Water Resource Systems, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "water resources",
+    "reservoirs",
+    "hydrology",
+    "optimization",
+    "drought",
+    "water resource systems",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Water Resources Planning",
+    "Water Systems Analysis",
+    "Water Resource Management"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fuzomil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c526",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fuzomil.app",
+    "appleId": "6852307283"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fuzomil.app"
+  },
+  "developer": "EqualInformation"
+}

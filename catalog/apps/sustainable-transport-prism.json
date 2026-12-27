@@ -1,0 +1,46 @@
+{
+  "slug": "sustainable-transport-prism",
+  "name": "Sustainable Transport: Prism",
+  "subtitle": "Greener mobility systems",
+  "categories": [
+    "earth-environment",
+    "civil-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Sustainable Transport: geographic information, low-carbon modes and scenario modelling, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "If you want to really understand geographic information, Sustainable Transport lets you practise it rather than just read about it. Along the way you meet spatial analysis and network effects.\n\nPrefer theory first in Sustainable Transport? The Classical view builds up from geographic information. Prefer problems first in Sustainable Transport? The Real-World view poses realistic tasks involving low-carbon modes and spatial analysis and lets the theory follow.\n\nAdaptive quizzes follow your progress through low-carbon modes and spatial analysis, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "sustainable transport",
+    "gis",
+    "spatial analysis",
+    "low carbon",
+    "mobility",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Transport and GIS",
+    "Sustainable Mobility",
+    "Environmental Transport Applications"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-demabam.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c55b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.demabam.app",
+    "appleId": "6852307435"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.demabam.app"
+  },
+  "developer": "EqualInformation"
+}

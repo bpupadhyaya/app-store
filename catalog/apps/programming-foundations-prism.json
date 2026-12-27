@@ -1,0 +1,46 @@
+{
+  "slug": "programming-foundations-prism",
+  "name": "Programming Foundations: Prism",
+  "subtitle": "Gaining programming experience",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Programming Foundations: problem decomposition, data structures and reading code, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Programming Foundations is a hands-on way to study Programming Foundations at undergraduate level. You work through problem decomposition, data structures and reading code, then build on that with small projects and testing.\n\nChoose your path through Programming Foundations. Classical lays the topics out in syllabus order, from problem decomposition to small projects; Real-World presents them as situations you might meet in practice, such as a decision involving data structures.\n\nAdaptive quizzes follow your progress through data structures and small projects, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "programming",
+    "data structures",
+    "java",
+    "problem solving",
+    "testing",
+    "programming foundations",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Building Programming Experience",
+    "Programming Lead-In",
+    "Programming Basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fekafin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c55425",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fekafin.app",
+    "appleId": "6852321365"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fekafin.app"
+  },
+  "developer": "EqualInformation"
+}

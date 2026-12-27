@@ -1,0 +1,50 @@
+{
+  "slug": "probability-causality-prism",
+  "name": "Probability Causality: Prism",
+  "subtitle": "Reasoning about cause",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate-level look at how to infer cause from data: graphical models, interventions and counterfactual thinking.",
+  "longDescription": "A graduate-level look at how to infer cause from data: graphical models, interventions and counterfactual thinking. You will meet causal graphs, interventions, confounding, counterfactuals and causal learning in people.\n\nWork through the Classical view for a structured tour: causal graphs, then interventions, then on to causal learning in people, with an explanation after every question you answer. The Real-World view frames the material around concrete tasks, among them: decide which variables to control for to estimate a real effect.\n\nAn adaptive loop of quick quizzes and targeted follow-up keeps your study of causality and probability focused on what you have not yet mastered. Suited to graduate level study of causality and probability, with explanations that start from first principles in causal graphs.",
+  "tags": [
+    "causal graphs",
+    "interventions",
+    "confounding",
+    "counterfactuals",
+    "causal learning in people",
+    "causality and probability",
+    "causal inference",
+    "probability and causality",
+    "graphical models",
+    "bayesian networks",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "causal inference",
+    "probability and causality",
+    "graphical models",
+    "bayesian networks"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lukikir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52566",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lukikir.app",
+    "appleId": "6852334952"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lukikir.app"
+  },
+  "developer": "EqualInformation"
+}

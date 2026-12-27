@@ -1,0 +1,45 @@
+{
+  "slug": "personal-fitness-prism",
+  "name": "Personal Fitness: Prism",
+  "subtitle": "Build a healthy routine",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how to plan and follow a personal fitness routine, with adaptive quizzes on exercise, nutrition and habits.",
+  "longDescription": "A good fitness plan fits your goals and life. You study cardio, strength, flexibility, rest and how to set realistic targets and track progress.\n\nTwo views, one subject: Classical lays out cardio, strength and habits like a good course, while Real-World frames them as problems from practice. You act as your own trainer building a weekly plan and adjusting it when life gets busy.\n\nEvery quiz item, from cardio to habits, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Personal Fitness is pitched at undergraduate level.",
+  "tags": [
+    "fitness",
+    "personal fitness",
+    "exercise",
+    "cardio",
+    "strength",
+    "nutrition",
+    "habits",
+    "wellness"
+  ],
+  "aliases": [
+    "fitness for life",
+    "personal exercise plan",
+    "get fit"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-filino.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2836d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.filino.app",
+    "appleId": "6852558359"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.filino.app"
+  },
+  "developer": "EqualInformation"
+}

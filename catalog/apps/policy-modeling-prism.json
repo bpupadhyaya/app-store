@@ -1,0 +1,45 @@
+{
+  "slug": "policy-modeling-prism",
+  "name": "Policy Modeling: Prism",
+  "subtitle": "Modeling for public policy",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to build and assess models that inform policy, with graduate-level adaptive quizzes.",
+  "longDescription": "Policy models help compare options before they are tried. You study model structure, assumptions, uncertainty and how to communicate results honestly.\n\nTwo views, one subject: Classical lays out assumptions, scenarios and communication like a good course, while Real-World frames them as problems from practice. As a policy analyst you test how sensitive a recommendation is to a key assumption.\n\nShort adaptive quizzes on assumptions and scenarios give a full explanation after every answer, then point you to what to study next. Policy Modeling is pitched at graduate level.",
+  "tags": [
+    "policy modeling",
+    "policy analysis",
+    "simulation",
+    "uncertainty",
+    "decision support",
+    "modeling",
+    "public policy",
+    "graduate policy"
+  ],
+  "aliases": [
+    "modeling and assessment for policy",
+    "policy simulation",
+    "policy analysis models"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tidalo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d654",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tidalo.app",
+    "appleId": "6852555248"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tidalo.app"
+  },
+  "developer": "EqualInformation"
+}

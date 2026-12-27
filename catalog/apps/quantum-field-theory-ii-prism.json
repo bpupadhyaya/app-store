@@ -1,0 +1,50 @@
+{
+  "slug": "quantum-field-theory-ii-prism",
+  "name": "Quantum Field Theory II: Prism",
+  "subtitle": "Loops and renormalization",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Follow quantum field theory into loop corrections, divergences and renormalization, with worked calculations at every stage.",
+  "longDescription": "Follow quantum field theory into loop corrections, divergences and renormalization, with worked calculations at every stage. Core ideas include loop integrals, dimensional regularization, renormalization of QED, running couplings and ward identities.\n\nThe Classical view follows a syllabus-style order, so loop integrals comes before dimensional regularization, and each unit ends with quiz questions that explain every answer. Switch to the Real-World view and the concepts show up as situations to solve, one of which asks you to see why a coupling constant changes with energy and compute by how much.\n\nPractice questions on quantum field theory adjust to your performance, so time goes where it helps most. The content is aimed at graduate level study of quantum field theory, from loop integrals onward.",
+  "tags": [
+    "loop integrals",
+    "dimensional regularization",
+    "renormalization of qed",
+    "running couplings",
+    "ward identities",
+    "quantum field theory",
+    "qft ii",
+    "renormalization",
+    "quantum electrodynamics",
+    "loop corrections",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "qft ii",
+    "renormalization",
+    "quantum electrodynamics",
+    "loop corrections"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zifalin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c52f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zifalin.app",
+    "appleId": "6852330564"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zifalin.app"
+  },
+  "developer": "EqualInformation"
+}

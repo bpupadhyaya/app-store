@@ -1,0 +1,47 @@
+{
+  "slug": "nuclear-reactor-eng-prism",
+  "name": "Nuclear Reactor Eng: Prism",
+  "subtitle": "Reactor engineering in depth",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Combine neutronics, thermal analysis and operations to understand how nuclear reactors are designed and managed.",
+  "longDescription": "Combine neutronics, thermal analysis and operations to understand how nuclear reactors are designed and managed. Work on operating limits in Nuclear Reactor Eng is pitched at the graduate level.\n\nYou will practise core design early, and return to fuel management, reactor kinetics and operating limits as your skills grow.\n\nSwitch between the Classical view, which follows a textbook-style order through reactor engineering (core design, operating limits and more), and the Real-World view, which poses problems the way they turn up in practice. Short adaptive quizzes on core design adjust what comes next, and every answer comes with a full explanation.",
+  "tags": [
+    "reactor engineering",
+    "core design",
+    "fuel management",
+    "kinetics",
+    "nuclear power",
+    "neutronics",
+    "thermal analysis",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Nuclear Reactor Engineering",
+    "Reactor Design",
+    "Reactor Operations"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ganumex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ceb3",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ganumex.app",
+    "appleId": "6852509512"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ganumex.app"
+  },
+  "developer": "EqualInformation"
+}

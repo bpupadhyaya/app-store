@@ -1,0 +1,50 @@
+{
+  "slug": "project-appraisal-prism",
+  "name": "Project Appraisal: Prism",
+  "subtitle": "Is a project worth doing",
+  "categories": [
+    "engineering-practice",
+    "business-management",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to appraise public and private projects, using cost-benefit analysis, discounting and attention to risk and equity.",
+  "longDescription": "Learn to appraise public and private projects, using cost-benefit analysis, discounting and attention to risk and equity. Along the way the material covers cost-benefit analysis, discounting, risk and uncertainty, distributional effects and sensitivity analysis.\n\nThe Classical view is the ordered route, so cost-benefit analysis is where you begin and sensitivity analysis is where you end up, with explained quiz answers throughout. With the Real-World view you learn by doing, for instance when you compare two projects whose benefits arrive at different times.\n\nAs you answer questions on project appraisal, the app notes where you slip and shapes your next steps around those weak spots. Suited to graduate level study of project appraisal, with explanations that start from first principles in cost-benefit analysis.",
+  "tags": [
+    "cost-benefit analysis",
+    "discounting",
+    "risk and uncertainty",
+    "distributional effects",
+    "sensitivity analysis",
+    "project appraisal",
+    "project evaluation",
+    "investment appraisal",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "project appraisal",
+    "cost-benefit analysis",
+    "project evaluation",
+    "investment appraisal"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sopudal.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25a4c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sopudal.app",
+    "appleId": "6852342419"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sopudal.app"
+  },
+  "developer": "EqualInformation"
+}

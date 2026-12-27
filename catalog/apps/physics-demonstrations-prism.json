@@ -1,0 +1,45 @@
+{
+  "slug": "physics-demonstrations-prism",
+  "name": "Physics Demonstrations: Prism",
+  "subtitle": "Experiments you can see",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "See core physics concepts through Demonstrations, with adaptive quizzes on mechanics, waves, electricity and heat.",
+  "longDescription": "Demonstrations show physics in action. You predict the outcome of each experiment, then explain the result with the relevant principle.\n\nWork through predict and explain, waves and circuits the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. As a physics demonstrator you predict whether two objects of different mass fall together and explain why.\n\nQuizzes adapt as you answer: miss a question on waves and you get a clear explanation and more practice there before moving on from predict and explain. Physics Demonstrations is pitched at undergraduate level.",
+  "tags": [
+    "physics",
+    "demonstrations",
+    "experiments",
+    "mechanics",
+    "waves",
+    "electricity",
+    "heat",
+    "science education"
+  ],
+  "aliases": [
+    "physics demos",
+    "physics demonstration videos",
+    "lecture demonstrations"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fominur.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4ad628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fominur.app",
+    "appleId": "6852563658"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fominur.app"
+  },
+  "developer": "EqualInformation"
+}

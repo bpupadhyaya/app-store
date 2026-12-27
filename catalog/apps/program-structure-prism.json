@@ -1,0 +1,46 @@
+{
+  "slug": "program-structure-prism",
+  "name": "Program Structure: Prism",
+  "subtitle": "Abstraction in programs",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Program Structure: abstraction, higher-order functions and interpreters, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "This app explores abstraction and what comes after it: interpreters, state and recursion. It is written for undergraduate level study of program structure.\n\nChoose your path through Program Structure. Classical lays the topics out in syllabus order, from abstraction to state; Real-World presents them as situations you might meet in practice, such as a decision involving higher-order functions.\n\nAfter each quiz the app adjusts what you see: more work on interpreters if that area is shaky, a move forward if it is solid. In Program Structure, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "programming",
+    "abstraction",
+    "interpreters",
+    "scheme",
+    "functional programming",
+    "program structure",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Structure and Interpretation of Programs",
+    "SICP",
+    "Programming Abstraction"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-repatox.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9dc525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.repatox.app",
+    "appleId": "6852319614"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.repatox.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "rocket-propulsion-prism",
+  "name": "Rocket Propulsion: Prism",
+  "subtitle": "Chemical rockets in depth",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "shortDescription": "Dive into combustion chambers, nozzles, propellants and turbopumps that lift payloads to orbit.",
+  "longDescription": "Dive into combustion chambers, nozzles, propellants and turbopumps that lift payloads to orbit. Written for learners at both levels, the path through rocket staging in Rocket Propulsion starts gently and goes as far as you want to take it.\n\nTopics include combustion chambers, de Laval nozzles, liquid and solid propellants and rocket staging.\n\nThe app learns from each answer you give in rocket propulsion, steering you to the next best question about combustion chambers or de Laval nozzles and explaining the reasoning in full. Classical view for the usual order of rocket propulsion (rocket staging included), Real-World view for applied problems; the choice is yours.",
+  "tags": [
+    "rocket propulsion",
+    "rocket engines",
+    "combustion",
+    "nozzle",
+    "propellant",
+    "specific impulse",
+    "staging",
+    "launch vehicles",
+    "undergraduate and graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Rocket Engines",
+    "Chemical Propulsion",
+    "Launch Propulsion"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-besorux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#99ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.besorux.app",
+    "appleId": "6852367682"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.besorux.app"
+  },
+  "developer": "EqualInformation"
+}

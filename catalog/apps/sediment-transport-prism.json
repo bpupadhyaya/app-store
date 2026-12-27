@@ -1,0 +1,49 @@
+{
+  "slug": "sediment-transport-prism",
+  "name": "Sediment Transport: Prism",
+  "subtitle": "How water moves grains",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "shortDescription": "Study how flowing water and waves pick up, carry and deposit sediment, and how this builds landforms like deltas and dunes.",
+  "longDescription": "Study how flowing water and waves pick up, carry and deposit sediment, and how this builds landforms like deltas and dunes. Expect to spend time on grain size, threshold of motion, bedload and suspended load, ripples and dunes and deltas.\n\nTake the Classical view to follow the field in its usual teaching order, from grain size through threshold of motion, with explanations after each quiz answer. In the Real-World view you apply the ideas to tasks that look like real work: find the flow speed at which a given sand grain begins to move.\n\nStudy of sediment transport here is personalised: the app reads your quiz answers and chooses follow-up material to match. It suits learners at both undergraduate and graduate level of sediment transport, so you can start where you are comfortable.",
+  "tags": [
+    "grain size",
+    "threshold of motion",
+    "bedload and suspended load",
+    "ripples and dunes",
+    "deltas",
+    "sediment transport",
+    "sedimentology",
+    "fluvial geomorphology",
+    "river processes",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "sediment transport",
+    "sedimentology",
+    "fluvial geomorphology",
+    "river processes"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-risuvox.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4fc525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.risuvox.app",
+    "appleId": "6852346505"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.risuvox.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "random-structures-2d-prism",
+  "name": "Random Structures 2D: Prism",
+  "subtitle": "Random shapes in the plane",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Investigate randomness in two dimensions, from percolation and random walks to conformal invariance and the scaling limits of random curves.",
+  "longDescription": "Investigate randomness in two dimensions, from percolation and random walks to conformal invariance and the scaling limits of random curves. It is designed for the undergraduate level, and it quietly fills gaps in earlier material needed for conformal invariance in Random Structures 2D.\n\nYou will practise percolation early, and return to random walks, Brownian motion and conformal invariance as your skills grow.\n\nThe Classical view walks through probability theory unit by unit, while the Real-World view starts from realistic situations and pulls in random walks when the problem demands it. Adaptive quizzes keep the pace right for you, with step-by-step explanations after every item on percolation.",
+  "tags": [
+    "random structures",
+    "percolation",
+    "random walks",
+    "brownian motion",
+    "probability",
+    "statistical physics",
+    "conformal invariance",
+    "probability theory",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Random Planar Structures",
+    "Percolation Theory",
+    "Planar Probability"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-befura.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ceb7",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.befura.app",
+    "appleId": "6852380507"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.befura.app"
+  },
+  "developer": "EqualInformation"
+}

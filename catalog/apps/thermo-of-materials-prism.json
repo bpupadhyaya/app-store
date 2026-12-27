@@ -1,0 +1,45 @@
+{
+  "slug": "thermo-of-materials-prism",
+  "name": "Thermo of Materials: Prism",
+  "subtitle": "Thermodynamics of materials",
+  "categories": [
+    "materials-science",
+    "education"
+  ],
+  "shortDescription": "Materials Thermodynamics: free energy, phase diagrams and solutions, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "Thermo of Materials is a hands-on way to study Materials thermodynamics for learners at both undergraduate and graduate levels. You work through free energy, phase diagrams and solutions, then build on that with chemical equilibrium and surfaces.\n\nChoose your path through Thermo of Materials. Classical lays the topics out in syllabus order, from free energy to chemical equilibrium; Real-World presents them as situations you might meet in practice, such as a decision involving phase diagrams.\n\nQuestions get easier or harder depending on how you do on solutions, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "thermodynamics",
+    "phase diagrams",
+    "gibbs free energy",
+    "solutions",
+    "materials science",
+    "materials thermodynamics",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Thermodynamics of Materials",
+    "Materials Thermodynamics",
+    "Phase Equilibria"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nozuno.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4ac525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nozuno.app",
+    "appleId": "6852313365"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nozuno.app"
+  },
+  "developer": "EqualInformation"
+}

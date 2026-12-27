@@ -1,0 +1,50 @@
+{
+  "slug": "scientific-programming-prism",
+  "name": "Scientific Programming: Prism",
+  "subtitle": "Code for Earth science",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn Programming for science, including data handling, plotting, numerical methods and writing clear, reusable code.",
+  "longDescription": "Learn Programming for science, including data handling, plotting, numerical methods and writing clear, reusable code. The sequence takes in data structures, plotting, numerical integration, file input and output and debugging.\n\nClassical view lays the material out the way a textbook would, with data structures first and debugging later, and it checks your understanding with quizzes that explain each answer in detail. Prefer practice first? The Real-World view gives you jobs to do, such as how to write a short script that reads a temperature record and finds the trend.\n\nQuizzes along the way measure what you know about scientific Programming, then the app points you to the next topics and extra practice where you are weakest. Written for undergraduate level work in scientific Programming, starting with data structures.",
+  "tags": [
+    "data structures",
+    "plotting",
+    "numerical integration",
+    "file input and output",
+    "debugging",
+    "scientific programming",
+    "python for science",
+    "scientific computing",
+    "data analysis",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "scientific programming",
+    "python for science",
+    "scientific computing",
+    "data analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bemomux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c587",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bemomux.app",
+    "appleId": "6852346209"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bemomux.app"
+  },
+  "developer": "EqualInformation"
+}

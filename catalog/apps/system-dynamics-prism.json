@@ -1,0 +1,44 @@
+{
+  "slug": "system-dynamics-prism",
+  "name": "System Dynamics: Prism",
+  "subtitle": "Systems thinking and modeling",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "shortDescription": "Learn systems thinking and system dynamics, with adaptive quizzes on feedback loops, stocks and flows at both levels.",
+  "longDescription": "System dynamics models explain how feedback creates growth, oscillation and delay. You draw causal loop diagrams and simulate stocks and flows.\n\nWork through feedback loops, stocks and flows and delays the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. You act as a modeler explaining why a policy has the opposite effect of what was intended.\n\nThe app watches how you do on feedback loops, stocks and flows and delays and adjusts the next questions, always explaining the answer in full. System Dynamics is suited to learners at both undergraduate and graduate levels.",
+  "tags": [
+    "system dynamics",
+    "systems thinking",
+    "feedback loops",
+    "stocks and flows",
+    "simulation",
+    "causal loop diagrams",
+    "modeling",
+    "management"
+  ],
+  "aliases": [
+    "systems thinking",
+    "system modeling",
+    "dynamic systems modeling"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-monolil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d62885",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.monolil.app",
+    "appleId": "6852559712"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.monolil.app"
+  },
+  "developer": "EqualInformation"
+}

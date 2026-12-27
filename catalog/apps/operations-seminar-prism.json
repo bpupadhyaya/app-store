@@ -1,0 +1,50 @@
+{
+  "slug": "operations-seminar-prism",
+  "name": "Operations Seminar: Prism",
+  "subtitle": "Frontiers in operations",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A discussion-based seminar on contemporary issues in Operations, including analytics, sustainability and global supply chains.",
+  "longDescription": "A discussion-based seminar on contemporary issues in Operations, including analytics, sustainability and global supply chains. Subjects covered include analytics, sustainability, global supply chains, service Operations and case discussions.\n\nIn the Classical view you move unit by unit in the traditional order, starting from analytics, reaching sustainability, and finishing with case discussions; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to discuss a case and propose the one change that would help most.\n\nThe app adapts to you: short quizzes find the gaps in Operations seminar and steer you to the material and problems that fill them. The content is aimed at graduate level study of Operations seminar, from analytics onward.",
+  "tags": [
+    "analytics",
+    "sustainability",
+    "global supply chains",
+    "service operations",
+    "case discussions",
+    "operations seminar",
+    "operations research",
+    "supply chain management",
+    "case studies",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "operations seminar",
+    "operations research",
+    "supply chain management",
+    "case studies"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-paleli.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c588",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.paleli.app",
+    "appleId": "6852363227"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.paleli.app"
+  },
+  "developer": "EqualInformation"
+}

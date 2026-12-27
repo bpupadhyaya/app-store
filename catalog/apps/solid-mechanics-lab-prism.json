@@ -1,0 +1,47 @@
+{
+  "slug": "solid-mechanics-lab-prism",
+  "name": "Solid Mechanics Lab: Prism",
+  "subtitle": "Hands-on stress and strain",
+  "categories": [
+    "earth-environment",
+    "civil-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Solid Mechanics Laboratory: strain gauges, beam bending tests and truss experiments, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Solid Mechanics Lab is a hands-on way to study solid mechanics laboratory at undergraduate level. You work through strain gauges, beam bending tests and truss experiments, then build on that with data reduction and comparing theory and measurement.\n\nPrefer theory first in Solid Mechanics Lab? The Classical view builds up from strain gauges. Prefer problems first in Solid Mechanics Lab? The Real-World view poses realistic tasks involving beam bending tests and data reduction and lets the theory follow.\n\nShort adaptive quizzes notice where you are unsure, perhaps on beam bending tests, and steer you to the right material next. Every answer in Solid Mechanics Lab comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "strain gauge",
+    "beam test",
+    "experimental mechanics",
+    "laboratory",
+    "measurement",
+    "solid mechanics laboratory",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Experimental Solid Mechanics",
+    "Mechanics Lab",
+    "Stress Analysis Lab"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rasilir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c5259c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rasilir.app",
+    "appleId": "6852306147"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rasilir.app"
+  },
+  "developer": "EqualInformation"
+}

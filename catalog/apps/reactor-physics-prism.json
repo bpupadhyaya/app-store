@@ -1,0 +1,47 @@
+{
+  "slug": "reactor-physics-prism",
+  "name": "Reactor Physics: Prism",
+  "subtitle": "Neutrons in the reactor core",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Understand neutron life in a reactor: diffusion, criticality, moderation, burnup and control with simple core calculations.",
+  "longDescription": "Understand neutron life in a reactor: diffusion, criticality, moderation, burnup and control with simple core calculations. Work on reactivity control in Reactor Physics is pitched at the undergraduate level.\n\nAlong the way you will meet neutron diffusion, criticality, moderators and reactivity control.\n\nThe Classical view walks through reactor physics unit by unit, while the Real-World view starts from realistic situations and pulls in criticality when the problem demands it. Adaptive quizzes keep the pace right for you, with step-by-step explanations after every item on neutron diffusion.",
+  "tags": [
+    "reactor physics",
+    "neutron diffusion",
+    "criticality",
+    "nuclear reactor",
+    "moderator",
+    "burnup",
+    "neutronics",
+    "control rods",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Nuclear Reactor Physics",
+    "Neutronics",
+    "Nuclear Reactor Theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vipegim.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#31ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vipegim.app",
+    "appleId": "6852508652"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vipegim.app"
+  },
+  "developer": "EqualInformation"
+}

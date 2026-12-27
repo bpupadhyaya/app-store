@@ -1,0 +1,47 @@
+{
+  "slug": "systems-eng-algorithms-prism",
+  "name": "Systems Eng Algorithms: Prism",
+  "subtitle": "Algorithms for systems",
+  "categories": [
+    "earth-environment",
+    "civil-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Systems Algorithms: graph search, dynamic programming and heuristics, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Systems Eng Algorithms is a hands-on way to study Systems Algorithms at graduate level. You work through graph search, dynamic programming and heuristics, then build on that with complexity and implementation.\n\nClassical keeps things in clear teaching order, with graph search early and complexity later. Real-World reframes the same content as jobs and problems, so you meet heuristics as it would arise on the ground.\n\nShort adaptive quizzes notice where you are unsure, perhaps on dynamic programming, and steer you to the right material next. Every answer in Systems Eng Algorithms comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "algorithms",
+    "optimization",
+    "dynamic programming",
+    "heuristics",
+    "systems engineering",
+    "systems algorithms",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Algorithms in Systems Engineering",
+    "Engineering Algorithms",
+    "Computational Systems Methods"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zedatax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#67c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zedatax.app",
+    "appleId": "6852306124"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zedatax.app"
+  },
+  "developer": "EqualInformation"
+}

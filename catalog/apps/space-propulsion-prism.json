@@ -1,0 +1,46 @@
+{
+  "slug": "space-propulsion-prism",
+  "name": "Space Propulsion: Prism",
+  "subtitle": "Electric thrust for space",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "shortDescription": "Compare ion, Hall-effect and plasma thrusters with chemical systems, and learn which missions each is best suited to.",
+  "longDescription": "Compare ion, Hall-effect and plasma thrusters with chemical systems, and learn which missions each is best suited to. This app suits learners at both levels: newcomers can build up steadily toward solar sails in Space Propulsion, while advanced learners can jump ahead.\n\nTypical stops on the path: ion thrusters, Hall effect thrusters, electric power limits and solar sails.\n\nTwo ways to study space propulsion: a Classical sequence that mirrors how the subject is usually taught, and a Real-World sequence built around applied problems. Quizzes adapt to your answers, and detailed explanations show the reasoning behind Hall effect thrusters and the rest.",
+  "tags": [
+    "space propulsion",
+    "electric propulsion",
+    "ion thruster",
+    "hall thruster",
+    "plasma",
+    "spacecraft",
+    "mission design",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Electric Propulsion",
+    "Spacecraft Propulsion",
+    "Ion Engines"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-repofa.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#306bce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.repofa.app",
+    "appleId": "6852367648"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.repofa.app"
+  },
+  "developer": "EqualInformation"
+}

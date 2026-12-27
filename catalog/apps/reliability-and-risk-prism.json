@@ -1,0 +1,47 @@
+{
+  "slug": "reliability-and-risk-prism",
+  "name": "Reliability and Risk: Prism",
+  "subtitle": "Quantifying failure chances",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Quantify rare failures with probabilistic risk assessment, fault trees, event trees and data on component reliability.",
+  "longDescription": "Quantify rare failures with probabilistic risk assessment, fault trees, event trees and data on component reliability. Work on uncertainty in Reliability and Risk is pitched at the graduate level.\n\nTypical stops on the path: fault trees, event trees, failure rates and uncertainty.\n\nLearn reliability and risk in the Classical view for clear structure, or in the Real-World view when you want to see how fault trees gets used outside the classroom. Frequent adaptive quizzes on event trees and uncertainty, with full explanations, keep you moving forward.",
+  "tags": [
+    "probabilistic risk assessment",
+    "pra",
+    "reliability",
+    "fault tree",
+    "event tree",
+    "failure rate",
+    "nuclear safety",
+    "reliability and risk",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Probabilistic Risk Assessment",
+    "Reliability Engineering",
+    "Risk Analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sofidel.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6a30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sofidel.app",
+    "appleId": "6852509681"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sofidel.app"
+  },
+  "developer": "EqualInformation"
+}

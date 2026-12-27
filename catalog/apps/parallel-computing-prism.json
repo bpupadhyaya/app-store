@@ -1,0 +1,46 @@
+{
+  "slug": "parallel-computing-prism",
+  "name": "Parallel Computing: Prism",
+  "subtitle": "Computing with many processors",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "shortDescription": "Learn how to design and analyse algorithms for multiple cores and clusters, from speedup laws to communication costs.",
+  "longDescription": "Learn how to design and analyse algorithms for multiple cores and clusters, from speedup laws to communication costs. This app suits learners at both levels: newcomers can build up steadily toward load balancing in Parallel Computing, while advanced learners can jump ahead.\n\nAlong the way you will meet speedup, data parallelism, message passing and load balancing.\n\nEach quiz question on speedup is followed by a worked explanation, and the app notices which ideas in parallel Computing are still shaky so it can serve more of exactly those. Choose Classical for a steady syllabus order or Real-World for practical scenarios involving data parallelism.",
+  "tags": [
+    "parallel computing",
+    "high performance computing",
+    "hpc",
+    "multicore",
+    "gpu",
+    "mpi",
+    "scalability",
+    "algorithms",
+    "undergraduate and graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "High Performance Computing",
+    "Parallel Algorithms",
+    "Parallel Programming"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mikodan.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#305ace",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mikodan.app",
+    "appleId": "6852381913"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mikodan.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "robotic-manipulation-prism",
+  "name": "Robotic Manipulation: Prism",
+  "subtitle": "Robots that grasp and move",
+  "categories": [
+    "artificial-intelligence",
+    "computer-science",
+    "education"
+  ],
+  "shortDescription": "Robotic Manipulation: grasp mechanics, kinematics and contact, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "Learn Robotic manipulation by doing. In Robotic Manipulation you move from grasp mechanics to kinematics, then take on contact, motion planning and perception.\n\nThe Classical view follows the usual textbook order, so grasp mechanics comes before contact. The Real-World view turns the same material into practical problems in which kinematics must be applied, not just recited.\n\nFrequent checks in Robotic Manipulation keep you honest. If you need another pass at grasp mechanics, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "robot manipulation",
+    "grasping",
+    "motion planning",
+    "kinematics",
+    "contact mechanics",
+    "robotic manipulation",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Robot Manipulation",
+    "Manipulation",
+    "Robotic Grasping"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-motuti.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c54725",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.motuti.app",
+    "appleId": "6852322509"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.motuti.app"
+  },
+  "developer": "EqualInformation"
+}

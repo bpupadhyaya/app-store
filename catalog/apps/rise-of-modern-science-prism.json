@@ -1,0 +1,45 @@
+{
+  "slug": "rise-of-modern-science-prism",
+  "name": "Rise of Modern Science: Prism",
+  "subtitle": "From early modern to today",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Follow the development of modern science, with adaptive quizzes on ideas, institutions and methods.",
+  "longDescription": "Modern science grew through new instruments, societies and ways of reasoning. You study major shifts in astronomy, physics, chemistry and biology.\n\nClassical view: a syllabus-style path through instruments, scientific societies and methods. Real-World view: scientific societies and instruments as tasks you might face in practice. You act as a science historian deciding whether a discovery was a sudden break or a gradual change.\n\nQuizzes adapt as you answer: miss a question on scientific societies and you get a clear explanation and more practice there before moving on from instruments. Rise of Modern Science is pitched at undergraduate level.",
+  "tags": [
+    "history of science",
+    "scientific revolution",
+    "astronomy",
+    "physics",
+    "chemistry",
+    "biology",
+    "scientific method",
+    "history"
+  ],
+  "aliases": [
+    "the rise of modern science",
+    "history of modern science",
+    "scientific revolution history"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-suramin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d64828",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.suramin.app",
+    "appleId": "6852564750"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.suramin.app"
+  },
+  "developer": "EqualInformation"
+}

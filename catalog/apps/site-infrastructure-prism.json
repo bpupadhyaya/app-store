@@ -1,0 +1,50 @@
+{
+  "slug": "site-infrastructure-prism",
+  "name": "Site Infrastructure: Prism",
+  "subtitle": "Streets, utilities, land",
+  "categories": [
+    "civil-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn the practical systems on a site, such as grading, drainage, roads and utilities, and how they limit and enable design.",
+  "longDescription": "Learn the practical systems on a site, such as grading, drainage, roads and utilities, and how they limit and enable design. Expect to spend time on grading and drainage, street design, utilities, stormwater and site constraints.\n\nTake the Classical view to follow the field in its usual teaching order, from grading and drainage through street design, with explanations after each quiz answer. In the Real-World view you apply the ideas to tasks that look like real work: check whether a proposed layout can drain without flooding its neighbor.\n\nStudy of site infrastructure here is personalised: the app reads your quiz answers and chooses follow-up material to match. Written for graduate level work in site infrastructure, starting with grading and drainage.",
+  "tags": [
+    "grading and drainage",
+    "street design",
+    "utilities",
+    "stormwater",
+    "site constraints",
+    "site infrastructure",
+    "site planning",
+    "urban infrastructure",
+    "site design",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "site planning",
+    "urban infrastructure",
+    "stormwater",
+    "site design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dumenil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c5254d",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dumenil.app",
+    "appleId": "6852338610"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dumenil.app"
+  },
+  "developer": "EqualInformation"
+}

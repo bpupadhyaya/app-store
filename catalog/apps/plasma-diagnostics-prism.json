@@ -1,0 +1,47 @@
+{
+  "slug": "plasma-diagnostics-prism",
+  "name": "Plasma Diagnostics: Prism",
+  "subtitle": "Measuring hot plasmas",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn the instruments and methods used to measure temperature, density and fields in plasma experiments.",
+  "longDescription": "Learn the instruments and methods used to measure temperature, density and fields in plasma experiments. Work on Thomson scattering in Plasma Diagnostics is pitched at the graduate level.\n\nTypical stops on the path: Langmuir probes, interferometry, spectroscopy and Thomson scattering.\n\nExpect plenty of short, adaptive questions on Langmuir probes and interferometry, each explained in detail afterwards. The Classical view gives you the traditional order for plasma diagnostics; the Real-World view gives you problems in the form they appear in practice.",
+  "tags": [
+    "plasma diagnostics",
+    "langmuir probe",
+    "spectroscopy",
+    "thomson scattering",
+    "interferometry",
+    "fusion experiments",
+    "measurement",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Plasma Measurements",
+    "Fusion Diagnostics",
+    "Plasma Instrumentation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lagafol.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3065ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lagafol.app",
+    "appleId": "6852510190"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lagafol.app"
+  },
+  "developer": "EqualInformation"
+}

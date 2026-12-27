@@ -1,0 +1,51 @@
+{
+  "slug": "scene-understanding-prism",
+  "name": "Scene Understanding: Prism",
+  "subtitle": "Scenes, layout and objects",
+  "categories": [
+    "artificial-intelligence",
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Look at how we recognize places, layout and objects at a glance, and how researchers measure and model it.",
+  "longDescription": "Look at how we recognize places, layout and objects at a glance, and how researchers measure and model it. Typical topics are scene gist, spatial layout, object context, eye movements and fMRI of scene regions.\n\nChoose the Classical view if you like a conventional sequence; scene gist and spatial layout are early stops, and every quiz item is followed by a worked explanation. Real-World problems in this view are set up as realistic tasks; one example is to explain how you recognize a kitchen within a fraction of a second.\n\nYour results shape what comes next: weaker areas of scene understanding return with new questions and explanations until they firm up. The content is aimed at undergraduate level study of scene understanding, from scene gist onward.",
+  "tags": [
+    "scene gist",
+    "spatial layout",
+    "object context",
+    "eye movements",
+    "fmri of scene regions",
+    "scene understanding",
+    "scene perception",
+    "visual cognition",
+    "scene recognition",
+    "computer vision and brain",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "scene perception",
+    "visual cognition",
+    "scene recognition",
+    "computer vision and brain"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lelikam.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c525a8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lelikam.app",
+    "appleId": "6852333648"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lelikam.app"
+  },
+  "developer": "EqualInformation"
+}

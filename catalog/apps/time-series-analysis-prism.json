@@ -1,0 +1,49 @@
+{
+  "slug": "time-series-analysis-prism",
+  "name": "Time Series Analysis: Prism",
+  "subtitle": "Modeling data over time",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn the models and methods for data that evolve over time, such as ARMA, unit roots, cointegration and forecasting.",
+  "longDescription": "Learn the models and methods for data that evolve over time, such as ARMA, unit roots, cointegration and forecasting. Expect to spend time on autocorrelation, ARMA models, unit roots, cointegration and forecasting.\n\nTake the Classical view to follow the field in its usual teaching order, from autocorrelation through ARMA models, with explanations after each quiz answer. In the Real-World view you apply the ideas to tasks that look like real work: decide whether a price series is stationary and what that means for modeling.\n\nStudy of time series analysis here is personalised: the app reads your quiz answers and chooses follow-up material to match. Suited to graduate level study of time series analysis, with explanations that start from first principles in autocorrelation.",
+  "tags": [
+    "autocorrelation",
+    "arma models",
+    "unit roots",
+    "cointegration",
+    "forecasting",
+    "time series analysis",
+    "time series",
+    "arima",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "time series",
+    "arima",
+    "forecasting",
+    "cointegration"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ragokex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c125c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ragokex.app",
+    "appleId": "6852351288"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ragokex.app"
+  },
+  "developer": "EqualInformation"
+}

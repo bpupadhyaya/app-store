@@ -1,0 +1,46 @@
+{
+  "slug": "urban-housing-prism",
+  "name": "Urban Housing: Prism",
+  "subtitle": "Housing in great cities",
+  "categories": [
+    "social-sciences",
+    "arts-design",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Urban Housing: housing types, density and social policy, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Learn urban housing by doing. In Urban Housing you move from housing types to density, then take on social policy, block form and comparative study.\n\nThe Classical view follows the usual textbook order, so housing types comes before social policy. The Real-World view turns the same material into practical problems in which density must be applied, not just recited.\n\nQuestions get easier or harder depending on how you do on social policy, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "housing",
+    "urban housing",
+    "density",
+    "city planning",
+    "typology",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Housing Studies",
+    "Urban Housing Types",
+    "Housing in Cities"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sigiven.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c54425",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sigiven.app",
+    "appleId": "6852316364"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sigiven.app"
+  },
+  "developer": "EqualInformation"
+}

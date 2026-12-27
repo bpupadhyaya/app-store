@@ -1,0 +1,47 @@
+{
+  "slug": "supervisory-control-prism",
+  "name": "Supervisory Control: Prism",
+  "subtitle": "Humans overseeing machines",
+  "categories": [
+    "electrical-engineering",
+    "mechanical-engineering",
+    "education"
+  ],
+  "shortDescription": "Understand how operators monitor, command and take over from automated plants, vehicles and aircraft.",
+  "longDescription": "Understand how operators monitor, command and take over from automated plants, vehicles and aircraft. Written for learners at both levels, the path through teleoperation in Supervisory Control starts gently and goes as far as you want to take it.\n\nThe syllabus of ideas runs through levels of automation, monitoring, mode confusion and teleoperation.\n\nTwo ways to study supervisory control: a Classical sequence that mirrors how the subject is usually taught, and a Real-World sequence built around applied problems. Quizzes adapt to your answers, and detailed explanations show the reasoning behind monitoring and the rest.",
+  "tags": [
+    "supervisory control",
+    "human-automation",
+    "teleoperation",
+    "monitoring",
+    "operators",
+    "automation",
+    "cockpit",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Human Supervisory Control",
+    "Human-Automation Interaction",
+    "Teleoperation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-funulin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3071ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.funulin.app",
+    "appleId": "6852367356"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.funulin.app"
+  },
+  "developer": "EqualInformation"
+}

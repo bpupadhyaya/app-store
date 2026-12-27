@@ -1,0 +1,47 @@
+{
+  "slug": "unified-engineering-prism",
+  "name": "Unified Engineering: Prism",
+  "subtitle": "Many aerospace skills at once",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise how an engineer blends materials, structures, fluids, propulsion and signals in a single integrated design problem.",
+  "longDescription": "Practise how an engineer blends materials, structures, fluids, propulsion and signals in a single integrated design problem. It is designed for the undergraduate level, and it quietly fills gaps in earlier material needed for structural loads in Unified Engineering.\n\nAlong the way you will meet mass budgets, thermodynamics, fluid flow and structural loads.\n\nExpect plenty of short, adaptive questions on mass budgets and thermodynamics, each explained in detail afterwards. The Classical view gives you the traditional order for aerospace engineering foundations; the Real-World view gives you problems in the form they appear in practice.",
+  "tags": [
+    "aerospace engineering",
+    "engineering fundamentals",
+    "fluids",
+    "thermodynamics",
+    "structures",
+    "signals",
+    "design",
+    "aerospace engineering foundations",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Integrated Engineering",
+    "Engineering Foundations",
+    "Aero Fundamentals"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pedolum.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#36ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pedolum.app",
+    "appleId": "6852366190"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pedolum.app"
+  },
+  "developer": "EqualInformation"
+}

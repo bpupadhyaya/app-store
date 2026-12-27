@@ -1,0 +1,50 @@
+{
+  "slug": "rock-mechanics-prism",
+  "name": "Rock Mechanics: Prism",
+  "subtitle": "How rocks deform and break",
+  "categories": [
+    "vocational-skills",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study the mechanics of rock: strength, friction, fracture and fluid pressure, with links to earthquakes and engineering.",
+  "longDescription": "Study the mechanics of rock: strength, friction, fracture and fluid pressure, with links to earthquakes and engineering. The path runs through stress states, failure criteria, friction, fracture and fluid pressure.\n\nClassical view mirrors a standard syllabus, taking stress states before fluid pressure, and each quiz you finish includes a step-by-step explanation of the answers. The Real-World view turns the same ideas into practical problems, such as when you find how raising pore pressure makes a fault more likely to slip.\n\nAdaptive quizzes on rock mechanics watch your progress and recommend what to revisit and what to try next. Written for graduate level work in rock mechanics, starting with stress states.",
+  "tags": [
+    "stress states",
+    "failure criteria",
+    "friction",
+    "fracture",
+    "fluid pressure",
+    "rock mechanics",
+    "fault mechanics",
+    "rock fracture",
+    "geomechanics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "rock mechanics",
+    "fault mechanics",
+    "rock fracture",
+    "geomechanics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-todador.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c525c1",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.todador.app",
+    "appleId": "6852348062"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.todador.app"
+  },
+  "developer": "EqualInformation"
+}

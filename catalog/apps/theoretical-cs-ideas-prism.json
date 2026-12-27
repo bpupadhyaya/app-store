@@ -1,0 +1,46 @@
+{
+  "slug": "theoretical-cs-ideas-prism",
+  "name": "Theoretical CS Ideas: Prism",
+  "subtitle": "Great ideas of theory",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Theoretical CS Ideas: computability, randomness and cryptography, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Theoretical CS Ideas follows the Ideas that matter most in theoretical cs Ideas at undergraduate level: computability, randomness and cryptography, and later quantum computing and proofs.\n\nThe Classical view follows the usual textbook order, so computability comes before cryptography. The Real-World view turns the same material into practical problems in which randomness must be applied, not just recited.\n\nShort adaptive quizzes notice where you are unsure, perhaps on randomness, and steer you to the right material next. Every answer in Theoretical CS Ideas comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "theoretical computer science",
+    "computability",
+    "cryptography",
+    "quantum computing",
+    "randomness",
+    "theoretical cs ideas",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Great Ideas in Theory",
+    "Theory of Computing Ideas",
+    "Theoretical Computer Science"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bonemal.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52582",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bonemal.app",
+    "appleId": "6852321465"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bonemal.app"
+  },
+  "developer": "EqualInformation"
+}

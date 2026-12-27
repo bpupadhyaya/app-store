@@ -1,0 +1,45 @@
+{
+  "slug": "polymer-engineering-prism",
+  "name": "Polymer Engineering: Prism",
+  "subtitle": "Processing and using polymers",
+  "categories": [
+    "materials-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Polymer Engineering: extrusion, injection moulding and mechanical properties, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Learn polymer engineering by doing. In Polymer Engineering you move from extrusion to injection moulding, then take on mechanical properties, additives and recycling.\n\nPrefer theory first in Polymer Engineering? The Classical view builds up from extrusion. Prefer problems first in Polymer Engineering? The Real-World view poses realistic tasks involving injection moulding and additives and lets the theory follow.\n\nFrequent checks in Polymer Engineering keep you honest. If you need another pass at extrusion, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "polymer engineering",
+    "extrusion",
+    "injection molding",
+    "plastics",
+    "recycling",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Plastics Engineering",
+    "Polymer Processing",
+    "Polymer Technology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-godivor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c56b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.godivor.app",
+    "appleId": "6852313874"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.godivor.app"
+  },
+  "developer": "EqualInformation"
+}

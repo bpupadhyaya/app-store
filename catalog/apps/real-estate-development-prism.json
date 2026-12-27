@@ -1,0 +1,46 @@
+{
+  "slug": "real-estate-development-prism",
+  "name": "Real Estate Development: Prism",
+  "subtitle": "Analysis for development",
+  "categories": [
+    "finance-accounting",
+    "vocational-skills",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn the analytic tools of real estate development, with graduate-level adaptive quizzes on design, finance and risk.",
+  "longDescription": "Developers combine site, design, finance and community needs. You study feasibility, financing, market analysis and risk.\n\nClassical view: a syllabus-style path through feasibility, financing and market analysis. Real-World view: financing and feasibility as tasks you might face in practice. As a developer you test whether a project still pencils out if costs rise ten percent.\n\nQuizzes adapt as you answer: miss a question on financing and you get a clear explanation and more practice there before moving on from feasibility. Real Estate Development is pitched at graduate level.",
+  "tags": [
+    "real estate development",
+    "real estate finance",
+    "feasibility",
+    "urban planning",
+    "design",
+    "market analysis",
+    "risk",
+    "graduate planning"
+  ],
+  "aliases": [
+    "real estate analysis",
+    "development finance",
+    "property development"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fodavin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#70d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fodavin.app",
+    "appleId": "6852556010"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fodavin.app"
+  },
+  "developer": "EqualInformation"
+}

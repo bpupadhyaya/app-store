@@ -1,0 +1,49 @@
+{
+  "slug": "science-research-ethics-prism",
+  "name": "Science Research Ethics: Prism",
+  "subtitle": "Responsible science",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate-level guide to doing research with integrity: authorship, data handling, human participants and handling misconduct.",
+  "longDescription": "A graduate-level guide to doing research with integrity: authorship, data handling, human participants and handling misconduct. Expect to spend time on human-subjects protections, authorship, data integrity, conflicts of interest and mentoring and misconduct.\n\nTake the Classical view to follow the field in its usual teaching order, from human-subjects protections through authorship, with explanations after each quiz answer. In the Real-World view you apply the ideas to tasks that look like real work: decide how to respond when you find an error in a published dataset.\n\nStudy of research ethics here is personalised: the app reads your quiz answers and chooses follow-up material to match. Written for graduate level work in research ethics, starting with human-subjects protections.",
+  "tags": [
+    "human-subjects protections",
+    "authorship",
+    "data integrity",
+    "conflicts of interest",
+    "mentoring and misconduct",
+    "research ethics",
+    "responsible conduct of research",
+    "scientific integrity",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "research ethics",
+    "responsible conduct of research",
+    "scientific integrity",
+    "authorship"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lekudex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c59e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lekudex.app",
+    "appleId": "6852334691"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lekudex.app"
+  },
+  "developer": "EqualInformation"
+}

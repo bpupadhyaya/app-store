@@ -1,0 +1,45 @@
+{
+  "slug": "script-analysis-prism",
+  "name": "Script Analysis: Prism",
+  "subtitle": "Reading plays as a director",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to analyze scripts for structure, character and theme, with adaptive exercises.",
+  "longDescription": "Before staging a play, directors and actors read it for action, objective and structure. You mark up scenes for beats, conflicts and turning points.\n\nTwo views, one subject: Classical lays out beats, objectives and structure like a good course, while Real-World frames them as problems from practice. You act as an actor breaking a scene into beats and naming what your character wants.\n\nShort adaptive quizzes on beats and objectives give a full explanation after every answer, then point you to what to study next. Script Analysis is pitched at undergraduate level.",
+  "tags": [
+    "script analysis",
+    "theatre",
+    "dramatic structure",
+    "acting",
+    "directing",
+    "playwriting",
+    "character",
+    "drama"
+  ],
+  "aliases": [
+    "analyzing scripts",
+    "play analysis",
+    "dramatic analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-begapen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#74d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.begapen.app",
+    "appleId": "6852540015"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.begapen.app"
+  },
+  "developer": "EqualInformation"
+}

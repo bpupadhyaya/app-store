@@ -1,0 +1,50 @@
+{
+  "slug": "vision-science-topics-prism",
+  "name": "Vision Science Topics: Prism",
+  "subtitle": "Advanced visual processing",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate seminar-style overview of current themes in visual science: representation, attention, learning and computation.",
+  "longDescription": "A graduate seminar-style overview of current themes in visual science: representation, attention, learning and computation. Subjects covered include natural image statistics, attention in vision, visual learning, neural representation and deep network models of vision.\n\nIn the Classical view you move unit by unit in the traditional order, starting from natural image statistics, reaching attention in vision, and finishing with deep network models of vision; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to compare how a model and a visual cortex area respond to the same images.\n\nThe app adapts to you: short quizzes find the gaps in vision science and steer you to the material and problems that fill them. Suited to graduate level study of vision science, with explanations that start from first principles in natural image statistics.",
+  "tags": [
+    "natural image statistics",
+    "attention in vision",
+    "visual learning",
+    "neural representation",
+    "deep network models of vision",
+    "vision science",
+    "visual neuroscience",
+    "computational vision",
+    "visual cognition",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "vision science",
+    "visual neuroscience",
+    "computational vision",
+    "visual cognition"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-busagan.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c55c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.busagan.app",
+    "appleId": "6852333330"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.busagan.app"
+  },
+  "developer": "EqualInformation"
+}

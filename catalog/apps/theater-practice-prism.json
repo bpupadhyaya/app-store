@@ -1,0 +1,45 @@
+{
+  "slug": "theater-practice-prism",
+  "name": "Theater Practice: Prism",
+  "subtitle": "Foundations of performance",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Explore the basics of acting, directing and theatre practice, with adaptive quizzes and short exercises.",
+  "longDescription": "Theatre practice covers voice, movement, scene work and ensemble thinking. You learn how a rehearsal process shapes a performance.\n\nTwo views, one subject: Classical lays out acting basics, rehearsal and ensemble like a good course, while Real-World frames them as problems from practice. As a director you plan a first rehearsal that gets a cast comfortable and focused.\n\nThe app watches how you do on acting basics, rehearsal and ensemble and adjusts the next questions, always explaining the answer in full. Theater Practice is pitched at undergraduate level.",
+  "tags": [
+    "theatre practice",
+    "acting",
+    "directing",
+    "rehearsal",
+    "ensemble",
+    "performance",
+    "voice",
+    "stage"
+  ],
+  "aliases": [
+    "foundations of theatre",
+    "acting fundamentals",
+    "theater arts"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zoruvo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6d28d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zoruvo.app",
+    "appleId": "6852539506"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zoruvo.app"
+  },
+  "developer": "EqualInformation"
+}

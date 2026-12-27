@@ -1,0 +1,49 @@
+{
+  "slug": "public-economics-i-prism",
+  "name": "Public Economics I: Prism",
+  "subtitle": "Taxation and efficiency",
+  "categories": [
+    "economics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate treatment of optimal taxation, incidence and the behavioral responses that shape how tax systems perform.",
+  "longDescription": "A graduate treatment of optimal taxation, incidence and the behavioral responses that shape how tax systems perform. Along the way the material covers optimal taxation, incidence, labor supply, tax evasion and efficiency costs.\n\nThe Classical view is the ordered route, so optimal taxation is where you begin and efficiency costs is where you end up, with explained quiz answers throughout. With the Real-World view you learn by doing, for instance when you derive the tax rate that raises the most revenue before behavior responds too much.\n\nAs you answer questions on public economics, the app notes where you slip and shapes your next steps around those weak spots. Written for graduate level work in public economics, starting with optimal taxation.",
+  "tags": [
+    "optimal taxation",
+    "incidence",
+    "labor supply",
+    "tax evasion",
+    "efficiency costs",
+    "public economics",
+    "tax incidence",
+    "graduate public finance",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "public economics",
+    "optimal taxation",
+    "tax incidence",
+    "graduate public finance"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-setukem.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c5ac",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.setukem.app",
+    "appleId": "6852351852"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.setukem.app"
+  },
+  "developer": "EqualInformation"
+}

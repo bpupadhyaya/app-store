@@ -1,0 +1,46 @@
+{
+  "slug": "pattern-recognition-prism",
+  "name": "Pattern Recognition: Prism",
+  "subtitle": "Recognizing structure in data",
+  "categories": [
+    "artificial-intelligence",
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn the methods of pattern recognition and analysis, with graduate-level adaptive quizzes on features, classifiers and evaluation.",
+  "longDescription": "Pattern recognition turns raw data into labels and structure. You study features, classifiers, clustering and how to evaluate a model fairly.\n\nClassical view: a syllabus-style path through features, classifiers and evaluation. Real-World view: classifiers and features as tasks you might face in practice. As an analyst you choose between two classifiers and justify your choice with cross-validation.\n\nThe app watches how you do on features, classifiers and evaluation and adjusts the next questions, always explaining the answer in full. Pattern Recognition is pitched at graduate level.",
+  "tags": [
+    "pattern recognition",
+    "machine learning",
+    "classification",
+    "clustering",
+    "features",
+    "statistics",
+    "data analysis",
+    "graduate computing"
+  ],
+  "aliases": [
+    "pattern recognition and analysis",
+    "statistical pattern recognition",
+    "classification methods"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tinamal.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b8d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tinamal.app",
+    "appleId": "6852556348"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tinamal.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "optical-engineering-prism",
+  "name": "Optical Engineering: Prism",
+  "subtitle": "Designing optical instruments",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Optical Engineering: ray tracing, aberrations and imaging systems, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "This app explores ray tracing and what comes after it: imaging systems, detectors and laser systems. It is written for graduate level study of optical engineering.\n\nOptical Engineering: two views, one subject. In Classical you study ray tracing and aberrations unit by unit; in Real-World you tackle tasks that involve imaging systems, starting with the areas where you are weakest.\n\nFrequent checks in Optical Engineering keep you honest. If you need another pass at ray tracing, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "optical design",
+    "ray tracing",
+    "aberrations",
+    "imaging",
+    "lasers",
+    "optical engineering",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Optical Instrument Design",
+    "Optics Engineering",
+    "Optical System Design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bufulo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7125c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bufulo.app",
+    "appleId": "6852312281"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bufulo.app"
+  },
+  "developer": "EqualInformation"
+}

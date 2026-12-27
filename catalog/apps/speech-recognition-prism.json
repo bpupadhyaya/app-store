@@ -1,0 +1,44 @@
+{
+  "slug": "speech-recognition-prism",
+  "name": "Speech Recognition: Prism",
+  "subtitle": "Teaching machines to hear",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "shortDescription": "Speech Recognition: acoustic features, hidden Markov models and language models, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "Start with acoustic features and keep going until you are comfortable with neural decoders. Speech Recognition covers speech recognition for learners at both undergraduate and graduate levels, one practical step at a time.\n\nThe Classical view follows the usual textbook order, so acoustic features comes before language models. The Real-World view turns the same material into practical problems in which hidden Markov models must be applied, not just recited.\n\nQuick quizzes and tests in Speech Recognition tune the path for you. When you stumble on neural decoders, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "speech recognition",
+    "asr",
+    "hidden markov model",
+    "language model",
+    "acoustics",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Automatic Speech Recognition",
+    "ASR",
+    "Speech to Text"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kipebu.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c5258e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kipebu.app",
+    "appleId": "6852322433"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kipebu.app"
+  },
+  "developer": "EqualInformation"
+}

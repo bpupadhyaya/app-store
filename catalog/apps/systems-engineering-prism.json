@@ -1,0 +1,47 @@
+{
+  "slug": "systems-engineering-prism",
+  "name": "Systems Engineering: Prism",
+  "subtitle": "Engineering complex systems",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn the discipline of requirements, architecture, interfaces, verification and lifecycle thinking for large technical Systems.",
+  "longDescription": "Learn the discipline of requirements, architecture, interfaces, verification and lifecycle thinking for large technical Systems. It is designed for the graduate level, and it quietly fills gaps in earlier material needed for verification and validation in Systems Engineering.\n\nYou will practise requirements early, and return to architectures, interfaces and verification and validation as your skills grow.\n\nThe app learns from each answer you give in Systems engineering, steering you to the next best question about requirements or architectures and explaining the reasoning in full. Classical view for the usual order of Systems engineering (verification and validation included), Real-World view for applied problems; the choice is yours.",
+  "tags": [
+    "systems engineering",
+    "requirements",
+    "architecture",
+    "v-model",
+    "verification",
+    "lifecycle",
+    "complex systems",
+    "mbse",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Systems Architecture",
+    "Complex Systems Engineering",
+    "SE Fundamentals"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fugeser.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3130",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fugeser.app",
+    "appleId": "6852368820"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fugeser.app"
+  },
+  "developer": "EqualInformation"
+}

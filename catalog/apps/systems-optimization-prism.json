@@ -1,0 +1,49 @@
+{
+  "slug": "systems-optimization-prism",
+  "name": "Systems Optimization: Prism",
+  "subtitle": "Graduate methods",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate course on optimization for large Systems, including linear, integer and nonlinear methods and decomposition.",
+  "longDescription": "A graduate course on optimization for large Systems, including linear, integer and nonlinear methods and decomposition. Core ideas include linear programming theory, integer programming, nonlinear methods, decomposition and modeling.\n\nThe Classical view follows a syllabus-style order, so linear programming theory comes before integer programming, and each unit ends with quiz questions that explain every answer. Switch to the Real-World view and the concepts show up as situations to solve, one of which asks you to break a very large planning problem into pieces you can solve separately.\n\nPractice questions on Systems optimization adjust to your performance, so time goes where it helps most. Suited to graduate level study of Systems optimization, with explanations that start from first principles in linear programming theory.",
+  "tags": [
+    "linear programming theory",
+    "integer programming",
+    "nonlinear methods",
+    "decomposition",
+    "modeling",
+    "systems optimization",
+    "mathematical programming",
+    "operations research",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "systems optimization",
+    "mathematical programming",
+    "operations research",
+    "integer programming"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-disoton.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9125c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.disoton.app",
+    "appleId": "6852353577"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.disoton.app"
+  },
+  "developer": "EqualInformation"
+}

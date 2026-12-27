@@ -1,0 +1,45 @@
+{
+  "slug": "relativity-prism",
+  "name": "Relativity: Prism",
+  "subtitle": "Spacetime physics",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Relativity: Lorentz transformations, time dilation and spacetime diagrams, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Relativity is a hands-on way to study relativity at undergraduate level. You work through Lorentz transformations, time dilation and spacetime diagrams, then build on that with relativistic energy and paradoxes.\n\nPrefer theory first in Relativity? The Classical view builds up from Lorentz transformations. Prefer problems first in Relativity? The Real-World view poses realistic tasks involving time dilation and relativistic energy and lets the theory follow.\n\nAfter each quiz the app adjusts what you see: more work on spacetime diagrams if that area is shaky, a move forward if it is solid. In Relativity, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "relativity",
+    "special relativity",
+    "spacetime",
+    "lorentz transformation",
+    "time dilation",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Relativity and Spacetime",
+    "Spacetime Physics",
+    "Intro to Relativity"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zutunur.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2543c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zutunur.app",
+    "appleId": "6852329541"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zutunur.app"
+  },
+  "developer": "EqualInformation"
+}

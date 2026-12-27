@@ -1,0 +1,48 @@
+{
+  "slug": "poker-strategy-prism",
+  "name": "Poker Strategy: Prism",
+  "subtitle": "Odds, equity and game theory",
+  "categories": [
+    "statistics-data",
+    "economics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Use poker as a laboratory for probability, expected value, bluffing and decision-making under hidden information.",
+  "longDescription": "Use poker as a laboratory for probability, expected value, bluffing and decision-making under hidden information. It is designed for the undergraduate level, and it quietly fills gaps in earlier material needed for bankroll variance in Poker Strategy.\n\nTypical stops on the path: pot odds, expected value, range thinking and bankroll variance.\n\nEach quiz question on pot odds is followed by a worked explanation, and the app notices which ideas in game theory and probability are still shaky so it can serve more of exactly those. Choose Classical for a steady syllabus order or Real-World for practical scenarios involving expected value.",
+  "tags": [
+    "poker",
+    "probability",
+    "expected value",
+    "game theory",
+    "decision making",
+    "statistics",
+    "strategy",
+    "game theory and probability",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Poker Theory",
+    "Poker Analytics",
+    "Texas Hold'em Math"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pekubu.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3057",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pekubu.app",
+    "appleId": "6852365813"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pekubu.app"
+  },
+  "developer": "EqualInformation"
+}

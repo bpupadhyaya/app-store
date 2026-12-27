@@ -1,0 +1,46 @@
+{
+  "slug": "society-of-mind-prism",
+  "name": "Society of Mind: Prism",
+  "subtitle": "Mind as many small agents",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Society of Mind: agents, memory and language, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "This app explores agents and what comes after it: language, emotion and common sense. It is written for graduate level study of society of mind.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on memory, language and emotion.\n\nQuestions get easier or harder depending on how you do on language, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "artificial intelligence",
+    "cognitive architecture",
+    "common sense",
+    "agents",
+    "mind",
+    "society of mind",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Mind Society Theory",
+    "Cognitive Architecture",
+    "Theories of Mind"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lubifu.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#254ac5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lubifu.app",
+    "appleId": "6852326962"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lubifu.app"
+  },
+  "developer": "EqualInformation"
+}

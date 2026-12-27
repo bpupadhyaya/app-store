@@ -1,0 +1,45 @@
+{
+  "slug": "quantum-mechanics-i-prism",
+  "name": "Quantum Mechanics I: Prism",
+  "subtitle": "Wave functions and operators",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "shortDescription": "Quantum Mechanics I: Schrodinger equation, particle in a box and harmonic oscillator, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "This app explores Schrodinger equation and what comes after it: harmonic oscillator, angular momentum and hydrogen atom. It is written for for learners at both levels study of quantum mechanics i.\n\nThe Classical view follows the usual textbook order, so Schrodinger equation comes before harmonic oscillator. The Real-World view turns the same material into practical problems in which particle in a box must be applied, not just recited.\n\nAfter each quiz the app adjusts what you see: more work on harmonic oscillator if that area is shaky, a move forward if it is solid. In Quantum Mechanics I, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "quantum mechanics",
+    "schrodinger equation",
+    "harmonic oscillator",
+    "hydrogen atom",
+    "angular momentum",
+    "quantum mechanics i",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Quantum Chemistry I",
+    "Intro Quantum Mechanics",
+    "Quantum Mechanics for Chemists"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tisekal.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52575",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tisekal.app",
+    "appleId": "6852319319"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tisekal.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "tumor-pathophysiology-prism",
+  "name": "Tumor Pathophysiology: Prism",
+  "subtitle": "Pathophysiology of cancer",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how tumors develop and respond to treatment, with graduate-level adaptive quizzes on mechanisms and therapy.",
+  "longDescription": "Cancer arises from accumulated genetic and cellular changes. You examine oncogenes, tumor suppressors, angiogenesis, metastasis and treatment strategies.\n\nClassical view: a syllabus-style path through oncogenes, metastasis and therapy resistance. Real-World view: metastasis and oncogenes as tasks you might face in practice. You act as an oncology researcher predicting how a tumor might escape a targeted drug.\n\nEvery quiz item, from oncogenes to therapy resistance, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Tumor Biology is pitched at graduate level.",
+  "tags": [
+    "cancer biology",
+    "oncology",
+    "tumor",
+    "oncogenes",
+    "metastasis",
+    "angiogenesis",
+    "targeted therapy",
+    "graduate medicine"
+  ],
+  "aliases": [
+    "tumor pathophysiology and treatment",
+    "cancer pathophysiology",
+    "oncology basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sepurex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d69c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sepurex.app",
+    "appleId": "6852554389"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sepurex.app"
+  },
+  "developer": "EqualInformation"
+}

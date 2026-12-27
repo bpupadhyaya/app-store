@@ -1,0 +1,47 @@
+{
+  "slug": "turbomachinery-flows-prism",
+  "name": "Turbomachinery Flows: Prism",
+  "subtitle": "Compressors and turbines",
+  "categories": [
+    "aerospace-engineering",
+    "mechanical-engineering",
+    "education"
+  ],
+  "shortDescription": "Analyse how spinning blades add or extract energy from a flow, in compressors, fans and turbines.",
+  "longDescription": "Analyse how spinning blades add or extract energy from a flow, in compressors, fans and turbines. Written for learners at both levels, the path through cascade flow in Turbomachinery Flows starts gently and goes as far as you want to take it.\n\nYou will practise velocity triangles early, and return to stage loading, compressor surge and cascade flow as your skills grow.\n\nSwitch between the Classical view, which follows a textbook-style order through Turbomachinery (velocity triangles, cascade flow and more), and the Real-World view, which poses problems the way they turn up in practice. Short adaptive quizzes on velocity triangles adjust what comes next, and every answer comes with a full explanation.",
+  "tags": [
+    "turbomachinery",
+    "compressor",
+    "turbine",
+    "gas turbine",
+    "blade aerodynamics",
+    "fluid machinery",
+    "engines",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Turbomachines",
+    "Compressor Aerodynamics",
+    "Gas Turbine Flows"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-libavum.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce303c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.libavum.app",
+    "appleId": "6852367745"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.libavum.app"
+  },
+  "developer": "EqualInformation"
+}

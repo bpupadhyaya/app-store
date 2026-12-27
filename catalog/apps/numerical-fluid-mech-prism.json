@@ -1,0 +1,47 @@
+{
+  "slug": "numerical-fluid-mech-prism",
+  "name": "Numerical Fluid Mech: Prism",
+  "subtitle": "Simulating flows",
+  "categories": [
+    "mechanical-engineering",
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Numerical Fluid Mechanics: finite differences, panel methods and boundary elements, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "This app explores finite differences and what comes after it: boundary elements, stability and wave simulation. It is written for graduate level study of numerical fluid mechanics.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on panel methods, boundary elements and stability.\n\nAfter each quiz the app adjusts what you see: more work on boundary elements if that area is shaky, a move forward if it is solid. In Numerical Fluid Mech, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "cfd",
+    "panel method",
+    "finite difference",
+    "numerical methods",
+    "fluid simulation",
+    "numerical fluid mechanics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Computational Fluid Dynamics",
+    "Numerical Marine Hydrodynamics",
+    "CFD"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-samovam.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c525a1",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.samovam.app",
+    "appleId": "6852311688"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.samovam.app"
+  },
+  "developer": "EqualInformation"
+}

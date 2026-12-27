@@ -1,0 +1,45 @@
+{
+  "slug": "wearables-workshop-prism",
+  "name": "Wearables Workshop: Prism",
+  "subtitle": "Make your own wearable",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to design and build simple wearable electronics, with adaptive quizzes on circuits, sensors and sewing.",
+  "longDescription": "Wearables combine soft materials with small electronics. You study LEDs, batteries, microcontrollers, conductive thread and how to make a circuit comfortable to wear.\n\nWork through circuits, sensors and conductive thread the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. You act as a maker wiring a light-up patch and checking its battery will last an evening.\n\nThe app watches how you do on circuits, sensors and conductive thread and adjusts the next questions, always explaining the answer in full. Wearables Workshop is pitched at undergraduate level.",
+  "tags": [
+    "wearables",
+    "e-textiles",
+    "electronics",
+    "microcontrollers",
+    "maker",
+    "sensors",
+    "diy",
+    "stem"
+  ],
+  "aliases": [
+    "make your own wearables",
+    "wearable electronics",
+    "e-textile projects"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bofivem.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d64028",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bofivem.app",
+    "appleId": "6852560999"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bofivem.app"
+  },
+  "developer": "EqualInformation"
+}

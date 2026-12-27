@@ -1,0 +1,47 @@
+{
+  "slug": "structural-design-prism",
+  "name": "Structural Design: Prism",
+  "subtitle": "Steel and timber frames",
+  "categories": [
+    "civil-engineering",
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Structural Design: load paths, member sizing and connections, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Structural Design is a hands-on way to study structural design at undergraduate level. You work through load paths, member sizing and connections, then build on that with load combinations and serviceability.\n\nStructural Design: two views, one subject. In Classical you study load paths and member sizing unit by unit; in Real-World you tackle tasks that involve connections, starting with the areas where you are weakest.\n\nShort adaptive quizzes notice where you are unsure, perhaps on member sizing, and steer you to the right material next. Every answer in Structural Design comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "structural engineering",
+    "steel design",
+    "load combinations",
+    "beams and columns",
+    "building codes",
+    "structural design",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Structural Engineering Design",
+    "Building Structures",
+    "Frame Design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mitezul.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2575c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mitezul.app",
+    "appleId": "6852305855"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mitezul.app"
+  },
+  "developer": "EqualInformation"
+}

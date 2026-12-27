@@ -1,0 +1,45 @@
+{
+  "slug": "videogame-studies-prism",
+  "name": "Videogame Studies: Prism",
+  "subtitle": "Understanding games as media",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study video games as a medium, covering design, history and culture, with adaptive quizzes.",
+  "longDescription": "Games are interactive systems with their own history and aesthetics. You study mechanics, narrative, player communities and critical approaches.\n\nClassical view: a syllabus-style path through mechanics, narrative and players. Real-World view: narrative and mechanics as tasks you might face in practice. You act as a game critic analyzing how a level teaches the player without text.\n\nQuizzes adapt as you answer: miss a question on narrative and you get a clear explanation and more practice there before moving on from mechanics. Video Game Studies is pitched at undergraduate level.",
+  "tags": [
+    "video games",
+    "game studies",
+    "game design",
+    "game history",
+    "interactive media",
+    "esports",
+    "gaming culture",
+    "media studies"
+  ],
+  "aliases": [
+    "videogame studies",
+    "game criticism",
+    "games and culture"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-safafil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#82d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.safafil.app",
+    "appleId": "6852542880"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.safafil.app"
+  },
+  "developer": "EqualInformation"
+}

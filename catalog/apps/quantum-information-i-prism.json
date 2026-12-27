@@ -1,0 +1,50 @@
+{
+  "slug": "quantum-information-i-prism",
+  "name": "Quantum Information I: Prism",
+  "subtitle": "Qubits, gates and entanglement",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Start quantum computing from the ground up: qubits, quantum circuits, entanglement and what makes quantum algorithms different.",
+  "longDescription": "Start quantum computing from the ground up: qubits, quantum circuits, entanglement and what makes quantum algorithms different. Along the way the material covers qubits and the Bloch sphere, quantum gates and circuits, entanglement, teleportation and Grover and Shor algorithms.\n\nThe Classical view is the ordered route, so qubits and the Bloch sphere is where you begin and Grover and Shor algorithms is where you end up, with explained quiz answers throughout. With the Real-World view you learn by doing, for instance when you design a short circuit that entangles two qubits and predict the measurement odds.\n\nAs you answer questions on quantum information, the app notes where you slip and shapes your next steps around those weak spots. Written for graduate level work in quantum information, starting with qubits and the Bloch sphere.",
+  "tags": [
+    "qubits and the bloch sphere",
+    "quantum gates and circuits",
+    "entanglement",
+    "teleportation",
+    "grover and shor algorithms",
+    "quantum information",
+    "quantum computing",
+    "qubits",
+    "quantum circuits",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "quantum computing",
+    "qubits",
+    "quantum circuits",
+    "entanglement"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pukibir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b325c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pukibir.app",
+    "appleId": "6852330773"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pukibir.app"
+  },
+  "developer": "EqualInformation"
+}

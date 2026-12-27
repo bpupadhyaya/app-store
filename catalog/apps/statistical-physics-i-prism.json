@@ -1,0 +1,46 @@
+{
+  "slug": "statistical-physics-i-prism",
+  "name": "Statistical Physics I: Prism",
+  "subtitle": "From atoms to thermodynamics",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Statistical Physics I: microstates, entropy and temperature, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Statistical Physics I follows the ideas that matter most in statistical physics i at undergraduate level: microstates, entropy and temperature, and later ideal gases and Boltzmann distribution.\n\nPrefer theory first in Statistical Physics I? The Classical view builds up from microstates. Prefer problems first in Statistical Physics I? The Real-World view poses realistic tasks involving entropy and ideal gases and lets the theory follow.\n\nQuestions get easier or harder depending on how you do on temperature, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "statistical physics",
+    "entropy",
+    "boltzmann distribution",
+    "ideal gas",
+    "thermodynamics",
+    "statistical physics i",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Statistical Mechanics I",
+    "Thermal Physics",
+    "Stat Mech"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-risekex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9325c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.risekex.app",
+    "appleId": "6852329593"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.risekex.app"
+  },
+  "developer": "EqualInformation"
+}

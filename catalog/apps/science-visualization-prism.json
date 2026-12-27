@@ -1,0 +1,45 @@
+{
+  "slug": "science-visualization-prism",
+  "name": "Science Visualization: Prism",
+  "subtitle": "Seeing across disciplines",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how visualization works across scientific fields, with adaptive quizzes on images, charts and models.",
+  "longDescription": "Scientific visualization turns data into images that reveal patterns. You study color, scales, maps and models used in physics, biology and earth science.\n\nClassical view: a syllabus-style path through color scales, maps and models. Real-World view: maps and color scales as tasks you might face in practice. You act as a scientist choosing how to display a three-dimensional data set honestly.\n\nQuizzes adapt as you answer: miss a question on maps and you get a clear explanation and more practice there before moving on from color scales. Science Visualization is pitched at undergraduate level.",
+  "tags": [
+    "scientific visualization",
+    "data visualization",
+    "color maps",
+    "imaging",
+    "scientific communication",
+    "graphs",
+    "data",
+    "science"
+  ],
+  "aliases": [
+    "scientific visualization across disciplines",
+    "visualizing science",
+    "science imaging"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vekepol.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6dd628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vekepol.app",
+    "appleId": "6852565984"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vekepol.app"
+  },
+  "developer": "EqualInformation"
+}

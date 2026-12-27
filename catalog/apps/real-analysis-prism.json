@@ -1,0 +1,47 @@
+{
+  "slug": "real-analysis-prism",
+  "name": "Real Analysis: Prism",
+  "subtitle": "Real numbers, rigorously",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Build the theory of functions on the real line: compactness, differentiation, Riemann integration and series of functions.",
+  "longDescription": "Build the theory of functions on the real line: compactness, differentiation, Riemann integration and series of functions. Work on function series in Real Analysis is pitched at the undergraduate level.\n\nTypical stops on the path: compactness, uniform continuity, Riemann integral and function series.\n\nSwitch between the Classical view, which follows a textbook-style order through real analysis (compactness, function series and more), and the Real-World view, which poses problems the way they turn up in practice. Short adaptive quizzes on compactness adjust what comes next, and every answer comes with a full explanation.",
+  "tags": [
+    "real analysis",
+    "compactness",
+    "riemann integral",
+    "series of functions",
+    "metric spaces",
+    "analysis",
+    "proofs",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Analysis II",
+    "Advanced Real Analysis",
+    "Real Variables"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ziritir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6130ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ziritir.app",
+    "appleId": "6852378947"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ziritir.app"
+  },
+  "developer": "EqualInformation"
+}

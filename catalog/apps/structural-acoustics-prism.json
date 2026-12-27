@@ -1,0 +1,46 @@
+{
+  "slug": "structural-acoustics-prism",
+  "name": "Structural Acoustics: Prism",
+  "subtitle": "Sound and vibrating structures",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Structural Acoustics: vibrating plates, sound radiation and fluid loading, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Learn structural acoustics by doing. In Structural Acoustics you move from vibrating plates to sound radiation, then take on fluid loading, noise control and modal analysis.\n\nChoose your path through Structural Acoustics. Classical lays the topics out in syllabus order, from vibrating plates to noise control; Real-World presents them as situations you might meet in practice, such as a decision involving sound radiation.\n\nShort adaptive quizzes notice where you are unsure, perhaps on sound radiation, and steer you to the right material next. Every answer in Structural Acoustics comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "acoustics",
+    "structural dynamics",
+    "sound radiation",
+    "noise control",
+    "vibration",
+    "structural acoustics",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Structural Dynamics and Acoustics",
+    "Vibro-Acoustics",
+    "Acoustics of Structures"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-punukar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#31c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.punukar.app",
+    "appleId": "6852308434"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.punukar.app"
+  },
+  "developer": "EqualInformation"
+}

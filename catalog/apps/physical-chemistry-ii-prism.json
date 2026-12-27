@@ -1,0 +1,45 @@
+{
+  "slug": "physical-chemistry-ii-prism",
+  "name": "Physical Chemistry II: Prism",
+  "subtitle": "Quantum and statistical",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "shortDescription": "Physical Chemistry II: wave functions, molecular orbitals and spectroscopy, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "Physical Chemistry II follows the ideas that matter most in physical chemistry ii for learners at both undergraduate and graduate levels: wave functions, molecular orbitals and spectroscopy, and later partition functions and reaction dynamics.\n\nThe Classical view follows the usual textbook order, so wave functions comes before spectroscopy. The Real-World view turns the same material into practical problems in which molecular orbitals must be applied, not just recited.\n\nQuick quizzes and tests in Physical Chemistry II tune the path for you. When you stumble on partition functions, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "physical chemistry",
+    "quantum chemistry",
+    "spectroscopy",
+    "statistical mechanics",
+    "molecular orbitals",
+    "physical chemistry ii",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "P-Chem II",
+    "Quantum Chemistry",
+    "Physical Chemistry 2"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-godurar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#75c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.godurar.app",
+    "appleId": "6852319140"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.godurar.app"
+  },
+  "developer": "EqualInformation"
+}

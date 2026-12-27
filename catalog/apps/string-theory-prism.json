@@ -1,0 +1,45 @@
+{
+  "slug": "string-theory-prism",
+  "name": "String Theory: Prism",
+  "subtitle": "String theory for beginners",
+  "categories": [
+    "physics",
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "String Theory: strings and branes, extra dimensions and quantization ideas, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "If you want to really understand strings and branes, String Theory lets you practise it rather than just read about it. Along the way you meet dualities and black hole links.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on extra dimensions, quantization ideas and dualities.\n\nAdaptive quizzes follow your progress through extra dimensions and dualities, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "string theory",
+    "extra dimensions",
+    "branes",
+    "quantum gravity",
+    "dualities",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "String Theory for Undergraduates",
+    "Intro String Theory",
+    "Strings and Branes"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nasafox.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52535",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nasafox.app",
+    "appleId": "6852330128"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nasafox.app"
+  },
+  "developer": "EqualInformation"
+}

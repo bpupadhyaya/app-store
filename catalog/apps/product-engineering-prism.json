@@ -1,0 +1,46 @@
+{
+  "slug": "product-engineering-prism",
+  "name": "Product Engineering: Prism",
+  "subtitle": "From need to product",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Product Engineering: customer needs, concept generation and architecture, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "If you want to really understand customer needs, Product Engineering lets you practise it rather than just read about it. Along the way you meet prototyping and launch planning.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on concept generation, architecture and prototyping.\n\nAdaptive quizzes follow your progress through concept generation and prototyping, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "product development",
+    "concept design",
+    "product design",
+    "prototyping",
+    "requirements",
+    "product engineering",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Product Engineering Process",
+    "Product Development",
+    "New Product Design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nezozin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c5253e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nezozin.app",
+    "appleId": "6852307999"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nezozin.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "subsonic-aerodynamics-prism",
+  "name": "Subsonic Aerodynamics: Prism",
+  "subtitle": "Low-speed wing theory",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Concentrate on air moving well below the speed of sound, where wings, airfoils and propellers are modelled with potential flow.",
+  "longDescription": "Concentrate on air moving well below the speed of sound, where wings, airfoils and propellers are modelled with potential flow. Work on induced drag in Subsonic Aerodynamics is pitched at the undergraduate level.\n\nAlong the way you will meet thin airfoil theory, lifting line, panel methods and induced drag.\n\nEach quiz question on thin airfoil theory is followed by a worked explanation, and the app notices which ideas in aerodynamics are still shaky so it can serve more of exactly those. Choose Classical for a steady syllabus order or Real-World for practical scenarios involving lifting line.",
+  "tags": [
+    "subsonic flow",
+    "potential flow",
+    "airfoil",
+    "wing theory",
+    "induced drag",
+    "panel method",
+    "aerodynamics",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Low-Speed Aerodynamics",
+    "Incompressible Flow",
+    "Wing Theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kasili.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3051",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kasili.app",
+    "appleId": "6852366585"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kasili.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "planning-case-reports-prism",
+  "name": "Planning Case Reports: Prism",
+  "subtitle": "Urban planning cases",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "shortDescription": "Learn from urban Planning case Reports, with adaptive quizzes on analysis, stakeholders and recommendations at both levels.",
+  "longDescription": "Planning cases present real decisions about land, housing and transport. You analyze stakeholders, data and options, and practice writing a clear recommendation.\n\nClassical view: a syllabus-style path through stakeholders, data and recommendations. Real-World view: data and stakeholders as tasks you might face in practice. You act as a planner preparing a memo to a city council on a contested development.\n\nShort adaptive quizzes on stakeholders and data give a full explanation after every answer, then point you to what to study next. Planning Case Reports is suited to learners at both undergraduate and graduate levels.",
+  "tags": [
+    "urban planning",
+    "case studies",
+    "planning",
+    "stakeholders",
+    "policy memo",
+    "land use",
+    "housing",
+    "transport"
+  ],
+  "aliases": [
+    "city planning cases",
+    "planning case studies",
+    "planning reports"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tafupin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d62861",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tafupin.app",
+    "appleId": "6852558722"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tafupin.app"
+  },
+  "developer": "EqualInformation"
+}

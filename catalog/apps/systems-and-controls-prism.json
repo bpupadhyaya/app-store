@@ -1,0 +1,45 @@
+{
+  "slug": "systems-and-controls-prism",
+  "name": "Systems and Controls: Prism",
+  "subtitle": "Dynamic systems and feedback",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Systems and Controls: state equations, linearization and transfer functions, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Systems and Controls is a hands-on way to study Systems and Controls at undergraduate level. You work through state equations, linearization and transfer functions, then build on that with stability margins and control design.\n\nChoose your path through Systems and Controls. Classical lays the topics out in syllabus order, from state equations to stability margins; Real-World presents them as situations you might meet in practice, such as a decision involving linearization.\n\nFrequent checks in Systems and Controls keep you honest. If you need another pass at state equations, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "systems and controls",
+    "linear systems",
+    "feedback",
+    "stability",
+    "state-space",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Control Systems",
+    "Systems Dynamics and Controls",
+    "Feedback and Control"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bigisel.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9e25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bigisel.app",
+    "appleId": "6852308303"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bigisel.app"
+  },
+  "developer": "EqualInformation"
+}

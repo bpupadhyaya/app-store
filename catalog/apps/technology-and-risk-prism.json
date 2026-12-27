@@ -1,0 +1,45 @@
+{
+  "slug": "technology-and-risk-prism",
+  "name": "Technology and Risk: Prism",
+  "subtitle": "A dangerous world",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study how technological risk is perceived and managed, with adaptive quizzes on accidents, safety and policy.",
+  "longDescription": "Technologies can fail in ways that harm many people. You study accident investigations, safety culture, risk perception and regulation.\n\nWork through accidents, safety culture and regulation the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. As an investigator you trace how small decisions combined to produce a major accident.\n\nQuizzes adapt as you answer: miss a question on safety culture and you get a clear explanation and more practice there before moving on from accidents. Technology and Risk is pitched at undergraduate level.",
+  "tags": [
+    "technology and risk",
+    "safety",
+    "accident analysis",
+    "risk perception",
+    "regulation",
+    "engineering ethics",
+    "disasters",
+    "society"
+  ],
+  "aliases": [
+    "technology in a dangerous world",
+    "risk and technology",
+    "industrial accidents"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-magazul.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28bcd6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.magazul.app",
+    "appleId": "6852565933"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.magazul.app"
+  },
+  "developer": "EqualInformation"
+}

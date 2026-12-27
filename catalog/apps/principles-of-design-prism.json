@@ -1,0 +1,45 @@
+{
+  "slug": "principles-of-design-prism",
+  "name": "Principles of Design: Prism",
+  "subtitle": "Visual design fundamentals",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the core Principles of visual design, including layout, color and hierarchy, with adaptive practice.",
+  "longDescription": "Design Principles guide how people see and read a page or object. You study balance, contrast, alignment, rhythm and how to apply them to posters, interfaces and products.\n\nIn the Classical view you take contrast, hierarchy and alignment in a clear textbook order. The Real-World view recasts contrast and alignment as practical problems. You act as a designer reworking a cluttered poster so the main message is clear in two seconds.\n\nThe app watches how you do on contrast, hierarchy and alignment and adjusts the next questions, always explaining the answer in full. Design Principles is pitched at undergraduate level.",
+  "tags": [
+    "design principles",
+    "graphic design",
+    "layout",
+    "color",
+    "typography",
+    "visual hierarchy",
+    "composition",
+    "art and design"
+  ],
+  "aliases": [
+    "principles of design",
+    "visual design basics",
+    "design fundamentals"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zesetax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#287bd6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zesetax.app",
+    "appleId": "6852539353"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zesetax.app"
+  },
+  "developer": "EqualInformation"
+}

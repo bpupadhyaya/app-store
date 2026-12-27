@@ -1,0 +1,50 @@
+{
+  "slug": "ocean-atmosphere-flow-prism",
+  "name": "Ocean Atmosphere Flow: Prism",
+  "subtitle": "Fluids on a rotating planet",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the basic physics of large-scale flow in the ocean and atmosphere, including how rotation and stratification shape motion.",
+  "longDescription": "Learn the basic physics of large-scale flow in the ocean and atmosphere, including how rotation and stratification shape motion. The path runs through rotation and the Coriolis force, geostrophic balance, stratification, waves and overturning circulation.\n\nClassical view mirrors a standard syllabus, taking rotation and the Coriolis force before overturning circulation, and each quiz you finish includes a step-by-step explanation of the answers. The Real-World view turns the same ideas into practical problems, such as when you show why wind around a low-pressure center swirls instead of flowing straight in.\n\nAdaptive quizzes on ocean and atmosphere flow watch your progress and recommend what to revisit and what to try next. The content is aimed at undergraduate level study of ocean and atmosphere flow, from rotation and the Coriolis force onward.",
+  "tags": [
+    "rotation and the coriolis force",
+    "geostrophic balance",
+    "stratification",
+    "waves",
+    "overturning circulation",
+    "ocean and atmosphere flow",
+    "geophysical fluid dynamics",
+    "ocean circulation",
+    "atmospheric flow",
+    "coriolis",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "geophysical fluid dynamics",
+    "ocean circulation",
+    "atmospheric flow",
+    "coriolis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zorigim.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a125c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zorigim.app",
+    "appleId": "6852347207"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zorigim.app"
+  },
+  "developer": "EqualInformation"
+}

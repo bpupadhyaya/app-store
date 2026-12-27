@@ -1,0 +1,45 @@
+{
+  "slug": "technical-communication-prism",
+  "name": "Technical Communication: Prism",
+  "subtitle": "Writing for engineers",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn clear technical writing for engineers and organizations, with adaptive exercises on reports, emails and documentation.",
+  "longDescription": "Technical communication helps readers act on complex information. You practice writing procedures, reports, proposals and slides for different audiences.\n\nClassical view: a syllabus-style path through reports, documentation and audience analysis. Real-World view: documentation and reports as tasks you might face in practice. You act as an engineer rewriting an unclear instruction sheet so a new team member can follow it.\n\nShort adaptive quizzes on reports and documentation give a full explanation after every answer, then point you to what to study next. Technical Communication is pitched at undergraduate level.",
+  "tags": [
+    "technical writing",
+    "technical communication",
+    "engineering writing",
+    "reports",
+    "documentation",
+    "proposals",
+    "presentations",
+    "communication"
+  ],
+  "aliases": [
+    "writing for engineers",
+    "professional communication",
+    "technical reports"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-palebur.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5f28d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.palebur.app",
+    "appleId": "6852542763"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.palebur.app"
+  },
+  "developer": "EqualInformation"
+}

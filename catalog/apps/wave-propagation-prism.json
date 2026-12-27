@@ -1,0 +1,46 @@
+{
+  "slug": "wave-propagation-prism",
+  "name": "Wave Propagation: Prism",
+  "subtitle": "How waves travel",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Wave Propagation: wave equation, dispersion and reflection, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Wave Propagation follows the ideas that matter most in wave propagation at undergraduate level: wave equation, dispersion and reflection, and later waveguides and group velocity.\n\nChoose your path through Wave Propagation. Classical lays the topics out in syllabus order, from wave equation to waveguides; Real-World presents them as situations you might meet in practice, such as a decision involving dispersion.\n\nQuick quizzes and tests in Wave Propagation tune the path for you. When you stumble on waveguides, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "waves",
+    "wave equation",
+    "dispersion",
+    "reflection",
+    "acoustics",
+    "wave propagation",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Waves and Propagation",
+    "Wave Mechanics",
+    "Wave Theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fosemox.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c5255f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fosemox.app",
+    "appleId": "6852308400"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fosemox.app"
+  },
+  "developer": "EqualInformation"
+}

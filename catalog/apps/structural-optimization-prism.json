@@ -1,0 +1,45 @@
+{
+  "slug": "structural-optimization-prism",
+  "name": "Structural Optimization: Prism",
+  "subtitle": "Finding efficient forms",
+  "categories": [
+    "computer-science",
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "Structural Optimization: form-finding, hanging models and shells, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "Structural Optimization is a hands-on way to study structural optimization for learners at both undergraduate and graduate levels. You work through form-finding, hanging models and shells, then build on that with optimization and digital tools.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on hanging models, shells and optimization.\n\nShort adaptive quizzes notice where you are unsure, perhaps on hanging models, and steer you to the right material next. Every answer in Structural Optimization comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "form-finding",
+    "structural optimization",
+    "shells",
+    "gaudi",
+    "computational design",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Form Finding",
+    "Structural Form-Finding",
+    "Optimized Structures"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vefuti.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52548",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vefuti.app",
+    "appleId": "6852317450"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vefuti.app"
+  },
+  "developer": "EqualInformation"
+}

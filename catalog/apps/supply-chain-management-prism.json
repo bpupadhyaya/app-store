@@ -1,0 +1,46 @@
+{
+  "slug": "supply-chain-management-prism",
+  "name": "Supply Chain Management: Prism",
+  "subtitle": "Logistics and supply chains",
+  "categories": [
+    "transport-logistics",
+    "business-management",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study supply chain management at graduate depth, with adaptive quizzes on planning, risk and coordination.",
+  "longDescription": "Supply chains must balance cost, speed and resilience. You analyze demand forecasting, sourcing, inventory and coordination across firms.\n\nIn the Classical view you take forecasting, sourcing and resilience in a clear textbook order. The Real-World view recasts forecasting and resilience as practical problems. As a planner you decide how much safety stock to hold given uncertain demand.\n\nQuizzes adapt as you answer: miss a question on sourcing and you get a clear explanation and more practice there before moving on from forecasting. Supply Chain Management is pitched at graduate level.",
+  "tags": [
+    "supply chain management",
+    "logistics",
+    "inventory",
+    "forecasting",
+    "sourcing",
+    "operations",
+    "risk",
+    "graduate business"
+  ],
+  "aliases": [
+    "logistics and supply chain management",
+    "scm",
+    "supply chain operations"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-melakux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b3d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.melakux.app",
+    "appleId": "6852549882"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.melakux.app"
+  },
+  "developer": "EqualInformation"
+}

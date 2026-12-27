@@ -1,0 +1,49 @@
+{
+  "slug": "tech-strategy-systems-prism",
+  "name": "Tech Strategy Systems: Prism",
+  "subtitle": "Complex products and platforms",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study the strategy of firms that build complex technical Systems, including architecture choices, modularity and ecosystems.",
+  "longDescription": "Study the strategy of firms that build complex technical Systems, including architecture choices, modularity and ecosystems. Core ideas include system architecture, modularity, platform ecosystems, integration and standards.\n\nThe Classical view follows a syllabus-style order, so system architecture comes before modularity, and each unit ends with quiz questions that explain every answer. Switch to the Real-World view and the concepts show up as situations to solve, one of which asks you to decide which parts of a product to open to outside developers.\n\nPractice questions on technology strategy and Systems adjust to your performance, so time goes where it helps most. Suited to graduate level study of technology strategy and Systems, with explanations that start from first principles in system architecture.",
+  "tags": [
+    "system architecture",
+    "modularity",
+    "platform ecosystems",
+    "integration",
+    "standards",
+    "technology strategy and systems",
+    "technology strategy",
+    "systems architecture",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "technology strategy",
+    "systems architecture",
+    "modularity",
+    "platform ecosystems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vulubel.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c5255b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vulubel.app",
+    "appleId": "6852364258"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vulubel.app"
+  },
+  "developer": "EqualInformation"
+}

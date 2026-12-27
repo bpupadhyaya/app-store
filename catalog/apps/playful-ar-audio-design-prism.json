@@ -1,0 +1,44 @@
+{
+  "slug": "playful-ar-audio-design-prism",
+  "name": "Playful AR Audio Design: Prism",
+  "subtitle": "Playful AR sound design",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "shortDescription": "Learn to design augmented reality audio experiences, with adaptive quizzes at both levels.",
+  "longDescription": "Audio AR uses sound tied to places to create games and stories. You study spatial audio, location triggers and playful interaction design.\n\nTwo views, one subject: Classical lays out spatial audio, location triggers and interaction design like a good course, while Real-World frames them as problems from practice. As a designer you plan a walking tour that uses sound cues instead of screens.\n\nEvery quiz item, from spatial audio to interaction design, comes with a step-by-step explanation, and your results decide which topic appears next. Here, AR Audio Design is suited to learners at both undergraduate and graduate levels.",
+  "tags": [
+    "augmented reality",
+    "audio ar",
+    "spatial audio",
+    "location-based games",
+    "interaction design",
+    "sound design",
+    "playful design",
+    "mobile"
+  ],
+  "aliases": [
+    "playful ar audio",
+    "audio augmented reality",
+    "location audio design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gasimor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2839d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gasimor.app",
+    "appleId": "6852547756"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gasimor.app"
+  },
+  "developer": "EqualInformation"
+}

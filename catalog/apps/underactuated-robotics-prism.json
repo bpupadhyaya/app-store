@@ -1,0 +1,47 @@
+{
+  "slug": "underactuated-robotics-prism",
+  "name": "Underactuated Robotics: Prism",
+  "subtitle": "Fewer motors than motion",
+  "categories": [
+    "artificial-intelligence",
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Underactuated Robotics: nonlinear control, trajectory optimization and walking, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Underactuated Robotics follows the ideas that matter most in Underactuated Robotics at graduate level: nonlinear control, trajectory optimization and walking, and later swing-up and learning control.\n\nPrefer theory first in Underactuated Robotics? The Classical view builds up from nonlinear control. Prefer problems first in Underactuated Robotics? The Real-World view poses realistic tasks involving trajectory optimization and swing-up and lets the theory follow.\n\nFrequent checks in Underactuated Robotics keep you honest. If you need another pass at nonlinear control, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "underactuated",
+    "legged robots",
+    "trajectory optimization",
+    "nonlinear control",
+    "robotics",
+    "underactuated robotics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Underactuated Systems",
+    "Dynamic Robot Control",
+    "Legged Robotics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ligizir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#58c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ligizir.app",
+    "appleId": "6852326128"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ligizir.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "solid-state-physics-prism",
+  "name": "Solid State Physics: Prism",
+  "subtitle": "Physics of solid devices",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Solid State Physics: lattice vibrations, band structure and carrier statistics, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Learn solid state physics by doing. In Solid State Physics you move from lattice vibrations to band structure, then take on carrier statistics, scattering and optical properties.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on band structure, carrier statistics and scattering.\n\nFrequent checks in Solid State Physics keep you honest. If you need another pass at lattice vibrations, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "solid state physics",
+    "band structure",
+    "phonons",
+    "carriers",
+    "semiconductors",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Physics for Solid-State Applications",
+    "Condensed Matter Basics",
+    "Solid State Applications"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gomudex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c5c0",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gomudex.app",
+    "appleId": "6852324587"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gomudex.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "toxicology-prism",
+  "name": "Toxicology: Prism",
+  "subtitle": "Poisons, doses and defences",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Understand how chemicals harm living systems, with dose-response, exposure, metabolism and mechanisms of toxicity.",
+  "longDescription": "Understand how chemicals harm living systems, with dose-response, exposure, metabolism and mechanisms of toxicity. Work on risk assessment in Toxicology is pitched at the undergraduate level.\n\nAlong the way you will meet dose-response, toxicokinetics, detoxification and risk assessment.\n\nThe app learns from each answer you give in toxicology, steering you to the next best question about dose-response or toxicokinetics and explaining the reasoning in full. Classical view for the usual order of toxicology (risk assessment included), Real-World view for applied problems; the choice is yours.",
+  "tags": [
+    "toxicology",
+    "dose response",
+    "poisons",
+    "chemical exposure",
+    "risk assessment",
+    "pharmacology",
+    "environmental health",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Toxicity",
+    "Chemical Safety",
+    "Environmental Toxicology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bobotir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4230ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bobotir.app",
+    "appleId": "6852507229"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bobotir.app"
+  },
+  "developer": "EqualInformation"
+}

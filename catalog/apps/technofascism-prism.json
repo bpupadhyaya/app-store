@@ -1,0 +1,44 @@
+{
+  "slug": "technofascism-prism",
+  "name": "Technofascism: Prism",
+  "subtitle": "Power, politics and tech",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "shortDescription": "Study how technology interacts with democracy, gender and power, with adaptive quizzes at both levels.",
+  "longDescription": "Digital tools can widen participation or concentrate control. You examine surveillance, platforms, representation and the politics of automated decisions.\n\nClassical view: a syllabus-style path through surveillance, platforms and representation. Real-World view: platforms and surveillance as tasks you might face in practice. You act as a policy researcher assessing how an automated system affects who gets heard.\n\nQuizzes adapt as you answer: miss a question on platforms and you get a clear explanation and more practice there before moving on from surveillance. Technology and Democracy is suited to learners at both undergraduate and graduate levels.",
+  "tags": [
+    "technology and democracy",
+    "digital politics",
+    "surveillance",
+    "feminism",
+    "power",
+    "platforms",
+    "ethics",
+    "political theory"
+  ],
+  "aliases": [
+    "technology politics",
+    "democracy and technology",
+    "tech and power"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ponamon.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d6ba",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ponamon.app",
+    "appleId": "6852558991"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ponamon.app"
+  },
+  "developer": "EqualInformation"
+}

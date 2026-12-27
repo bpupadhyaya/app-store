@@ -1,0 +1,45 @@
+{
+  "slug": "water-climate-health-prism",
+  "name": "Water, Climate, Health: Prism",
+  "subtitle": "Water, climate and health",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study how water, climate and health interact, with adaptive quizzes on risk, data and adaptation.",
+  "longDescription": "Climate change affects floods, droughts and disease patterns. You examine data on water resources and plan adaptation strategies for communities.\n\nTwo views, one subject: Classical lays out floods and droughts, disease and adaptation like a good course, while Real-World frames them as problems from practice. You act as a public-health planner preparing for a flood season and deciding where to store clean water.\n\nShort adaptive quizzes on floods and droughts and disease give a full explanation after every answer, then point you to what to study next. Water and Climate is pitched at undergraduate level.",
+  "tags": [
+    "water resources",
+    "climate change",
+    "public health",
+    "adaptation",
+    "hydrology",
+    "flood risk",
+    "drought",
+    "global health"
+  ],
+  "aliases": [
+    "water climate and health",
+    "climate and water",
+    "hydrology and health"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vuzebam.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5228d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vuzebam.app",
+    "appleId": "6852548165"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vuzebam.app"
+  },
+  "developer": "EqualInformation"
+}

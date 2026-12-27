@@ -1,0 +1,51 @@
+{
+  "slug": "tetrode-neurophysiology-prism",
+  "name": "Tetrode Neurophysiology: Prism",
+  "subtitle": "Recording many neurons at once",
+  "categories": [
+    "neuroscience",
+    "biology",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A hands-on graduate look at recording neural activity with tetrodes, from surgery concepts to spike sorting and analysis.",
+  "longDescription": "A hands-on graduate look at recording neural activity with tetrodes, from surgery concepts to spike sorting and analysis. Core ideas include tetrode design, signal filtering, spike sorting, place cells and data quality checks.\n\nThe Classical view follows a syllabus-style order, so tetrode design comes before signal filtering, and each unit ends with quiz questions that explain every answer. Switch to the Real-World view and the concepts show up as situations to solve, one of which asks you to judge whether two clusters of spikes come from one neuron or two.\n\nPractice questions on tetrode neurophysiology adjust to your performance, so time goes where it helps most. Suited to graduate level study of tetrode neurophysiology, with explanations that start from first principles in tetrode design.",
+  "tags": [
+    "tetrode design",
+    "signal filtering",
+    "spike sorting",
+    "place cells",
+    "data quality checks",
+    "tetrode neurophysiology",
+    "tetrode recording",
+    "electrophysiology",
+    "neural recording",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "tetrode recording",
+    "electrophysiology",
+    "spike sorting",
+    "neural recording"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lipizum.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9725c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lipizum.app",
+    "appleId": "6852335133"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lipizum.app"
+  },
+  "developer": "EqualInformation"
+}

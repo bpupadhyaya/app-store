@@ -1,0 +1,46 @@
+{
+  "slug": "theory-of-computation-prism",
+  "name": "Theory of Computation: Prism",
+  "subtitle": "What can computers compute",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "shortDescription": "Meet automata, Turing machines, decidability and complexity classes, and see why some problems are provably out of reach.",
+  "longDescription": "Meet automata, Turing machines, decidability and complexity classes, and see why some problems are provably out of reach. This app suits learners at both levels: newcomers can build up steadily toward NP-completeness in Theory of Computation, while advanced learners can jump ahead.\n\nYou will practise finite automata early, and return to Turing machines, decidability and NP-completeness as your skills grow.\n\nQuizzes and checkpoints respond to what you know, so time goes to the parts of theory of computation that need it, such as Turing machines. Every answer is explained, and you can flip between Classical and Real-World views while working on finite automata.",
+  "tags": [
+    "theory of computation",
+    "automata",
+    "turing machine",
+    "decidability",
+    "np-complete",
+    "computational complexity",
+    "formal languages",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Automata Theory",
+    "Computability",
+    "Formal Languages"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mifodu.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3a30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mifodu.app",
+    "appleId": "6852382308"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mifodu.app"
+  },
+  "developer": "EqualInformation"
+}

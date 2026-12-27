@@ -1,0 +1,47 @@
+{
+  "slug": "syntactic-models-prism",
+  "name": "Syntactic Models: Prism",
+  "subtitle": "Competing models of sentences",
+  "categories": [
+    "languages-linguistics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Compare formal Models of syntax such as constraint-based and categorial frameworks and what each predicts.",
+  "longDescription": "Compare formal Models of syntax such as constraint-based and categorial frameworks and what each predicts. It is designed for the graduate level, and it quietly fills gaps in earlier material needed for lexicalism in Syntactic Models.\n\nTypical stops on the path: constraint-based grammar, categorial grammar, feature structures and lexicalism.\n\nPractice is adaptive: get constraint-based grammar right and the app moves on, miss it and you get a clearer explanation and a fresh related question. You can study syntactic frameworks in Classical order or take on Real-World problems whenever you prefer.",
+  "tags": [
+    "syntactic models",
+    "hpsg",
+    "categorial grammar",
+    "lfg",
+    "computational linguistics",
+    "syntax",
+    "formal grammar",
+    "syntactic frameworks",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Syntax Models",
+    "Formal Grammars",
+    "Alternative Syntax Frameworks"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nikanur.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3078",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nikanur.app",
+    "appleId": "6852513967"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nikanur.app"
+  },
+  "developer": "EqualInformation"
+}

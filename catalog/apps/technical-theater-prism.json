@@ -1,0 +1,45 @@
+{
+  "slug": "technical-theater-prism",
+  "name": "Technical Theater: Prism",
+  "subtitle": "Scenery and mechanics",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how scenery and stage machinery are designed, built and operated, with adaptive quizzes.",
+  "longDescription": "Sets need to look right and work safely. You study drafting, materials, rigging and how mechanical effects are planned for repeated performances.\n\nTwo views, one subject: Classical lays out drafting, rigging and materials like a good course, while Real-World frames them as problems from practice. You act as a technical director estimating materials and safety for a rotating platform.\n\nQuizzes adapt as you answer: miss a question on rigging and you get a clear explanation and more practice there before moving on from drafting. Technical Theater Design is pitched at undergraduate level.",
+  "tags": [
+    "technical theatre",
+    "scenic design",
+    "stage design",
+    "rigging",
+    "drafting",
+    "theatre technology",
+    "set construction",
+    "production"
+  ],
+  "aliases": [
+    "technical design for theatre",
+    "scenery design",
+    "stage mechanics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-masogor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a728d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.masogor.app",
+    "appleId": "6852540323"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.masogor.app"
+  },
+  "developer": "EqualInformation"
+}

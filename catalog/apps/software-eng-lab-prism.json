@@ -1,0 +1,46 @@
+{
+  "slug": "software-eng-lab-prism",
+  "name": "Software Eng Lab: Prism",
+  "subtitle": "Software design by building",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Software Studio: concept design, web apps and user stories, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Software Eng Lab follows the ideas that matter most in software studio at undergraduate level: concept design, web apps and user stories, and later testing and team development.\n\nSoftware Eng Lab: two views, one subject. In Classical you study concept design and web apps unit by unit; in Real-World you tackle tasks that involve user stories, starting with the areas where you are weakest.\n\nShort adaptive quizzes notice where you are unsure, perhaps on web apps, and steer you to the right material next. Every answer in Software Eng Lab comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "software design",
+    "web development",
+    "user experience",
+    "agile",
+    "studio",
+    "software studio",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Software Engineering Lab",
+    "Software Design Studio",
+    "App Building Studio"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bekono.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c5b8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bekono.app",
+    "appleId": "6852321515"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bekono.app"
+  },
+  "developer": "EqualInformation"
+}

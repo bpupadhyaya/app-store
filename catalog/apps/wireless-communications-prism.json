@@ -1,0 +1,46 @@
+{
+  "slug": "wireless-communications-prism",
+  "name": "Wireless Communications: Prism",
+  "subtitle": "Wireless links and networks",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Wireless Communications: fading, diversity and MIMO, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "This app explores fading and what comes after it: MIMO, OFDM and cellular systems. It is written for graduate level study of wireless Communications.\n\nChoose your path through Wireless Communications. Classical lays the topics out in syllabus order, from fading to OFDM; Real-World presents them as situations you might meet in practice, such as a decision involving diversity.\n\nAdaptive quizzes follow your progress through diversity and OFDM, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "wireless",
+    "mimo",
+    "ofdm",
+    "fading",
+    "cellular",
+    "wireless communications",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Principles of Wireless Communications",
+    "Wireless Systems",
+    "Wireless Communication"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zodokol.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4e25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zodokol.app",
+    "appleId": "6852322952"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zodokol.app"
+  },
+  "developer": "EqualInformation"
+}

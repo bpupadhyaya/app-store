@@ -1,0 +1,48 @@
+{
+  "slug": "space-systems-eng-prism",
+  "name": "Space Systems Eng: Prism",
+  "subtitle": "Mission goal to spacecraft",
+  "categories": [
+    "astronomy",
+    "aerospace-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Work from a mission goal to a spacecraft architecture, balancing power, thermal, communications and launch constraints.",
+  "longDescription": "Work from a mission goal to a spacecraft architecture, balancing power, thermal, communications and launch constraints. Content sits at the graduate level, with prerequisites for launch environments in Space Systems Eng are revisited when you need them.\n\nExpect to spend time on mission requirements and subsystem trades, then move on to power budgets and launch environments.\n\nPractice is adaptive: get mission requirements right and the app moves on, miss it and you get a clearer explanation and a fresh related question. You can study space Systems engineering in Classical order or take on Real-World problems whenever you prefer.",
+  "tags": [
+    "space systems",
+    "spacecraft design",
+    "mission design",
+    "systems engineering",
+    "satellites",
+    "requirements",
+    "trade studies",
+    "space systems engineering",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Spacecraft Systems",
+    "Space Mission Design",
+    "Space Engineering"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tatile.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#305dce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tatile.app",
+    "appleId": "6852368728"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tatile.app"
+  },
+  "developer": "EqualInformation"
+}

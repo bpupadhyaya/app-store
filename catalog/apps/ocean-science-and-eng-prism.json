@@ -1,0 +1,46 @@
+{
+  "slug": "ocean-science-and-eng-prism",
+  "name": "Ocean Science and Eng: Prism",
+  "subtitle": "Introduction to the ocean",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Ocean Science and Engineering: circulation, waves and tides and marine chemistry, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "This app explores circulation and what comes after it: marine chemistry, sensors and ocean structures. It is written for undergraduate level study of ocean science and engineering.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on waves and tides, marine chemistry and sensors.\n\nShort adaptive quizzes notice where you are unsure, perhaps on waves and tides, and steer you to the right material next. Every answer in Ocean Science and Eng comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "oceanography",
+    "ocean engineering",
+    "waves",
+    "tides",
+    "marine science",
+    "ocean science and engineering",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Intro Ocean Engineering",
+    "Ocean Science",
+    "Marine Science and Engineering"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nusodox.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#95c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nusodox.app",
+    "appleId": "6852307895"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nusodox.app"
+  },
+  "developer": "EqualInformation"
+}

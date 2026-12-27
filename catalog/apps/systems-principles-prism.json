@@ -1,0 +1,46 @@
+{
+  "slug": "systems-principles-prism",
+  "name": "Systems Principles: Prism",
+  "subtitle": "Principles of computer systems",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Systems Principles: abstraction, naming and concurrency, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Learn Systems Principles by doing. In Systems Principles you move from abstraction to naming, then take on concurrency, reliability and performance.\n\nSystems Principles: two views, one subject. In Classical you study abstraction and naming unit by unit; in Real-World you tackle tasks that involve concurrency, starting with the areas where you are weakest.\n\nAdaptive quizzes follow your progress through naming and reliability, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "computer systems",
+    "abstraction",
+    "concurrency",
+    "reliability",
+    "performance",
+    "systems principles",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Principles of Computer Systems",
+    "Systems Design Principles",
+    "Systems Fundamentals"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vugizux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c548",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vugizux.app",
+    "appleId": "6852325683"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vugizux.app"
+  },
+  "developer": "EqualInformation"
+}

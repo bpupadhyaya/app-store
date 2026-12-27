@@ -1,0 +1,45 @@
+{
+  "slug": "us-technology-history-prism",
+  "name": "US Technology History: Prism",
+  "subtitle": "Tools and society in the US",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study the history of technology in America, with adaptive quizzes on inventions, industry and social change.",
+  "longDescription": "American history has been shaped by canals, railroads, factories and computers. You study inventors, firms and the social changes that followed.\n\nTwo views, one subject: Classical lays out railroads, factories and computing like a good course, while Real-World frames them as problems from practice. You act as a historian examining how a new technology changed work in a town.\n\nShort adaptive quizzes on railroads and factories give a full explanation after every answer, then point you to what to study next. American Technology History is pitched at undergraduate level.",
+  "tags": [
+    "history of technology",
+    "american history",
+    "industrialization",
+    "inventions",
+    "railroads",
+    "computing",
+    "social history",
+    "technology"
+  ],
+  "aliases": [
+    "technology in american history",
+    "us technology history",
+    "american innovation history"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pilupur.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6dd628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pilupur.app",
+    "appleId": "6852564342"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pilupur.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "stem-visualization-prism",
+  "name": "STEM Visualization: Prism",
+  "subtitle": "Seeing math and science",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to visualize mathematical and scientific ideas with plots, models and diagrams, with adaptive quizzes.",
+  "longDescription": "A good visualization turns a formula or data set into something you can see. You practice graphing, geometric models and interactive visual explanations.\n\nClassical view: a syllabus-style path through plots, geometric models and interactive diagrams. Real-World view: geometric models and plots as tasks you might face in practice. As an explainer you choose a graph that makes a concept click for a first-time learner.\n\nThe app watches how you do on plots, geometric models and interactive diagrams and adjusts the next questions, always explaining the answer in full. STEM Visualization is pitched at undergraduate level.",
+  "tags": [
+    "visualization",
+    "stem",
+    "graphing",
+    "data visualization",
+    "mathematics",
+    "science",
+    "diagrams",
+    "modeling"
+  ],
+  "aliases": [
+    "visualization for math and science",
+    "stem visuals",
+    "scientific visualization"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kaletox.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d67d",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kaletox.app",
+    "appleId": "6852547900"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kaletox.app"
+  },
+  "developer": "EqualInformation"
+}

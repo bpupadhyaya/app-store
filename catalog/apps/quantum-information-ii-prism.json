@@ -1,0 +1,50 @@
+{
+  "slug": "quantum-information-ii-prism",
+  "name": "Quantum Information II: Prism",
+  "subtitle": "Errors, channels and codes",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Continue into noisy quantum systems: channels, error correction and the limits on how much information a quantum state can carry.",
+  "longDescription": "Continue into noisy quantum systems: channels, error correction and the limits on how much information a quantum state can carry. You will meet density matrices, quantum channels, error-correcting codes, entropy measures and fault tolerance.\n\nWork through the Classical view for a structured tour: density matrices, then quantum channels, then on to fault tolerance, with an explanation after every question you answer. The Real-World view frames the material around concrete tasks, among them: choose a code that protects a qubit from bit flips and phase flips.\n\nAn adaptive loop of quick quizzes and targeted follow-up keeps your study of quantum information focused on what you have not yet mastered. Suited to graduate level study of quantum information, with explanations that start from first principles in density matrices.",
+  "tags": [
+    "density matrices",
+    "quantum channels",
+    "error-correcting codes",
+    "entropy measures",
+    "fault tolerance",
+    "quantum information",
+    "quantum error correction",
+    "quantum entropy",
+    "quantum computing",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "quantum error correction",
+    "quantum channels",
+    "quantum entropy",
+    "quantum computing"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-midelol.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c585",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.midelol.app",
+    "appleId": "6852330915"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.midelol.app"
+  },
+  "developer": "EqualInformation"
+}

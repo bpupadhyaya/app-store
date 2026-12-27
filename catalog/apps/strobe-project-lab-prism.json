@@ -1,0 +1,46 @@
+{
+  "slug": "strobe-project-lab-prism",
+  "name": "Strobe Project Lab: Prism",
+  "subtitle": "Building a strobe system",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Strobe Project Lab: timing circuits, LED drivers and high-speed imaging, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "If you want to really understand timing circuits, Strobe Project Lab lets you practise it rather than just read about it. Along the way you meet power supplies and safety.\n\nStrobe Project Lab: two views, one subject. In Classical you study timing circuits and LED drivers unit by unit; in Real-World you tackle tasks that involve high-speed imaging, starting with the areas where you are weakest.\n\nQuick quizzes and tests in Strobe Project Lab tune the path for you. When you stumble on power supplies, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "strobe",
+    "led",
+    "timing circuits",
+    "high speed imaging",
+    "electronics project",
+    "strobe project lab",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Strobe Laboratory",
+    "Strobe Imaging Lab",
+    "High-Speed Light Project"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vasakor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a3c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vasakor.app",
+    "appleId": "6852321607"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vasakor.app"
+  },
+  "developer": "EqualInformation"
+}

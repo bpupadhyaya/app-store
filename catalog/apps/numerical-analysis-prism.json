@@ -1,0 +1,46 @@
+{
+  "slug": "numerical-analysis-prism",
+  "name": "Numerical Analysis: Prism",
+  "subtitle": "Reliable numerical computation",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "Study algorithms for equations, interpolation, integration and eigenproblems, along with their accuracy and stability.",
+  "longDescription": "Study algorithms for equations, interpolation, integration and eigenproblems, along with their accuracy and stability. Written for learners at both levels, the path through conditioning in Numerical Analysis starts gently and goes as far as you want to take it.\n\nYou will practise interpolation early, and return to quadrature, root finding and conditioning as your skills grow.\n\nTwo ways to study numerical analysis: a Classical sequence that mirrors how the subject is usually taught, and a Real-World sequence built around applied problems. Quizzes adapt to your answers, and detailed explanations show the reasoning behind quadrature and the rest.",
+  "tags": [
+    "numerical analysis",
+    "numerical methods",
+    "interpolation",
+    "quadrature",
+    "error analysis",
+    "linear systems",
+    "scientific computing",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Numerical Methods",
+    "Scientific Computation",
+    "Computational Mathematics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bovemux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#89ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bovemux.app",
+    "appleId": "6852381852"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bovemux.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "physical-metallurgy-prism",
+  "name": "Physical Metallurgy: Prism",
+  "subtitle": "Microstructure of metals",
+  "categories": [
+    "materials-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Physical Metallurgy: phase transformations, steels and precipitation, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "If you want to really understand phase transformations, Physical Metallurgy lets you practise it rather than just read about it. Along the way you meet recrystallization and alloy design.\n\nThe Classical view follows the usual textbook order, so phase transformations comes before precipitation. The Real-World view turns the same material into practical problems in which steels must be applied, not just recited.\n\nAfter each quiz the app adjusts what you see: more work on precipitation if that area is shaky, a move forward if it is solid. In Physical Metallurgy, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "metallurgy",
+    "steel",
+    "alloys",
+    "recrystallization",
+    "heat treatment",
+    "physical metallurgy",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Metallurgy",
+    "Physical Metallurgy of Alloys",
+    "Metals Science"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ledipax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25b3c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ledipax.app",
+    "appleId": "6852314568"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ledipax.app"
+  },
+  "developer": "EqualInformation"
+}

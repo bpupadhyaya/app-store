@@ -1,0 +1,47 @@
+{
+  "slug": "number-theory-i-prism",
+  "name": "Number Theory I: Prism",
+  "subtitle": "Foundations of number theory",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study algebraic structures arising in number theory: quadratic fields, ideals, reciprocity laws and p-adic ideas.",
+  "longDescription": "Study algebraic structures arising in number theory: quadratic fields, ideals, reciprocity laws and p-adic ideas. Work on reciprocity laws in Number Theory I is pitched at the graduate level.\n\nYou will practise quadratic fields early, and return to ideal classes, p-adic numbers and reciprocity laws as your skills grow.\n\nThe Classical view walks through number theory unit by unit, while the Real-World view starts from realistic situations and pulls in ideal classes when the problem demands it. Adaptive quizzes keep the pace right for you, with step-by-step explanations after every item on quadratic fields.",
+  "tags": [
+    "number theory",
+    "quadratic fields",
+    "p-adic numbers",
+    "ideals",
+    "reciprocity",
+    "algebraic numbers",
+    "graduate number theory",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Algebraic Foundations of Number Theory",
+    "Number Theory 1",
+    "Graduate Number Theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kebofil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce76",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kebofil.app",
+    "appleId": "6852384160"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kebofil.app"
+  },
+  "developer": "EqualInformation"
+}

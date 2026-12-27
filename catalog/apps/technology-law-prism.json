@@ -1,0 +1,49 @@
+{
+  "slug": "technology-law-prism",
+  "name": "Technology Law: Prism",
+  "subtitle": "Law in a digital world",
+  "categories": [
+    "law-policy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Examine how law handles technology, including privacy, intellectual property, online speech and new forms of regulation.",
+  "longDescription": "Examine how law handles technology, including privacy, intellectual property, online speech and new forms of regulation. The path runs through privacy, intellectual property, online speech, liability and regulation.\n\nClassical view mirrors a standard syllabus, taking privacy before regulation, and each quiz you finish includes a step-by-step explanation of the answers. The Real-World view turns the same ideas into practical problems, such as when you decide what the law would likely say about a company's use of user data.\n\nAdaptive quizzes on technology law watch your progress and recommend what to revisit and what to try next. The content is aimed at graduate level study of technology law, from privacy onward.",
+  "tags": [
+    "privacy",
+    "intellectual property",
+    "online speech",
+    "liability",
+    "regulation",
+    "technology law",
+    "internet law",
+    "privacy law",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "technology law",
+    "internet law",
+    "privacy law",
+    "intellectual property"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pevafi.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c59d",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pevafi.app",
+    "appleId": "6852360823"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pevafi.app"
+  },
+  "developer": "EqualInformation"
+}

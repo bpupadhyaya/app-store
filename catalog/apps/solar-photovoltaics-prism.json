@@ -1,0 +1,46 @@
+{
+  "slug": "solar-photovoltaics-prism",
+  "name": "Solar Photovoltaics: Prism",
+  "subtitle": "From sunlight to electricity",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Solar Photovoltaics: p-n junctions, absorption and efficiency limits, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Solar Photovoltaics follows the ideas that matter most in solar Photovoltaics at graduate level: p-n junctions, absorption and efficiency limits, and later cell types and module design.\n\nChoose your path through Solar Photovoltaics. Classical lays the topics out in syllabus order, from p-n junctions to cell types; Real-World presents them as situations you might meet in practice, such as a decision involving absorption.\n\nShort adaptive quizzes notice where you are unsure, perhaps on absorption, and steer you to the right material next. Every answer in Solar Photovoltaics comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "solar cells",
+    "photovoltaics",
+    "pv",
+    "semiconductors",
+    "renewable energy",
+    "solar photovoltaics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Solar Cells",
+    "Photovoltaic Fundamentals",
+    "Solar Energy Devices"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-segekim.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3b25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.segekim.app",
+    "appleId": "6852311939"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.segekim.app"
+  },
+  "developer": "EqualInformation"
+}

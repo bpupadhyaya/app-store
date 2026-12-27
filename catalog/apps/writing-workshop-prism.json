@@ -1,0 +1,45 @@
+{
+  "slug": "writing-workshop-prism",
+  "name": "Writing Workshop: Prism",
+  "subtitle": "Practice and feedback",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Build writing skills through practice, feedback and revision, with adaptive exercises and clear explanations.",
+  "longDescription": "A workshop makes writing a habit. You draft, share, receive feedback and revise, focusing on clarity, structure and voice.\n\nWork through drafting, feedback and revision the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. You act as a peer reviewer giving three useful comments on a draft.\n\nQuizzes adapt as you answer: miss a question on feedback and you get a clear explanation and more practice there before moving on from drafting. Writing Workshop is pitched at undergraduate level.",
+  "tags": [
+    "writing",
+    "workshop",
+    "revision",
+    "feedback",
+    "composition",
+    "drafting",
+    "clarity",
+    "voice"
+  ],
+  "aliases": [
+    "writing practice",
+    "peer review writing",
+    "composition workshop"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ditobi.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3fd628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ditobi.app",
+    "appleId": "6852552972"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ditobi.app"
+  },
+  "developer": "EqualInformation"
+}

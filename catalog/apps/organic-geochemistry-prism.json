@@ -1,0 +1,49 @@
+{
+  "slug": "organic-geochemistry-prism",
+  "name": "Organic Geochemistry: Prism",
+  "subtitle": "Molecules as records",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how organic molecules from living things are preserved in sediments and what they reveal about past life and environments.",
+  "longDescription": "Study how organic molecules from living things are preserved in sediments and what they reveal about past life and environments. The sequence takes in biomarkers, kerogen and oil, isotopic signatures, sediment records and analytical methods.\n\nClassical view lays the material out the way a textbook would, with biomarkers first and analytical methods later, and it checks your understanding with quizzes that explain each answer in detail. Prefer practice first? The Real-World view gives you jobs to do, such as how to use a molecular fingerprint to say what type of organism contributed to a sample.\n\nQuizzes along the way measure what you know about organic geochemistry, then the app points you to the next topics and extra practice where you are weakest. The content is aimed at graduate level study of organic geochemistry, from biomarkers onward.",
+  "tags": [
+    "biomarkers",
+    "kerogen and oil",
+    "isotopic signatures",
+    "sediment records",
+    "analytical methods",
+    "organic geochemistry",
+    "petroleum geochemistry",
+    "sedimentary organic matter",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "organic geochemistry",
+    "biomarkers",
+    "petroleum geochemistry",
+    "sedimentary organic matter"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gunolex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#99c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gunolex.app",
+    "appleId": "6852347893"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gunolex.app"
+  },
+  "developer": "EqualInformation"
+}

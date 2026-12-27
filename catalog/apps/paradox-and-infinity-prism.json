@@ -1,0 +1,47 @@
+{
+  "slug": "paradox-and-infinity-prism",
+  "name": "Paradox and Infinity: Prism",
+  "subtitle": "Strange loops and endless sets",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Wrestle with paradoxes and the infinite: Zeno, Cantor, liar sentences and what they reveal about reasoning.",
+  "longDescription": "Wrestle with paradoxes and the infinite: Zeno, Cantor, liar sentences and what they reveal about reasoning. It is designed for the undergraduate level, and it quietly fills gaps in earlier material needed for sets in Paradox and Infinity.\n\nAlong the way you will meet Zeno's paradoxes, Cantor's diagonal argument, liar paradox and sets.\n\nTwo ways to study logic and infinity: a Classical sequence that mirrors how the subject is usually taught, and a Real-World sequence built around applied problems. Quizzes adapt to your answers, and detailed explanations show the reasoning behind Cantor's diagonal argument and the rest.",
+  "tags": [
+    "paradox",
+    "infinity",
+    "logic",
+    "set theory",
+    "cantor",
+    "zeno",
+    "philosophy of mathematics",
+    "puzzles",
+    "logic and infinity",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Paradoxes",
+    "Philosophy of Infinity",
+    "Logic and Paradox"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zizefi.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30a0",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zizefi.app",
+    "appleId": "6852511073"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zizefi.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "pervasive-computing-prism",
+  "name": "Pervasive Computing: Prism",
+  "subtitle": "Computing everywhere",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Pervasive Computing: sensors, context awareness and wearables, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Learn pervasive Computing by doing. In Pervasive Computing you move from sensors to context awareness, then take on wearables, energy limits and privacy.\n\nThe Classical view follows the usual textbook order, so sensors comes before wearables. The Real-World view turns the same material into practical problems in which context awareness must be applied, not just recited.\n\nQuestions get easier or harder depending on how you do on wearables, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "pervasive computing",
+    "ubiquitous computing",
+    "wearables",
+    "sensors",
+    "context-aware",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Ubiquitous Computing",
+    "Pervasive Systems",
+    "Internet of Things"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-budufin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25a1c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.budufin.app",
+    "appleId": "6852327314"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.budufin.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "scientific-estimation-prism",
+  "name": "Scientific Estimation: Prism",
+  "subtitle": "The art of estimation",
+  "categories": [
+    "physics",
+    "education-teaching",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to estimate with simple reasoning, with adaptive quizzes on order of magnitude, scaling and approximation.",
+  "longDescription": "Good scientists can estimate quickly before computing precisely. You practice orders of magnitude, dimensional analysis, scaling and sanity checks.\n\nIn the Classical view you take orders of magnitude, dimensional analysis and scaling in a clear textbook order. The Real-World view recasts orders of magnitude and scaling as practical problems. You act as an engineer estimating how much power a city uses with only a few known numbers.\n\nThe app watches how you do on orders of magnitude, dimensional analysis and scaling and adjusts the next questions, always explaining the answer in full. Back-of-Envelope Science is pitched at undergraduate level.",
+  "tags": [
+    "estimation",
+    "order of magnitude",
+    "dimensional analysis",
+    "approximation",
+    "scaling",
+    "fermi problems",
+    "physics",
+    "problem solving"
+  ],
+  "aliases": [
+    "art of insight in science",
+    "fermi estimation",
+    "back of the envelope"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-katugur.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d6c3",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.katugur.app",
+    "appleId": "6852562906"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.katugur.app"
+  },
+  "developer": "EqualInformation"
+}

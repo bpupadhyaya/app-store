@@ -1,0 +1,46 @@
+{
+  "slug": "quantitative-physiology-prism",
+  "name": "Quantitative Physiology: Prism",
+  "subtitle": "Cells and tissues in numbers",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Quantitative Physiology: membrane potentials, ion channels and transport, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "This app explores membrane potentials and what comes after it: transport, cell signalling and mathematical models. It is written for undergraduate level study of quantitative physiology.\n\nPrefer theory first in Quantitative Physiology? The Classical view builds up from membrane potentials. Prefer problems first in Quantitative Physiology? The Real-World view poses realistic tasks involving ion channels and cell signalling and lets the theory follow.\n\nAfter each quiz the app adjusts what you see: more work on transport if that area is shaky, a move forward if it is solid. In Quantitative Physiology, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "physiology",
+    "biophysics",
+    "ion channels",
+    "membrane potential",
+    "mathematical modeling",
+    "quantitative physiology",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Cellular Physiology",
+    "Quantitative Cell Physiology",
+    "Biological Systems Modeling"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vuzitux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9d25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vuzitux.app",
+    "appleId": "6852320324"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vuzitux.app"
+  },
+  "developer": "EqualInformation"
+}

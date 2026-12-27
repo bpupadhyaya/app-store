@@ -1,0 +1,46 @@
+{
+  "slug": "probabilistic-methods-prism",
+  "name": "Probabilistic Methods: Prism",
+  "subtitle": "Proofs by chance",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "See how randomness proves that objects exist, using expectation, concentration inequalities and the Lovasz local lemma.",
+  "longDescription": "See how randomness proves that objects exist, using expectation, concentration inequalities and the Lovasz local lemma. This app suits learners at both levels: newcomers can build up steadily toward random graphs in Probabilistic Methods, while advanced learners can jump ahead.\n\nThe syllabus of ideas runs through first moment, concentration, Lovasz local lemma and random graphs.\n\nEach quiz question on first moment is followed by a worked explanation, and the app notices which ideas in probabilistic Methods are still shaky so it can serve more of exactly those. Choose Classical for a steady syllabus order or Real-World for practical scenarios involving concentration.",
+  "tags": [
+    "probabilistic method",
+    "random graphs",
+    "combinatorics",
+    "concentration inequalities",
+    "discrete mathematics",
+    "probability",
+    "extremal",
+    "probabilistic methods",
+    "undergraduate and graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Probabilistic Combinatorics",
+    "Random Methods",
+    "The Probabilistic Method"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kagoven.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3068ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kagoven.app",
+    "appleId": "6852380893"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kagoven.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "solid-mechanics-prism",
+  "name": "Solid Mechanics: Prism",
+  "subtitle": "Stress, strain and failure",
+  "categories": [
+    "materials-science",
+    "education"
+  ],
+  "shortDescription": "Mechanics of Materials: elasticity, plasticity and fracture, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "Learn mechanics of materials by doing. In Solid Mechanics you move from elasticity to plasticity, then take on fracture, beams and material properties.\n\nClassical keeps things in clear teaching order, with elasticity early and beams later. Real-World reframes the same content as jobs and problems, so you meet fracture as it would arise on the ground.\n\nFrequent checks in Solid Mechanics keep you honest. If you need another pass at elasticity, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "mechanics of materials",
+    "elasticity",
+    "plasticity",
+    "fracture",
+    "beams",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Strength of Materials",
+    "Materials Mechanics Basics",
+    "Mechanics of Deformable Bodies"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pakunox.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4325c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pakunox.app",
+    "appleId": "6852313951"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pakunox.app"
+  },
+  "developer": "EqualInformation"
+}

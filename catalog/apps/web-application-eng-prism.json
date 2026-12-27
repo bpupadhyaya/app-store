@@ -1,0 +1,46 @@
+{
+  "slug": "web-application-eng-prism",
+  "name": "Web Application Eng: Prism",
+  "subtitle": "Building web apps",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Web Application Engineering: HTTP, HTML and CSS and JavaScript, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Learn web application engineering by doing. In Web Application Eng you move from HTTP to HTML and CSS, then take on JavaScript, databases and deployment.\n\nWeb Application Eng: two views, one subject. In Classical you study HTTP and HTML and CSS unit by unit; in Real-World you tackle tasks that involve JavaScript, starting with the areas where you are weakest.\n\nAfter each quiz the app adjusts what you see: more work on JavaScript if that area is shaky, a move forward if it is solid. In Web Application Eng, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "web development",
+    "javascript",
+    "html css",
+    "databases",
+    "http",
+    "web application engineering",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Web Apps",
+    "Software Engineering for Web Applications",
+    "Full-Stack Web"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-talivux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c525a3",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.talivux.app",
+    "appleId": "6852321914"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.talivux.app"
+  },
+  "developer": "EqualInformation"
+}

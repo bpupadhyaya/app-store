@@ -1,0 +1,50 @@
+{
+  "slug": "systems-neuro-lab-prism",
+  "name": "Systems Neuro Lab: Prism",
+  "subtitle": "From experiment to circuit",
+  "categories": [
+    "neuroscience",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how Systems neuroscience experiments are designed and analyzed, from recording spikes to interpreting tuning and population activity.",
+  "longDescription": "Learn how Systems neuroscience experiments are designed and analyzed, from recording spikes to interpreting tuning and population activity. Core ideas include extracellular recording, spike sorting, tuning curves, population coding and experimental controls.\n\nThe Classical view follows a syllabus-style order, so extracellular recording comes before spike sorting, and each unit ends with quiz questions that explain every answer. Switch to the Real-World view and the concepts show up as situations to solve, one of which asks you to analyze a set of recordings to find which stimulus a neuron prefers.\n\nPractice questions on Systems neuroscience lab adjust to your performance, so time goes where it helps most. Written for undergraduate level work in Systems neuroscience lab, starting with extracellular recording.",
+  "tags": [
+    "extracellular recording",
+    "spike sorting",
+    "tuning curves",
+    "population coding",
+    "experimental controls",
+    "systems neuroscience lab",
+    "systems neuroscience",
+    "neural recording",
+    "laboratory methods",
+    "spike analysis",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "systems neuroscience",
+    "neural recording",
+    "laboratory methods",
+    "spike analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vegotux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c56325",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vegotux.app",
+    "appleId": "6852332946"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vegotux.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "nuclear-systems-design-prism",
+  "name": "Nuclear Systems Design: Prism",
+  "subtitle": "Design a nuclear system",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise team design of a nuclear system, balancing neutronics, heat removal, materials, cost and safety.",
+  "longDescription": "Practise team design of a nuclear system, balancing neutronics, heat removal, materials, cost and safety. Content sits at the undergraduate level, with prerequisites for trade-offs in Nuclear Systems Design are revisited when you need them.\n\nExpect to spend time on design requirements and core layout, then move on to heat removal and trade-offs.\n\nSwitch between the Classical view, which follows a textbook-style order through nuclear Systems design (design requirements, trade-offs and more), and the Real-World view, which poses problems the way they turn up in practice. Short adaptive quizzes on design requirements adjust what comes next, and every answer comes with a full explanation.",
+  "tags": [
+    "nuclear design",
+    "reactor design",
+    "systems engineering",
+    "thermal hydraulics",
+    "neutronics",
+    "safety",
+    "nuclear power",
+    "nuclear systems design",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Reactor Design Project",
+    "Nuclear Design",
+    "Power System Design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bededum.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30cea5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bededum.app",
+    "appleId": "6852508898"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bededum.app"
+  },
+  "developer": "EqualInformation"
+}

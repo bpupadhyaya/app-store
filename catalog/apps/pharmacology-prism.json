@@ -1,0 +1,47 @@
+{
+  "slug": "pharmacology-prism",
+  "name": "Pharmacology: Prism",
+  "subtitle": "How drugs act in the body",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Understand drug targets, receptors, absorption and metabolism, and how dose and timing shape effect and side effects.",
+  "longDescription": "Understand drug targets, receptors, absorption and metabolism, and how dose and timing shape effect and side effects. It is designed for the undergraduate level, and it quietly fills gaps in earlier material needed for drug metabolism in Pharmacology.\n\nAlong the way you will meet receptors, pharmacokinetics, dose-response and drug metabolism.\n\nLearn pharmacology in the Classical view for clear structure, or in the Real-World view when you want to see how receptors gets used outside the classroom. Frequent adaptive quizzes on pharmacokinetics and drug metabolism, with full explanations, keep you moving forward.",
+  "tags": [
+    "pharmacology",
+    "drugs",
+    "pharmacokinetics",
+    "pharmacodynamics",
+    "receptors",
+    "dose response",
+    "medicine",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Pharmacodynamics",
+    "Drug Action",
+    "Pharmacokinetics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kasonix.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#bf30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kasonix.app",
+    "appleId": "6852507215"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kasonix.app"
+  },
+  "developer": "EqualInformation"
+}

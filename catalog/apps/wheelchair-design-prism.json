@@ -1,0 +1,46 @@
+{
+  "slug": "wheelchair-design-prism",
+  "name": "Wheelchair Design: Prism",
+  "subtitle": "Mobility for low-resource use",
+  "categories": [
+    "arts-design",
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how wheelchairs are designed for rough terrain and low-resource settings, with adaptive quizzes on mechanics and users.",
+  "longDescription": "A good Wheelchair fits its rider and its surroundings. You study frames, wheels, ergonomics and how to repair and build locally.\n\nClassical view: a syllabus-style path through frames, ergonomics and repairability. Real-World view: ergonomics and frames as tasks you might face in practice. You act as a mechanical designer adjusting a frame so a chair handles dirt roads and fits through doorways.\n\nQuizzes adapt as you answer: miss a question on ergonomics and you get a clear explanation and more practice there before moving on from frames. Wheelchair Design is pitched at undergraduate level.",
+  "tags": [
+    "wheelchair design",
+    "assistive technology",
+    "mechanical design",
+    "ergonomics",
+    "disability",
+    "low-resource design",
+    "engineering",
+    "mobility"
+  ],
+  "aliases": [
+    "wheelchair design for developing countries",
+    "assistive devices",
+    "mobility device design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ragulex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d6b7",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ragulex.app",
+    "appleId": "6852548561"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ragulex.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "rhetoric-prism",
+  "name": "Rhetoric: Prism",
+  "subtitle": "The art of persuasion",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn classical and modern rhetoric, from persuasion to figures of speech, with adaptive quizzes.",
+  "longDescription": "Rhetoric has been studied since antiquity as the art of effective speech and writing. You learn appeals, figures and how to analyze real arguments.\n\nIn the Classical view you take appeals, figures of speech and argument in a clear textbook order. The Real-World view recasts appeals and argument as practical problems. You act as a debate coach analyzing a rival's speech for hidden weaknesses.\n\nEvery quiz item, from appeals to argument, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Rhetoric is pitched at undergraduate level.",
+  "tags": [
+    "rhetoric",
+    "persuasion",
+    "argument",
+    "figures of speech",
+    "speech",
+    "classical rhetoric",
+    "debate",
+    "communication"
+  ],
+  "aliases": [
+    "art of rhetoric",
+    "rhetorical studies",
+    "persuasive speaking"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kopumer.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5ed628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kopumer.app",
+    "appleId": "6852542198"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kopumer.app"
+  },
+  "developer": "EqualInformation"
+}

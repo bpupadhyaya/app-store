@@ -1,0 +1,50 @@
+{
+  "slug": "particle-physics-ii-prism",
+  "name": "Particle Physics II: Prism",
+  "subtitle": "Detectors, Standard Model",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how particle physicists measure and interpret collisions, with attention to symmetries, flavor and electroweak interactions.",
+  "longDescription": "Study how particle physicists measure and interpret collisions, with attention to symmetries, flavor and electroweak interactions. The sequence takes in Lorentz invariants and kinematics, electroweak theory, flavor mixing, CP violation and collider observables.\n\nClassical view lays the material out the way a textbook would, with Lorentz invariants and kinematics first and collider observables later, and it checks your understanding with quizzes that explain each answer in detail. Prefer practice first? The Real-World view gives you jobs to do, such as how to use energy and momentum conservation to identify the unseen particle in a collision.\n\nQuizzes along the way measure what you know about particle physics, then the app points you to the next topics and extra practice where you are weakest. Suited to graduate level study of particle physics, with explanations that start from first principles in Lorentz invariants and kinematics.",
+  "tags": [
+    "lorentz invariants and kinematics",
+    "electroweak theory",
+    "flavor mixing",
+    "cp violation",
+    "collider observables",
+    "particle physics",
+    "high energy physics",
+    "standard model",
+    "particle detectors",
+    "electroweak",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "high energy physics",
+    "standard model",
+    "particle detectors",
+    "electroweak"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fotole.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52529",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fotole.app",
+    "appleId": "6852331089"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fotole.app"
+  },
+  "developer": "EqualInformation"
+}

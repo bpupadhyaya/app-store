@@ -1,0 +1,50 @@
+{
+  "slug": "process-control-prism",
+  "name": "Process Control: Prism",
+  "subtitle": "Keeping plants on target",
+  "categories": [
+    "chemical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how feedback and feedforward control keep chemical processes steady, from transfer functions to PID tuning.",
+  "longDescription": "Learn how feedback and feedforward control keep chemical processes steady, from transfer functions to PID tuning. Along the way the material covers transfer functions, feedback loops, PID tuning, stability analysis and frequency response.\n\nThe Classical view is the ordered route, so transfer functions is where you begin and frequency response is where you end up, with explained quiz answers throughout. With the Real-World view you learn by doing, for instance when you tune a controller so a tank's temperature settles quickly without overshooting.\n\nAs you answer questions on process control, the app notes where you slip and shapes your next steps around those weak spots. Suited to undergraduate level study of process control, with explanations that start from first principles in transfer functions.",
+  "tags": [
+    "transfer functions",
+    "feedback loops",
+    "pid tuning",
+    "stability analysis",
+    "frequency response",
+    "process control",
+    "pid control",
+    "control systems",
+    "chemical process dynamics",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "process control",
+    "pid control",
+    "control systems",
+    "chemical process dynamics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-salunul.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a2c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.salunul.app",
+    "appleId": "6852335945"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.salunul.app"
+  },
+  "developer": "EqualInformation"
+}

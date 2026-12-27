@@ -1,0 +1,50 @@
+{
+  "slug": "separation-processes-prism",
+  "name": "Separation Processes: Prism",
+  "subtitle": "Purifying mixtures",
+  "categories": [
+    "chemical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study the methods chemical engineers use to separate mixtures, including distillation, extraction, absorption and membranes.",
+  "longDescription": "Study the methods chemical engineers use to separate mixtures, including distillation, extraction, absorption and membranes. The sequence takes in vapor-liquid equilibrium, distillation columns, absorption and stripping, extraction and membrane separations.\n\nClassical view lays the material out the way a textbook would, with vapor-liquid equilibrium first and membrane separations later, and it checks your understanding with quizzes that explain each answer in detail. Prefer practice first? The Real-World view gives you jobs to do, such as how to find how many stages a column needs to reach a target purity.\n\nQuizzes along the way measure what you know about separation Processes, then the app points you to the next topics and extra practice where you are weakest. Suited to undergraduate level study of separation Processes, with explanations that start from first principles in vapor-liquid equilibrium.",
+  "tags": [
+    "vapor-liquid equilibrium",
+    "distillation columns",
+    "absorption and stripping",
+    "extraction",
+    "membrane separations",
+    "separation processes",
+    "distillation",
+    "mass transfer",
+    "unit operations",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "separation processes",
+    "distillation",
+    "mass transfer",
+    "unit operations"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vozubar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c5bf",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vozubar.app",
+    "appleId": "6852335371"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vozubar.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "welding-and-joining-prism",
+  "name": "Welding and Joining: Prism",
+  "subtitle": "Joining metals and more",
+  "categories": [
+    "materials-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Welding and Joining: arc and laser welding, heat-affected zones and residual stress, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Start with arc and laser welding and keep going until you are comfortable with brazing. Welding and Joining covers welding and joining at graduate level, one practical step at a time.\n\nThe Classical view follows the usual textbook order, so arc and laser welding comes before residual stress. The Real-World view turns the same material into practical problems in which heat-affected zones must be applied, not just recited.\n\nShort adaptive quizzes notice where you are unsure, perhaps on heat-affected zones, and steer you to the right material next. Every answer in Welding and Joining comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "welding",
+    "joining",
+    "residual stress",
+    "brazing",
+    "metallurgy",
+    "welding and joining",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Welding Processes",
+    "Joining Technology",
+    "Welding Metallurgy"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fogakam.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#85c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fogakam.app",
+    "appleId": "6852314427"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fogakam.app"
+  },
+  "developer": "EqualInformation"
+}

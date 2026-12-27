@@ -1,0 +1,47 @@
+{
+  "slug": "soil-behavior-prism",
+  "name": "Soil Behavior: Prism",
+  "subtitle": "How soils really behave",
+  "categories": [
+    "earth-environment",
+    "civil-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Soil Behavior: effective stress, consolidation and shear strength, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Soil Behavior is a hands-on way to study soil behavior at graduate level. You work through effective stress, consolidation and shear strength, then build on that with permeability and critical state.\n\nThe Classical view follows the usual textbook order, so effective stress comes before shear strength. The Real-World view turns the same material into practical problems in which consolidation must be applied, not just recited.\n\nAfter each quiz the app adjusts what you see: more work on shear strength if that area is shaky, a move forward if it is solid. In Soil Behavior, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "soil mechanics",
+    "effective stress",
+    "consolidation",
+    "shear strength",
+    "geotechnical",
+    "soil behavior",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Soil Mechanics",
+    "Geotechnical Behavior",
+    "Behavior of Soils"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-votuzon.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7625c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.votuzon.app",
+    "appleId": "6852306888"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.votuzon.app"
+  },
+  "developer": "EqualInformation"
+}

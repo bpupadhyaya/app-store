@@ -1,0 +1,45 @@
+{
+  "slug": "tennis-prism",
+  "name": "Tennis: Prism",
+  "subtitle": "Learn the game",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn tennis fundamentals, from strokes and footwork to scoring and strategy, with adaptive quizzes.",
+  "longDescription": "Tennis combines technique, movement and tactics. You study grips, groundstrokes, serves, scoring rules and how to build points.\n\nClassical view: a syllabus-style path through strokes, footwork and scoring. Real-World view: footwork and strokes as tasks you might face in practice. You act as a coach analyzing a rally and choosing where to hit the next ball.\n\nQuizzes adapt as you answer: miss a question on footwork and you get a clear explanation and more practice there before moving on from strokes. Tennis is pitched at undergraduate level.",
+  "tags": [
+    "tennis",
+    "sports",
+    "strokes",
+    "serve",
+    "footwork",
+    "scoring",
+    "tactics",
+    "fitness"
+  ],
+  "aliases": [
+    "learn tennis",
+    "tennis basics",
+    "tennis lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gonefon.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d646",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gonefon.app",
+    "appleId": "6852557874"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gonefon.app"
+  },
+  "developer": "EqualInformation"
+}

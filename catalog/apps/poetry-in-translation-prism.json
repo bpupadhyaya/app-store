@@ -1,0 +1,46 @@
+{
+  "slug": "poetry-in-translation-prism",
+  "name": "Poetry in Translation: Prism",
+  "subtitle": "Reading across languages",
+  "categories": [
+    "languages-linguistics",
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Read translated poetry and study how translators choose, with adaptive quizzes on meaning, sound and fidelity.",
+  "longDescription": "Translating a poem means deciding what to keep: sound, meaning or form. You compare several versions of the same poem and discuss the choices.\n\nIn the Classical view you take fidelity, sound and form in a clear textbook order. The Real-World view recasts fidelity and form as practical problems. You act as a translator choosing between a literal line and a more musical one.\n\nShort adaptive quizzes on fidelity and sound give a full explanation after every answer, then point you to what to study next. Poetry in Translation is pitched at undergraduate level.",
+  "tags": [
+    "poetry translation",
+    "translation studies",
+    "world poetry",
+    "comparative literature",
+    "poems",
+    "language",
+    "literary translation",
+    "reading"
+  ],
+  "aliases": [
+    "translated poetry",
+    "poetry translation studies",
+    "translating poems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ralaku.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d62896",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ralaku.app",
+    "appleId": "6852552204"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ralaku.app"
+  },
+  "developer": "EqualInformation"
+}

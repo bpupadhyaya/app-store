@@ -1,0 +1,46 @@
+{
+  "slug": "quantum-physics-i-prism",
+  "name": "Quantum Physics I: Prism",
+  "subtitle": "Starting quantum physics",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Quantum Physics I: wave-particle duality, wavefunctions and Schrodinger equation, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "If you want to really understand wave-particle duality, Quantum Physics I lets you practise it rather than just read about it. Along the way you meet potential wells and uncertainty.\n\nPrefer theory first in Quantum Physics I? The Classical view builds up from wave-particle duality. Prefer problems first in Quantum Physics I? The Real-World view poses realistic tasks involving wavefunctions and potential wells and lets the theory follow.\n\nAdaptive quizzes follow your progress through wavefunctions and potential wells, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "quantum physics",
+    "schrodinger",
+    "wave function",
+    "uncertainty principle",
+    "potential well",
+    "quantum physics i",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Quantum Mechanics I",
+    "Intro Quantum Physics",
+    "Quantum Basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tobatem.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c565",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tobatem.app",
+    "appleId": "6852329551"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tobatem.app"
+  },
+  "developer": "EqualInformation"
+}

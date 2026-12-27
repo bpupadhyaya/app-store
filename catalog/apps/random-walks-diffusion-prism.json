@@ -1,0 +1,46 @@
+{
+  "slug": "random-walks-diffusion-prism",
+  "name": "Random Walks Diffusion: Prism",
+  "subtitle": "Wandering particles, spreading",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "shortDescription": "Model how things spread: random Walks, Brownian motion and the diffusion equation across physics, biology and finance.",
+  "longDescription": "Model how things spread: random Walks, Brownian motion and the diffusion equation across physics, biology and finance. Written for learners at both levels, the path through first passage in Random Walks Diffusion starts gently and goes as far as you want to take it.\n\nAlong the way you will meet random Walks, Brownian motion, diffusion equation and first passage.\n\nThe app learns from each answer you give in diffusion, steering you to the next best question about random Walks or Brownian motion and explaining the reasoning in full. Classical view for the usual order of diffusion (first passage included), Real-World view for applied problems; the choice is yours.",
+  "tags": [
+    "diffusion",
+    "random walks",
+    "brownian motion",
+    "stochastic processes",
+    "heat equation",
+    "transport",
+    "statistical physics",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Random Walks",
+    "Brownian Motion",
+    "Transport and Diffusion"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sufuton.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8330ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sufuton.app",
+    "appleId": "6852381938"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sufuton.app"
+  },
+  "developer": "EqualInformation"
+}
