@@ -123,14 +123,19 @@ def f_brain():
 def f_building():
     cube((0, 0, -.1), (2.2, 1.4, .2), M('white', 'ceramic'), bevel=.05); cube((0, 0, -.28), (2.4, 1.6, .16), M('silver', 'ceramic'), bevel=.04)
     for i in range(5): cyl((-.9 + i * .45, 0, .75), .15, 1.5, M('white', 'ceramic'), verts=48)
-    cube((0, 0, 1.65), (2.2, 1.3, .18), M('blue'), bevel=.05); cone((0, 0, 2.05), .95, .0, .6, M('blue'), (PI / 2, 0, 0), 3); sph((0, -.68, 2.0), .12, M('coral'))
+    cube((0, 0, 1.65), (2.3, 1.4, .18), M('blue'), bevel=.05); cone((0, 0, 2.05), 1.45, .0, .7, M('blue'), (0, 0, PI / 4), 4); sph((0, 0, 2.5), .13, M('coral'))
 def f_planet():
     sph((0, 0, 0), .85, M('violet')); sph((.3, -.3, .0), .86, M('teal', 'tint'), (1, 1, 1))
     tor((0, 0, 0), 1.5, .13, M('sky', 'tint'), (.35, .0, 0)); tor((0, 0, 0), 1.2, .05, M('white', 'ceramic'), (.35, 0, 0)); sph((1.3, -.6, .9), .22, M('coral')); sph((-1.2, .5, .7), .1, M('white', 'ceramic'))
 def f_leaf():
-    for i, (rot, c, sc) in enumerate([(-.5, 'green', 1.0), (.5, 'teal', .85), (0, 'green', 1.2)]):
-        o = sph((.5 * math.sin(rot), 0, .6), .8, M(c), (.45, .09, 1.0)); o.rotation_euler = (0, rot, 0); o.scale = (.45 * sc, .1, sc)
-    tube([(0, 0, -.5), (0, 0, .3)], .05, M('white', 'ceramic')); sph((.8, .5, .2), .2, M('sky', 'glass'), (.7, .7, 1.2))
+    def lf(loc, rot, sc, c):
+        a = cone((0, 0, 0), .5, .0, .8, M(c)); b = cone((0, 0, 0), .5, .0, .8, M(c), (PI, 0, 0))
+        a.location = (0, 0, .4); b.location = (0, 0, -.4)
+        for o in (a, b): o.scale = (1, .22, 1)
+        em = bpy.data.objects.new('lf', None); bpy.context.collection.objects.link(em); em.location = loc; em.rotation_euler = rot; em.scale = (sc, sc, sc)
+        for o in (a, b): o.parent = em
+    lf((0, 0, .9), (0, 0, 0), 1.5, 'green'); lf((-.5, 0, .35), (0, -.9, 0), 1.0, 'teal'); lf((.5, 0, .45), (0, .9, 0), 1.15, 'green')
+    tube([(0, 0, -.6), (0, 0, .2)], .06, M('white', 'ceramic')); sph((.75, -.4, -.2), .16, M('sky', 'glass'), (.7, .7, 1.2)); sph((0, 0, -.7), .5, M('coral', 'ceramic'), (1.2, 1.2, .5))
 def f_music():
     for x, z in [(-.6, -.5), (.6, -.8)]: sph((x, 0, z), .34, M('blue'), (1.2, .8, .8)); cyl((x + .36, 0, z + .95), .06, 1.8, M('white', 'ceramic'))
     cube((.0, 0, .75), (1.5, .14, .26), M('coral'), (0, -.2, 0), .05); sph((.3, -.5, .9), .15, M('teal'))
@@ -160,26 +165,28 @@ def f_pendulum():
     for i, x in enumerate((-.8, -.4, 0, .4)): tube([(x, 0, 1.7), (x, 0, .2)], .012, M('white', 'ceramic')); sph((x, 0, .1), .2, M('silver', 'metal'))
     tube([(.8, 0, 1.7), (1.55, 0, .75)], .012, M('white', 'ceramic')); sph((1.62, 0, .68), .2, M('coral'))
 def f_heart():
-    for s in (-1, 1): sph((s * .42, 0, .3), .55, M('coral'), (1, .9, 1)); 
-    cone((0, 0, -.2), .85, .02, 1.3, M('coral'), (PI, 0, 0)); tube([(-1.2, -.6, .15), (-.6, -.6, .15), (-.3, -.6, .6), (0, -.6, -.3), (.3, -.6, .4), (1.2, -.6, .15)], .05, M('white', 'ceramic'))
+    cube((0, 0, 0), (1.05, .9, 1.05), M('coral'), (0, PI / 4, 0), .12)
+    for sx in (-1, 1): sph((sx * .37, 0, .37), .52, M('coral'), (1, .87, 1))
+    tube([(-1.5, -.7, -.1), (-.8, -.7, -.1), (-.5, -.7, .55), (-.1, -.7, -.5), (.25, -.7, .35), (.5, -.7, -.1), (1.5, -.7, -.1)], .05, M('white', 'ceramic')); sph((1.45, -.7, -.1), .11, M('teal'))
 def f_coins():
     for i in range(4): cyl((0, 0, i * .2), .85, .16, M('blue'), bevel=.04); tor((0, 0, i * .2 + .09), .6, .015, M('white', 'ceramic'))
     cyl((1.1, .2, .1), .6, .13, M('teal'), (0, .5, 0)); cyl((-1.1, .3, .12), .5, .12, M('coral'), (0, -.4, 0)); sph((0, 0, 1.2), .2, M('white', 'ceramic'))
 def f_pie():
-    cyl((0, 0, 0), 1.0, .35, M('blue'), bevel=.05); 
-    cone((.15, -.15, .0), .0, 1.0, .35, M('coral'), (0, 0, 0), 3); cyl((.35, -.3, .15), .85, .38, M('teal'), verts=3); cyl((0, 0, -.3), 1.1, .12, M('white', 'ceramic'))
+    for a0, a1, c in [(0, 2.2, 'blue'), (2.36, 3.9, 'coral'), (4.06, 5.5, 'teal'), (5.66, 6.12, 'violet')]: tube(ring_pts(.9, 26, 0, a0, a1), .3, M(c))
+    cyl((0, 0, -.05), .55, .18, M('white', 'ceramic')); sph((1.5, -.3, .4), .2, M('sky', 'glass'))
 def f_matrix():
     for i in range(3):
         for j in range(3): cube((-.75 + j * .75, 0, .75 - i * .75), (.58, .58, .58), M(['blue', 'violet', 'teal', 'coral', 'sky'][(i * 3 + j) % 5]), bevel=.1)
     tube([(-1.45, 0, 1.4), (-1.65, 0, 1.4), (-1.65, 0, -1.4), (-1.45, 0, -1.4)], .06, M('silver', 'metal'), smooth=False); tube([(1.45, 0, 1.4), (1.65, 0, 1.4), (1.65, 0, -1.4), (1.45, 0, -1.4)], .06, M('silver', 'metal'), smooth=False)
 def f_geometry():
-    cone((0, 0, 0), .0, 1.0, 1.4, M('blue'), (0, 0, 0), 3); cube((1.2, .3, -.3), (.8, .8, .8), M('coral'), (0, 0, .5), .1); sph((-1.2, -.2, -.3), .5, M('teal')); tor((0, 0, 0), 1.7, .03, M('white', 'ceramic'), (PI / 2.3, 0, 0))
+    cone((-.7, 0, 0), .8, .0, 1.6, M('blue')); cube((.85, -.1, -.35), (.95, .95, .95), M('coral'), (0, 0, .5), .1); sph((.0, -.9, -.45), .5, M('teal')); tor((.8, -.1, .3), .45, .05, M('white', 'ceramic'), (PI / 2.5, 0, 0))
 def f_bulb():
     sph((0, 0, .5), .85, M('white', 'glass')); sph((0, 0, .5), .4, M('coral', 'glow'), (.7, .7, 1.2)); cyl((0, 0, -.5), .38, .3, M('silver', 'metal')); cyl((0, 0, -.8), .3, .22, M('blue')); sph((0, 0, -.98), .15, M('silver', 'metal'))
     for a in range(6): t = a * PI / 3 + .5; tube([(1.1 * math.cos(t), 0, .5 + 1.1 * math.sin(t)), (1.4 * math.cos(t), 0, .5 + 1.4 * math.sin(t))], .045, M('teal'))
 def f_speech():
-    sph((-.3, 0, .3), .95, M('blue'), (1.3, .55, .9)); cone((-.9, 0, -.5), .35, .0, .5, M('blue'), (PI, 0, .5)); sph((.7, .1, -.3), .72, M('coral'), (1.2, .5, .8))
-    for x in (-.7, -.3, .1): sph((x, -.35, .3), .1, M('white', 'ceramic'))
+    cube((-.35, 0, .35), (2.0, .55, 1.25), M('blue'), (0, 0, 0), .32); cone((-.95, 0, -.45), .35, .0, .6, M('blue'), (PI, 0, 0))
+    cube((.85, -.2, -.5), (1.3, .45, .85), M('coral'), (0, 0, 0), .25); cone((1.3, -.2, -1.05), .25, .0, .45, M('coral'), (PI, 0, 0))
+    for x in (-.9, -.35, .2): sph((x, -.34, .35), .14, M('white', 'ceramic'))
 def f_palette():
     cyl((0, 0, 0), 1.2, .22, M('white', 'ceramic'), verts=96, bevel=.05)
     for p, c in [((-.6, -.4, .2), 'coral'), ((.0, -.7, .2), 'blue'), ((.65, -.4, .2), 'green'), ((.7, .35, .2), 'violet')]: sph(p, .24, M(c), (1, 1, .8))
@@ -216,8 +223,8 @@ def f_clock():
     for i in range(12): t = i * PI / 6; cube((.88 * math.sin(t), -.16, .88 * math.cos(t)), (.07, .04, .16), M('navy'), (0, -t, 0), .01)
     cube((0, -.18, .25), (.08, .05, .5), M('coral'), bevel=.01); cube((.22, -.18, -.05), (.4, .05, .08), M('blue'), (0, -.4, 0), .01); sph((0, -.2, 0), .08, M('silver', 'metal'))
 def f_shield():
-    cyl((0, 0, 0), .95, .28, M('blue'), (PI / 2, 0, 0), bevel=.05); cone((0, 0, -.8), .95, .0, 1.0, M('blue'), (PI, 0, 0)); tor((0, -.0, 0), .75, .05, M('white', 'ceramic'), (PI / 2, 0, 0))
-    tube([(-.35, -.2, .0), (-.1, -.2, -.3), (.4, -.2, .4)], .09, M('white', 'ceramic'), smooth=False)
+    sph((0, 0, 0), 1.0, M('blue'), (1.0, .26, 1.18)); tor((0, -.05, 0), .8, .06, M('white', 'ceramic'), (PI / 2, 0, 0), ) if False else None
+    sph((0, -.04, 0), .86, M('sky', 'tint'), (1.0, .2, 1.05)); tube([(-.38, -.3, .0), (-.1, -.3, -.3), (.42, -.3, .38)], .12, M('white', 'ceramic'), smooth=False); sph((.9, -.2, .8), .13, M('coral'))
 def f_tree():
     cyl((0, 0, -.5), .16, 1.2, M('coral', 'ceramic'))
     for p, r, c in [((0, 0, .6), .75, 'green'), ((.5, 0, .3), .5, 'teal'), ((-.55, 0, .3), .5, 'green'), ((0, .2, 1.1), .45, 'teal')]: sph(p, r, M(c))
@@ -230,23 +237,27 @@ def f_calc():
     for i in range(3):
         for j in range(3): cube((-.4 + j * .4, -.17, .0 - i * .4), (.28, .08, .28), M(['coral', 'white', 'teal'][(i + j) % 3], 'ceramic'), bevel=.04)
 def f_people():
-    for x, c, s in [(-1.0, 'blue', .7), (0, 'coral', 1.0), (1.0, 'teal', .7)]:
-        sph((x, 0, .75 * s + .35), .38 * s, M('white', 'ceramic')); sph((x, 0, -.1), .75 * s, M(c), (1, .8, 1.0))
+    for x, c, sc in [(-1.1, 'blue', .75), (0, 'coral', 1.0), (1.1, 'teal', .75)]:
+        cone((x, 0, -.35 * sc + .35), .6 * sc, .32 * sc, 1.1 * sc, M(c)); sph((x, 0, .75 * sc + .45), .38 * sc, M('white', 'ceramic'))
 def f_map():
     for i, c in enumerate(['sky', 'teal', 'sky']): cube((-1.0 + i * 1.0, 0, 0), (.98, 1.9, .1), M(c, 'ceramic'), (0, 0, 0), .02)
     tube([(-1.2, -.6, .1), (-.4, .2, .1), (.4, -.4, .1), (1.1, .5, .1)], .04, M('coral'))
     sph((1.1, .5, .9), .3, M('coral')); cone((1.1, .5, .35), .22, 0, .6, M('coral'), (PI, 0, 0)); sph((1.1, .5, .95), .1, M('white', 'ceramic'))
 def f_dice():
-    cube((-.4, 0, .5), (1.2, 1.2, 1.2), M('white', 'ceramic'), (.2, .2, .5), .18)
-    for p in [(-.4, -.62, .5), (-.4, -.62, .95), (-.4, -.62, .05)]: sph(p, .09, M('coral'))
-    cube((1.0, -.3, .0), (.8, .8, .8), M('blue'), (0, 0, -.5), .14); sph((1.0, -.72, .05), .08, M('white', 'ceramic'))
+    cube((-.3, 0, .1), (1.4, 1.4, 1.4), M('white', 'ceramic'), (0, 0, 0), .16)
+    for x, z in [(-.3, .1), (-.75, -.35), (.15, .55), (-.75, .55), (.15, -.35)]: sph((x, -.71, z), .12, M('coral'), (1, .4, 1))
+    for x, y in [(-.6, -.35), (-.3, 0), (0, .35)]: sph((x, y, .81), .12, M('blue'), (1, 1, .4))
+    for y, z in [(-.3, -.3), (.3, .5)]: sph((.41, y, z), .12, M('teal'), (.4, 1, 1))
+    cube((1.3, -.2, -.35), (.8, .8, .8), M('blue'), (0, 0, .4), .12); sph((1.38, -.58, -.35), .1, M('white', 'ceramic'), (1, .5, 1))
 def f_chess():
     cyl((0, 0, -.9), .8, .2, M('blue'), bevel=.04); cone((0, 0, -.2), .6, .22, 1.2, M('blue')); cyl((0, 0, .45), .4, .1, M('blue'), bevel=.03); sph((0, 0, .9), .42, M('blue')); sph((.8, .5, .5), .25, M('coral'))
 def f_puzzle():
-    cube((-.4, 0, 0), (1.2, 1.2, .3), M('blue'), bevel=.07); sph((.3, 0, 0), .26, M('blue'), (1, 1, .55)); cube((.7, .2, .2), (1.2, 1.2, .3), M('coral'), (0, 0, -.3), .07); sph((-.2, .6, .0), .22, M('coral'), (1, 1, .55)); sph((1.3, -.2, .1), .28, M('teal'))
+    cube((-.75, 0, 0), (1.3, .4, 1.3), M('blue'), (0, 0, 0), .08); cyl((-.0, 0, 0), .24, .4, M('blue'), (PI / 2, 0, 0)); cyl((-.75, 0, .72), .24, .4, M('blue'), (PI / 2, 0, 0))
+    cube((.62, 0, -.2), (1.3, .4, 1.3), M('coral'), (0, 0, 0), .08); cyl((.62, 0, .52), .24, .4, M('coral'), (PI / 2, 0, 0)); cyl((1.27, 0, -.2), .24, .4, M('coral'), (PI / 2, 0, 0)); sph((1.5, -.6, 1.0), .2, M('teal'))
 def f_cards():
-    for i, (c, r) in enumerate([('blue', .35), ('violet', 0), ('coral', -.35)]): cube((-.2 + i * .5, 0, i * .08), (1.1, .06, 1.6), M(c), (0, 0, r), .06); 
-    sph((.8, -.1, .3), .22, M('white', 'ceramic'))
+    for rz, c, x in [(.55, 'coral', .45), (0, 'blue', 0), (-.55, 'violet', -.45)]:
+        cube((x, 0, .2), (1.0, .07, 1.45), M('white', 'ceramic'), (-.25, 0, rz), .06)
+        cube((x + .05 * rz, -.06, .2), (.36, .03, .36), M(c), (-.25, 0, rz + .785), .03)
 def f_pad():
     cube((0, 0, 0), (2.4, 1.3, .55), M('blue'), bevel=.25); sph((-.95, 0, -.1), .6, M('violet'), (1, 1.1, .7)); sph((.95, 0, -.1), .6, M('violet'), (1, 1.1, .7))
     cube((-.8, -.2, .3), (.5, .15, .14), M('white', 'ceramic'), bevel=.03); cube((-.8, -.2, .3), (.15, .5, .14), M('white', 'ceramic'), bevel=.03)
@@ -261,9 +272,9 @@ def f_ball():
 FAMS = {k[2:]: v for k, v in list(globals().items()) if k.startswith('f_')}
 # ---- scene ----
 def setup(wide):
-    s = bpy.context.scene; s.render.engine = 'CYCLES'; c = s.cycles; c.device = 'CPU'; c.samples = 56; c.use_denoising = True; c.max_bounces = 8; c.transmission_bounces = 6; c.glossy_bounces = 6; c.sample_clamp_indirect = 8
+    s = bpy.context.scene; s.render.engine = 'CYCLES'; c = s.cycles; c.device = 'CPU'; c.samples = 36 if wide else 48; c.use_denoising = True; c.max_bounces = 8; c.transmission_bounces = 6; c.glossy_bounces = 6; c.sample_clamp_indirect = 8
     s.render.threads_mode = 'FIXED'; s.render.threads = 2; s.render.film_transparent = True; s.render.image_settings.file_format = 'PNG'; s.render.image_settings.color_mode = 'RGBA'
-    s.render.resolution_x, s.render.resolution_y = (1280, 800) if wide else (480, 480); s.render.resolution_percentage = 100
+    s.render.resolution_x, s.render.resolution_y = (1100, 688) if wide else (448, 448); s.render.resolution_percentage = 100
     s.view_settings.view_transform = 'Standard'; s.view_settings.look = 'None'
     w = bpy.data.worlds.new('w'); w.use_nodes = True; w.node_tree.nodes['Background'].inputs[0].default_value = (.82, .88, 1, 1); w.node_tree.nodes['Background'].inputs[1].default_value = .22; s.world = w
     def area(loc, size, e, col, tgt=(0, 0, .3)):
@@ -306,7 +317,7 @@ def render(fam, wide):
         for c in o.bound_box:
             q = inv @ (o.matrix_world @ Vector(c)); xs.append(q.x); ys.append(q.y)
     cx, cy = (min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2; w, h = max(xs) - min(xs), max(ys) - min(ys)
-    asp = 1280 / 800 if wide else 1.0
+    asp = 1100 / 688 if wide else 1.0
     cam.ortho_scale = max(w, h * asp) * (1.14 if not wide else 1.10); cam.shift_x = cx / cam.ortho_scale; cam.shift_y = cy / cam.ortho_scale
     lo = min((o.matrix_world @ Vector(c)).z for o in objs for c in o.bound_box)
     ground.location.z = lo - .02

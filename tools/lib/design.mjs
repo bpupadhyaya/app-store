@@ -1,6 +1,6 @@
 // Marketing design layer: glossy 3D icon tiles and rich detail pages. Hooks into tools/build.mjs with small calls.
 // All art is a shared pre-rendered 3D library (site/m/*.webp) plus CSS; nothing per app is stored as an image.
-import { familyOf, look, hash, hueAccent } from './art.mjs';
+import { familyOf, look, hash, hueAccent, hueVars } from './art.mjs';
 const hueNames = null;
 export function createDesign({ esc, md, S, STR, catById, kindOf, isPh, avail }) {
   const AV = avail && avail.size ? [...avail].sort() : null;
@@ -13,13 +13,13 @@ export function createDesign({ esc, md, S, STR, catById, kindOf, isPh, avail }) 
   // glossy 3D icon (shared 3D motif over an accent-driven mesh backdrop)
   function gi(a, size = 64, eager) {
     const l = lookOf(a), f = famOf(a), v = size > 96 ? 'icon' : 's';
-    return `<span class="gi" style="--s:${size}px;--a:${esc(l.a)};--d:${l.d};--o:${l.o};--k:${l.k}deg" aria-hidden="true"><img src="__R__m/${f}-${v}.webp" alt="" width="${size}" height="${size}"${eager ? '' : ' loading="lazy"'} decoding="async"></span>`;
+    return `<span class="gi" style="--s:${size}px;--a:${esc(l.a)};--d:${l.d};${hueVars(l)};--k:${l.k}deg" aria-hidden="true"><img src="__R__m/${f}-${v}.webp" alt="" width="${size}" height="${size}"${eager ? '' : ' loading="lazy"'} decoding="async"></span>`;
   }
   const stName = st => st === 0 ? STR('live', 'Live') : st === 1 ? S.inReview : S.comingSoon;
   const rib = a => `<span class="badge rib r${a._st > 2 ? 2 : a._st}">${stName(a._st)}</span>`;
   function tile(a, iconHtml, akaHtml) {
     const sj = subjOf(a);
-    return `<a class="tile t${a._st > 2 ? 2 : a._st}" style="--a:${esc(lookOf(a).a)};--d:${lookOf(a).d};--o:${lookOf(a).o}" href="__R__app/${a.slug}/">${iconHtml}<span class="t"><b>${esc(a.name)}</b><small>${akaHtml}${esc(a.subtitle)}</small><span class="meta">${sj ? `<span class="sj">${esc(sj)}</span>` : ''}${rib(a)}</span></span></a>`;
+    return `<a class="tile t${a._st > 2 ? 2 : a._st}" style="--a:${esc(lookOf(a).a)};--d:${lookOf(a).d};${hueVars(lookOf(a))}" href="__R__app/${a.slug}/">${iconHtml}<span class="t"><b>${esc(a.name)}</b><small>${akaHtml}${esc(a.subtitle)}</small><span class="meta">${sj ? `<span class="sj">${esc(sj)}</span>` : ''}${rib(a)}</span></span></a>`;
   }
   const title = t => t.replace(/[-_]/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
   const ICONS = { learn: '<path d="M4 5.5C7 4 10 4 12 6c2-2 5-2 8-.5V19c-3-1.5-6-1.5-8 .5-2-2-5-2-8-.5z"/><path d="M12 6v13.5"/>', quiz: '<circle cx="12" cy="12" r="8.5"/><path d="M9.2 9.5a2.9 2.9 0 1 1 4.3 2.5c-.9.5-1.5 1-1.5 2M12 17.2h.01"/>', explain: '<path d="M5 5h14v10H10l-4 4v-4H5z"/><path d="M8.5 9h7M8.5 12h4.5"/>', adapt: '<path d="M4 17l5-5 4 3 7-8"/><path d="M15 7h5v5"/>', check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>', bolt: '<path d="M13 3L5 13.5h6L10 21l8-10.5h-6z"/>', phone: '<rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 18h2"/>', share: '<path d="M12 4v11M8 8l4-4 4 4M5 13v6h14v-6"/>' };
@@ -40,7 +40,7 @@ export function createDesign({ esc, md, S, STR, catById, kindOf, isPh, avail }) 
     const l = lookOf(a), fam = famOf(a), kind = kindOf(a), learning = isLearning(a), ph = isPh(a), live = a._st === 0, sj = subjOf(a);
     const facts = [a.price, a.ageRating ? `${S.age} ${a.ageRating}` : '', [a.ios.status !== 'soon' || a.android.status !== 'soon' || true ? 'iPhone, iPad & Android' : ''][0]].filter(Boolean);
     const orbs = Array.from({ length: 7 }, (_, i) => { const h = (l.seed >>> (i * 3)) & 255; return `<i class="o o${i % 3}" style="--x:${(h * 7) % 100}%;--y:${(h * 13 + i * 31) % 92}%;--z:${26 + (h % 70)}px;--d:${5 + (h % 7)}s;--dl:-${h % 6}s"></i>`; }).join('');
-    const hero = `<section class="dh" style="--a:${esc(l.a)};--d:${l.d};--o:${l.o};--k:${l.k}deg"><div class="dh-bg" aria-hidden="true"><span class="mesh"></span><span class="grid"></span>${orbs}<img class="dh-art" src="__R__m/${fam}-hero.webp" alt="" width="1280" height="800" fetchpriority="high" decoding="async"></div>
+    const hero = `<section class="dh" style="--a:${esc(l.a)};--d:${l.d};${hueVars(l)};--k:${l.k}deg"><div class="dh-bg" aria-hidden="true"><span class="mesh"></span><span class="grid"></span>${orbs}<img class="dh-art" src="__R__m/${fam}-hero.webp" alt="" width="1280" height="800" fetchpriority="high" decoding="async"></div>
 <div class="dh-in"><div class="dh-txt"><p class="dh-kick">${rib(a)}${sj ? `<span class="chip-s">${esc(sj)}</span>` : ''}${kind === 'game' ? `<span class="chip-s">${esc(S.games)}</span>` : ''}</p><h1>${esc(a.name)}</h1><p class="dh-sub">${esc(a.subtitle)}</p>${akaline}<p class="dh-short">${esc(a.shortDescription)}</p><div class="btns dh-cta">${storeBtns(a)}</div><div class="btns sec2">${live ? '' : notify}${share}</div><ul class="dh-facts">${facts.map(f => `<li>${ic('check')}${esc(f)}</li>`).join('')}</ul></div>
 <div class="dh-vis" aria-hidden="true"><div class="dh-icon">${iconHtml(a, 176, 1)}</div></div></div></section>`;
     // what you will learn / features
@@ -75,7 +75,7 @@ export function createDesign({ esc, md, S, STR, catById, kindOf, isPh, avail }) 
     const h = hash(key || title), lk = look(key || title, hueAccent(hue ?? (h % 300 + 180) % 360)), list = (fams && fams.length ? fams : [familyOf(title, ledeHtml.replace(/<[^>]+>/g, ' '), [], [])]).map(pick);
     const art = list.slice(0, 3).map((f, i) => `<img class="pb-art pa${i}" src="__R__m/${f}-${i ? 's' : 'hero'}.webp" alt="" width="${i ? 160 : 1100}" height="${i ? 160 : 688}" decoding="async"${i ? ' loading="lazy"' : ''}>`).join('');
     const orbs = Array.from({ length: 4 }, (_, i) => { const x = (h >>> (i * 4)) & 255; return `<i class="o o${i % 3}" style="--x:${(x * 7) % 90}%;--y:${(x * 11) % 80}%;--z:${24 + x % 50}px;--d:${5 + x % 6}s;--dl:-${x % 5}s"></i>`; }).join('');
-    return `<header class="pb" style="--a:${esc(lk.a)};--d:${lk.d};--o:${lk.o};--k:${lk.k}deg"><span class="mesh" aria-hidden="true"></span>${orbs}${art}<div class="pb-in">${kicker ? `<p class="kicker">${esc(kicker)}</p>` : ''}<h1>${title}</h1>${ledeHtml ? `<p class="lede">${ledeHtml}</p>` : ''}</div></header>`;
+    return `<header class="pb" style="--a:${esc(lk.a)};--d:${lk.d};${hueVars(lk)};--k:${lk.k}deg"><span class="mesh" aria-hidden="true"></span>${orbs}${art}<div class="pb-in">${kicker ? `<p class="kicker">${esc(kicker)}</p>` : ''}<h1>${title}</h1>${ledeHtml ? `<p class="lede">${ledeHtml}</p>` : ''}</div></header>`;
   }
   return { banner, gi, tile, rib, detail, famOf, lookOf, subjOf, isLearning };
 }
