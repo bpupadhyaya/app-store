@@ -28,8 +28,8 @@
   "ageRating": "4+",
   "privacyUrl": "https://equalinformation.com/savvora/privacy.html",
   "supportUrl": "https://equalinformation.com/savvora/support.html",
-  "releasedAt": "2026-11-29",
-  "updatedAt": "2026-12-26",
+  "releasedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
   "version": "1.0",
   "icon": "assets/apps/social-grade-9-savvora/icon-512.webp",
   "hero": "assets/apps/social-grade-9-savvora/hero.webp",
@@ -56,9 +56,10 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "bundleId": "com.equalinformation.savvora.app"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/social-grade-9-savvora/id6840880612",
+    "bundleId": "com.equalinformation.savvora.app",
+    "appleId": "6840880612"
   },
   "android": {
     "status": "soon",

@@ -22,9 +22,9 @@
   "price": "Free",
   "monetization": "Free with ads, optional monthly ad-free",
   "ageRating": "4+",
-  "releasedAt": "2026-11-20",
-  "updatedAt": "2026-11-20",
-  "version": "1.0.0",
+  "releasedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "version": "1.0",
   "icon": "assets/apps/mcat-prep-premedra/icon-512.png",
   "screenshots": [
     {
@@ -54,8 +54,8 @@
     }
   ],
   "ios": {
-    "status": "soon",
-    "url": "",
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/mcat-prep-premedra/id6837454924",
     "bundleId": "com.equalinformation.premedra.app",
     "appleId": "6837454924"
   },

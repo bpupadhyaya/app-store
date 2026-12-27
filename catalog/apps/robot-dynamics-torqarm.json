@@ -28,8 +28,8 @@
   "ageRating": "4+",
   "privacyUrl": "https://equalinformation.com/privacy-torqarm.html",
   "supportUrl": "https://equalinformation.com/app-support-torqarm.html",
-  "releasedAt": "2026-12-05",
-  "updatedAt": "2026-12-26",
+  "releasedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
   "version": "1.0.0",
   "icon": "assets/apps/robot-dynamics-torqarm/icon-512.webp",
   "hero": "assets/apps/robot-dynamics-torqarm/hero.webp",
@@ -56,9 +56,10 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "bundleId": "com.equalinformation.course-spec-robot-dynamics.app"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/robot-dynamics-torqarm/id6843571201",
+    "bundleId": "com.equalinformation.course-spec-robot-dynamics.app",
+    "appleId": "6843571201"
   },
   "android": {
     "status": "soon",
