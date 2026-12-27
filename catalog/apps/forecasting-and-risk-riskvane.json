@@ -1,0 +1,67 @@
+{
+  "slug": "forecasting-and-risk-riskvane",
+  "name": "Forecasting and Risk: Riskvane",
+  "subtitle": "Forecasting, Risk, VaR, Stress",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "tags": [
+    "volatility",
+    "monte-carlo",
+    "back-testing",
+    "expected-shortfall",
+    "time-series",
+    "finance",
+    "investing",
+    "model",
+    "basel"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Learn forecasting and risk with real data, real cases and 3D simulations. Half of every view is free. Education only, not advice.",
+  "longDescription": "Learn forecasting and risk the way professionals use it: with real data, real cases and 3D simulations you can move with your fingers.\n\nRiskvane teaches what can be predicted, what cannot, and how to put an honest number on the difference. Every lesson starts from a documented real-world case, lets you explore a 3D simulation, and ends with adaptive questions that explain every answer.\n\n### What You Will Be Able to Do\n- Build and score forecasts against honest baselines, and read a fan chart without being fooled by it.\n- Measure volatility, correlation and fat tails on 150 years of stock returns and daily euro-dollar data.\n- Back-test a rule the honest way: walk-forward windows, overfitting, look-ahead and costs.\n- Compute Value at Risk and Expected Shortfall three ways, and check them against what actually happened with the Basel traffic-light zones.\n- Run Monte Carlo futures for a retirement plan, design stress scenarios, size positions with the Kelly curve.\n- Understand model risk, calibration and the limits of every number, and write a risk memo that says so.\n\n### Two Ways to Learn, Both Adaptive\nClassical follows the syllabus: 8 units, 32 lessons. Real-World puts you in front of real public data first (12 missions, six free and six with the Real-World plan) and brings in the theory when you need it. A short diagnostic maps what you know; difficulty follows your mastery; a wrong answer opens a full explanation, the matching review card and a teacher-style note about what to revisit.\n\n### Mock Papers and Your Own Risk Workbook\nThree timed mock papers (24, 24 and 40 questions) with item-level analytics by unit and level, a readiness score and a study plan built from what you miss; Paper A is free. In the Real-World plan, a workbook holds your own paper portfolio: Value at Risk and stress tests on your holdings, replays through five dated episodes from 1973 to 2022 with sources, a decision journal that scores how honest your confidence was, and document and CSV export of your work. Paper money only; nothing here connects to a broker.\n\n16 INTERACTIVE 3D LABS\nForecast fan, trend and season, smoothing surface, random walk, autocorrelation, drivers and residuals, forecast combination, volatility terrain, correlation under stress, return tails with VaR, walk-forward windows, overfitting landscape, Monte Carlo futures, stress bench, sizing surface and calibration. Each lab has a live graph with your operating point, a two-method cross-check, a try-this task and a two-question quiz. Drag to orbit, pinch to zoom, move the sliders.\n\n### Cited, Original Content\nAll text, questions and simulations are original. Facts carry sources that open in a built-in reader: Federal Reserve, Bank for International Settlements, central banks, regulators, FRED, Robert Shiller's data and published research.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free; see the store listing for ads and subscription details",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-forecasting-and-risk-riskvane.html",
+  "supportUrl": "https://equalinformation.com/app-support-forecasting-and-risk-riskvane.html",
+  "releasedAt": "2026-11-29",
+  "updatedAt": "2026-12-26",
+  "version": "1.0",
+  "icon": "assets/apps/forecasting-and-risk-riskvane/icon-512.webp",
+  "hero": "assets/apps/forecasting-and-risk-riskvane/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/forecasting-and-risk-riskvane/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/forecasting-and-risk-riskvane/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/forecasting-and-risk-riskvane/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/forecasting-and-risk-riskvane/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "review",
+    "url": "",
+    "bundleId": "com.equalinformation.finance-forecasting-and-risk.app"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.finance-forecasting-and-risk.app"
+  },
+  "related": []
+}

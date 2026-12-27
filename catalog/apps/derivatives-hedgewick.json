@@ -1,0 +1,70 @@
+{
+  "slug": "derivatives-hedgewick",
+  "name": "Derivatives: Hedgewick",
+  "subtitle": "Derivatives, options, hedging",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "tags": [
+    "futures",
+    "swaps",
+    "greeks",
+    "black-scholes",
+    "volatility",
+    "binomial",
+    "delta",
+    "finance",
+    "collar",
+    "margin",
+    "investing",
+    "rates"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Learn derivatives by doing: price options on 3D surfaces, hedge a fuel bill, replay oil prices. Half of every view is free. Education only.",
+  "longDescription": "Derivatives are easiest to understand when you can reach out and move them. Hedgewick teaches options, futures, swaps and hedging through real cases, decisions to make and interactive 3D simulations, with every fact traced to a source you can open without leaving the app.\n\n### Learn It Your Way\nClassical view: follow the syllabus from forwards and futures to options, binomial trees, Black-Scholes, the Greeks, delta hedging, swaps and counterparty risk. Real-World view: build first. Hedge an airline's fuel bill, collar a concentrated stock position, survive a margin spiral, run a delta-hedged book. Both views adapt to you: a short diagnostic sets your starting point, quizzes and decisions update a mastery estimate per lesson, and the app sends you back to a weak topic before moving on.\n\n### See the Maths\nSixteen 3D simulations, each with a cross-check of two independent methods, a guided task and a two-question bench quiz: option value surfaces, Greek surfaces, a volatility surface, binomial trees you can build step by step, an American-put exercise map, a delta-hedge simulator with rebalancing schedules, a margin account, a swap cash-flow desk, a cross-hedge regression, fat tails against the normal curve and more. Drag the sliders, rotate the scene, read the numbers.\n\n### Dated Market Data, No Real Money\nThe hedging workbench bundles nine daily public series from 2016 to late November 2026 (WTI and Brent crude, Henry Hub gas, euro, yen, S&P 500 index level, 2- and 10-year Treasury yields and VIX; sources: US EIA, Federal Reserve, S&P Dow Jones Indices and Cboe via the St. Louis Fed). Enter your own position, price a protective put, collar or forward sale on any date using that day's rate and realised volatility, replay what happened over the next 1 to 6 months, and save it to a dated hedge journal you can export as CSV or a document. The data is historical and bundled, not live, and nothing is traded; options are priced with Black-Scholes, so real quotes differ.\n\n### Mock Exams and Readiness\nTimed 20- and 40-question mocks drawn across everything you can open, explanations for every question after you finish, per-unit analytics, a readiness score and a study plan of your weakest units. The score is a study estimate from your own practice, not a prediction of any exam. Export your results as CSV or a document.\n\n### Explained Properly\nEvery answer has a full explanation with step-by-step working. Text size runs from 50 to 300 percent, and the app works in portrait and landscape on iPhone and iPad.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-derivatives-hedgewick.html",
+  "supportUrl": "https://equalinformation.com/app-support-derivatives-hedgewick.html",
+  "releasedAt": "2026-11-29",
+  "updatedAt": "2026-12-26",
+  "version": "1.0",
+  "icon": "assets/apps/derivatives-hedgewick/icon-512.webp",
+  "hero": "assets/apps/derivatives-hedgewick/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/derivatives-hedgewick/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/derivatives-hedgewick/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/derivatives-hedgewick/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/derivatives-hedgewick/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "review",
+    "url": "",
+    "bundleId": "com.equalinformation.finance-derivatives.app"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.finance-derivatives.app"
+  },
+  "related": []
+}

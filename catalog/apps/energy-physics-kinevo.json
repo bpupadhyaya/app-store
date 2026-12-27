@@ -1,0 +1,68 @@
+{
+  "slug": "energy-physics-kinevo",
+  "name": "Energy Physics: Kinevo",
+  "subtitle": "Energy Physics Labs",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "tags": [
+    "thermodynamics",
+    "entropy",
+    "heat-engine",
+    "quantum",
+    "power",
+    "electricity",
+    "nuclear",
+    "solar",
+    "heat-transfer",
+    "lab"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Learn how energy works, chapter by chapter, with 3D labs that react to every setting. Questions adapt to what you find hard.",
+  "longDescription": "Energy Physics: Kinevo is a university-level course in how energy is stored, converted and used, written for learners who want to understand the numbers and not only the words.\n\nTwo ways to study, both adaptive\nClassical follows the syllabus order: chapters, sections, boxed key results, worked examples and practice. Real-World gives you jobs, short professional scenarios whose questions are chosen from the areas where you are weakest, so each job strengthens you where it helps most. In both views the app keeps an estimate of what you have mastered, shows the explanation after every answer, and sends you back to the exact lesson when a misconception shows up.\n\nWhat you get\n- 38 chapters, 177 sections and 8,102 practice and job questions, each with a full explanation.\n- 167 step-by-step derivations with the result boxed, and 227 worked examples with every part of every equation labelled and colour-coded.\n- 47 interactive 3D labs: change a setting and watch the physics respond, with predictions to make before you run them.\n- Coverage screen with exact counts per chapter and objective.\n- Text size from 80 to 300 percent.\n\nChapters\n1. Energy, Units and Scales\n2. Mechanical Energy\n3. Electromagnetic Energy\n4. Waves and Light\n5. Heat and the First Law\n6. Heat Transfer\n7. Introduction to Quantum Physics\n8. Entropy and Temperature\n9. Energy in Matter\n10. Thermal Energy Conversion\n11. Internal Combustion Engines\n12. Phase-change Energy Conversion\n13. Thermal Power and Heat Extraction Cycles\n14. The Forces of Nature\n15. Quantum Mechanics for Nuclear Physics\n16. Nuclear Forces, Energy Scales and Structure\n17. Nuclear Binding Energy, Reactions and Decays\n18. Nuclear Fusion\n19. Nuclear Fission and Reactor Physics\n20. Reactor Design, Safety, Operation and Fuel Cycles\n21. The Flow of Energy in the Universe\n22. Solar Radiation\n23. Solar Absorption and Thermal Use\n24. Solar-Thermal Electricity\n25. Photovoltaics\n26. Advanced Photovoltaics\n27. Biological Energy and Fossil Fuels\n28. Wind Power I: Energy in the Wind and the Betz Limit\n29. Wind Power II: Rotor Aerodynamics\n30. Wind Power III: Wind Statistics, Siting and Arrays\n31. Geothermal Energy and Ocean Thermal Energy Conversion\n32. Hydro, Tidal and Wave Power\n33. Nuclear Radiation, Waste and Proliferation\n34. Climate I: The Greenhouse Effect and Radiative Forcing\n35. Climate II: Climate Dynamics, Ocean Heat and Sea Level\n36. Climate III: Emissions Pathways, Carbon Budgets and Mitigation\n37. Energy Storage\n38. Energy Conservation and Efficiency\n\nFree and Plus\nAbout half of the course is free, including practice, jobs and the coverage screen. Plus is an optional monthly subscription (US$4.99, cancel any time) that opens the rest of the lessons and labs.\n\nLevel: undergraduate, introductory to intermediate (first and second year), with stretch questions toward graduate study. It supports study toward Physics, Mechanical Engineering, Electrical Engineering, Chemical Engineering and Energy Science degree programs, and prepares for the Fundamentals of Engineering exam. Prerequisites: high-school algebra and introductory calculus. Related courses: thermodynamics, electromagnetism, quantum physics and power systems.\n\nKinevo is an independent study aid. It is not affiliated with or endorsed by any university, examining body or government agency.\n\nEducational use only. The labs and examples are teaching models with stated assumptions; do not use them to design, size or operate real equipment or to make safety decisions.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kinevo.html",
+  "supportUrl": "https://equalinformation.com/app-support-kinevo.html",
+  "releasedAt": "2026-12-23",
+  "updatedAt": "2026-12-26",
+  "version": "1.0",
+  "icon": "assets/apps/energy-physics-kinevo/icon-512.webp",
+  "hero": "assets/apps/energy-physics-kinevo/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/energy-physics-kinevo/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/energy-physics-kinevo/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/energy-physics-kinevo/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/energy-physics-kinevo/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "review",
+    "url": "",
+    "bundleId": "com.equalinformation.kinevo.app"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.kinevo.app"
+  },
+  "related": []
+}

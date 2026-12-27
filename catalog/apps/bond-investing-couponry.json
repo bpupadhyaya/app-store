@@ -1,0 +1,67 @@
+{
+  "slug": "bond-investing-couponry",
+  "name": "Bond Investing: Couponry",
+  "subtitle": "Bond investing, hands-on",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "tags": [
+    "bonds",
+    "fixed-income",
+    "yield-curve",
+    "duration",
+    "convexity",
+    "treasury",
+    "credit-spread",
+    "immunization",
+    "interest-rates"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Bond investing taught through real yield history and 3D labs. Price bonds, read the curve, stress a portfolio. Classical and Real-World views adapt to you.",
+  "longDescription": "Bond investing, taught by doing. Couponry turns every idea in fixed income into something you can build, stress and decide, with real market history and 3D simulations you can drag and tilt.\n\n### What You Will Be Able to Do\n- Price any bond and see exactly why its price moves when yields change.\n- Read the Treasury yield curve through 1990 to today, including inversions and rate shocks.\n- Measure interest-rate risk with duration, DV01 and convexity, and see where those estimates fail.\n- Judge credit spreads, ratings, default and recovery, and size credit risk by the loss you can tolerate.\n- Understand callable, putable, floating-rate and mortgage-backed bonds and their option risk.\n- Build a ladder, barbell or bullet, and immunise a seven-year liability.\n- Follow central banks: policy rates, quantitative easing and tightening, inflation and real yields.\n- Run a paper bond portfolio through 1994, the credit crisis, 2020 and 2022, then read an honest attribution of what drove the result.\n\n### Two Views, Both Adaptive\nClassical follows a graduate-level syllabus in ten units and forty lessons, in order. Real-World is build-first: you design paper portfolios and run them through real historical Treasury and corporate yield data, with a live look at today's curve. In both views a diagnostic, short tests and mastery tracking decide what to review and what comes next, and every answer comes with a full explanation.\n\n### Seven 3d Simulations\nCash-flow towers, a price-yield surface with a call cap, a yield-curve time machine, a rate-shock lab, credit-spread terrain, a ladder and immunisation lab, and a policy-rate dial.\n\n### Sources You Can Check\nFacts are cited to public sources such as the Federal Reserve, the US Treasury, FRED, the SEC and FINRA. Tap any source to open it inside the app.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bond-investing-couponry.html",
+  "supportUrl": "https://equalinformation.com/app-support-bond-investing-couponry.html",
+  "releasedAt": "2026-11-29",
+  "updatedAt": "2026-12-26",
+  "version": "1.0.0",
+  "icon": "assets/apps/bond-investing-couponry/icon-512.webp",
+  "hero": "assets/apps/bond-investing-couponry/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/bond-investing-couponry/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/bond-investing-couponry/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/bond-investing-couponry/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/bond-investing-couponry/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "review",
+    "url": "",
+    "bundleId": "com.equalinformation.finance-bond-investing.app"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.finance-bond-investing.app"
+  },
+  "related": []
+}

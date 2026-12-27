@@ -1,0 +1,70 @@
+{
+  "slug": "thermal-cutting-dovwick",
+  "name": "Thermal Cutting: Dovwick",
+  "subtitle": "Thermal Cutting: plasma, gouge",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "tags": [
+    "welding",
+    "torch",
+    "oxyacetylene",
+    "flame",
+    "kerf",
+    "carbon-arc",
+    "welder",
+    "hot-work",
+    "fabrication",
+    "metal",
+    "cylinder",
+    "aws"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Six 3D cutting labs, an adaptive 28 topic course and 16 real work orders. Half of each view is free.",
+  "longDescription": "Learn the theory of thermal cutting (oxy-fuel, plasma and gouging) by turning valves, driving torches and reading the cut.\n\n### Level and Programs\nAssociate degree level (two-year college), usually year 2 of an AAS in Welding Technology. Supports preparation for AWS SENSE Level I thermal cutting knowledge and the cutting and gouging parts of the Canadian Red Seal welder standard. A course map shows what comes before this course, from early school upward, and what it leads to. A curriculum map links related study in English-speaking countries.\n\n### Six 3d Labs\n- Flame tuner: five fuel gases, neutral, carburising and oxidising flames\n- Kerf and drag: speed, oxygen, nozzle height and thickness\n- Plasma torch cutaway: current, gas flow, standoff and double arcing\n- Air carbon arc groove: electrode size, angle, speed and air\n- Hot-work zone: the 35 foot ring and the fire watch\n- Cut-face gauge: squareness u and roughness Rz5\n\n### Two Ways to Study, Both Adaptive\nClassical follows the syllabus: 7 units and 28 topics with 168 questions, calculation problems with step by step solutions, unit tests, a mid-term and a final. Your results choose what comes next.\nReal-World gives you 16 numbered jobs from the fabrication shop, demolition, repair and stores. Jobs you are weakest at come first.\n\n### Cited\nTopics link to sources such as OSHA, HSE, TWI and NIST that open inside the app.\n\n### Plans\nA study aid only. It does not qualify anyone to cut metal and confers no certificate or credit. Not affiliated with any college, society, regulator or equipment maker.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-weld-thermal-cutting.html",
+  "supportUrl": "https://equalinformation.com/app-support-course-weld-thermal-cutting.html",
+  "releasedAt": "2026-12-06",
+  "updatedAt": "2026-12-26",
+  "version": "1.0.0",
+  "icon": "assets/apps/thermal-cutting-dovwick/icon-512.webp",
+  "hero": "assets/apps/thermal-cutting-dovwick/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/thermal-cutting-dovwick/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/thermal-cutting-dovwick/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/thermal-cutting-dovwick/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/thermal-cutting-dovwick/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "soon",
+    "url": "",
+    "bundleId": "com.equalinformation.course-weld-thermal-cutting.app"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.course-weld-thermal-cutting.app"
+  },
+  "related": []
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "investment-banking-dealgrove",
+  "name": "Investment Banking: Dealgrove",
+  "subtitle": "Investment Banking, IPOs, M&A",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "tags": [
+    "valuation",
+    "dcf",
+    "lbo",
+    "underwriting",
+    "securitisation",
+    "capital-markets",
+    "mergers",
+    "acquisitions",
+    "finance",
+    "deals"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Learn how deals are priced and structured by doing them: 27 lessons, 7 interactive 3D simulations and a deal desk, adapting to you in both views.",
+  "longDescription": "Investment Banking: Dealgrove teaches how investment banks and capital markets work by letting you do the work. Every idea meets a real case, a decision to make and an interactive 3D simulation, so you learn why a deal is priced, structured or hedged the way it is.\n\n### Two Ways Through the Same Subject\nClassical view: 37 lessons in syllabus order, from what a bank sells to capital raising, valuation, IPOs, debt and leveraged buyouts, mergers and acquisitions, trading and market making, securitisation and risk. Each lesson has original questions with a full explanation after every answer.\nReal-World view: the Deal desk. Take assignments with measurable goals: fund a plant at the lowest sensible cost of capital, set an offer inside a fairness range, price an IPO book, structure a buyout that survives a bad year, make an acquisition accretive, run a market-making desk, design a securitisation. Lessons arrive when a build needs them. The Deal workbench lets you build an LBO model, a merger model and a DCF-and-comparables valuation on your own assumptions, work through eight real, dated transactions as cases, keep a deal journal, and export each model as a CSV for a spreadsheet or a written memo.\n\n### Both Views Adapt to You\nA 12-question diagnostic sets your starting point. The app estimates mastery topic by topic, brings weak spots back first, moves strong topics forward and recommends your next lesson or assignment. A readiness estimate weighted by the outline's function shares and a weekly study plan are built from your own answers.\n\n### Syllabus Coverage\nThe content is organised around the public content outline of the FINRA Series 79 exam: 38 syllabus points, each with at least 8 original questions and explanations, 424 questions in all, and a 75-question, 150-minute paper-style mock. Not affiliated with or endorsed by FINRA; this is not a licensing exam course.\n\n### Seven 3d Simulations\nCapital structure terrain, football field, IPO order book, buyout return surface, accretion surface, market-making desk and securitisation waterfall. Each opens as a labelled 3D scene you can rotate, with a live graph that marks your operating point, a results panel, a cross-check of two independent methods, a Try this task and a two-question bench quiz.\n\n### Cited and Honest\nFacts link to public sources from regulators, exchanges and universities, opening in a full-width in-app viewer. The Coverage screen shows exact counts and what is not covered. All text and numbers in simulations are original and illustrative.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free; see the store listing for ads and subscription details",
+  "ageRating": "4+",
+  "privacyUrl": "https://bpupadhyaya.github.io/privacy-investment-banking-dealgrove.html",
+  "supportUrl": "https://bpupadhyaya.github.io/app-support-investment-banking-dealgrove.html",
+  "releasedAt": "2026-11-29",
+  "updatedAt": "2026-12-26",
+  "version": "1.0",
+  "icon": "assets/apps/investment-banking-dealgrove/icon-512.webp",
+  "hero": "assets/apps/investment-banking-dealgrove/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/investment-banking-dealgrove/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/investment-banking-dealgrove/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/investment-banking-dealgrove/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/investment-banking-dealgrove/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "review",
+    "url": "",
+    "bundleId": "com.equalinformation.finance-investment-banking.app"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.finance-investment-banking.app"
+  },
+  "related": []
+}

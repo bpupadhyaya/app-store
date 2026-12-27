@@ -1,0 +1,68 @@
+{
+  "slug": "stock-valuation-intrinsica",
+  "name": "Stock Valuation: Intrinsica",
+  "subtitle": "Stock valuation, DCF, research",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "tags": [
+    "intrinsic-value",
+    "equity",
+    "wacc",
+    "p-e",
+    "ev-ebitda",
+    "free-cash-flow",
+    "investing",
+    "multiples",
+    "discounted",
+    "fundamentals"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Stock valuation taught through real company filings and 3D labs. Build a DCF, test multiples, ask what a price assumes.",
+  "longDescription": "Intrinsica teaches stock valuation: how to estimate what a business is worth, using real annual figures from the filings of Coca-Cola, Apple, Microsoft and Walmart, nine interactive 3D labs and a valuation workbench with 26 companies from their annual reports, then lets you build, test and defend your own valuations.\n\n### Two Ways to Learn, Both Adaptive\nClassical follows a ten-unit syllabus from price versus value and free cash flow to discounting, cost of capital, DCF models, scenarios, multiples, reverse DCF, moats and thesis writing. Real-World is build first: four guided missions on Coca-Cola, Apple, Microsoft and Walmart, plus the workbench, with theory when you need it. In both, a short diagnostic, frequent questions and checkpoints update a personal learner model that decides what to review next, and you can ask why.\n\n### What You Will Do\n- Rebuild free cash flow from real statements, build a cost of capital, forecast ten years, set a terminal value and bridge to a price.\n- Solve backwards: what growth does a price assume?\n- Weigh bear, base and bull cases, and write a thesis with conditions that would prove it wrong.\n\n### Valuation Workbench\nValue a company on your own inputs: ten-year DCF, multiples cross-check, sensitivity table and a reverse DCF showing what growth a price implies. Start from the latest annual-report figures of 26 companies (cited by SEC accession number) or type your own. Save dated calls with your thesis, add the outcome later (prices typed by you) and see each call against a benchmark. Export a written memo or a CSV for Excel. Data stays on your device.\n\n### Readiness\nA readiness score, weakest areas, accuracy by question type and a seven-day study plan, computed on your device. An estimate of what you know, not an exam prediction.\n\n### Nine 3d Labs\nValue Terrain, Cash-flow Towers, Discount Funnel, Cost-of-Capital Prism, Price and Value Corridor, Multiples Galaxy, Monte Carlo Rain, Expectations Dial and Advantage Fade. Orbit, move the sliders, and read the linked graph, a two-method cross-check, a try-this task and a two-question bench quiz in each.\n\n### Every Answer Explained\n40 syllabus points across 35 lessons, each tested by at least 9 original questions: 590 in all, every calculated answer checked a second way, plus three timed mock papers. The Coverage screen gives exact counts and says what is not covered. Sources open in a built-in reader. Text size runs from 50 to 300 percent; layouts adapt to iPhone, iPad and landscape.\n\n### What Is Free\nUnits 1 to 5, five of the nine labs and the first four Real-World missions are free, along with the diagnostic, every explanation, the coverage screen, the sources list, the readiness score, and the workbench on the four mission companies or your own figures with two saved calls.\n\n### Please Note\nEducation only. Intrinsica gives no investment, tax, legal or accounting advice, uses no real money and does not predict returns. Past performance does not predict future results. Companies and investors appear only as cited historical examples; we are not affiliated with them. Company figures come from public SEC filings. On first run you can choose whether to share anonymous usage and device information; it is optional and can be changed in Settings.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free; see the store listing for ads and subscription details",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-stock-valuation-intrinsica.html",
+  "supportUrl": "https://equalinformation.com/app-support-stock-valuation-intrinsica.html",
+  "releasedAt": "2026-11-29",
+  "updatedAt": "2026-12-26",
+  "version": "1.0",
+  "icon": "assets/apps/stock-valuation-intrinsica/icon-512.webp",
+  "hero": "assets/apps/stock-valuation-intrinsica/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/stock-valuation-intrinsica/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/stock-valuation-intrinsica/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/stock-valuation-intrinsica/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/stock-valuation-intrinsica/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "review",
+    "url": "",
+    "bundleId": "com.equalinformation.finance-stock-valuation.app"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.finance-stock-valuation.app"
+  },
+  "related": []
+}

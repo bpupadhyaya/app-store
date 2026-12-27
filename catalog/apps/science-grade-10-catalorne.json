@@ -1,0 +1,70 @@
+{
+  "slug": "science-grade-10-catalorne",
+  "name": "Science Grade 10: Catalorne",
+  "subtitle": "Science Grade 10, adaptive",
+  "categories": [
+    "k12-science",
+    "education"
+  ],
+  "tags": [
+    "physics",
+    "biology",
+    "chemistry",
+    "earth",
+    "forces",
+    "motion",
+    "waves",
+    "genetics",
+    "ecosystem",
+    "quiz",
+    "lab",
+    "simulation"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Run a 3D proving line: stop the cart, shape a wave, build an electromagnet, then see why each answer is right.",
+  "longDescription": "Both views adapt to you. Classical follows the syllabus and brings back what you miss; Real-World picks your next work order from your own answers.\n\nCatalorne is Grade 10 science (England Year 11) set on a science proving line: forces and motion, waves, magnetism, coordination, ecosystems, inheritance and evolution, reactions and resources, atmosphere and water, the solar system, and working scientifically.\n\n### Classical View\n- Stations in syllabus order with short lessons, worked examples and common mix-ups\n- 81 topics and 1313 questions: choices, calculations, ordering and grouping\n- An explanation after every answer, with steps for calculations\n- A repair set after a miss and a later check before a topic counts as mastered\n- 43 topics are free. Classical Plus (monthly) opens the other topics and three paper-style mocks in our own format. One textbook-style topic, on reproductive hormones and contraception, also needs the grown-up unlock in Settings, whatever plan you have\n\n### Real-World View\n- 12 work orders: predict, test on a rig, record readings, decide, report\n- 6 work orders are free. Fieldwork Plus (monthly) opens the other 6\n\n### On the Line\n- 11 interactive 3D rigs: drag, run, tap and measure. All rigs on the Labs tab are open\n- Every rig states what its model leaves out\n\n### Also\n- Coverage screen with each topic's England statement and US performance expectation codes, with sources that open in the app\n- Grown-up area with progress, optional safe activities and previewed diagnostics\n- Text size 50% to 300%, British or American spelling, works offline except for cited pages and sending\n\nThis app covers part of the two-year England Key Stage 4 programme and part of US high school science; the Coverage screen lists what is and is not here. It is an independent study aid, not an exam board product, and promises no grade.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/catalorne-privacy.html",
+  "supportUrl": "https://equalinformation.com/catalorne-support.html",
+  "releasedAt": "2026-11-28",
+  "updatedAt": "2026-12-26",
+  "version": "1.0",
+  "icon": "assets/apps/science-grade-10-catalorne/icon-512.webp",
+  "hero": "assets/apps/science-grade-10-catalorne/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/science-grade-10-catalorne/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/science-grade-10-catalorne/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/science-grade-10-catalorne/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/science-grade-10-catalorne/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "review",
+    "url": "",
+    "bundleId": "com.equalinformation.catalorne.app"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.catalorne.app"
+  },
+  "related": []
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "a-level-latin-bronvale",
+  "name": "A Level Latin: Bronvale",
+  "subtitle": "A Level Latin OCR H443 tutor",
+  "categories": [
+    "languages-linguistics",
+    "education"
+  ],
+  "tags": [
+    "grammar",
+    "syntax",
+    "scansion",
+    "hexameter",
+    "translation",
+    "composition",
+    "cicero",
+    "virgil",
+    "exam",
+    "classics",
+    "revision"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Work the specification in Classical, or take on Latin jobs in Real-World. Scansion, a sentence dissector and an explanation after every answer.",
+  "longDescription": "A Level Latin: Bronvale is a study app for OCR A Level Latin (H443) that adapts to you in both of its views.\n\nCLASSICAL: the course in syllabus order. A tutor picks your next lesson, sends you back to a topic when you slip, and brings the questions you missed back first.\n\nREAL-WORLD: 24 jobs in which Latin has to be got right, from a museum label to a charity's school charter. The jobs that need what you know least are offered first.\n\n### What Is Inside\n• 54 specification points (33 lines of accidence and syntax from Appendix 5d and 21 assessed skills) with 432 original questions, at least 8 per point, each with an explanation and the rule behind it\n• Sentence dissector: 24 sentences, word by word, by case, agreement and clause\n• Scansion trainer: 24 lines of hexameter and pentameter to mark and check\n• Rhythm theatre: each line built in 3D so long and short syllables can be seen as well as heard in your head\n• Translation both ways: 20 passages into English by sense units and 20 sentences into Latin\n• 5 timed practice papers that follow the lengths and marks of the components, with model answers to mark yourself\n• Course map from school to university study, and pointers to other exam systems\n\n### What It Is Not\nThe app is independent. It is not produced or endorsed by the exam board or its publisher, contains no OCR past papers or mark schemes, and does not cover the prescribed set texts line by line: the literature sections practise context, question types, style and metre on material written for the app. Content follows version 2.0 of the specification (June 2026).",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bronvale.html",
+  "supportUrl": "https://equalinformation.com/app-support-bronvale.html",
+  "releasedAt": "2026-12-12",
+  "updatedAt": "2026-12-26",
+  "version": "1.0.0",
+  "icon": "assets/apps/a-level-latin-bronvale/icon-512.webp",
+  "hero": "assets/apps/a-level-latin-bronvale/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/a-level-latin-bronvale/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/a-level-latin-bronvale/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/a-level-latin-bronvale/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/a-level-latin-bronvale/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "soon",
+    "url": "",
+    "bundleId": "com.equalinformation.bronvale.app"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.bronvale.app"
+  },
+  "related": []
+}

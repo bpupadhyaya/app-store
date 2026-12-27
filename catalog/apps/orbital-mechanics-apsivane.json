@@ -1,0 +1,68 @@
+{
+  "slug": "orbital-mechanics-apsivane",
+  "name": "Orbital Mechanics: Apsivane",
+  "subtitle": "Orbital Mechanics Course",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "tags": [
+    "orbit",
+    "kepler",
+    "hohmann",
+    "lambert",
+    "satellite",
+    "delta-v",
+    "rendezvous",
+    "astrodynamics",
+    "spaceflight",
+    "ground-track"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "A university orbital mechanics course: 14 cited GPU labs, 709 problems with worked steps and two ways to learn.",
+  "longDescription": "Orbital Mechanics: Apsivane is an upper-division undergraduate course (US junior year, UK Year 3) in how spacecraft move under gravity. It starts from two-body motion and ends with launch, entry and mission design. It expects classical mechanics and calculus, and it tests you as you go, so every quiz result picks what you study next, the way a tutor would.\n\n### What You Get\n- 83 course topics in 15 chapters: two-body motion, Kepler's equation, frames and orbital elements, ground tracks, perturbations, impulsive manoeuvres, Lambert's problem, rendezvous, interplanetary transfers, the three-body problem, ascent and entry, the space environment, attitude dynamics, spacecraft power, radio links, propulsion, structures and thermal design, payload and data handling, midcourse corrections and Kalman navigation.\n- 709 original practice questions on four levels, Foundation to Research-level. Each topic has 8 or more. Numeric answers were each re-derived a second way in code; conceptual items carry a practice-only label. All 513 calculation questions show the working step by step, and every answered question explains why each wrong choice fails.\n- 12 scenario problems with several parts, and 2 timed practice papers.\n- 14 interactive labs with a GPU design map: Kepler propagation, Hohmann versus bi-elliptic, ground tracks, Lambert, relative motion, porkchop cells, the three-body map, J2 drift, patched conics, drag decay, plane change, entry deceleration, sun-synchronous inclination and orbital elements.\n- Two views of one course, sharing your progress. Classical follows syllabus order. Real-World gives 22 build projects, such as putting a satellite on station, picking a Mars launch date or retiring a CubeSat, and brings in each idea at the stage you need it.\n- A Coverage screen maps the 83 topics to sources (78 direct, 5 loose) and to the 45 listed points of four published university course descriptions.\n- Level, programmes and a course map: US, UK and IB level labels, seven degree programmes whose published lists include a comparable course, and a zoomable map of what to know first and what this course unlocks. It is not exam preparation: no professional exam is built on this course.\n- Tap any citation to read it in a sheet within the app, with Back and Close buttons. Type can be scaled between 50 and 300 percent wherever you read.\n\n### Where the Topics Come From\nSources include NASA and NACA reports, an open textbook and journal articles in each chapter. The questions, solutions and simulations are our own writing; sources are linked, not copied.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-orbital-mechanics-apsivane.html",
+  "supportUrl": "https://equalinformation.com/app-support-orbital-mechanics-apsivane.html",
+  "releasedAt": "2026-12-02",
+  "updatedAt": "2026-12-26",
+  "version": "1.0.0",
+  "icon": "assets/apps/orbital-mechanics-apsivane/icon-512.webp",
+  "hero": "assets/apps/orbital-mechanics-apsivane/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/orbital-mechanics-apsivane/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/orbital-mechanics-apsivane/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/orbital-mechanics-apsivane/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/orbital-mechanics-apsivane/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "review",
+    "url": "",
+    "bundleId": "com.equalinformation.course-eng-orbital-mechanics.app"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.course-eng-orbital-mechanics.app"
+  },
+  "related": []
+}

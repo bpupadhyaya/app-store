@@ -1,0 +1,67 @@
+{
+  "slug": "theoretical-physics-1-bimixa",
+  "name": "Theoretical Physics 1: Bimixa",
+  "subtitle": "Theoretical physics methods",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "tags": [
+    "asymptotics",
+    "perturbation",
+    "wkb",
+    "steepest-descent",
+    "graduate",
+    "phd",
+    "special-functions",
+    "boundary-layer",
+    "borel"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Graduate methods of theoretical physics that adapt to your weak spots: lessons, 336 explained questions, eleven real-world jobs, four short games and 3D…",
+  "longDescription": "Theoretical physics methods for the first year of graduate study: asymptotic analysis, perturbation theory, WKB, singular points, special functions and the analytic tools around them, in a course that adapts to what you know least.\n\nThree ways to work through the same material:\n\n### Classical\nNine units and 21 topics in syllabus order. Each topic has a lesson, the key formulas, a worked example, the mistake students commonly make and the works it draws on. Questions are chosen from your record: what you missed comes back, and if you keep missing a topic that rests on an earlier one, the app sends you to the earlier one first. Unit tests, a mid-term and a final examination give more questions to your weaker topics.\n\n### Real-World\nEleven jobs written the way a problem arrives at work, from checking whether a fitted optical response is causal onwards. People usually take the jobs they are already good at. Bimixa deliberately puts the job you are least ready for first, and draws more of its calculations from your weakest topic.\n\n### Games\nFour short games, each built on one judgement: where to stop a divergent series, which terms balance in a perturbed equation, which way to walk down from a saddle point, and where a boundary layer can sit. Your score feeds the estimate for that topic.\n\n### What Is Inside\n- 336 questions: 168 multiple choice and 168 numerical\n- An explanation after every answer: why each option is right or wrong, or the calculation step by step\n- Three laboratories in 3D you can turn: a saddle landscape, optimal truncation of a divergent series, and a boundary layer against its matched approximation\n- A course map showing what comes before and after, and which topics build on which\n- Pointers to equivalent published course outlines\n- A coverage list with the number of questions behind every outline point\n- Text size from 50% to 300%, portrait and landscape, iPhone and iPad\n- Works offline; no account needed\n\n### Topics\nAnalytic continuation. Principal values and dispersion relations. Summation by contour integration. Asymptotic series. Laplace's method and Watson's lemma. Stationary phase and steepest descents. Borel summation. Pade approximants. Dominant balance. Boundary layers. Multiple scales. WKB. Singular points. Hypergeometric functions. Gamma and zeta functions. Airy functions and the Stokes phenomenon. Eigenvalue perturbation. Resolvent and Born series. Gaussian integrals and Wick's rule. Large-parameter saddle points. Self-similarity.\n\nBimixa is an independent study aid. It is not affiliated with or endorsed by any university, and it awards no credit.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bimixa.html",
+  "supportUrl": "https://equalinformation.com/app-support-bimixa.html",
+  "releasedAt": "2026-12-12",
+  "updatedAt": "2026-12-26",
+  "version": "1.0",
+  "icon": "assets/apps/theoretical-physics-1-bimixa/icon-512.webp",
+  "hero": "assets/apps/theoretical-physics-1-bimixa/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/theoretical-physics-1-bimixa/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/theoretical-physics-1-bimixa/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/theoretical-physics-1-bimixa/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/theoretical-physics-1-bimixa/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "review",
+    "url": "",
+    "bundleId": "com.equalinformation.bimixa.app"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.bimixa.app"
+  },
+  "related": []
+}

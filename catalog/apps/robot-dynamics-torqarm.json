@@ -1,0 +1,69 @@
+{
+  "slug": "robot-dynamics-torqarm",
+  "name": "Robot Dynamics: Torqarm",
+  "subtitle": "Graduate Robot Dynamics Course",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "tags": [
+    "robotics",
+    "humanoid",
+    "manipulator",
+    "lagrange",
+    "newton-euler",
+    "inertia",
+    "torque",
+    "impedance",
+    "zmp",
+    "control",
+    "legged"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Graduate robot dynamics from manipulators to humanoids: adaptive practice, weakest-first Real-World jobs, cited sources and seven interactive 3D labs.",
+  "longDescription": "Robot Dynamics: Torqarm is a graduate-level course in how robot arms and humanoid robots move under force, built for people aiming at manipulator, legged and humanoid robot work.\n\nLearn the real mathematics, then test it. Part I covers manipulator dynamics: frames and Jacobians, inertia tensors, Lagrange's equations, the two-link arm worked out, the structure of the manipulator equation, Newton-Euler recursion, actuators and friction, trajectories, PD and computed-torque control, task space and singularities, impedance and force control. Part II goes to graduate level: spatial vector algebra, recursive Newton-Euler, the composite rigid body and articulated body algorithms, floating-base and centroidal dynamics, constraints and friction-cone contact, operational-space control, whole-body quadratic programs, humanoid balance with the linear inverted pendulum and capture point, flexible joints and series elasticity, trajectory optimisation and model predictive control, and parameter identification.\n\nTwo views of the same course. Classical follows a syllabus: topics, typeset lessons, boxed key equations, practice and tests. Real-World hands you jobs like those an engineer gets from a client, and chooses them on purpose where you are weakest, so each job strengthens you.\n\nAdaptive from the first answer. The app tracks your mastery of every topic, suggests what to study next, lets you pick quiz length and level, and gives a full explanation after every answer, with a step-by-step solution for each calculation. Encouraging, teacher-style feedback, never discouraging.\n\nSeven interactive 3D labs, drawn on your device with Metal: an arm torque lab, mass matrix and inertia ellipsoid, trajectory tracking, friction cone and contact, humanoid balance, impedance contact, and a floating-base humanoid with momentum arrows. Each model is cited and tied to the equations in the course.\n\nCited, not asserted. 276 original practice items (197 numeric, each checked by a second method), 24 topics, and an outline-coverage screen showing exactly which of 43 outline topics from the university course pages we read are covered and which belong to other apps. Every source opens in a window inside the app, and each is marked as opened or not opened.\n\nEducational use only. Not for designing or operating real robots. Independent of every university and company named; no credit or certification is conferred.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free with ads, optional monthly ad-free",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-torqarm.html",
+  "supportUrl": "https://equalinformation.com/app-support-torqarm.html",
+  "releasedAt": "2026-12-05",
+  "updatedAt": "2026-12-26",
+  "version": "1.0.0",
+  "icon": "assets/apps/robot-dynamics-torqarm/icon-512.webp",
+  "hero": "assets/apps/robot-dynamics-torqarm/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/robot-dynamics-torqarm/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/robot-dynamics-torqarm/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/robot-dynamics-torqarm/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/robot-dynamics-torqarm/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "review",
+    "url": "",
+    "bundleId": "com.equalinformation.course-spec-robot-dynamics.app"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.course-spec-robot-dynamics.app"
+  },
+  "related": []
+}

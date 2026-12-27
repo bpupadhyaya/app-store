@@ -1,0 +1,67 @@
+{
+  "slug": "institutions-and-macro-govera",
+  "name": "Institutions and Macro: Govera",
+  "subtitle": "Institutions, macro and crises",
+  "categories": [
+    "economics",
+    "education"
+  ],
+  "tags": [
+    "central-bank",
+    "monetary-policy",
+    "yield-curve",
+    "pension-fund",
+    "sovereign-debt",
+    "currency",
+    "fiscal",
+    "basel",
+    "fx"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Learn how central banks, governments, pension funds and crises move markets by deciding in 3D simulations on real data. Half of every view is free.",
+  "longDescription": "Learn how the institutions behind every market actually work, by making their decisions yourself.\n\nInstitutions and Macro: Govera teaches central banks, treasuries and public debt, sovereign wealth and pension funds, bank regulation, global macro, currencies and the great crises. Each idea is taught through a real, dated case, a decision to make and, where it helps, an interactive 3D simulation.\n\n### What You Do\n- Set the policy rate for 20 quarters and bring 6.5% inflation home without a recession.\n- Shift and twist a 3D yield curve and immunise a pension liability with a bond ladder.\n- Find the primary balance that stabilises government debt on a surface of interest and growth.\n- Balance equities and long bonds so a pension scheme's funding ratio survives rate shocks.\n- Stress a bank with losses and a deposit run, and keep capital and liquidity above the minimums.\n- Size a leveraged carry trade and replay real yen history.\n- Defend a currency peg through 12 rounds of speculative pressure.\n- Replay 1929, 1973, 1987, 2000 and 2008 on real monthly index history.\n\n### Two Ways to Learn, Both Personalised\nClassical follows the syllabus in order: 8 units, 48 topics, 384 practice questions at three levels. Real-World is build-first: 12 missions where you decide on real historical data and free live data (no real money), with the lessons you need linked at the moment you need them. A short diagnostic sets your starting point, and every answer updates your mastery so practice, review and next steps adapt to you. Every answer has a full explanation, and every fact has a source that opens inside the app.\n\n### Half Is Free\nThe first three topics of every unit and half of the Real-World missions are free. Classical Plus is 9.99 USD per month; Real-World Plus is 49.99 USD per month. Subscriptions renew monthly until cancelled in your Apple ID settings. There is no trial because the free half lets you judge the teaching first.\n\nEducation only. Not investment, tax or legal advice. No real trading and no real money. Simulations simplify history and theory; past performance does not predict future results, and no outcome is guaranteed.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free core course, optional monthly Plus",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-institutions-and-macro-govera.html",
+  "supportUrl": "https://equalinformation.com/app-support-institutions-and-macro-govera.html",
+  "releasedAt": "2026-11-29",
+  "updatedAt": "2026-12-26",
+  "version": "1.0",
+  "icon": "assets/apps/institutions-and-macro-govera/icon-512.webp",
+  "hero": "assets/apps/institutions-and-macro-govera/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/institutions-and-macro-govera/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/institutions-and-macro-govera/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/institutions-and-macro-govera/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/institutions-and-macro-govera/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "review",
+    "url": "",
+    "bundleId": "com.equalinformation.finance-institutions-and-macro.app"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.finance-institutions-and-macro.app"
+  },
+  "related": []
+}
