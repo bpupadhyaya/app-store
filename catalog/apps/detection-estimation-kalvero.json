@@ -9,15 +9,15 @@
   "developer": "EqualInformation",
   "shortDescription": "Detection and estimation is how a machine decides whether something is there, and how well it can say where it is.",
   "longDescription": "Detection and estimation is how a machine decides whether something is there, and how well it can say where it is. Kalvero is a graduate-level course in that theory, built around problems you work with numbers, not slides you read.\n\nStart with the decision: hypothesis tests, the Neyman-Pearson rule, ROC curves, matched filters and sequential tests. Move to the estimate: maximum likelihood, MAP, the Cramer-Rao bound, Wiener filtering and shrinkage. Then follow the signal through time with the Kalman filter, the extended and unscented filters, particle filters, data association and radar and lidar fusion for self-driving vehicles.\n\nHow it teaches\n- Two views of the same course: Classical, in syllabus order, and Real-World, ten jobs with a client and a role, listed weakest skill first on purpose.\n- Every answer is followed by a worked explanation; a miss points you to the prerequisite that needs another look.\n- 271 questions across 33 topics. 223 numeric answers were computed two independent ways before they were allowed in.\n- 11 interactive 3D labs: ROC bells, matched filter, sequential test, Cramer-Rao bound, shrinkage, Wiener and Kalman filters, EM, sigma points, sensor fusion and gating ellipses.\n- Equations are typeset, text size runs from 50 to 300 percent, and the layout fills phones, tablets and foldables in both orientations.\n- Every source opens inside the app: course pages from MIT and Carnegie Mellon, with a note of how much of each was actually read.\n\nWhat is free and what is Plus\nUnits 1 to 5, five labs, five jobs and their tests are free. Kalvero Plus Monthly adds units 6 to 9, six more labs, five more jobs, the mid-term and the final. 4.99 USD per month, renews monthly until cancelled, cancel any time in your store account settings.\n\nKalvero is a study aid, not engineering advice. No teacher or expert has reviewed the material; sources are cited so you can check them. Course titles of other universities are named only to show where the topics sit; Kalvero is not affiliated with them.",
-  "whatsNew": "First release.",
+  "whatsNew": "Two ways into the paid units: subscribe monthly, or choose to watch short video adverts to open them until the end of the calendar month. The free units now show an occasional advert after a finished practice set or job. Adverts are not personalised.",
   "price": "Free",
   "monetization": "Free core course, optional monthly Plus",
   "ageRating": "4+",
   "privacyUrl": "https://equalinformation.com/privacy-detection-estimation-kalvero.html",
   "supportUrl": "https://equalinformation.com/app-support-detection-estimation-kalvero.html",
   "releasedAt": "2026-12-21",
-  "updatedAt": "2026-12-21",
-  "version": "1.0.0",
+  "updatedAt": "2026-12-27",
+  "version": "1.1.0",
   "icon": "assets/apps/detection-estimation-kalvero/icon-512.png",
   "screenshots": [
     {
