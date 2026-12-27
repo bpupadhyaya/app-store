@@ -1,0 +1,48 @@
+{
+  "slug": "computational-economics-rotar",
+  "name": "Computational Economics: Rotar",
+  "subtitle": "Numerical methods",
+  "categories": [
+    "computer-science",
+    "economics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to solve economic models on a computer. Numerical methods, dynamic programming and more.",
+  "longDescription": "Learn to solve economic models on a computer.\n\nPractice sets move through numerical methods, dynamic programming, simulation and agent models, each ending with a worked explanation of why the right answer is right and where the wrong ones go astray.\n\nSwitch between the Classical view, which follows a textbook order through computational economics, and the Real-World view, which frames numerical methods as tasks you would meet in practice. Adaptive quizzes notice what you miss in dynamic programming and steer you back to it. This is a graduate subject app for computational economics: lessons, practice and quizzes with full explanations, in the Classical and Real-World views.",
+  "tags": [
+    "computational economics",
+    "computational",
+    "economics",
+    "numerical methods",
+    "dynamic programming",
+    "simulation",
+    "agent models",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Computational Economics",
+    "Computational Economics course",
+    "Computational Economics study",
+    "Computational Economics lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rotar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2b26d8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rotar.app",
+    "appleId": "6846573738"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rotar.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "audio-storytelling-spaitfen",
+  "name": "Audio Storytelling: Spaitfen",
+  "subtitle": "Stories for the ear",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Script, record, edit and mix audio stories, tightening interviews, setting pace and using music and sound design with care.",
+  "longDescription": "Audio Storytelling teaches narrative for sound. You practise scripting, interviewing, recording, editing, pacing, sound design, music, and ethics.\n\nClassical view follows the production workflow. Real-World view might ask you to cut a long interview to a tight minute.\n\nOverlong scripts are typical, so quizzes test economy. Remediation revisits structure, and explanations show edits.",
+  "tags": [
+    "audio storytelling",
+    "podcasting",
+    "radio",
+    "journalism",
+    "sound design",
+    "interviewing",
+    "media production",
+    "narrative",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Podcast Production",
+    "Radio Storytelling",
+    "Audio Journalism"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-spaitfen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3058ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.spaitfen.app",
+    "appleId": "6846541655"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.spaitfen.app"
+  },
+  "developer": "EqualInformation"
+}

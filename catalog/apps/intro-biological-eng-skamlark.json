@@ -1,0 +1,47 @@
+{
+  "slug": "intro-biological-eng-skamlark",
+  "name": "Intro Biological Eng: Skamlark",
+  "subtitle": "Engineering living systems",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Meet biological engineering: cells as machines, genetic circuits, biomolecular design and measurement.",
+  "longDescription": "Introductory biological engineering treats biology as something to design and measure. You explore DNA and protein basics, gene expression, synthetic circuits, metabolic pathways, modelling growth, fabrication of biological parts and safety.\n\nClassical view moves from molecules to systems. Real-World view might ask you to plan a simple sensor cell and predict its response curve.\n\nMixing up transcription and translation or misreading exponential growth are common. Adaptive quizzes catch both, link refreshers, and explain the maths.",
+  "tags": [
+    "bioengineering",
+    "biological engineering",
+    "synthetic biology",
+    "gene expression",
+    "metabolic engineering",
+    "biotechnology",
+    "systems biology",
+    "modeling",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Introduction to Biological Engineering",
+    "Biological Engineering",
+    "Bioengineering",
+    "Synthetic Biology Basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-skamlark.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#99ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.skamlark.app",
+    "appleId": "6846551373"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.skamlark.app"
+  },
+  "developer": "EqualInformation"
+}

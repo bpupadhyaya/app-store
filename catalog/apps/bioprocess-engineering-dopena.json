@@ -1,0 +1,48 @@
+{
+  "slug": "bioprocess-engineering-dopena",
+  "name": "Bioprocess Engineering: Dopena",
+  "subtitle": "Cells as factories",
+  "categories": [
+    "chemical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise sizing bioreactors, modelling microbial growth and designing separation steps for biological products.",
+  "longDescription": "Bioprocess engineering turns living cells and enzymes into products at scale. Topics include enzyme kinetics, microbial growth, bioreactor types, mass transfer and oxygen supply, sterilisation, downstream separation and scale-up.\n\nThe Classical view builds from biology to reactor design. The Real-World view poses production problems, such as choosing batch or fed-batch operation to maximise antibiotic yield while avoiding substrate inhibition.\n\nLearners often misapply growth models or mix up rates and yields. Adaptive quizzes catch those errors, link you to review and explain each calculation step by step.",
+  "tags": [
+    "bioprocess engineering",
+    "bioreactors",
+    "enzyme kinetics",
+    "fermentation",
+    "microbial growth",
+    "downstream processing",
+    "scale-up",
+    "biochemical engineering",
+    "biotechnology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "bioprocess engineering",
+    "biochemical engineering",
+    "bioreactor design",
+    "biotechnology engineering"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dopena.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5f30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dopena.app",
+    "appleId": "6846550756"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dopena.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "facts-transmission-dunoxa",
+  "name": "FACTS Transmission: Dunoxa",
+  "subtitle": "Static compensators",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study devices that make the grid more controllable. Static compensators, series capacitors and more.",
+  "longDescription": "Study devices that make the grid more controllable. Learn how static compensators, series capacitors and phase shifters steer power flow and support voltage.\n\nExpect questions on static compensators and series capacitors early, then harder mixed problems that pull in phase shifters and power flow control.\n\nIn Classical view flexible ac transmission (facts) follows a standard teaching sequence; in Real-World view the same skills appear as practical jobs, starting where you are weakest, such as static compensators. Every answer on series capacitors comes with a full explanation.",
+  "tags": [
+    "flexible ac transmission (facts)",
+    "flexible",
+    "transmission",
+    "facts",
+    "static compensators",
+    "series capacitors",
+    "phase shifters",
+    "power flow control",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Flexible AC Transmission (FACTS)",
+    "Flexible AC Transmission (FACTS) course",
+    "Flexible AC Transmission (FACTS) study",
+    "Flexible AC Transmission (FACTS) lessons",
+    "FACTS Transmission"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dunoxa.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce309e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dunoxa.app",
+    "appleId": "6846597035"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dunoxa.app"
+  },
+  "developer": "EqualInformation"
+}

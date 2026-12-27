@@ -1,0 +1,47 @@
+{
+  "slug": "historical-archaeology-favilo",
+  "name": "Historical Archaeology: Favilo",
+  "subtitle": "Digging up recent pasts",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how excavation, artefacts and documents combine to reveal life in the last five centuries.",
+  "longDescription": "At undergraduate level: Learn how excavation, artefacts and documents combine to reveal life in the last five centuries. Core topics are stratigraphy, artefact typology, dating methods, site survey, probate and map records, plantation and urban sites, foodways and consumer goods.\n\nClassical view starts with field methods and dating, then moves to material culture and case studies by theme. Real-World view poses applied problems: for example, you are given a trench plan and a ceramics list and must date a rubbish pit and infer who lived there.\n\nTypical stumbling blocks here are misreading stratigraphic layers, trusting documents over objects or the reverse, and over-claiming from a small sample of finds; when one shows up, the app routes you to targeted review and explains each answer step by step.",
+  "tags": [
+    "historical archaeology",
+    "stratigraphy",
+    "artifacts",
+    "material culture",
+    "excavation",
+    "dating methods",
+    "archaeology",
+    "colonial sites",
+    "undergraduate"
+  ],
+  "aliases": [
+    "archaeology of the modern era",
+    "post-medieval archaeology",
+    "historic archaeology",
+    "material culture studies"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-favilo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c0ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.favilo.app",
+    "appleId": "6846570128"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.favilo.app"
+  },
+  "developer": "EqualInformation"
+}

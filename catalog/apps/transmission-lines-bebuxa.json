@@ -1,0 +1,49 @@
+{
+  "slug": "transmission-lines-bebuxa",
+  "name": "Transmission Lines: Bebuxa",
+  "subtitle": "Conductor sag and tower loads",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Design the Lines that carry power across country. Conductor sag, tower loads and more.",
+  "longDescription": "Design the Lines that carry power across country. Compute conductor sag and tension, tower loads and clearances, and choose insulators for a route.\n\nThe syllabus-style path runs from conductor sag through tower loads to clearances, finishing with insulators.\n\nBoth views of transmission line design are adaptive. Do well on conductor sag and the app moves on; struggle with tower loads and it builds a short remedial path with worked explanations before you continue.",
+  "tags": [
+    "transmission line design",
+    "transmission",
+    "line",
+    "design",
+    "conductor sag",
+    "tower loads",
+    "clearances",
+    "insulators",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Transmission Line Design",
+    "Transmission Line Design course",
+    "Transmission Line Design study",
+    "Transmission Line Design lessons",
+    "Transmission Lines"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bebuxa.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3626d8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bebuxa.app",
+    "appleId": "6846597284"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bebuxa.app"
+  },
+  "developer": "EqualInformation"
+}

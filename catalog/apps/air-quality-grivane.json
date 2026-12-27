@@ -1,0 +1,47 @@
+{
+  "slug": "air-quality-grivane",
+  "name": "Air Quality: Grivane",
+  "subtitle": "Polluted air and health",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn what pollutes the air, how it moves, and how it harms people. Topics include particulate matter, ozone, NOx and SO2, emission inventories, dispersion.",
+  "longDescription": "Learn what pollutes the air, how it moves, and how it harms people. Topics include particulate matter, ozone, NOx and SO2, emission inventories, dispersion, indoor air, the Air Quality Index, health effects and control technologies.\n\nChoose Classical view and the material proceeds from pollutant sources and chemistry through transport and measurement to regulation; choose Real-World view and you get tasks such as this one, where you read a monitor's PM2.5 trace after a wildfire and advise a school on outdoor activity.\n\nTypical stumbling blocks here are confusing primary with secondary pollutants, and misreading concentration averages over different time windows; when one shows up, the app routes you to targeted review and explains each answer step by step.",
+  "tags": [
+    "air quality",
+    "air pollution",
+    "particulate matter",
+    "ozone",
+    "smog",
+    "emissions",
+    "air quality index",
+    "environmental health",
+    "undergraduate"
+  ],
+  "aliases": [
+    "air pollution science",
+    "atmospheric pollution",
+    "environmental air quality",
+    "air quality management"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-grivane.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ccce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.grivane.app",
+    "appleId": "6846561952"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.grivane.app"
+  },
+  "developer": "EqualInformation"
+}

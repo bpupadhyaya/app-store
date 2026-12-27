@@ -1,0 +1,48 @@
+{
+  "slug": "hydrogen-storage-notera",
+  "name": "Hydrogen Storage: Notera",
+  "subtitle": "Compressed gas",
+  "categories": [
+    "chemical-engineering",
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Compare ways to store hydrogen at scale and on vehicles. Compressed gas, liquid storage and more.",
+  "longDescription": "Compare ways to store hydrogen at scale and on vehicles. Calculate capacity and energy penalty for compressed, liquid, hydride and underground cavern storage.\n\nThe syllabus-style path runs from compressed gas through liquid storage to metal hydrides, finishing with salt caverns.\n\nBoth views of hydrogen storage are adaptive. Do well on compressed gas and the app moves on; struggle with liquid storage and it builds a short remedial path with worked explanations before you continue.",
+  "tags": [
+    "hydrogen storage",
+    "hydrogen",
+    "storage",
+    "compressed gas",
+    "liquid storage",
+    "metal hydrides",
+    "salt caverns",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Hydrogen Storage",
+    "Hydrogen Storage course",
+    "Hydrogen Storage study",
+    "Hydrogen Storage lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-notera.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#268dd8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.notera.app",
+    "appleId": "6846597828"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.notera.app"
+  },
+  "developer": "EqualInformation"
+}

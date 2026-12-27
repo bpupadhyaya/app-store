@@ -1,0 +1,46 @@
+{
+  "slug": "advanced-accounting-torvale",
+  "name": "Advanced Accounting: Torvale",
+  "subtitle": "Complex financial reporting",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise consolidations, business combinations, foreign currency and partnership accounting.",
+  "longDescription": "Advanced Accounting covers complex reporting. You work with business combinations, consolidated statements, intercompany eliminations, foreign currency translation, partnerships, segment reporting, and fair value.\n\nClassical view follows standards topic by topic. Real-World view might ask you to prepare a consolidation worksheet for a parent and subsidiary.\n\nElimination entries cause mistakes, so quizzes check each one. Remediation revisits logic, and explanations post every entry.",
+  "tags": [
+    "accounting",
+    "financial accounting",
+    "consolidation",
+    "business combinations",
+    "foreign currency",
+    "partnerships",
+    "gaap",
+    "finance",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Advanced Financial Accounting",
+    "Intermediate Accounting II",
+    "Corporate Accounting"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-torvale.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3072ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.torvale.app",
+    "appleId": "6846546188"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.torvale.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "scientific-hpc-tredmere",
+  "name": "Scientific HPC: Tredmere",
+  "subtitle": "Linear algebra kernels",
+  "categories": [
+    "computer-science",
+    "arts-design",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to scale scientific calculations. Linear algebra kernels, sparse solvers and more.",
+  "longDescription": "Learn to scale scientific calculations.\n\nYou will meet linear algebra kernels, sparse solvers, GPU methods and scaling studies as short lessons followed by checks, so gaps show up before they grow.\n\nTwo views, one subject: Classical for ordered study of high performance scientific computing, Real-World for applied problems on linear algebra kernels. Quizzes adapt to your results on sparse solvers, and each explanation opens in full so you can follow the reasoning.",
+  "tags": [
+    "high performance scientific computing",
+    "high",
+    "performance",
+    "scientific",
+    "computing",
+    "linear algebra kernels",
+    "sparse solvers",
+    "gpu methods",
+    "scaling studies",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "High Performance Scientific Computing",
+    "High Performance Scientific Computing course",
+    "High Performance Scientific Computing study",
+    "High Performance Scientific Computing lessons",
+    "Scientific HPC"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tredmere.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#26d894",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tredmere.app",
+    "appleId": "6846573847"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tredmere.app"
+  },
+  "developer": "EqualInformation"
+}

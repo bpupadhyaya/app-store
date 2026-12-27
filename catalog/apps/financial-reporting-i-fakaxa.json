@@ -1,0 +1,47 @@
+{
+  "slug": "financial-reporting-i-fakaxa",
+  "name": "Financial Reporting I: Fakaxa",
+  "subtitle": "Reading Financial Statements",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise journal entries, income statements, balance sheets and cash flow in first-level financial Reporting.",
+  "longDescription": "Financial Reporting explains how businesses record and report their economic activity. Learners practise the accounting equation, journal entries and ledgers, accruals and adjusting entries, the income statement, balance sheet, cash flow statement, inventory and receivables.\n\nClassical view takes the conventional route, the accounting equation and recording, then adjustments and statements, then assets and liabilities. In Real-World view the problems arrive as they do in practice, so you record a month of transactions for a small shop and prepare its income statement and balance sheet.\n\nTypical stumbling blocks here include mixing debits with credits, forgetting accrual adjustments, and confusing profit with cash.",
+  "tags": [
+    "financial reporting",
+    "financial accounting",
+    "balance sheet",
+    "income statement",
+    "cash flow",
+    "journal entries",
+    "accruals",
+    "inventory",
+    "accounting",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Financial Accounting",
+    "Accounting I",
+    "Introduction to Financial Reporting"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fakaxa.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce308f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fakaxa.app",
+    "appleId": "6846546625"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fakaxa.app"
+  },
+  "developer": "EqualInformation"
+}

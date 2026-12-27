@@ -1,0 +1,48 @@
+{
+  "slug": "fuel-cell-vehicles-narero",
+  "name": "Fuel Cell Vehicles: Narero",
+  "subtitle": "Stack design",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how fuel cell Vehicles turn hydrogen into motion: stacks, tanks, power electronics and refuelling. Stack design, onboard storage and more.",
+  "longDescription": "Learn how fuel cell Vehicles turn hydrogen into motion: stacks, tanks, power electronics and refuelling. Size a stack and tank for a target range, read polarisation curves and compare efficiency with battery-electric drivetrains.\n\nExpect questions on stack design and onboard storage early, then harder mixed problems that pull in refuelling and range and efficiency.\n\nIn Classical view fuel cell Vehicles follows a standard teaching sequence; in Real-World view the same skills appear as practical jobs, starting where you are weakest, such as stack design. Every answer on onboard storage comes with a full explanation. A graduate introduction to fuel cell Vehicles that adapts to what you answer, with step-by-step explanations after every item.",
+  "tags": [
+    "fuel cell vehicles",
+    "fuel",
+    "cell",
+    "vehicles",
+    "stack design",
+    "onboard storage",
+    "refuelling",
+    "range and efficiency",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Fuel Cell Vehicles",
+    "Fuel Cell Vehicles course",
+    "Fuel Cell Vehicles study",
+    "Fuel Cell Vehicles lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-narero.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce93",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.narero.app",
+    "appleId": "6846598212"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.narero.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "history-of-the-earth-velwyn",
+  "name": "History of the Earth: Velwyn",
+  "subtitle": "Four billion years of change",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Follow Earth's formation, deep time, geologic periods, mass extinctions, plate movements and the fossil record.",
+  "longDescription": "The history of the Earth is the story told by rocks and fossils. You meet the geologic time scale, relative and radiometric dating, stratigraphy, the origin of the planet and oceans, early life, Pangaea and plate tectonics, mass extinctions, glacial cycles and the rise of modern ecosystems.\n\nClassical view proceeds chronologically from the Hadean to the present. Real-World view hands you tasks like ordering a cliff's rock layers, using index fossils and cross-cutting relationships, to work out what happened and when.\n\nAdaptive quizzes catch errors in superposition logic and in the arithmetic of half-lives. Remediation sends you back to the dating principle involved, and explanations show the reasoning chain behind each age.",
+  "tags": [
+    "earth history",
+    "geologic time",
+    "historical geology",
+    "stratigraphy",
+    "fossils",
+    "plate tectonics",
+    "mass extinction",
+    "radiometric dating",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Historical Geology",
+    "Geologic History",
+    "Earth Through Time"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-velwyn.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4f30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.velwyn.app",
+    "appleId": "6846562780"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.velwyn.app"
+  },
+  "developer": "EqualInformation"
+}

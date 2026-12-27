@@ -1,0 +1,46 @@
+{
+  "slug": "plane-surveying-stiolhelm",
+  "name": "Plane Surveying: Stiolhelm",
+  "subtitle": "Measuring the land",
+  "categories": [
+    "civil-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Compute distances, angles, levelling, traverses, areas and coordinates for plans of small sites.",
+  "longDescription": "Plane surveying measures positions on a flat-earth approximation. You practise taping and distance corrections, levelling and reduction of levels, angle measurement with theodolites and total stations, traverse adjustment, bearings, coordinates, area computation, contouring and setting out points.\n\nClassical view moves from measurement basics to adjustment and mapping. Real-World view sets site tasks, such as closing a boundary traverse and finding the misclosure for a building plot.\n\nBearing quadrants, signs and benchmark arithmetic cause most lost marks. Quizzes drill the weak spot, remediation revisits the procedure, and explanations tabulate every calculation so you can check your own field book.",
+  "tags": [
+    "plane surveying",
+    "land surveying",
+    "levelling",
+    "traverse",
+    "total station",
+    "bearings",
+    "contouring",
+    "civil engineering",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Surveying",
+    "Land Surveying",
+    "Engineering Surveying"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-stiolhelm.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#305dce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.stiolhelm.app",
+    "appleId": "6846551970"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.stiolhelm.app"
+  },
+  "developer": "EqualInformation"
+}

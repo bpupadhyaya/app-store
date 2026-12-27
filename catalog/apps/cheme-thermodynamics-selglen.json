@@ -1,0 +1,46 @@
+{
+  "slug": "cheme-thermodynamics-selglen",
+  "name": "ChemE Thermodynamics: Selglen",
+  "subtitle": "Thermo for process engineers",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Apply the laws of thermodynamics, fugacity, phase and reaction equilibrium to chemical processes.",
+  "longDescription": "Chemical Engineering Thermodynamics applies energy and entropy to processes. You work with the first and second laws, property estimation, equations of state, fugacity, phase equilibrium, vapour-liquid, and reaction equilibrium.\n\nClassical view follows the laws then mixtures. Real-World view might ask you to find the composition at a flash separator.\n\nMixing up ideal and real behaviour causes errors, so quizzes ask which model applies. Remediation reviews assumptions, and explanations work each calculation with units.",
+  "tags": [
+    "chemical engineering",
+    "thermodynamics",
+    "phase equilibrium",
+    "fugacity",
+    "entropy",
+    "equations of state",
+    "reaction equilibrium",
+    "chemistry",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Chemical Thermodynamics",
+    "ChemE Thermo",
+    "Chemical Engineering Thermo"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-selglen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3070ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.selglen.app",
+    "appleId": "6846549748"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.selglen.app"
+  },
+  "developer": "EqualInformation"
+}

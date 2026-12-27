@@ -1,0 +1,47 @@
+{
+  "slug": "ic-engines-plilune",
+  "name": "IC Engines: Plilune",
+  "subtitle": "Inside the Engine",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise thermodynamic cycles, combustion, engine performance, fuel-air mixing and emissions in piston Engines.",
+  "longDescription": "Internal combustion Engines turn fuel into mechanical work in a cylinder. Learners cover Otto and Diesel cycles, air-fuel ratio, combustion and knock, engine performance maps, intake and exhaust flow, heat transfer, emissions control and efficiency.\n\nStudy in syllabus sequence with Classical view, moving from ideal cycles, then real engine performance, then combustion and emissions. Real-World view instead sets practical cases: you calculate indicated power and thermal efficiency from pressure and displacement data.\n\nSince using ideal-cycle efficiency as real efficiency, mixing equivalence ratio with air-fuel ratio, and mixing two-stroke and four-stroke bookkeeping are common sticking points, the app tests often, steers you to targeted review on weak spots, and explains every answer step by step.",
+  "tags": [
+    "internal combustion engines",
+    "ic engines",
+    "thermodynamics",
+    "otto cycle",
+    "diesel cycle",
+    "combustion",
+    "mechanical engineering",
+    "emissions",
+    "engine",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Combustion Engines",
+    "Piston Engines",
+    "Engine Thermodynamics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-plilune.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4ace30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.plilune.app",
+    "appleId": "6846549872"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.plilune.app"
+  },
+  "developer": "EqualInformation"
+}

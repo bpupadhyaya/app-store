@@ -1,0 +1,47 @@
+{
+  "slug": "insect-ecology-goarford",
+  "name": "Insect Ecology: Goarford",
+  "subtitle": "Six Legs, Many Roles",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise insect diversity, life histories, pollination, herbivory and pest dynamics in ecosystems.",
+  "longDescription": "Insect ecology focuses on the ecological roles of the most diverse animal group. Learners cover insect diversity and orders, life histories and metamorphosis, pollination, herbivory and plant defence, predators and parasitoids, social insects, population dynamics and pest management.\n\nClassical view takes the conventional route, insect biology, then life history and populations, then interactions and management. In Real-World view the problems arrive as they do in practice, so you read pest counts across a season and decide when a biological control agent should be released.\n\nExpect to wrestle with confusing complete with incomplete metamorphosis, ignoring density dependence, and treating pests and beneficials as separate groups.",
+  "tags": [
+    "insect ecology",
+    "entomology",
+    "pollination",
+    "pest management",
+    "ecology",
+    "biological control",
+    "herbivory",
+    "social insects",
+    "life history",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Entomology",
+    "Insect Biology",
+    "Ecology of Insects"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-goarford.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a9ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.goarford.app",
+    "appleId": "6846544282"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.goarford.app"
+  },
+  "developer": "EqualInformation"
+}

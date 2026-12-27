@@ -1,0 +1,47 @@
+{
+  "slug": "energy-and-environment-fogoo",
+  "name": "Energy and Environment: Fogoo",
+  "subtitle": "Energy and its footprint",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise comparing fossil, nuclear and renewable energy, efficiency, emissions and life-cycle trade-offs.",
+  "longDescription": "Energy and environment explores how power use affects the planet. Learners meet fossil fuels, nuclear, renewables, efficiency, emissions, climate effects, life-cycle analysis and policy.\n\nClassical view follows energy sources in order. Real-World view gives tasks like comparing two power options for a town by cost, emissions and reliability.\n\nMixing up power and energy, or kilowatts and kilowatt-hours, is the classic error; quizzes catch it and link a short review. Explanations carry each calculation through with units and compare the options fairly.",
+  "tags": [
+    "energy and environment",
+    "renewable energy",
+    "fossil fuels",
+    "emissions",
+    "climate change",
+    "energy efficiency",
+    "life cycle analysis",
+    "sustainability",
+    "energy policy",
+    "undergraduate"
+  ],
+  "aliases": [
+    "energy systems and environment",
+    "environmental energy",
+    "energy and climate"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fogoo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7d30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fogoo.app",
+    "appleId": "6846541274"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fogoo.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "college-algebra-bionrow",
+  "name": "College Algebra: Bionrow",
+  "subtitle": "Algebra for college entry",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Strengthen algebra for calculus, science and everyday quantitative work. Core skills are factoring, rational expressions, radicals, quadratics.",
+  "longDescription": "Strengthen algebra for calculus, science and everyday quantitative work. Core skills are factoring, rational expressions, radicals, quadratics, functions and graphs, exponentials and logarithms, systems of equations and inequalities.\n\nChoose Classical view and the material follows a standard algebra sequence, each skill leading to the next; choose Real-World view and you get tasks such as this one, where you size a loan balance with an exponential model and solve for the month it falls below a target.\n\nTypical stumbling blocks here are sign errors when distributing, cancelling terms instead of factors, and mishandling domain restrictions; when one shows up, the app routes you to targeted review and explains each answer step by step.",
+  "tags": [
+    "college algebra",
+    "factoring",
+    "quadratic equations",
+    "functions",
+    "logarithms",
+    "exponentials",
+    "inequalities",
+    "algebra",
+    "undergraduate"
+  ],
+  "aliases": [
+    "algebra",
+    "precalculus algebra",
+    "intermediate algebra",
+    "college mathematics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bionrow.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3060",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bionrow.app",
+    "appleId": "6846559746"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bionrow.app"
+  },
+  "developer": "EqualInformation"
+}

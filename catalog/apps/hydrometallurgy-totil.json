@@ -1,0 +1,47 @@
+{
+  "slug": "hydrometallurgy-totil",
+  "name": "Hydrometallurgy: Totil",
+  "subtitle": "Leaching",
+  "categories": [
+    "materials-science",
+    "chemical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how metals are won from ore using water-based chemistry. Leaching, solvent extraction and more.",
+  "longDescription": "Learn how metals are won from ore using water-based chemistry. Work through leaching, solvent extraction and precipitation flowsheets, and the mass balances behind heap operations.\n\nThe syllabus-style path runs from leaching through solvent extraction to precipitation, finishing with heap operations.\n\nBoth views of hydrometallurgy are adaptive. Do well on leaching and the app moves on; struggle with solvent extraction and it builds a short remedial path with worked explanations before you continue. This is a graduate subject app for hydrometallurgy: lessons, practice and quizzes with full explanations, in the Classical and Real-World views.",
+  "tags": [
+    "hydrometallurgy",
+    "leaching",
+    "solvent extraction",
+    "precipitation",
+    "heap operations",
+    "graduate course",
+    "adaptive learning",
+    "practice quizzes"
+  ],
+  "aliases": [
+    "Hydrometallurgy",
+    "Hydrometallurgy course",
+    "Hydrometallurgy study",
+    "Hydrometallurgy lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-totil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#26d8ac",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.totil.app",
+    "appleId": "6846598968"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.totil.app"
+  },
+  "developer": "EqualInformation"
+}

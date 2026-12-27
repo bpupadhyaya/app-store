@@ -1,0 +1,47 @@
+{
+  "slug": "communication-disorders-sego",
+  "name": "Communication Disorders: Sego",
+  "subtitle": "Speech, language and hearing",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise how speech, language, hearing and swallowing Disorders are described, assessed and supported.",
+  "longDescription": "Communication Disorders spans speech, language and hearing. Learners meet typical development, articulation and phonological Disorders, language Disorders, stuttering, voice Disorders, hearing loss, aphasia, and evidence-based assessment and intervention.\n\nClassical view follows the disorder categories in sequence. Real-World view uses cases, such as selecting screening steps for a preschooler with delayed speech.\n\nSimilar disorder terms, such as articulation versus phonological Disorders, are easy to mix up; quizzes catch this and link a short lesson. Explanations connect symptoms to likely causes and sensible next steps in assessment.",
+  "tags": [
+    "communication disorders",
+    "speech language pathology",
+    "audiology",
+    "stuttering",
+    "aphasia",
+    "language development",
+    "articulation",
+    "hearing loss",
+    "phonology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "speech and hearing sciences",
+    "speech language pathology intro",
+    "communication sciences and disorders"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sego.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b230ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sego.app",
+    "appleId": "6846557499"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sego.app"
+  },
+  "developer": "EqualInformation"
+}

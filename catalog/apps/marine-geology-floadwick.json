@@ -1,0 +1,47 @@
+{
+  "slug": "marine-geology-floadwick",
+  "name": "Marine Geology: Floadwick",
+  "subtitle": "Seafloor and ocean crust",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise plate boundaries, seafloor spreading, sediments, continental margins and ocean basin evolution.",
+  "longDescription": "Marine geology studies the rocks and landforms beneath the sea. Learners cover seafloor spreading, mid-ocean ridges, trenches, continental margins, marine sediments, hydrothermal vents, sea-level change and how the ocean floor is mapped.\n\nClassical view moves from ocean basin structure to processes in textbook order. Real-World view offers tasks like interpreting a sediment core to infer past climate and sea level.\n\nAdaptive quizzes catch confusion between boundary types or sediment sources and link review. Explanations explain the geology behind each answer, helping you read profiles and cores with confidence.",
+  "tags": [
+    "marine geology",
+    "plate tectonics",
+    "seafloor spreading",
+    "ocean sediments",
+    "continental margins",
+    "mid-ocean ridge",
+    "oceanography",
+    "earth science",
+    "geology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "geological oceanography",
+    "ocean floor geology",
+    "marine earth science"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-floadwick.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce309c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.floadwick.app",
+    "appleId": "6846561401"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.floadwick.app"
+  },
+  "developer": "EqualInformation"
+}

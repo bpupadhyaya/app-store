@@ -1,0 +1,46 @@
+{
+  "slug": "biomed-eng-design-gerstead",
+  "name": "Biomed Eng Design: Gerstead",
+  "subtitle": "Design a medical device",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Work through need finding, requirements, prototyping, risk and regulation for biomedical devices.",
+  "longDescription": "Biomedical Engineering Design I teaches the design process. You practise clinical need finding, requirement writing, brainstorming, prototyping, design controls, risk analysis, human factors, and regulatory pathways.\n\nClassical view follows the design cycle in order. Real-World view might ask you to turn a nurse’s complaint about a device into measurable requirements.\n\nVague requirements are a common weakness, so quizzes ask for testable wording. Remediation reworks examples, and explanations show how a need becomes a specification.",
+  "tags": [
+    "biomedical engineering",
+    "medical devices",
+    "engineering design",
+    "prototyping",
+    "risk analysis",
+    "human factors",
+    "regulation",
+    "bioengineering",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Biomedical Design",
+    "Medical Device Design",
+    "BME Design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gerstead.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ba30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gerstead.app",
+    "appleId": "6846551556"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gerstead.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "cheme-materials-triosmere",
+  "name": "ChemE Materials: Triosmere",
+  "subtitle": "Metals, polymers and ceramics",
+  "categories": [
+    "materials-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise linking atomic structure and processing to the strength, conductivity and failure of engineering Materials.",
+  "longDescription": "This subject covers Materials from the viewpoint of a chemical engineer. Learners study bonding and crystal structure, defects and diffusion, phase diagrams, mechanical properties, polymers, ceramics, corrosion and material selection for reactors and equipment.\n\nThe Classical view moves from structure to properties to processing. The Real-World view poses selection tasks, such as picking a vessel material for a hot acidic stream by weighing corrosion resistance, strength and cost.\n\nTypical stumbling blocks are reading phase diagrams and confusing similar property terms. Adaptive quizzes zero in on these, link you to review and explain every answer step by step.",
+  "tags": [
+    "materials science",
+    "chemical engineering",
+    "phase diagrams",
+    "polymers",
+    "ceramics",
+    "corrosion",
+    "crystal structure",
+    "diffusion",
+    "materials selection",
+    "undergraduate"
+  ],
+  "aliases": [
+    "chemical engineering materials",
+    "materials for chemical engineers",
+    "engineering materials",
+    "materials science for chemical engineering"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-triosmere.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce4c30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.triosmere.app",
+    "appleId": "6846551776"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.triosmere.app"
+  },
+  "developer": "EqualInformation"
+}

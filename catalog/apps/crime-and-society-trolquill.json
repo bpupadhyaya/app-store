@@ -1,0 +1,46 @@
+{
+  "slug": "crime-and-society-trolquill",
+  "name": "Crime and Society: Trolquill",
+  "subtitle": "Crime, Law and Social Order",
+  "categories": [
+    "law-policy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise theories of crime, measurement, punishment and how society responds to deviance with quizzes.",
+  "longDescription": "Crime and society explores why some acts are defined as crimes and how societies respond. Learners work with strain, control and labelling theories, crime statistics, victimisation surveys, white-collar crime, punishment aims, incarceration and policy trade-offs.\n\nClassical view keeps things in textbook order with clear unit boundaries; Real-World view turns the same ideas into working tasks, among them a policy memo that weighs two crime-reduction programmes using local arrest and survey data.\n\nPractice adjusts to you: questions get harder as you succeed and loop back when you miss, which helps with reading official crime rates as a direct count of offending. Explanations show the reasoning, not only the answer.",
+  "tags": [
+    "criminology",
+    "crime",
+    "deviance",
+    "sociology of crime",
+    "strain theory",
+    "labelling theory",
+    "punishment",
+    "criminal justice",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Criminology",
+    "Sociology of Crime",
+    "Crime Studies"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-trolquill.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce65",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.trolquill.app",
+    "appleId": "6846569058"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.trolquill.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "engineering-economics-vivulo",
+  "name": "Engineering Economics: Vivulo",
+  "subtitle": "Money decisions in engineering",
+  "categories": [
+    "economics",
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Compare projects with time value of money, cash flows, depreciation, and break-even analysis.",
+  "longDescription": "Engineering Economics evaluates choices with money. You use interest and time value, present and future worth, annuities, rate of return, benefit-cost, depreciation, taxes, inflation, and sensitivity analysis.\n\nClassical view moves from interest basics to comparison methods. Real-World view might ask which of two machines to buy with different costs and lives.\n\nCash flow timing errors are typical, so quizzes require diagrams. Remediation revisits factors, and explanations compute each step.",
+  "tags": [
+    "engineering economics",
+    "time value of money",
+    "present worth",
+    "cash flow",
+    "depreciation",
+    "project evaluation",
+    "finance",
+    "engineering",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Engineering Economy",
+    "Economic Analysis",
+    "Capital Budgeting for Engineers"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vivulo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3030",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vivulo.app",
+    "appleId": "6846550380"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vivulo.app"
+  },
+  "developer": "EqualInformation"
+}

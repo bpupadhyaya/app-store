@@ -1,0 +1,49 @@
+{
+  "slug": "engineering-risk-flisholm",
+  "name": "Engineering Risk: Flisholm",
+  "subtitle": "Hazard analysis",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how to quantify and reduce engineering risk. Hazard analysis, fault trees and more.",
+  "longDescription": "Learn how to quantify and reduce engineering risk.\n\nExpect questions on hazard analysis and fault trees early, then harder mixed problems that pull in probabilistic risk and decision analysis.\n\nIn Classical view engineering risk analysis follows a standard teaching sequence; in Real-World view the same skills appear as practical jobs, starting where you are weakest, such as hazard analysis. Every answer on fault trees comes with a full explanation. A graduate introduction to engineering risk analysis that adapts to what you answer, with step-by-step explanations after every item.",
+  "tags": [
+    "engineering risk analysis",
+    "engineering",
+    "risk",
+    "analysis",
+    "hazard analysis",
+    "fault trees",
+    "probabilistic risk",
+    "decision analysis",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Engineering Risk Analysis",
+    "Engineering Risk Analysis course",
+    "Engineering Risk Analysis study",
+    "Engineering Risk Analysis lessons",
+    "Engineering Risk"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-flisholm.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9730ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.flisholm.app",
+    "appleId": "6846575397"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.flisholm.app"
+  },
+  "developer": "EqualInformation"
+}

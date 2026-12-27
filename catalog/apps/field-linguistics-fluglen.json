@@ -1,0 +1,46 @@
+{
+  "slug": "field-linguistics-fluglen",
+  "name": "Field Linguistics: Fluglen",
+  "subtitle": "Describing a language",
+  "categories": [
+    "languages-linguistics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise elicitation, phonetic transcription, phonemic analysis, morphology, glossing and building a grammar from data.",
+  "longDescription": "Field linguistics trains you to document a language directly from speakers. You practise word-list elicitation, narrow transcription, finding phonemes and allophones, analysing morphology, interlinear glossing, tone and stress, recording ethics and organising a sketch grammar and lexicon.\n\nClassical view builds the toolkit stepwise from sounds to words to sentences. Real-World view gives a data set from an unfamiliar language and asks you to state its rules and design the next elicitation session.\n\nQuizzes catch transcription slips and wrong phoneme groupings. Remediation revisits the analytic procedure, and explanations show how each generalisation follows from the data.",
+  "tags": [
+    "field linguistics",
+    "language documentation",
+    "phonetics",
+    "phonology",
+    "morphology",
+    "glossing",
+    "elicitation",
+    "fieldwork",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Linguistic Fieldwork",
+    "Language Description",
+    "Field Methods"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fluglen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b4ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fluglen.app",
+    "appleId": "6846557306"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fluglen.app"
+  },
+  "developer": "EqualInformation"
+}

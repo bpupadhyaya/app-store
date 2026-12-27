@@ -1,0 +1,49 @@
+{
+  "slug": "polymer-structure-koarlune",
+  "name": "Polymer Structure: Koarlune",
+  "subtitle": "Chain structure",
+  "categories": [
+    "chemical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how polymer structure sets properties. Chain structure, glass transition and more.",
+  "longDescription": "Learn how polymer structure sets properties.\n\nEach unit starts from a concrete problem about chain structure, then widens to glass transition, crystallinity and mechanical behaviour.\n\nClassical view gives a structured path through structure and properties of polymers. Real-World view poses realistic problems, weakest topics first, perhaps chain structure before glass transition. Quizzes and explanations adjust to what you already know about structure and properties of polymers.",
+  "tags": [
+    "structure and properties of polymers",
+    "structure",
+    "properties",
+    "polymers",
+    "chain structure",
+    "glass transition",
+    "crystallinity",
+    "mechanical behaviour",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Structure and Properties of Polymers",
+    "Structure and Properties of Polymers course",
+    "Structure and Properties of Polymers study",
+    "Structure and Properties of Polymers lessons",
+    "Polymer Structure"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-koarlune.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#bf26d8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.koarlune.app",
+    "appleId": "6846575940"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.koarlune.app"
+  },
+  "developer": "EqualInformation"
+}

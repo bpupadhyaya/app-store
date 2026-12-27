@@ -1,0 +1,46 @@
+{
+  "slug": "audio-engineering-vamfen",
+  "name": "Audio Engineering: Vamfen",
+  "subtitle": "Capturing and shaping sound",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Work with decibels, microphones, mixing, equalisation, acoustics and digital audio sampling.",
+  "longDescription": "Audio engineering is the technical craft of recording and reproducing sound. You study sound waves and decibels, microphone types and placement, signal flow, equalisation and compression, room acoustics, sampling rate and bit depth, analogue and digital converters, and mixing and mastering concepts.\n\nClassical view builds from acoustics to electronics to production. Real-World view brings studio troubleshooting, such as diagnosing hum or comb filtering in a recording and choosing a remedy.\n\nDecibel arithmetic and Nyquist reasoning are common stumbling blocks. Quizzes adapt to what you miss, remediation reopens the underlying principle, and explanations walk through calculations and signal chains.",
+  "tags": [
+    "audio engineering",
+    "acoustics",
+    "decibels",
+    "digital audio",
+    "microphones",
+    "mixing",
+    "sampling",
+    "signal processing",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Sound Engineering",
+    "Recording Engineering",
+    "Audio Technology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vamfen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7230ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vamfen.app",
+    "appleId": "6846550947"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vamfen.app"
+  },
+  "developer": "EqualInformation"
+}

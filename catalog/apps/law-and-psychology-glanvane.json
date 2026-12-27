@@ -1,0 +1,46 @@
+{
+  "slug": "law-and-psychology-glanvane",
+  "name": "Law and Psychology: Glanvane",
+  "subtitle": "Mind meets justice",
+  "categories": [
+    "psychology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Explore eyewitness memory, jury decisions, confessions, risk assessment, competency and the psychology behind legal procedures.",
+  "longDescription": "Law and psychology applies behavioural science to legal questions. Topics include eyewitness memory and identification, interrogation and false confessions, jury and judge decision making, expert evidence, competency and criminal responsibility, risk assessment, sentencing and the reliability of forensic judgement.\n\nClassical view runs through research areas in order, from perception and memory to courtroom process. Real-World view poses cases such as evaluating how a lineup was run and how reliable the resulting identification is.\n\nAdaptive quizzes catch overconfidence in memory claims and misreadings of base rates. Remediation revisits the research finding involved, and explanations balance study evidence with practice.",
+  "tags": [
+    "law and psychology",
+    "forensic psychology",
+    "eyewitness memory",
+    "jury decision making",
+    "false confessions",
+    "legal psychology",
+    "criminal responsibility",
+    "expert testimony",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Psychology and Law",
+    "Legal Psychology",
+    "Forensic Behavioral Science"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-glanvane.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#82ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.glanvane.app",
+    "appleId": "6846559395"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.glanvane.app"
+  },
+  "developer": "EqualInformation"
+}

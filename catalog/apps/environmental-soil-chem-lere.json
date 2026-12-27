@@ -1,0 +1,47 @@
+{
+  "slug": "environmental-soil-chem-lere",
+  "name": "Environmental Soil Chem: Lere",
+  "subtitle": "Soil chemistry and pollutants",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Understand cation exchange, pH, sorption and redox, and how pollutants move through soil and groundwater.",
+  "longDescription": "Environmental soil chemistry explains how soils hold and release substances. You cover soil minerals, organic matter, cation exchange capacity, pH, sorption isotherms, redox, nutrient cycling and metal and organic contaminants.\n\nClassical view builds from soil components to reactions. Real-World view might ask you to predict whether lead will leach from a garden plot after liming.\n\nIsotherm fitting and unit confusion are frequent. Adaptive quizzes catch them, link drills, and explain each calculation.",
+  "tags": [
+    "soil chemistry",
+    "environmental chemistry",
+    "cation exchange",
+    "sorption",
+    "contaminants",
+    "soil science",
+    "redox",
+    "remediation",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Environmental Soil Chemistry",
+    "Soil Chemistry",
+    "Soil Science",
+    "Chemistry of Soils"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lere.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3080",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lere.app",
+    "appleId": "6846541925"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lere.app"
+  },
+  "developer": "EqualInformation"
+}

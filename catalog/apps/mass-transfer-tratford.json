@@ -1,0 +1,48 @@
+{
+  "slug": "mass-transfer-tratford",
+  "name": "Mass Transfer: Tratford",
+  "subtitle": "Moving matter between phases",
+  "categories": [
+    "chemical-engineering",
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Analyse how components move between phases in separation equipment. Topics include diffusion, mass transfer coefficients, absorption, distillation, extraction.",
+  "longDescription": "Analyse how components move between phases in separation equipment. Topics include diffusion, mass transfer coefficients, absorption, distillation, extraction, humidification and equilibrium stages.\n\nClassical view proceeds from diffusion theory to coefficient correlations and then equipment design. Real-World view poses applied problems: for example, you size a packed column to remove a pollutant from a gas stream with a solvent.\n\nAdaptive quizzes notice where you slip, such as mixing equilibrium lines with operating lines, and losing track of units in mass transfer coefficients, and link straight to short remediation before moving on.",
+  "tags": [
+    "mass transfer",
+    "chemical engineering",
+    "distillation",
+    "absorption",
+    "diffusion",
+    "separation processes",
+    "unit operations",
+    "transport",
+    "undergraduate"
+  ],
+  "aliases": [
+    "mass transfer operations",
+    "separation processes",
+    "unit operations mass transfer",
+    "diffusional operations"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tratford.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce3a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tratford.app",
+    "appleId": "6846551677"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tratford.app"
+  },
+  "developer": "EqualInformation"
+}

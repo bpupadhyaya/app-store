@@ -1,0 +1,47 @@
+{
+  "slug": "env-biogeochemistry-quonholm",
+  "name": "Env Biogeochemistry: Quonholm",
+  "subtitle": "Elements Cycling in Nature",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise carbon, nitrogen and phosphorus cycles, redox chemistry, mass balances and global change.",
+  "longDescription": "Environmental biogeochemistry studies how elements cycle through air, water, soil and life. Learners cover carbon, nitrogen and phosphorus cycles, redox reactions in soils and sediments, microbial processes, mass balance models and human impacts such as eutrophication and climate change.\n\nClassical view takes the conventional route, chemistry fundamentals, then elemental cycles, then human perturbation. In Real-World view the problems arrive as they do in practice, so you balance nitrogen inputs and outputs for a watershed and identify the source of excess nitrate.\n\nExpect to wrestle with mixing up pools and fluxes, misreading redox sequences, and ignoring time scales.",
+  "tags": [
+    "biogeochemistry",
+    "environmental science",
+    "carbon cycle",
+    "nitrogen cycle",
+    "redox",
+    "eutrophication",
+    "soil chemistry",
+    "climate",
+    "ecosystems",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Biogeochemical Cycles",
+    "Environmental Chemistry",
+    "Earth System Chemistry"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-quonholm.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3045",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.quonholm.app",
+    "appleId": "6846541560"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.quonholm.app"
+  },
+  "developer": "EqualInformation"
+}

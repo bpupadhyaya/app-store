@@ -1,0 +1,46 @@
+{
+  "slug": "field-archaeology-gailglen",
+  "name": "Field Archaeology: Gailglen",
+  "subtitle": "Digs, survey and dating",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise excavation logic, stratigraphy, site survey, artefact recording and dating methods used in field archaeology.",
+  "longDescription": "Field archaeology is the practical craft of finding, recording and interpreting sites. Learners meet survey and test pits, stratigraphy and context sheets, Harris matrices, artefact typology, radiocarbon and dendrochronology, soil and sample collection, site mapping and ethics of excavation.\n\nFor example, you get a section drawing with layers and a pit cut and must order the deposits and say which finds belong to which phase.\n\nDepositional order is the sticking point: learners date a layer by its newest-looking find rather than by its relationship to the layers around it.",
+  "tags": [
+    "field archaeology",
+    "excavation",
+    "stratigraphy",
+    "harris matrix",
+    "radiocarbon dating",
+    "artefacts",
+    "survey",
+    "site recording",
+    "undergraduate"
+  ],
+  "aliases": [
+    "archaeological methods",
+    "excavation techniques",
+    "archaeology fieldwork"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gailglen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#37ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gailglen.app",
+    "appleId": "6846568382"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gailglen.app"
+  },
+  "developer": "EqualInformation"
+}

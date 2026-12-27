@@ -1,0 +1,47 @@
+{
+  "slug": "microbes-and-society-fonrow",
+  "name": "Microbes and Society: Fonrow",
+  "subtitle": "Microbes and our world",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how bacteria, viruses, fungi and protists affect health, food, ecology and technology.",
+  "longDescription": "Microbes and society explores the unseen organisms around us. You meet microbial diversity, cell structure, growth, pathogens, immunity, antibiotics, resistance, fermentation, the microbiome and biotechnology.\n\nClassical view surveys organisms and processes. Real-World view might ask you to trace how a foodborne outbreak spread and what control would stop it.\n\nLearners mix bacteria with viruses.",
+  "tags": [
+    "microbiology",
+    "bacteria",
+    "viruses",
+    "microbiome",
+    "antibiotic resistance",
+    "fermentation",
+    "infectious disease",
+    "biology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Microbes and Society",
+    "Applied Microbiology",
+    "Microbiology for Non-Majors",
+    "Microbial Life"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fonrow.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#47ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fonrow.app",
+    "appleId": "6846545712"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fonrow.app"
+  },
+  "developer": "EqualInformation"
+}

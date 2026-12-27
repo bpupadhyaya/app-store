@@ -1,0 +1,47 @@
+{
+  "slug": "mechanisms-of-disease-vupel",
+  "name": "Mechanisms of Disease: Vupel",
+  "subtitle": "Inflammation and genetics",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn the basic Mechanisms of disease. Inflammation, genetics and more.",
+  "longDescription": "Learn the basic Mechanisms of disease.\n\nTopics include inflammation, genetics and cell injury, with repair as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in Mechanisms of disease. A slip on inflammation returns as targeted practice, and you can read a complete explanation for every Mechanisms of disease item in either the Classical or the Real-World view, including genetics.",
+  "tags": [
+    "mechanisms of disease",
+    "mechanisms",
+    "disease",
+    "inflammation",
+    "genetics",
+    "cell injury",
+    "repair",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Mechanisms of Disease",
+    "Mechanisms of Disease course",
+    "Mechanisms of Disease study",
+    "Mechanisms of Disease lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vupel.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce5430",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vupel.app",
+    "appleId": "6846578423"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vupel.app"
+  },
+  "developer": "EqualInformation"
+}

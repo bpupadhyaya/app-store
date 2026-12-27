@@ -1,0 +1,46 @@
+{
+  "slug": "marine-invertebrates-prainwyn",
+  "name": "Marine Invertebrates: Prainwyn",
+  "subtitle": "Animals without backbones",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Identify and compare sponges, corals, molluscs, worms, crustaceans and echinoderms of the sea.",
+  "longDescription": "Marine Invertebrates covers the diverse animals that lack a backbone and live in the ocean. You study body plans, sponges, cnidarians, molluscs, annelids, arthropods, echinoderms, feeding and reproduction, larval stages, and reef and shore ecology.\n\nClassical view moves phylum by phylum along the tree of animal life. Real-World view could ask you to assess a reef survey sheet and infer ecosystem health from which groups are present.\n\nLearners often confuse similar-looking groups, so quizzes use traits like symmetry and coelom type. Remediation highlights the distinguishing features, and explanations show how classification follows from anatomy.",
+  "tags": [
+    "marine biology",
+    "invertebrates",
+    "zoology",
+    "coral reefs",
+    "mollusks",
+    "crustaceans",
+    "echinoderms",
+    "ecology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Marine Invertebrate Zoology",
+    "Invertebrate Zoology",
+    "Ocean Life"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-prainwyn.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#81ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.prainwyn.app",
+    "appleId": "6846560959"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.prainwyn.app"
+  },
+  "developer": "EqualInformation"
+}

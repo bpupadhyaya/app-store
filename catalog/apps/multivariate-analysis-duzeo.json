@@ -1,0 +1,47 @@
+{
+  "slug": "multivariate-analysis-duzeo",
+  "name": "Multivariate Analysis: Duzeo",
+  "subtitle": "Many Variables at Once",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise PCA, factor analysis, discriminant analysis, MANOVA and clustering on real Multivariate data.",
+  "longDescription": "Multivariate analysis handles data in which several variables are studied together. Learners meet covariance and correlation matrices, principal components, factor analysis, discriminant analysis, MANOVA, cluster analysis, canonical correlation and the Multivariate normal distribution.\n\nClassical view takes the conventional route, matrix and distribution foundations, then dimension reduction, then classification and testing. In Real-World view the problems arrive as they do in practice, so you reduce a survey of twenty questions to a few components and decide how many to keep from the scree plot.\n\nTypical stumbling blocks here include forgetting to standardise variables, over-interpreting rotated factors, and picking the number of clusters without validation.",
+  "tags": [
+    "multivariate analysis",
+    "pca",
+    "principal components",
+    "factor analysis",
+    "manova",
+    "cluster analysis",
+    "statistics",
+    "covariance",
+    "discriminant",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Multivariate Statistics",
+    "Multivariate Data Analysis",
+    "Applied Multivariate Methods"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-duzeo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3037",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.duzeo.app",
+    "appleId": "6846559989"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.duzeo.app"
+  },
+  "developer": "EqualInformation"
+}

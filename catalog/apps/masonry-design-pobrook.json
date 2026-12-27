@@ -1,0 +1,47 @@
+{
+  "slug": "masonry-design-pobrook",
+  "name": "Masonry Design: Pobrook",
+  "subtitle": "Designing with brick and block",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn load paths, wall design, reinforcement, mortar, movement joints and masonry detailing.",
+  "longDescription": "Masonry design is the structural design of walls and arches from units and mortar. You examine compressive strength, slenderness, eccentric loads, lateral loads, reinforcement, lintels, movement joints and moisture control.\n\nClassical view follows material and member design. Real-World view might ask you to size a wall under wind and roof load and check whether it needs reinforcement.\n\nUnits and load combinations cause many errors. Adaptive quizzes detect them, link worked refreshers, and explain each check.",
+  "tags": [
+    "masonry",
+    "structural engineering",
+    "civil engineering",
+    "brick",
+    "reinforced masonry",
+    "wall design",
+    "construction",
+    "building design",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Masonry Design",
+    "Masonry Structures",
+    "Brick and Block Design",
+    "Structural Masonry"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pobrook.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7cce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pobrook.app",
+    "appleId": "6846551853"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pobrook.app"
+  },
+  "developer": "EqualInformation"
+}

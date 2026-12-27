@@ -1,0 +1,47 @@
+{
+  "slug": "fixed-income-securities-lifon",
+  "name": "Fixed Income Securities: Lifon",
+  "subtitle": "Bonds and how they trade",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Value bonds and understand interest-rate risk. Topics include present value, yield to maturity, duration, convexity, the term structure.",
+  "longDescription": "Value bonds and understand interest-rate risk. Topics include present value, yield to maturity, duration, convexity, the term structure, credit spreads and mortgage-backed Securities.\n\nIn Classical view the study order proceeds from time value to pricing and then risk. In Real-World view you work from practice instead: you price a coupon bond and estimate the change in value if rates rise by one percent.\n\nWatch for mixing yield with coupon rate, and using duration for large rate moves where convexity matters.",
+  "tags": [
+    "fixed income securities",
+    "bonds",
+    "yield to maturity",
+    "duration",
+    "convexity",
+    "term structure",
+    "credit risk",
+    "finance",
+    "undergraduate"
+  ],
+  "aliases": [
+    "bond markets",
+    "fixed income",
+    "bond valuation",
+    "interest rate securities"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lifon.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce5d",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lifon.app",
+    "appleId": "6846546034"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lifon.app"
+  },
+  "developer": "EqualInformation"
+}

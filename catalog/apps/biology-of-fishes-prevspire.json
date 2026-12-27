@@ -1,0 +1,46 @@
+{
+  "slug": "biology-of-fishes-prevspire",
+  "name": "Biology of Fishes: Prevspire",
+  "subtitle": "Fish Biology",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise fish anatomy, physiology, ecology, behaviour and diversity from lampreys to teleosts.",
+  "longDescription": "Ichthyology studies fish form and function across the aquatic world. Learners meet major fish groups, gill respiration, swimming mechanics, osmoregulation, sensory systems, reproduction and migration, and habitat conservation.\n\nIn the Real-World view the same knowledge is tested on practical cases: a fisheries survey sample where you identify species and estimate population health.\n\nWhere learners tend to stall is memorising taxonomic names without tying them to the body plan and habitat.",
+  "tags": [
+    "ichthyology",
+    "fish biology",
+    "fish anatomy",
+    "teleosts",
+    "osmoregulation",
+    "aquatic ecology",
+    "fisheries",
+    "zoology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Ichthyology",
+    "Fish Biology",
+    "Aquatic Vertebrate Biology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-prevspire.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce7e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.prevspire.app",
+    "appleId": "6846560488"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.prevspire.app"
+  },
+  "developer": "EqualInformation"
+}

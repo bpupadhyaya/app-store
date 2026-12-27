@@ -1,0 +1,50 @@
+{
+  "slug": "computational-em-floavlark",
+  "name": "Computational EM: Floavlark",
+  "subtitle": "Finite differences",
+  "categories": [
+    "computer-science",
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn numerical methods for electromagnetic problems. Finite differences, finite elements and more.",
+  "longDescription": "Learn numerical methods for electromagnetic problems.\n\nShort tasks build fluency in finite differences and finite elements; longer scenarios combine method of moments with antennas.\n\nPick Classical for the syllabus order of computational methods in electromagnetics or Real-World for applied scenarios involving finite differences. Either way, quiz results on finite elements decide what the app serves next, and explanations show every step.",
+  "tags": [
+    "computational methods in electromagnetics",
+    "computational",
+    "methods",
+    "electromagnetics",
+    "finite differences",
+    "finite elements",
+    "method of moments",
+    "antennas",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Computational Methods in Electromagnetics",
+    "Computational Methods in Electromagnetics course",
+    "Computational Methods in Electromagnetics study",
+    "Computational Methods in Electromagnetics lessons",
+    "Computational EM"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-floavlark.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4dce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.floavlark.app",
+    "appleId": "6846575021"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.floavlark.app"
+  },
+  "developer": "EqualInformation"
+}

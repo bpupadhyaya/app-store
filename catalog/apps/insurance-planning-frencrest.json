@@ -1,0 +1,46 @@
+{
+  "slug": "insurance-planning-frencrest",
+  "name": "Insurance Planning: Frencrest",
+  "subtitle": "Protecting against risk",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Match life, health, property and liability cover to needs, and compare deductibles, premiums, exclusions and underwriting terms.",
+  "longDescription": "Insurance Planning teaches how to manage risk with coverage. You work with risk concepts, life and health insurance, property and liability, deductibles and premiums, needs analysis, underwriting, and policy provisions.\n\nClassical view follows risk then each product line. Real-World view might ask how much life cover a family with a mortgage needs.\n\nLearners confuse policy terms, so quizzes test definitions in context. Remediation revisits examples, and explanations compute each need step by step. Educational only, not advice.",
+  "tags": [
+    "insurance",
+    "risk management",
+    "financial planning",
+    "life insurance",
+    "property insurance",
+    "liability",
+    "underwriting",
+    "personal finance",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Risk and Insurance",
+    "Insurance Planning",
+    "Personal Risk Management"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-frencrest.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce5e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.frencrest.app",
+    "appleId": "6846546322"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.frencrest.app"
+  },
+  "developer": "EqualInformation"
+}

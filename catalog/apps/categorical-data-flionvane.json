@@ -1,0 +1,47 @@
+{
+  "slug": "categorical-data-flionvane",
+  "name": "Categorical Data: Flionvane",
+  "subtitle": "Counts, Tables and Odds",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise contingency tables, chi-square tests, logistic regression and odds ratios on categorical data.",
+  "longDescription": "Categorical data analysis covers methods for outcomes that fall into categories rather than numbers. Learners handle contingency tables, chi-square and exact tests, relative risk and odds ratios, logistic regression, Poisson models for counts, log-linear models and ordinal outcomes.\n\nPick Classical to proceed unit by unit, distributions and tables, then tests of association, then regression for categorical responses. Pick Real-World to meet applied situations, for instance you read a logistic regression output on treatment and recovery and translate coefficients into odds ratios.\n\nTypical stumbling blocks here include mistaking odds ratios for risk ratios, ignoring small expected counts in chi-square, and over-reading significance as effect size.",
+  "tags": [
+    "categorical data",
+    "contingency tables",
+    "chi-square",
+    "logistic regression",
+    "odds ratio",
+    "poisson regression",
+    "statistics",
+    "log-linear models",
+    "biostatistics",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Categorical Data Analysis",
+    "Discrete Data Analysis",
+    "Logistic Models"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-flionvane.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3097ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.flionvane.app",
+    "appleId": "6846559913"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.flionvane.app"
+  },
+  "developer": "EqualInformation"
+}

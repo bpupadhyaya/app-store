@@ -1,0 +1,47 @@
+{
+  "slug": "biological-physics-soatstead",
+  "name": "Biological Physics: Soatstead",
+  "subtitle": "Molecular motors and membranes",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Apply physics to the machinery of life. Molecular motors, membranes and more.",
+  "longDescription": "Apply physics to the machinery of life. Model molecular motors, membrane transport, diffusion and protein folding with simple physical laws.\n\nTopics include molecular motors, membranes and diffusion, with protein folding as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in biological physics. A slip on molecular motors returns as targeted practice, and you can read a complete explanation for every biological physics item in either the Classical or the Real-World view, including membranes.",
+  "tags": [
+    "biological physics",
+    "biological",
+    "physics",
+    "molecular motors",
+    "membranes",
+    "diffusion",
+    "protein folding",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Biological Physics",
+    "Biological Physics course",
+    "Biological Physics study",
+    "Biological Physics lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-soatstead.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3076",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.soatstead.app",
+    "appleId": "6846579037"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.soatstead.app"
+  },
+  "developer": "EqualInformation"
+}

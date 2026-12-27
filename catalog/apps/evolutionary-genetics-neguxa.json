@@ -1,0 +1,46 @@
+{
+  "slug": "evolutionary-genetics-neguxa",
+  "name": "Evolutionary Genetics: Neguxa",
+  "subtitle": "Evolutionary Genetics",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise population genetics, selection, drift, mutation, gene flow and molecular evolution.",
+  "longDescription": "Evolutionary genetics studies how allele frequencies change. Learners use Hardy-Weinberg, selection coefficients, genetic drift, mutation and migration, linkage, coalescent ideas, molecular clocks and phylogenetic reasoning.\n\nClassical view keeps things in textbook order with clear unit boundaries; Real-World view turns the same ideas into working tasks, among them a population dataset where you test for Hardy-Weinberg equilibrium and infer selection.\n\nQuizzes adapt to what you get wrong, such as mixing up the roles of drift and selection in small populations, and point you to the exact lesson to revisit; full explanations follow every item.",
+  "tags": [
+    "evolutionary genetics",
+    "population genetics",
+    "natural selection",
+    "genetic drift",
+    "hardy-weinberg",
+    "molecular evolution",
+    "phylogenetics",
+    "biology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Population Genetics",
+    "Molecular Evolution",
+    "Genetics of Evolution"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-neguxa.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce82",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.neguxa.app",
+    "appleId": "6846545460"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.neguxa.app"
+  },
+  "developer": "EqualInformation"
+}

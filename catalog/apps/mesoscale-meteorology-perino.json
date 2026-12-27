@@ -1,0 +1,47 @@
+{
+  "slug": "mesoscale-meteorology-perino",
+  "name": "Mesoscale Meteorology: Perino",
+  "subtitle": "Storms on a smaller scale",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Understand thunderstorms, squall lines, fronts and local weather systems. Topics include convective instability, CAPE and shear, supercells, squall lines.",
+  "longDescription": "Understand thunderstorms, squall lines, fronts and local weather systems. Topics include convective instability, CAPE and shear, supercells, squall lines, Mesoscale convective systems, sea breezes, downbursts and radar interpretation.\n\nIn Classical view the study order moves from atmospheric thermodynamics to storm structure and then forecasting tools. In Real-World view you work from practice instead: you read a skew-T sounding and a radar loop and decide whether severe storms are likely this evening.\n\nWatch for mixing up instability with lift, and reading radar reflectivity as a direct measure of wind.",
+  "tags": [
+    "mesoscale meteorology",
+    "thunderstorms",
+    "convection",
+    "supercell",
+    "squall line",
+    "radar",
+    "cape",
+    "weather forecasting",
+    "undergraduate"
+  ],
+  "aliases": [
+    "severe weather meteorology",
+    "convective storms",
+    "mesoscale weather",
+    "storm dynamics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-perino.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3cce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.perino.app",
+    "appleId": "6846560882"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.perino.app"
+  },
+  "developer": "EqualInformation"
+}

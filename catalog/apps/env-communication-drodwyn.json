@@ -1,0 +1,46 @@
+{
+  "slug": "env-communication-drodwyn",
+  "name": "Env Communication: Drodwyn",
+  "subtitle": "Environmental Communication",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise framing, risk messaging, public debate, media coverage and persuasion about the environment.",
+  "longDescription": "Environmental communication studies how nature, risk and policy are discussed in public. Learners examine framing, risk perception, journalism and advocacy, corporate messaging, greenwashing, public participation and campaign design.\n\nSwitch to Real-World view for practice-style tasks, for example a campaign brief that tailors a climate message to two audiences with different values.\n\nA common snag is assuming facts alone change opinions without regard to framing and trust.",
+  "tags": [
+    "environmental communication",
+    "framing",
+    "risk communication",
+    "climate messaging",
+    "greenwashing",
+    "advocacy",
+    "public participation",
+    "media studies",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Communicating Environmental Issues",
+    "Climate Communication",
+    "Environmental Media"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-drodwyn.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#70ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.drodwyn.app",
+    "appleId": "6846547495"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.drodwyn.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "gender-and-technology-fizoro",
+  "name": "Gender and Technology: Fizoro",
+  "subtitle": "Gender, design, digital life",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise analysing how gender shapes who designs, uses and is affected by technologies, from tools to algorithms.",
+  "longDescription": "This subject asks how technologies and gender relations shape each other. Learners work with ideas such as the social construction of technology, gendered labour in computing, design bias, domestic technologies, reproductive technologies, algorithmic bias and access to digital skills.\n\nThe Classical view builds the concepts in order, from early feminist critiques of technology to current debates. The Real-World view gives scenarios like auditing a hiring algorithm for biased outcomes or asking whose needs a wearable device ignored in testing.\n\nLearners often treat technology as neutral or reduce gender to a single variable. Adaptive quizzes expose those shortcuts, offer linked review and provide detailed explanations so you can build careful, evidence-based arguments.",
+  "tags": [
+    "gender and technology",
+    "feminist technology studies",
+    "science and technology studies",
+    "algorithmic bias",
+    "design justice",
+    "digital inequality",
+    "sts",
+    "gender studies",
+    "computing history",
+    "undergraduate"
+  ],
+  "aliases": [
+    "gender and technology studies",
+    "feminist science and technology studies",
+    "technology and gender",
+    "sts and gender"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fizoro.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3230",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fizoro.app",
+    "appleId": "6846569799"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fizoro.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "mathematical-reasoning-paduro",
+  "name": "Mathematical Reasoning: Paduro",
+  "subtitle": "Proof and logic basics",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise truth tables, quantifiers, set notation and proof by induction, contradiction and contrapositive in short guided problems.",
+  "longDescription": "Mathematical Reasoning bridges calculation and proof. You practise propositions and truth tables, quantifiers, sets and functions, direct proof, contrapositive and contradiction, induction, equivalence relations, and counting arguments.\n\nClassical view follows the standard order from logic to proof methods. Real-World view could ask you to check whether a software rule always holds by choosing the proof technique suited to it.\n\nLearners often prove a statement from examples alone, so quizzes include counterexample hunts. Remediation reinforces proof structure, and explanations lay out each line with its justification.",
+  "tags": [
+    "proofs",
+    "logic",
+    "discrete mathematics",
+    "induction",
+    "sets",
+    "quantifiers",
+    "mathematics",
+    "reasoning",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Introduction to Proofs",
+    "Transition to Higher Mathematics",
+    "Discrete Reasoning"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-paduro.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce5f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.paduro.app",
+    "appleId": "6846559659"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.paduro.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "longitudinal-analysis-gome",
+  "name": "Longitudinal Analysis: Gome",
+  "subtitle": "Growth models",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to analyse repeated measures over time. Growth models, time-varying predictors and more.",
+  "longDescription": "Learn to analyse repeated measures over time. Fit growth models, handle missing data and model events.\n\nExpect questions on growth models and time-varying predictors early, then harder mixed problems that pull in missing data and event history.\n\nIn Classical view applied longitudinal data analysis follows a standard teaching sequence; in Real-World view the same skills appear as practical jobs, starting where you are weakest, such as growth models. Every answer on time-varying predictors comes with a full explanation.",
+  "tags": [
+    "applied longitudinal data analysis",
+    "applied",
+    "longitudinal",
+    "data",
+    "analysis",
+    "growth models",
+    "time-varying predictors",
+    "missing data",
+    "event history",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Applied Longitudinal Data Analysis",
+    "Applied Longitudinal Data Analysis course",
+    "Applied Longitudinal Data Analysis study",
+    "Applied Longitudinal Data Analysis lessons",
+    "Longitudinal Analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gome.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3033ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gome.app",
+    "appleId": "6846576079"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gome.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "power-system-operation-dovulo",
+  "name": "Power System Operation: Dovulo",
+  "subtitle": "Dispatch and frequency control",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Operate a power system minute by minute. Dispatch, frequency control and more.",
+  "longDescription": "Operate a power system minute by minute. Practise economic dispatch, frequency control, reserves and contingency analysis on small test networks.\n\nExpect questions on dispatch and frequency control early, then harder mixed problems that pull in reserves and contingency analysis.\n\nIn Classical view power system operation follows a standard teaching sequence; in Real-World view the same skills appear as practical jobs, starting where you are weakest, such as dispatch. Every answer on frequency control comes with a full explanation.",
+  "tags": [
+    "power system operation",
+    "power",
+    "system",
+    "operation",
+    "dispatch",
+    "frequency control",
+    "reserves",
+    "contingency analysis",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Power System Operation",
+    "Power System Operation course",
+    "Power System Operation study",
+    "Power System Operation lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dovulo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c930ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dovulo.app",
+    "appleId": "6846597276"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dovulo.app"
+  },
+  "developer": "EqualInformation"
+}

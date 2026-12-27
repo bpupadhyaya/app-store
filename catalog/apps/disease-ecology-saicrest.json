@@ -1,0 +1,46 @@
+{
+  "slug": "disease-ecology-saicrest",
+  "name": "Disease Ecology: Saicrest",
+  "subtitle": "Pathogens and landscapes",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Model how disease spreads through animals, people and environments using ecology and epidemiology.",
+  "longDescription": "Disease ecology links infectious disease to the ecology of hosts and environments. Learners study transmission modes, reservoirs and vectors, SIR models and R0, host density and the dilution effect, zoonotic spillover, climate and habitat change, coevolution and surveillance and control strategies.\n\nFor example, you use R0 and vaccination coverage to judge whether herd immunity is reached for an outbreak in a wildlife population.\n\nThe basic reproduction number is misread as a fixed property of a pathogen rather than of a pathogen in a population.",
+  "tags": [
+    "disease ecology",
+    "epidemiology",
+    "zoonoses",
+    "r0",
+    "sir model",
+    "vector-borne disease",
+    "host-pathogen",
+    "ecology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "ecology of infectious disease",
+    "eco-epidemiology",
+    "infectious disease ecology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-saicrest.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30ad",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.saicrest.app",
+    "appleId": "6846545354"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.saicrest.app"
+  },
+  "developer": "EqualInformation"
+}

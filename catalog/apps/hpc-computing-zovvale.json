@@ -1,0 +1,50 @@
+{
+  "slug": "hpc-computing-zovvale",
+  "name": "HPC Computing: Zovvale",
+  "subtitle": "Parallel architectures and MPI",
+  "categories": [
+    "computer-science",
+    "arts-design",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to make programs fast on many processors. Parallel architectures, MPI and more.",
+  "longDescription": "Learn to make programs fast on many processors.\n\nExpect questions on parallel architectures and MPI early, then harder mixed problems that pull in threading and performance tuning.\n\nIn Classical view high performance Computing follows a standard teaching sequence; in Real-World view the same skills appear as practical jobs, starting where you are weakest, such as parallel architectures. Every answer on MPI comes with a full explanation.",
+  "tags": [
+    "high performance computing",
+    "high",
+    "performance",
+    "computing",
+    "parallel architectures",
+    "mpi",
+    "threading",
+    "performance tuning",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "High Performance Computing",
+    "High Performance Computing course",
+    "High Performance Computing study",
+    "High Performance Computing lessons",
+    "HPC Computing"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zovvale.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce6330",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zovvale.app",
+    "appleId": "6846573842"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zovvale.app"
+  },
+  "developer": "EqualInformation"
+}

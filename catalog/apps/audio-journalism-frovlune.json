@@ -1,0 +1,47 @@
+{
+  "slug": "audio-journalism-frovlune",
+  "name": "Audio Journalism: Frovlune",
+  "subtitle": "Radio and podcast journalism",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to report, record and edit for the ear. Topics include interviewing, scripting, voice, ambient sound, editing, news values.",
+  "longDescription": "At undergraduate level: Learn to report, record and edit for the ear. Topics include interviewing, scripting, voice, ambient sound, editing, news values, ethics and story structure for radio and podcasts.\n\nIn Classical view the study order covers listening and reporting skills first, then production. In Real-World view you work from practice instead: you plan a three-minute piece, choosing tape, narration and a closing scene.\n\nAdaptive quizzes notice where you slip, such as writing for the eye rather than the ear, and burying the key point in a long lead, and link straight to short remediation before moving on.",
+  "tags": [
+    "audio journalism",
+    "radio",
+    "podcast",
+    "reporting",
+    "interviewing",
+    "scriptwriting",
+    "sound editing",
+    "news",
+    "undergraduate"
+  ],
+  "aliases": [
+    "radio journalism",
+    "podcast reporting",
+    "broadcast journalism audio",
+    "audio storytelling"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-frovlune.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30a0",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.frovlune.app",
+    "appleId": "6846547632"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.frovlune.app"
+  },
+  "developer": "EqualInformation"
+}

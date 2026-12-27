@@ -1,0 +1,47 @@
+{
+  "slug": "nonlinear-programming-rafixo",
+  "name": "Nonlinear Programming: Rafixo",
+  "subtitle": "Gradients and constraints",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to optimise when relationships are curved. Gradients, constraints and more.",
+  "longDescription": "Learn to optimise when relationships are curved. Use gradients, constraints and KKT conditions with line search and convergence analysis.\n\nYou will meet gradients, constraints, KKT conditions and line search as short lessons followed by checks, so gaps show up before they grow.\n\nTwo views, one subject: Classical for ordered study of nonlinear Programming, Real-World for applied problems on gradients. Quizzes adapt to your results on constraints, and each explanation opens in full so you can follow the reasoning. This is a graduate subject app for nonlinear Programming: lessons, practice and quizzes with full explanations, in the Classical and Real-World views.",
+  "tags": [
+    "nonlinear programming",
+    "nonlinear",
+    "programming",
+    "gradients",
+    "constraints",
+    "kkt conditions",
+    "line search",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Nonlinear Programming",
+    "Nonlinear Programming course",
+    "Nonlinear Programming study",
+    "Nonlinear Programming lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rafixo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5626d8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rafixo.app",
+    "appleId": "6846577891"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rafixo.app"
+  },
+  "developer": "EqualInformation"
+}

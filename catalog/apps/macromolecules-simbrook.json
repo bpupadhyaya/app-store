@@ -1,0 +1,48 @@
+{
+  "slug": "macromolecules-simbrook",
+  "name": "Macromolecules: Simbrook",
+  "subtitle": "Protein structure",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study the shapes of biological molecules. Protein structure, crystallography and more.",
+  "longDescription": "Study the shapes of biological molecules.\n\nWork through protein structure, crystallography, cryo-EM and modelling, checking yourself with quizzes after every block.\n\nLearn macromolecular structure in Classical order, or tackle it through Real-World problems that put protein structure and crystallography to work. Frequent quizzes tune the next macromolecular structure lesson to you, and explanations accompany every answer.",
+  "tags": [
+    "macromolecular structure",
+    "macromolecular",
+    "structure",
+    "protein structure",
+    "crystallography",
+    "cryo-em",
+    "modelling",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Macromolecular Structure",
+    "Macromolecular Structure course",
+    "Macromolecular Structure study",
+    "Macromolecular Structure lessons",
+    "Macromolecules"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-simbrook.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30c2ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.simbrook.app",
+    "appleId": "6846572927"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.simbrook.app"
+  },
+  "developer": "EqualInformation"
+}

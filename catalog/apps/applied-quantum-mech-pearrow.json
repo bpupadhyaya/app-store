@@ -1,0 +1,47 @@
+{
+  "slug": "applied-quantum-mech-pearrow",
+  "name": "Applied Quantum Mech: Pearrow",
+  "subtitle": "Quantum ideas at work",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise wave functions, tunnelling, spin, perturbation methods and how quantum mechanics explains real devices.",
+  "longDescription": "Applied quantum mechanics takes the core theory into use. Learners handle wave functions and operators, the Schrodinger equation, potential wells and barriers, tunnelling, spin and angular momentum, perturbation theory, band structure and quantum devices.\n\nClassical view develops the mathematics and postulates in order. Real-World view poses design problems, such as estimating tunnelling current through a thin barrier in a sensor.\n\nAdaptive quizzes catch slips in normalisation, operator algebra and boundary conditions, and send you to focused review. Explanations carry each calculation through in full, with attention to units and physical meaning.",
+  "tags": [
+    "quantum mechanics",
+    "wave function",
+    "schrodinger equation",
+    "tunneling",
+    "spin",
+    "perturbation theory",
+    "band structure",
+    "physics",
+    "quantum devices",
+    "undergraduate"
+  ],
+  "aliases": [
+    "applications of quantum mechanics",
+    "quantum physics applications",
+    "applied quantum physics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pearrow.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#305dce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pearrow.app",
+    "appleId": "6846562071"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pearrow.app"
+  },
+  "developer": "EqualInformation"
+}

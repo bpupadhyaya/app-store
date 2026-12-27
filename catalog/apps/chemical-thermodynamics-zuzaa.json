@@ -1,0 +1,46 @@
+{
+  "slug": "chemical-thermodynamics-zuzaa",
+  "name": "Chemical Thermodynamics: Zuzaa",
+  "subtitle": "Heat, entropy and equilibrium",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Solve problems on enthalpy, entropy, Gibbs energy, equilibrium constants and phase behaviour.",
+  "longDescription": "Chemical thermodynamics explains why reactions go and how far. Topics include the first and second laws, enthalpy and Hess's law, entropy, Gibbs free energy, the equilibrium constant and its temperature dependence, phase diagrams, chemical potential, colligative properties and electrochemical cells.\n\nStudy in Classical view when you want a steady syllabus sequence; switch to Real-World view when you want applied problems. A typical scenario: you are given standard enthalpy and entropy data for a reaction and must find the temperature above which it becomes spontaneous.\n\nSign conventions and units are the usual trap, especially joules versus kilojoules in the Gibbs equation. Short adaptive quizzes adjust to what you know, send you back to the specific lesson that fixes a gap, and explain each answer step by step.",
+  "tags": [
+    "chemical thermodynamics",
+    "enthalpy",
+    "entropy",
+    "gibbs free energy",
+    "equilibrium constant",
+    "hess law",
+    "phase diagram",
+    "physical chemistry",
+    "undergraduate"
+  ],
+  "aliases": [
+    "physical chemistry thermodynamics",
+    "thermochemistry",
+    "chemical energetics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zuzaa.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce96",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zuzaa.app",
+    "appleId": "6846562381"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zuzaa.app"
+  },
+  "developer": "EqualInformation"
+}

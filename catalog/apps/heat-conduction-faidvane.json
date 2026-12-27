@@ -1,0 +1,49 @@
+{
+  "slug": "heat-conduction-faidvane",
+  "name": "Heat Conduction: Faidvane",
+  "subtitle": "Steady conduction and fins",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn heat flow by conduction. Steady conduction, fins and more.",
+  "longDescription": "Learn heat flow by conduction.\n\nThe syllabus-style path runs from steady conduction through fins to transient heating, finishing with numerical methods.\n\nBoth views of conduction heat transfer are adaptive. Do well on steady conduction and the app moves on; struggle with fins and it builds a short remedial path with worked explanations before you continue.",
+  "tags": [
+    "conduction heat transfer",
+    "conduction",
+    "heat",
+    "transfer",
+    "steady conduction",
+    "fins",
+    "transient heating",
+    "numerical methods",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Conduction Heat Transfer",
+    "Conduction Heat Transfer course",
+    "Conduction Heat Transfer study",
+    "Conduction Heat Transfer lessons",
+    "Heat Conduction"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-faidvane.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2689d8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.faidvane.app",
+    "appleId": "6846575734"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.faidvane.app"
+  },
+  "developer": "EqualInformation"
+}

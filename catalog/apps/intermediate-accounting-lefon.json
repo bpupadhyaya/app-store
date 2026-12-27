@@ -1,0 +1,46 @@
+{
+  "slug": "intermediate-accounting-lefon",
+  "name": "Intermediate Accounting: Lefon",
+  "subtitle": "Financial Accounting II",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise revenue recognition, inventory, long-lived assets, liabilities and financial statements.",
+  "longDescription": "Intermediate accounting deepens financial reporting. Learners work with the conceptual framework, revenue recognition, receivables and inventory, property and equipment, depreciation, time value of money, current liabilities and statement preparation.\n\nReal-World view poses problems from practice, like a closing exercise that adjusts inventory valuation and shows how profit changes.\n\nExpect to be nudged toward weak areas, especially mixing up cost-flow methods and misapplying accrual adjustments.",
+  "tags": [
+    "financial accounting",
+    "intermediate accounting",
+    "revenue recognition",
+    "inventory",
+    "depreciation",
+    "financial statements",
+    "accruals",
+    "gaap",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Accounting II",
+    "Financial Reporting",
+    "Intermediate Accounting I"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lefon.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6ace30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lefon.app",
+    "appleId": "6846546108"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lefon.app"
+  },
+  "developer": "EqualInformation"
+}

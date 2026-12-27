@@ -1,0 +1,47 @@
+{
+  "slug": "mathematical-modeling-gefola",
+  "name": "Mathematical Modeling: Gefola",
+  "subtitle": "Turning problems into models",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Translate real situations into equations and test what the model predicts. Topics include dimensional analysis, linear and exponential growth.",
+  "longDescription": "At undergraduate level: Translate real situations into equations and test what the model predicts. Topics include dimensional analysis, linear and exponential growth, difference and differential equations, fitting data, optimisation, simulation and sensitivity analysis.\n\nIn Classical view the study order progresses from simple models through dynamics and fitting to simulation and validation. In Real-World view you work from practice instead: you model a spreading rumour with a logistic curve and judge when the model stops fitting the data.\n\nAdaptive quizzes notice where you slip, such as choosing a model form for convenience, ignoring units, and trusting a good fit without checking assumptions, and link straight to short remediation before moving on.",
+  "tags": [
+    "mathematical modeling",
+    "differential equations",
+    "dimensional analysis",
+    "optimization",
+    "simulation",
+    "model fitting",
+    "applied mathematics",
+    "sensitivity analysis",
+    "undergraduate"
+  ],
+  "aliases": [
+    "applied mathematical modelling",
+    "mathematical models",
+    "modeling with mathematics",
+    "applied math modeling"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gefola.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30c8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gefola.app",
+    "appleId": "6846559981"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gefola.app"
+  },
+  "developer": "EqualInformation"
+}

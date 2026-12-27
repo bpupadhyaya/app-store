@@ -1,0 +1,46 @@
+{
+  "slug": "naval-engineering-zelmere",
+  "name": "Naval Engineering: Zelmere",
+  "subtitle": "Naval Engineering Basics",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise hull forms, buoyancy, stability, resistance and ship propulsion and systems, backed by adaptive quizzes and full explanations.",
+  "longDescription": "Naval engineering covers the design and operation of ships and marine structures. Learners study buoyancy and metacentric stability, hull form, resistance and powering, propellers, ship structure, seakeeping and onboard systems.\n\nClassical view keeps things in textbook order with clear unit boundaries; Real-World view turns the same ideas into working tasks, among them a stability check on a loaded cargo vessel to decide whether it is safe to sail.\n\nQuizzes adapt to what you get wrong, such as treating weight and buoyancy centres as the same point when judging stability, and point you to the exact lesson to revisit; full explanations follow every item.",
+  "tags": [
+    "naval engineering",
+    "ship design",
+    "naval architecture",
+    "buoyancy",
+    "stability",
+    "hull resistance",
+    "propulsion",
+    "marine engineering",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Naval Architecture",
+    "Ship Design",
+    "Marine Engineering"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zelmere.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6cce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zelmere.app",
+    "appleId": "6846560876"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zelmere.app"
+  },
+  "developer": "EqualInformation"
+}

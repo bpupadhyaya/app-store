@@ -1,0 +1,47 @@
+{
+  "slug": "domestic-animal-physio-zifao",
+  "name": "Domestic Animal Physio: Zifao",
+  "subtitle": "Farm and pet physiology",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Compare organ systems of livestock and companion animals, from ruminant digestion to reproduction and heat control.",
+  "longDescription": "Domestic animal physiology compares function across species. You study ruminant digestion, avian respiration, cardiovascular control, lactation, reproduction, thermoregulation, growth and endocrine regulation.\n\nClassical view works system by system. Real-World view might ask you to explain why a dairy cow's feed change reduced milk output.\n\nSpecies differences blur. Adaptive quizzes detect it, link comparative refreshers, and explain each answer.",
+  "tags": [
+    "animal physiology",
+    "veterinary science",
+    "animal science",
+    "ruminant digestion",
+    "livestock",
+    "comparative physiology",
+    "agriculture",
+    "biology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Physiology of Domestic Animals",
+    "Animal Physiology",
+    "Veterinary Physiology",
+    "Livestock Physiology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zifao.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3032ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zifao.app",
+    "appleId": "6846542003"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zifao.app"
+  },
+  "developer": "EqualInformation"
+}

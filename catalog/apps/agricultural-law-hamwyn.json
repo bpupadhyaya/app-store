@@ -1,0 +1,46 @@
+{
+  "slug": "agricultural-law-hamwyn",
+  "name": "Agricultural Law: Hamwyn",
+  "subtitle": "Agricultural Law",
+  "categories": [
+    "agriculture-food",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise land use, contracts, water rights, regulation and legal issues for farms, backed by adaptive quizzes and full explanations.",
+  "longDescription": "Agricultural law covers legal questions farmers and food businesses face. Learners study land tenure and leasing, farm contracts, water rights, environmental and pesticide regulation, food safety, subsidies, property and estate planning.\n\nClassical view keeps things in textbook order with clear unit boundaries; Real-World view turns the same ideas into working tasks, among them a lease dispute where you decide what a tenant farmer may do about drainage.\n\nAdaptive quizzes notice patterns in your slips, particularly assuming federal and local rules apply the same way everywhere, and route you to short linked remediation before moving on.",
+  "tags": [
+    "agricultural law",
+    "farm law",
+    "land use",
+    "water rights",
+    "leases",
+    "food regulation",
+    "environmental law",
+    "property law",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Farm Law",
+    "Food and Agriculture Law",
+    "Law of Agriculture"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-hamwyn.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3080",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.hamwyn.app",
+    "appleId": "6846541263"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.hamwyn.app"
+  },
+  "developer": "EqualInformation"
+}

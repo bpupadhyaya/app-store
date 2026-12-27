@@ -1,0 +1,46 @@
+{
+  "slug": "european-politics-tanvane",
+  "name": "European Politics: Tanvane",
+  "subtitle": "Parties, EU and state power",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise comparing electoral systems, party systems, EU institutions and the politics of integration across European states.",
+  "longDescription": "European politics compares how states are governed and how they cooperate. Learners study parliamentary and semi-presidential systems, proportional versus majoritarian elections, party families, coalition building, welfare-state models, populism, the institutions of the European Union and the tension between sovereignty and integration.\n\nA typical scenario: you are given a vote-share table and must work out which seats each party wins under two electoral formulas, then predict the coalition.\n\nMixing up institutions that sound alike, and applying one country's electoral rules to another, trips up many learners.",
+  "tags": [
+    "european politics",
+    "comparative politics",
+    "european union",
+    "electoral systems",
+    "coalition government",
+    "populism",
+    "political parties",
+    "integration",
+    "undergraduate"
+  ],
+  "aliases": [
+    "comparative european government",
+    "eu politics",
+    "west european politics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tanvane.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30cec9",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tanvane.app",
+    "appleId": "6846569441"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tanvane.app"
+  },
+  "developer": "EqualInformation"
+}

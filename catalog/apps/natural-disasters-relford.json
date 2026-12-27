@@ -1,0 +1,48 @@
+{
+  "slug": "natural-disasters-relford",
+  "name": "Natural Disasters: Relford",
+  "subtitle": "Hazards and disasters",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study earthquakes, floods, storms, volcanoes and landslides, and how risk, vulnerability and response interact.",
+  "longDescription": "This subject treats natural hazards as physical events that become Disasters through human exposure. You meet plate tectonics, seismic magnitude, flood frequency, hurricane formation, volcanic hazards, risk equations, early warning and recovery.\n\nClassical view examines each hazard type with its physical cause. Real-World view could ask you to rank flood mitigation options for a river town given return periods, costs and exposed households.\n\nReturn period misreadings and confusing hazard with risk are common. Adaptive quizzes flag them, give linked refreshers, and explain each calculation clearly.",
+  "tags": [
+    "natural hazards",
+    "disasters",
+    "earthquakes",
+    "floods",
+    "volcanoes",
+    "hurricanes",
+    "risk assessment",
+    "vulnerability",
+    "earth science",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Natural Disasters",
+    "Natural Hazards",
+    "Disaster Science",
+    "Hazards and Risk"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-relford.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3230ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.relford.app",
+    "appleId": "6846563402"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.relford.app"
+  },
+  "developer": "EqualInformation"
+}

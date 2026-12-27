@@ -1,0 +1,47 @@
+{
+  "slug": "mine-economics-mutolo",
+  "name": "Mine Economics: Mutolo",
+  "subtitle": "Net present value",
+  "categories": [
+    "economics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Value a mining project the way investors and lenders do. Net present value, ore pricing and more.",
+  "longDescription": "Value a mining project the way investors and lenders do. Build cash-flow models with grade, recovery, price and cost assumptions, discount them and run sensitivities on what could go wrong.\n\nPractice sets move through net present value, ore pricing, cost curves and feasibility studies, each ending with a worked explanation of why the right answer is right and where the wrong ones go astray.\n\nSwitch between the Classical view, which follows a textbook order through mine economics, and the Real-World view, which frames net present value as tasks you would meet in practice. Adaptive quizzes notice what you miss in ore pricing and steer you back to it.",
+  "tags": [
+    "mine economics",
+    "mine",
+    "economics",
+    "net present value",
+    "ore pricing",
+    "cost curves",
+    "feasibility studies",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Mine Economics",
+    "Mine Economics course",
+    "Mine Economics study",
+    "Mine Economics lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mutolo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8dd826",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mutolo.app",
+    "appleId": "6846598496"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mutolo.app"
+  },
+  "developer": "EqualInformation"
+}

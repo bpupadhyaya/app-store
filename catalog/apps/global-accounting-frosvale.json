@@ -1,0 +1,46 @@
+{
+  "slug": "global-accounting-frosvale",
+  "name": "Global Accounting: Frosvale",
+  "subtitle": "Accounting across borders",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Compare reporting standards, translate foreign-currency statements, consolidate groups and handle transfer pricing.",
+  "longDescription": "International accounting handles reporting for firms operating in many countries. Topics include IFRS and national-standard differences, foreign currency transactions, translation of subsidiary statements, consolidation, inflation accounting, transfer pricing, tax and disclosure.\n\nClassical view moves from principles to technical treatments. Real-World view gives cases, such as consolidating a foreign subsidiary after an exchange-rate shift.\n\nPicking the wrong exchange rate or posting a gain in the wrong place are typical errors. Quizzes adapt, remediation revisits the method, and explanations show each journal step.",
+  "tags": [
+    "international accounting",
+    "ifrs",
+    "foreign currency",
+    "consolidation",
+    "transfer pricing",
+    "financial reporting",
+    "accounting standards",
+    "global finance",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Global Accounting",
+    "Multinational Accounting",
+    "International Financial Reporting"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-frosvale.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a630ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.frosvale.app",
+    "appleId": "6846546819"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.frosvale.app"
+  },
+  "developer": "EqualInformation"
+}

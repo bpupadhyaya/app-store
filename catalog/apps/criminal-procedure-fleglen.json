@@ -1,0 +1,48 @@
+{
+  "slug": "criminal-procedure-fleglen",
+  "name": "Criminal Procedure: Fleglen",
+  "subtitle": "Rights of the accused",
+  "categories": [
+    "law-policy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise searches, arrests, interrogation rules, trial rights and how courts reason through constitutional criminal cases.",
+  "longDescription": "Criminal procedure covers the rules that govern a case from investigation to appeal. Learners study search and seizure, probable cause, warrants, arrest, confessions and warnings, the right to counsel, bail, charging, plea bargaining, trial rights and the exclusionary rule.\n\nClassical view follows the stages of a prosecution in order, with each doctrine and its tests. Real-World view presents facts, for instance a traffic stop that leads to a vehicle search, and asks which rules apply and what a court would likely decide.\n\nAdaptive quizzes spot where you mix up standards like reasonable suspicion and probable cause, then link you to focused review. Explanations break each fact pattern into issue, rule, application and conclusion.",
+  "tags": [
+    "criminal procedure",
+    "search and seizure",
+    "probable cause",
+    "due process",
+    "arrest",
+    "interrogation",
+    "right to counsel",
+    "exclusionary rule",
+    "plea bargaining",
+    "law",
+    "undergraduate"
+  ],
+  "aliases": [
+    "criminal justice process",
+    "constitutional criminal law",
+    "criminal law procedure"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fleglen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30a3",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fleglen.app",
+    "appleId": "6846568859"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fleglen.app"
+  },
+  "developer": "EqualInformation"
+}

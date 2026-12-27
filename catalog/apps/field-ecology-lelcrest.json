@@ -1,0 +1,47 @@
+{
+  "slug": "field-ecology-lelcrest",
+  "name": "Field Ecology: Lelcrest",
+  "subtitle": "Studying Nature Outdoors",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise designing field surveys, sampling methods, identification and analysing ecological data.",
+  "longDescription": "Field ecology teaches how ecologists collect data in nature. Learners practise sampling design, quadrats and transects, mark-recapture estimates, species identification, habitat assessment, data recording and basic statistical analysis of ecological surveys.\n\nStudy in syllabus sequence with Classical view, moving from study design and sampling, then field methods, then analysis and reporting. Real-World view instead sets practical cases: you plan a transect survey of a woodland edge and estimate population size from a mark-recapture result.\n\nSince pseudoreplication, biased sampling, and applying mark-recapture without its assumptions are common sticking points, the app tests often, steers you to targeted review on weak spots, and explains every answer step by step.",
+  "tags": [
+    "field ecology",
+    "ecology",
+    "sampling",
+    "quadrat",
+    "transect",
+    "mark recapture",
+    "biodiversity survey",
+    "fieldwork",
+    "statistics",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Ecological Fieldwork",
+    "Field Methods in Ecology",
+    "Field Biology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lelcrest.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce308c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lelcrest.app",
+    "appleId": "6846544770"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lelcrest.app"
+  },
+  "developer": "EqualInformation"
+}

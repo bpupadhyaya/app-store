@@ -1,0 +1,48 @@
+{
+  "slug": "music-entrepreneurship-gemana",
+  "name": "Music Entrepreneurship: Gemana",
+  "subtitle": "Business of music careers",
+  "categories": [
+    "arts-design",
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how musicians build careers and income. Topics include royalties, copyright, contracts, touring, streaming, marketing, branding.",
+  "longDescription": "At undergraduate level: Learn how musicians build careers and income. Topics include royalties, copyright, contracts, touring, streaming, marketing, branding, budgeting and fan communities.\n\nClassical view covers industry structure first, then each business function. Real-World view poses applied problems: for example, you build a budget for a six-date tour and test whether merchandise covers costs.\n\nTypical stumbling blocks here are mixing up master and publishing rights, and forgetting how much of an income is gross rather than net; when one shows up, the app routes you to targeted review and explains each answer step by step.",
+  "tags": [
+    "music entrepreneurship",
+    "music business",
+    "royalties",
+    "copyright",
+    "streaming",
+    "touring",
+    "marketing",
+    "contracts",
+    "undergraduate"
+  ],
+  "aliases": [
+    "music business",
+    "business of music",
+    "music industry",
+    "arts entrepreneurship"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gemana.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce304a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gemana.app",
+    "appleId": "6846543844"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gemana.app"
+  },
+  "developer": "EqualInformation"
+}

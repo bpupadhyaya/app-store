@@ -1,0 +1,48 @@
+{
+  "slug": "finite-mathematics-skoalune",
+  "name": "Finite Mathematics: Skoalune",
+  "subtitle": "Maths for decisions",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise counting methods, probability, matrices, linear programming and logic for business and social problems.",
+  "longDescription": "Finite mathematics collects the discrete tools used in business and social science. Topics include sets and counting, permutations and combinations, probability, matrices, systems of linear equations, linear programming, Markov chains and the mathematics of finance.\n\nThe Classical view moves through the toolkit unit by unit. The Real-World view poses applied tasks, such as choosing how many units of two products to make under labour and material limits to maximise profit.\n\nStudents often mix up permutations and combinations or set up constraints incorrectly. Adaptive quizzes catch those errors, return you to the right method and explain each solution step by step.",
+  "tags": [
+    "finite mathematics",
+    "probability",
+    "combinatorics",
+    "matrices",
+    "linear programming",
+    "markov chains",
+    "sets",
+    "counting",
+    "math of finance",
+    "undergraduate"
+  ],
+  "aliases": [
+    "finite mathematics",
+    "finite math",
+    "discrete applied mathematics",
+    "college mathematics for business"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-skoalune.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b630ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.skoalune.app",
+    "appleId": "6846559862"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.skoalune.app"
+  },
+  "developer": "EqualInformation"
+}

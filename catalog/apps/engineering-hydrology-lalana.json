@@ -1,0 +1,47 @@
+{
+  "slug": "engineering-hydrology-lalana",
+  "name": "Engineering Hydrology: Lalana",
+  "subtitle": "Water in Motion and Storage",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise rainfall-runoff, hydrographs, flood frequency, infiltration and design flow estimation.",
+  "longDescription": "Engineering hydrology quantifies water movement for design. Learners cover the hydrologic cycle, precipitation analysis, infiltration, evapotranspiration, runoff and unit hydrographs, flood routing, frequency analysis and design storms for drainage and reservoirs.\n\nStudy in syllabus sequence with Classical view, moving from water balance and rainfall, then runoff and hydrographs, then frequency and routing. Real-World view instead sets practical cases: you size a culvert by estimating peak flow for a hundred-year storm over a small catchment.\n\nAdaptive quizzes catch slips such as mixing return period with probability of occurrence, misusing the rational method outside small areas, and unit slips in catchment area and intensity, and linked remediation sends you back to exactly the right material before you move on.",
+  "tags": [
+    "hydrology",
+    "engineering hydrology",
+    "hydrograph",
+    "runoff",
+    "flood frequency",
+    "infiltration",
+    "rainfall",
+    "civil engineering",
+    "water resources",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Hydrology",
+    "Water Resources Engineering",
+    "Surface Water Hydrology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lalana.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#78ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lalana.app",
+    "appleId": "6846551931"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lalana.app"
+  },
+  "developer": "EqualInformation"
+}

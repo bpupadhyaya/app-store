@@ -1,0 +1,47 @@
+{
+  "slug": "economic-issues-dainwyn",
+  "name": "Economic Issues: Dainwyn",
+  "subtitle": "Economics in the news",
+  "categories": [
+    "economics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Apply supply and demand, inflation, inequality, trade, labour markets and policy to current debates.",
+  "longDescription": "Contemporary economic Issues uses economic reasoning on live topics. You analyse supply and demand shifts, elasticity, inflation, unemployment, minimum wages, trade, inequality, externalities and fiscal policy.\n\nClassical view teaches tools first. Real-World view might ask you to predict who gains and who loses when a city caps rents.\n\nMixing movements along curves with shifts of curves is common. Adaptive quizzes catch it, link graph drills, and explain each outcome.",
+  "tags": [
+    "economics",
+    "microeconomics",
+    "macroeconomics",
+    "policy",
+    "inflation",
+    "trade",
+    "labor markets",
+    "inequality",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Contemporary Economic Issues",
+    "Economic Policy",
+    "Applied Economics",
+    "Economics of Current Issues"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dainwyn.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30bc",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dainwyn.app",
+    "appleId": "6846549251"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dainwyn.app"
+  },
+  "developer": "EqualInformation"
+}

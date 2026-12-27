@@ -1,0 +1,46 @@
+{
+  "slug": "pedology-winbrook",
+  "name": "Pedology: Winbrook",
+  "subtitle": "Soil formation and profiles",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study soils in the landscape. Soil formation, profiles and more.",
+  "longDescription": "Study soils in the landscape.\n\nThe syllabus-style path runs from soil formation through profiles to classification, finishing with land use.\n\nBoth views of pedology are adaptive. Do well on soil formation and the app moves on; struggle with profiles and it builds a short remedial path with worked explanations before you continue.",
+  "tags": [
+    "pedology",
+    "soil formation",
+    "profiles",
+    "classification",
+    "land use",
+    "graduate course",
+    "adaptive learning",
+    "practice quizzes"
+  ],
+  "aliases": [
+    "Pedology",
+    "Pedology course",
+    "Pedology study",
+    "Pedology lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-winbrook.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3dd826",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.winbrook.app",
+    "appleId": "6846572261"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.winbrook.app"
+  },
+  "developer": "EqualInformation"
+}

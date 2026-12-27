@@ -1,0 +1,47 @@
+{
+  "slug": "mathematical-economics-resena",
+  "name": "Mathematical Economics: Resena",
+  "subtitle": "Economics in equations",
+  "categories": [
+    "economics",
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Model consumers and firms with derivatives, Lagrange multipliers, matrices and comparative statics to find optimal choices and equilibria.",
+  "longDescription": "Mathematical Economics shows economic theory as mathematics. You use optimization, Lagrange multipliers, comparative statics, matrices, difference equations, game theory basics, and general equilibrium ideas.\n\nClassical view follows maths tools then models. Real-World view might ask you to find a firm’s profit-maximising output.\n\nSign errors in derivatives and constraints trip learners. Quizzes repeat them, and explanations show each differentiation.",
+  "tags": [
+    "mathematical economics",
+    "optimization",
+    "calculus",
+    "microeconomics",
+    "lagrange",
+    "comparative statics",
+    "linear algebra",
+    "economics",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Quantitative Economics",
+    "Economics Mathematics",
+    "Math for Economists"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-resena.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce8d30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.resena.app",
+    "appleId": "6846549115"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.resena.app"
+  },
+  "developer": "EqualInformation"
+}

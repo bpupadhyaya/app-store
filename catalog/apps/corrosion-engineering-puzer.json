@@ -1,0 +1,47 @@
+{
+  "slug": "corrosion-engineering-puzer",
+  "name": "Corrosion Engineering: Puzer",
+  "subtitle": "Fighting Metal Decay",
+  "categories": [
+    "materials-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise corrosion mechanisms, galvanic series, Pourbaix diagrams, protective coatings and cathodic protection.",
+  "longDescription": "Corrosion engineering teaches how metals deteriorate and how to prevent it. Learners meet electrochemical kinetics, galvanic couples, pitting and crevice corrosion, stress corrosion cracking, Pourbaix diagrams, passivation, coatings, inhibitors and cathodic protection design.\n\nPick Classical to proceed unit by unit, electrochemical basics, then forms of corrosion, then prevention and monitoring. Pick Real-World to meet applied situations, for instance you choose a coating and cathodic protection scheme for a buried steel pipeline and estimate the needed current.\n\nExpect to wrestle with mixing up anode and cathode in a galvanic cell, misreading Pourbaix regions, and ignoring area ratio effects.",
+  "tags": [
+    "corrosion",
+    "corrosion engineering",
+    "electrochemistry",
+    "galvanic",
+    "pourbaix",
+    "cathodic protection",
+    "coatings",
+    "materials",
+    "metallurgy",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Corrosion Science",
+    "Materials Degradation",
+    "Corrosion Control"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-puzer.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#75ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.puzer.app",
+    "appleId": "6846552708"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.puzer.app"
+  },
+  "developer": "EqualInformation"
+}

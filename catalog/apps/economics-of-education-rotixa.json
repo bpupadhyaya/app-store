@@ -1,0 +1,46 @@
+{
+  "slug": "economics-of-education-rotixa",
+  "name": "Economics of Education: Rotixa",
+  "subtitle": "Money, schooling and returns",
+  "categories": [
+    "economics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Analyse human capital, returns to schooling, school choice, funding, inequality and education policy with data.",
+  "longDescription": "The economics of education applies economic tools to learning. Topics include human capital theory, returns to schooling, signalling, school funding and vouchers, class size, teacher incentives, student loans, access and inequality, and causal evaluation of programmes.\n\nClassical view builds theory, then evidence. Real-World view offers policy cases, such as comparing the likely effect of a tuition subsidy versus a living stipend on enrolment.\n\nConfusing correlation with causation, and slipping on rate-of-return arithmetic, are frequent. Adaptive items press on both, remediation revisits the method, and explanations show the calculations.",
+  "tags": [
+    "economics of education",
+    "human capital",
+    "returns to schooling",
+    "education policy",
+    "student loans",
+    "labour economics",
+    "school choice",
+    "causal inference",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Education Economics",
+    "Human Capital Economics",
+    "Economics of Schooling"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rotixa.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7fce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rotixa.app",
+    "appleId": "6846548743"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rotixa.app"
+  },
+  "developer": "EqualInformation"
+}

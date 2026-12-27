@@ -1,0 +1,50 @@
+{
+  "slug": "clinical-trial-design-pugul",
+  "name": "Clinical Trial Design: Pugul",
+  "subtitle": "Sample size",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to plan and analyse clinical trials rigorously. Sample size, interim analysis and more.",
+  "longDescription": "Learn to plan and analyse clinical trials rigorously. Compute sample size, run interim analyses and handle survival endpoints and adaptive designs.\n\nPractice sets move through sample size, interim analysis, survival endpoints and adaptive designs, each ending with a worked explanation of why the right answer is right and where the wrong ones go astray.\n\nSwitch between the Classical view, which follows a textbook order through design & analysis of clinical trials, and the Real-World view, which frames sample size as tasks you would meet in practice. Adaptive quizzes notice what you miss in interim analysis and steer you back to it. This is a graduate subject app for design & analysis of clinical trials: lessons, practice and quizzes with full explanations, in the Classical and Real-World views.",
+  "tags": [
+    "design & analysis of clinical trials",
+    "design",
+    "analysis",
+    "clinical",
+    "trials",
+    "sample size",
+    "interim analysis",
+    "survival endpoints",
+    "adaptive designs",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Design & Analysis of Clinical Trials",
+    "Design & Analysis of Clinical Trials course",
+    "Design & Analysis of Clinical Trials study",
+    "Design & Analysis of Clinical Trials lessons",
+    "Clinical Trial Design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pugul.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d82926",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pugul.app",
+    "appleId": "6846577859"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pugul.app"
+  },
+  "developer": "EqualInformation"
+}

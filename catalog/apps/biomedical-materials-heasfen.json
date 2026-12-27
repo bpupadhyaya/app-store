@@ -1,0 +1,47 @@
+{
+  "slug": "biomedical-materials-heasfen",
+  "name": "Biomedical Materials: Heasfen",
+  "subtitle": "Materials inside the body",
+  "categories": [
+    "materials-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study metals, ceramics, polymers and hydrogels used in implants, and how the body responds to them.",
+  "longDescription": "Biomedical Materials covers what implants and devices are made of. You compare metals, ceramics, polymers and composites, mechanical properties, corrosion, degradation, biocompatibility, protein adsorption, sterilisation and tissue response.\n\nClassical view moves material class by class with properties. Real-World view might ask you to choose a material for a hip replacement bearing, trading wear, strength and inflammation risk.\n\nStress, strain and modulus calculations are frequent stumbling blocks. Adaptive quizzes catch them, link drills, and explain each step.",
+  "tags": [
+    "biomaterials",
+    "biomedical engineering",
+    "implants",
+    "polymers",
+    "ceramics",
+    "biocompatibility",
+    "tissue engineering",
+    "materials science",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Biomedical Materials",
+    "Biomaterials",
+    "Medical Materials",
+    "Implant Materials"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-heasfen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3094",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.heasfen.app",
+    "appleId": "6846552676"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.heasfen.app"
+  },
+  "developer": "EqualInformation"
+}

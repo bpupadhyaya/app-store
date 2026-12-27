@@ -1,0 +1,46 @@
+{
+  "slug": "animal-growth-lolhelm",
+  "name": "Animal Growth: Lolhelm",
+  "subtitle": "Animal Growth and Development",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise embryonic development, growth curves, nutrition, hormones and tissue formation in animals.",
+  "longDescription": "This subject studies how animals grow from embryo to adult. Learners cover fertilisation, cleavage, gastrulation, organogenesis, growth curves, muscle and bone development, nutrition, endocrine control and factors affecting growth.\n\nReal-World view poses problems from practice, like a feed trial where you plot growth curves and find which diet improves daily gain.\n\nA common snag is confusing cell number growth with cell size growth. When a quiz exposes it, the app steers you back to the relevant material and then re-tests, with a complete explanation after each question.",
+  "tags": [
+    "animal growth",
+    "developmental biology",
+    "embryology",
+    "animal science",
+    "growth curves",
+    "nutrition",
+    "endocrinology",
+    "muscle development",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Developmental Biology",
+    "Animal Science",
+    "Embryology and Growth"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lolhelm.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ad30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lolhelm.app",
+    "appleId": "6846541377"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lolhelm.app"
+  },
+  "developer": "EqualInformation"
+}

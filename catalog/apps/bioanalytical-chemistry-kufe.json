@@ -1,0 +1,47 @@
+{
+  "slug": "bioanalytical-chemistry-kufe",
+  "name": "Bioanalytical Chemistry: Kufe",
+  "subtitle": "Chemistry of biomolecules",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise chromatography, spectroscopy, electrochemical sensing and sample preparation for biological analytes.",
+  "longDescription": "Bioanalytical chemistry measures molecules in complex biological samples. You work with HPLC, mass spectrometry, immunoassays, electrophoresis, biosensors, calibration, detection limits and sample cleanup.\n\nClassical view moves technique by technique with the principle behind each. Real-World view could pose a clinical lab problem, like choosing a method to quantify a drug in plasma and checking its calibration curve.\n\nCalibration, internal standards and signal-to-noise are frequent stumbling blocks. Adaptive quizzes find the gap, link targeted practice, and explain each calculation.",
+  "tags": [
+    "analytical chemistry",
+    "bioanalysis",
+    "chromatography",
+    "mass spectrometry",
+    "biosensors",
+    "immunoassay",
+    "calibration",
+    "electrophoresis",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Bioanalytical Chemistry",
+    "Biochemical Analysis",
+    "Analytical Biochemistry",
+    "Bioanalysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kufe.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#303ace",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kufe.app",
+    "appleId": "6846562005"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kufe.app"
+  },
+  "developer": "EqualInformation"
+}

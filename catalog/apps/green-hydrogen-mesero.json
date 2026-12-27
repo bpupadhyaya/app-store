@@ -1,0 +1,48 @@
+{
+  "slug": "green-hydrogen-mesero",
+  "name": "Green Hydrogen: Mesero",
+  "subtitle": "Renewable power",
+  "categories": [
+    "chemical-engineering",
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Look at hydrogen made from renewable electricity and what it takes to scale it. Renewable power, electrolysis and more.",
+  "longDescription": "Look at hydrogen made from renewable electricity and what it takes to scale it.\n\nTopics include renewable power, electrolysis and certification, with offtake as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in green hydrogen. A slip on renewable power returns as targeted practice, and you can read a complete explanation for every green hydrogen item in either the Classical or the Real-World view, including electrolysis. A graduate introduction to green hydrogen that adapts to what you answer, with step-by-step explanations after every item.",
+  "tags": [
+    "green hydrogen",
+    "green",
+    "hydrogen",
+    "renewable power",
+    "electrolysis",
+    "certification",
+    "offtake",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Green Hydrogen",
+    "Green Hydrogen course",
+    "Green Hydrogen study",
+    "Green Hydrogen lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mesero.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30cebb",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mesero.app",
+    "appleId": "6846597806"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mesero.app"
+  },
+  "developer": "EqualInformation"
+}

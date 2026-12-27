@@ -1,0 +1,47 @@
+{
+  "slug": "chemistry-foundations-sudin",
+  "name": "Chemistry Foundations: Sudin",
+  "subtitle": "Core chemistry concepts",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise atoms, bonding, stoichiometry, equilibrium, acids and bases and thermodynamics with worked problems.",
+  "longDescription": "Foundations of chemistry covers the ideas every later chemistry course relies on. Learners work with atomic structure, periodic trends, bonding, stoichiometry, gases, thermochemistry, equilibrium, acids and bases, kinetics and redox reactions.\n\nClassical view follows the usual textbook order, building each skill on the one before. Real-World view sets applied problems, like working out how much reagent a lab needs to neutralise an acidic waste stream.\n\nAdaptive quizzes identify weak spots such as limiting reagents or pH calculations, then link you to targeted review. Complete explanations show every step, with units, so errors become easy to trace.",
+  "tags": [
+    "general chemistry",
+    "stoichiometry",
+    "chemical bonding",
+    "equilibrium",
+    "acids and bases",
+    "thermochemistry",
+    "kinetics",
+    "periodic table",
+    "redox",
+    "undergraduate"
+  ],
+  "aliases": [
+    "general chemistry",
+    "chemistry fundamentals",
+    "introductory chemistry"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sudin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b730ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sudin.app",
+    "appleId": "6846562708"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sudin.app"
+  },
+  "developer": "EqualInformation"
+}

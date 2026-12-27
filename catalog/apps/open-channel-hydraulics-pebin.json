@@ -1,0 +1,48 @@
+{
+  "slug": "open-channel-hydraulics-pebin",
+  "name": "Open Channel Hydraulics: Pebin",
+  "subtitle": "Uniform flow",
+  "categories": [
+    "civil-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study flow in rivers and canals. Uniform flow, hydraulic jump and more.",
+  "longDescription": "Study flow in rivers and canals.\n\nTopics include uniform flow, hydraulic jump and gradually varied flow, with sediment as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in open channel hydraulics. A slip on uniform flow returns as targeted practice, and you can read a complete explanation for every open channel hydraulics item in either the Classical or the Real-World view, including hydraulic jump.",
+  "tags": [
+    "open channel hydraulics",
+    "open",
+    "channel",
+    "hydraulics",
+    "uniform flow",
+    "hydraulic jump",
+    "gradually varied flow",
+    "sediment",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Open Channel Hydraulics",
+    "Open Channel Hydraulics course",
+    "Open Channel Hydraulics study",
+    "Open Channel Hydraulics lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pebin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3074ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pebin.app",
+    "appleId": "6846574997"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pebin.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "financial-risk-mgmt-gronstead",
+  "name": "Financial Risk Mgmt: Gronstead",
+  "subtitle": "Measuring and managing risk",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Quantify market, credit and operational risk, then hedge it with derivatives and diversification.",
+  "longDescription": "Financial risk management teaches how firms measure and control uncertainty. You study volatility, value at risk, portfolio diversification, credit risk, forwards, futures, options, swaps and hedge ratios.\n\nClassical view follows risk types and tools. Real-World view might ask you to hedge an exporter's currency exposure and judge the hedge's cost.\n\nMisreading confidence levels and probability tails is frequent. Adaptive quizzes catch it, link drills, and explain each step.",
+  "tags": [
+    "financial risk",
+    "risk management",
+    "derivatives",
+    "hedging",
+    "value at risk",
+    "portfolio",
+    "options",
+    "finance",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Financial Risk Management",
+    "Risk Management",
+    "Financial Risk Analysis",
+    "Derivatives and Hedging"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gronstead.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#307bce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gronstead.app",
+    "appleId": "6846546589"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gronstead.app"
+  },
+  "developer": "EqualInformation"
+}

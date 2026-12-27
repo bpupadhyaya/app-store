@@ -1,0 +1,47 @@
+{
+  "slug": "developmental-genetics-renino",
+  "name": "Developmental Genetics: Renino",
+  "subtitle": "How embryos build bodies",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study the genes that guide cells into tissues and organs. Topics include model organisms, morphogens, Hox genes, signalling pathways, cell fate.",
+  "longDescription": "At undergraduate level: Study the genes that guide cells into tissues and organs. Topics include model organisms, morphogens, Hox genes, signalling pathways, cell fate, pattern formation, mutants and gene regulation.\n\nChoose Classical view and the material takes the embryo stage by stage, then returns to the genetic mechanisms; choose Real-World view and you get tasks such as this one, where you interpret a mutant fly with extra wings and say which gene's expression changed.\n\nWatch for mixing up induction with competence, and reading a phenotype without tracing the pathway.",
+  "tags": [
+    "developmental genetics",
+    "developmental biology",
+    "hox genes",
+    "morphogen",
+    "gene regulation",
+    "model organisms",
+    "embryology",
+    "genetics",
+    "undergraduate"
+  ],
+  "aliases": [
+    "genetics of development",
+    "developmental biology genetics",
+    "embryonic patterning",
+    "evo-devo genetics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-renino.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#71ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.renino.app",
+    "appleId": "6846545443"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.renino.app"
+  },
+  "developer": "EqualInformation"
+}

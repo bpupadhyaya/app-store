@@ -1,0 +1,46 @@
+{
+  "slug": "neural-development-loadquill",
+  "name": "Neural Development: Loadquill",
+  "subtitle": "Building the nervous system",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Follow how neurons form, migrate, wire and refine, from neural induction to synapse elimination.",
+  "longDescription": "Neural development explains how a nervous system assembles. Topics include neural induction and patterning, neurogenesis, cell migration, axon guidance, synapse formation, critical periods, activity-dependent refinement, programmed cell death, glia and developmental disorders.\n\nFor example, you interpret an axon-tracing experiment in which a gradient cue is blocked and predict how the map is disrupted.\n\nThe sequence of events blurs together, and learners mix up molecular cues with activity-dependent refinement.",
+  "tags": [
+    "neural development",
+    "neurodevelopment",
+    "neurogenesis",
+    "axon guidance",
+    "synaptogenesis",
+    "critical period",
+    "neuroscience",
+    "developmental biology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "developmental neurobiology",
+    "neurodevelopmental biology",
+    "brain development"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-loadquill.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7ece30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.loadquill.app",
+    "appleId": "6846544424"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.loadquill.app"
+  },
+  "developer": "EqualInformation"
+}

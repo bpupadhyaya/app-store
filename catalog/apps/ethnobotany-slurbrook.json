@@ -1,0 +1,47 @@
+{
+  "slug": "ethnobotany-slurbrook",
+  "name": "Ethnobotany: Slurbrook",
+  "subtitle": "People and plants",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study how people use plants for food, medicine and culture. Topics include medicinal plants, plant chemistry, traditional knowledge, domestication.",
+  "longDescription": "Study how people use plants for food, medicine and culture. Topics include medicinal plants, plant chemistry, traditional knowledge, domestication, field methods, conservation and benefit sharing.\n\nClassical view proceeds from plant identification to cultural use and then ethics. Real-World view poses applied problems: for example, you document a plant remedy with a community and decide how to credit the knowledge.\n\nAdaptive quizzes notice where you slip, such as mixing up species names, and ignoring intellectual property in traditional knowledge, and link straight to short remediation before moving on.",
+  "tags": [
+    "ethnobotany",
+    "medicinal plants",
+    "traditional knowledge",
+    "plant biology",
+    "botany",
+    "anthropology",
+    "conservation",
+    "biodiversity",
+    "undergraduate"
+  ],
+  "aliases": [
+    "economic botany",
+    "plant and people studies",
+    "ethnopharmacology",
+    "ethnobiology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-slurbrook.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#305ace",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.slurbrook.app",
+    "appleId": "6846544692"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.slurbrook.app"
+  },
+  "developer": "EqualInformation"
+}

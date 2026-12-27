@@ -1,0 +1,46 @@
+{
+  "slug": "information-graphics-wothorn",
+  "name": "Information Graphics: Wothorn",
+  "subtitle": "Making data visible",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Choose chart types, scales, colour and labels so data graphics stay honest and clear, and spot misleading axes and cluttered designs.",
+  "longDescription": "Information Graphics teaches visual communication of data. You practise choosing chart types, scales and axes, colour and contrast, labelling, avoiding misleading design, maps and diagrams, annotation, and storytelling with data.\n\nClassical view follows perception principles to chart families. Real-World view might ask you to redraw a cluttered chart for a news article so the main trend is obvious.\n\nTruncated axes and chart-type mismatch are common errors, so quizzes critique designs. Remediation revisits principles, and explanations show the improved version.",
+  "tags": [
+    "information graphics",
+    "data visualization",
+    "infographics",
+    "charts",
+    "design",
+    "journalism",
+    "visual communication",
+    "cartography",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Data Visualization",
+    "Infographic Design",
+    "Visual Journalism"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-wothorn.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce305a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.wothorn.app",
+    "appleId": "6846547870"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.wothorn.app"
+  },
+  "developer": "EqualInformation"
+}

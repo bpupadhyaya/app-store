@@ -1,0 +1,48 @@
+{
+  "slug": "cybersecurity-basics-kidrow",
+  "name": "Cybersecurity Basics: Kidrow",
+  "subtitle": "Threat models and cryptography",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how systems are secured. Threat models, cryptography and more.",
+  "longDescription": "Learn how systems are secured.\n\nTopics include threat models, cryptography and authentication, with secure design as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in foundations of Cybersecurity. A slip on threat models returns as targeted practice, and you can read a complete explanation for every foundations of Cybersecurity item in either the Classical or the Real-World view, including cryptography. A graduate introduction to foundations of Cybersecurity that adapts to what you answer, with step-by-step explanations after every item.",
+  "tags": [
+    "foundations of cybersecurity",
+    "foundations",
+    "cybersecurity",
+    "threat models",
+    "cryptography",
+    "authentication",
+    "secure design",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Foundations of Cybersecurity",
+    "Foundations of Cybersecurity course",
+    "Foundations of Cybersecurity study",
+    "Foundations of Cybersecurity lessons",
+    "Cybersecurity Basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kidrow.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#bf30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kidrow.app",
+    "appleId": "6846573512"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kidrow.app"
+  },
+  "developer": "EqualInformation"
+}

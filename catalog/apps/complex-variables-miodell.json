@@ -1,0 +1,46 @@
+{
+  "slug": "complex-variables-miodell",
+  "name": "Complex Variables: Miodell",
+  "subtitle": "Calculus with complex numbers",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Differentiate and integrate functions of a complex variable, use Cauchy's theorems, residues, series and conformal maps.",
+  "longDescription": "Complex Variables extends calculus to the complex plane. You work with analytic functions and the Cauchy-Riemann equations, contour integrals, Cauchy's integral formula, Taylor and Laurent series, singularities, residues, and conformal mappings with applications to real integrals and fluid flow.\n\nClassical view develops the theory in proof order, from complex arithmetic to residue calculus. Real-World view applies it, for example evaluating a real improper integral that arises in signal analysis by closing a contour.\n\nQuizzes pinpoint mistakes with branch cuts, orientation of contours and classifying singularities. Remediation returns to the exact theorem, and explanations show every algebraic step.",
+  "tags": [
+    "complex variables",
+    "complex analysis",
+    "analytic functions",
+    "contour integration",
+    "residues",
+    "laurent series",
+    "conformal mapping",
+    "mathematics",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Complex Analysis",
+    "Functions of a Complex Variable",
+    "Theory of Complex Functions"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-miodell.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce6b30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.miodell.app",
+    "appleId": "6846559880"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.miodell.app"
+  },
+  "developer": "EqualInformation"
+}

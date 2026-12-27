@@ -1,0 +1,48 @@
+{
+  "slug": "vadose-zone-hydrology-denono",
+  "name": "Vadose Zone Hydrology: Denono",
+  "subtitle": "Soil water retention",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study water in the partly saturated soil above the water table. Soil water retention, unsaturated flow and more.",
+  "longDescription": "Study water in the partly saturated soil above the water table. Apply retention curves and unsaturated flow equations to infiltration, root uptake and recharge problems.\n\nTopics include soil water retention, unsaturated flow and root uptake, with percolation as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in vadose zone hydrology. A slip on soil water retention returns as targeted practice, and you can read a complete explanation for every vadose zone hydrology item in either the Classical or the Real-World view, including unsaturated flow.",
+  "tags": [
+    "vadose zone hydrology",
+    "vadose",
+    "zone",
+    "hydrology",
+    "soil water retention",
+    "unsaturated flow",
+    "root uptake",
+    "percolation",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Vadose Zone Hydrology",
+    "Vadose Zone Hydrology course",
+    "Vadose Zone Hydrology study",
+    "Vadose Zone Hydrology lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-denono.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30acce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.denono.app",
+    "appleId": "6846597351"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.denono.app"
+  },
+  "developer": "EqualInformation"
+}

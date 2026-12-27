@@ -1,0 +1,47 @@
+{
+  "slug": "hydraulic-engineering-viren",
+  "name": "Hydraulic Engineering: Viren",
+  "subtitle": "Water flow and design",
+  "categories": [
+    "civil-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Apply open-channel flow, pipe networks, pumps, dams and hydrology to practical hydraulic design problems.",
+  "longDescription": "Hydraulic engineering manages flowing water. You study fluid statics, continuity, energy and momentum, pipe losses, open-channel flow, hydraulic jumps, pumps, spillways and flood routing.\n\nClassical view builds from principles to structures. Real-World view might ask you to size a culvert for a design storm and check its headwater depth.\n\nHead loss and flow regime confusion are common. Adaptive quizzes detect them, link drills, and explain each equation.",
+  "tags": [
+    "hydraulics",
+    "fluid mechanics",
+    "open channel flow",
+    "pipe flow",
+    "hydrology",
+    "civil engineering",
+    "pumps",
+    "dams",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Hydraulic Engineering",
+    "Water Resources Engineering",
+    "Hydraulics",
+    "Applied Hydraulics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-viren.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce8e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.viren.app",
+    "appleId": "6846550336"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.viren.app"
+  },
+  "developer": "EqualInformation"
+}

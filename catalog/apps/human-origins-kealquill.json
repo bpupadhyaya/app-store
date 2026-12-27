@@ -1,0 +1,47 @@
+{
+  "slug": "human-origins-kealquill",
+  "name": "Human Origins: Kealquill",
+  "subtitle": "Human Origins and Evolution",
+  "categories": [
+    "biology",
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise hominin fossils, dating methods, primate evolution and the emergence of modern humans.",
+  "longDescription": "Human Origins traces how our lineage arose from earlier primates. Learners meet primate behaviour, bipedalism, hominin fossil species, stone tool traditions, radiometric dating, genetics of population movement and the spread of Homo sapiens.\n\nReal-World view flips this around and hands you applied problems, such as a lab-style task that ranks several fossils by anatomy and date to place them on a family tree.\n\nA common snag is assuming evolution is a straight ladder rather than a branching bush.",
+  "tags": [
+    "human evolution",
+    "paleoanthropology",
+    "hominin",
+    "fossils",
+    "primates",
+    "bipedalism",
+    "dating methods",
+    "physical anthropology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Paleoanthropology",
+    "Human Evolution",
+    "Biological Anthropology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kealquill.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4430ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kealquill.app",
+    "appleId": "6846567453"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kealquill.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "introductory-latin-ceanfen",
+  "name": "Introductory Latin: Ceanfen",
+  "subtitle": "First steps in Latin",
+  "categories": [
+    "languages-linguistics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn Latin noun cases, verb tenses, vocabulary and translation from simple sentences to short readings.",
+  "longDescription": "Introductory Latin builds reading ability in a classical language. You learn declensions and cases, verb conjugations and tenses, agreement, basic syntax, vocabulary and derivatives, and translation of graded passages.\n\nClassical view follows the grammar in the traditional order. Real-World view might give an inscription-style sentence and ask you to identify cases to work out who did what to whom.\n\nCase endings and verb forms are the main stumbling blocks. Adaptive quizzes drill them in varied contexts, and explanations parse each word before building the translation.",
+  "tags": [
+    "latin",
+    "classics",
+    "grammar",
+    "declensions",
+    "conjugations",
+    "translation",
+    "vocabulary",
+    "ancient languages",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Beginning Latin",
+    "Latin 101",
+    "Elementary Latin"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ceanfen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30cebc",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ceanfen.app",
+    "appleId": "6846557589"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ceanfen.app"
+  },
+  "developer": "EqualInformation"
+}

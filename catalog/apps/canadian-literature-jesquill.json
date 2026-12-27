@@ -1,0 +1,46 @@
+{
+  "slug": "canadian-literature-jesquill",
+  "name": "Canadian Literature: Jesquill",
+  "subtitle": "Voices of Canada",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Read Canadian writing across Indigenous, colonial and contemporary voices, place and identity.",
+  "longDescription": "Canadian Literature surveys writing from a vast and varied country. You study Indigenous storytelling, settler narratives, landscape and survival themes, multiculturalism, French and English traditions, short fiction, poetry, and postcolonial perspectives.\n\nClassical view moves through periods and regions. Real-World view might ask you to compare how two texts portray the same place and what each omits.\n\nContext errors are common, so quizzes tie passages to period and perspective. Remediation fills in background, and explanations show how a claim is supported from the text.",
+  "tags": [
+    "canadian literature",
+    "literature",
+    "indigenous writing",
+    "postcolonial",
+    "fiction",
+    "poetry",
+    "identity",
+    "english",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Literature of Canada",
+    "CanLit",
+    "Canadian Writing"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-jesquill.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce7030",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.jesquill.app",
+    "appleId": "6846557184"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.jesquill.app"
+  },
+  "developer": "EqualInformation"
+}

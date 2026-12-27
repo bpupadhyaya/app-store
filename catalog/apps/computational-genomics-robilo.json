@@ -1,0 +1,47 @@
+{
+  "slug": "computational-genomics-robilo",
+  "name": "Computational Genomics: Robilo",
+  "subtitle": "Sequence alignment",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to analyse genomes with code. Sequence alignment, variant calling and more.",
+  "longDescription": "Learn to analyse genomes with code.\n\nEach unit starts from a concrete problem about sequence alignment, then widens to variant calling, expression and genome assembly.\n\nClassical view gives a structured path through computational Genomics. Real-World view poses realistic problems, weakest topics first, perhaps sequence alignment before variant calling. Quizzes and explanations adjust to what you already know about computational Genomics.",
+  "tags": [
+    "computational genomics",
+    "computational",
+    "genomics",
+    "sequence alignment",
+    "variant calling",
+    "expression",
+    "genome assembly",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Computational Genomics",
+    "Computational Genomics course",
+    "Computational Genomics study",
+    "Computational Genomics lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-robilo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b5d826",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.robilo.app",
+    "appleId": "6846573633"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.robilo.app"
+  },
+  "developer": "EqualInformation"
+}

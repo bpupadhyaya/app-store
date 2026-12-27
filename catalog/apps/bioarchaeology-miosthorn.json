@@ -1,0 +1,48 @@
+{
+  "slug": "bioarchaeology-miosthorn",
+  "name": "Bioarchaeology: Miosthorn",
+  "subtitle": "Skeletons and Past Lives",
+  "categories": [
+    "social-sciences",
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise ageing and sexing skeletons, reading pathology and diet isotopes, and interpreting health in past populations.",
+  "longDescription": "Bioarchaeology reads human skeletal remains within their archaeological setting to reconstruct life and health. Learners work with age and sex estimation, stature, skeletal pathology and trauma, dental wear, stable isotopes for diet and migration, demography and the osteological paradox.\n\nClassical view follows textbook order, from bone anatomy and recovery, then age, sex and pathology methods, then population-level interpretation. Real-World view poses applied problems from practice; you receive a skeletal inventory with lesions and isotope values and must reconstruct diet, workload and likely cause of illness.\n\nSince mistaking taphonomic damage for trauma, over-trusting a single ageing method, and ignoring that cemetery samples are not living populations are common sticking points, the app tests often, steers you to targeted review on weak spots, and explains every answer step by step.",
+  "tags": [
+    "bioarchaeology",
+    "skeletal analysis",
+    "osteology",
+    "paleopathology",
+    "isotopes",
+    "archaeology",
+    "demography",
+    "human remains",
+    "biological anthropology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Skeletal Biology",
+    "Osteoarchaeology",
+    "Biological Archaeology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-miosthorn.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3041",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.miosthorn.app",
+    "appleId": "6846568588"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.miosthorn.app"
+  },
+  "developer": "EqualInformation"
+}

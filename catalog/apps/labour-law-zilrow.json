@@ -1,0 +1,46 @@
+{
+  "slug": "labour-law-zilrow",
+  "name": "Labour Law: Zilrow",
+  "subtitle": "Work, contracts and rights",
+  "categories": [
+    "law-policy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Cover employment contracts, discrimination, dismissal, collective bargaining, strikes, health and safety and workers' remedies.",
+  "longDescription": "Labour law governs the relationship between employers, employees and unions. You study the employment contract, the employee versus contractor distinction, working time and pay, unfair dismissal, discrimination and equal pay, collective bargaining, industrial action, workplace safety and enforcement routes.\n\nClassical view works through the legal framework in sequence, from contract formation to collective rights. Real-World view presents a case, such as advising on whether a gig worker is correctly classified and which protections follow.\n\nQuizzes expose confusion over burdens of proof and when a status test applies. Remediation reopens the rule behind the error, and explanations apply it to the facts step by step.",
+  "tags": [
+    "labour law",
+    "employment law",
+    "unfair dismissal",
+    "collective bargaining",
+    "workplace rights",
+    "discrimination",
+    "trade unions",
+    "employment contract",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Employment Law",
+    "Labor Law",
+    "Law of Work"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zilrow.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30c3",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zilrow.app",
+    "appleId": "6846558975"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zilrow.app"
+  },
+  "developer": "EqualInformation"
+}

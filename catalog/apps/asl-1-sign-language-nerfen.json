@@ -1,0 +1,47 @@
+{
+  "slug": "asl-1-sign-language-nerfen",
+  "name": "ASL 1 Sign Language: Nerfen",
+  "subtitle": "First-year sign language",
+  "categories": [
+    "languages-linguistics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn beginning American Sign Language and Deaf cultural norms. Learners practise the manual alphabet, numbers, classifiers, facial grammar, spatial verbs.",
+  "longDescription": "Learn beginning American Sign Language and Deaf cultural norms. Learners practise the manual alphabet, numbers, classifiers, facial grammar, spatial verbs, introductions and everyday signing, alongside Deaf community etiquette.\n\nClassical view takes vocabulary and grammar units in order, building from fingerspelling to short conversation. Real-World view poses applied problems: for example, you watch a short signed clip about directions and sign a reply using space and facial markers.\n\nAdaptive quizzes notice where you slip, such as treating ASL as signed English, forgetting non-manual markers, and relying on fingerspelling too much, and link straight to short remediation before moving on.",
+  "tags": [
+    "american sign language",
+    "asl",
+    "sign language",
+    "deaf culture",
+    "fingerspelling",
+    "classifiers",
+    "language learning",
+    "beginner",
+    "undergraduate"
+  ],
+  "aliases": [
+    "ASL I",
+    "beginning ASL",
+    "ASL first year",
+    "American Sign Language 1"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nerfen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a3ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nerfen.app",
+    "appleId": "6846556032"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nerfen.app"
+  },
+  "developer": "EqualInformation"
+}

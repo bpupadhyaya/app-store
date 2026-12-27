@@ -1,0 +1,46 @@
+{
+  "slug": "geomatics-zumstead",
+  "name": "Geomatics: Zumstead",
+  "subtitle": "Maps, GPS and spatial data",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Work with coordinates, GPS, remote sensing, GIS layers and spatial analysis on practical map problems.",
+  "longDescription": "Geomatics is the science of collecting, analysing and presenting spatial data. You meet coordinate systems and projections, GNSS positioning, surveying, remote sensing, raster and vector data, GIS overlay and buffering, and spatial error.\n\nClassical view progresses from geodesy and measurement to analysis. In Real-World view you might choose a projection for a regional map and justify it by the distortion you can tolerate.\n\nProjection and datum mix-ups are a common source of errors. Quizzes revisit them often, and explanations convert coordinates or compute distances step by step.",
+  "tags": [
+    "geomatics",
+    "gis",
+    "surveying",
+    "remote sensing",
+    "gps",
+    "cartography",
+    "geodesy",
+    "spatial analysis",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Geospatial Science",
+    "Geomatics Engineering",
+    "Geographic Information Systems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zumstead.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9cce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zumstead.app",
+    "appleId": "6846560635"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zumstead.app"
+  },
+  "developer": "EqualInformation"
+}

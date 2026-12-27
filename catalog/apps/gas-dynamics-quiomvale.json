@@ -1,0 +1,47 @@
+{
+  "slug": "gas-dynamics-quiomvale",
+  "name": "Gas Dynamics: Quiomvale",
+  "subtitle": "Fast gas flow",
+  "categories": [
+    "mechanical-engineering",
+    "aerospace-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Solve compressible flow problems: shocks, nozzles, Mach number, isentropic and Rayleigh flow.",
+  "longDescription": "Gas Dynamics studies compressible flow at high speed. You work with Mach number, isentropic relations, normal and oblique shocks, nozzle flow and choking, Fanno and Rayleigh flow, expansion waves, and stagnation properties.\n\nClassical view follows the usual derivations from basic thermodynamics. Real-World view might ask you to size a rocket nozzle throat and find the exit Mach number for a chosen pressure ratio.\n\nWrong equation choice is typical, so quizzes ask which model fits. Remediation revisits assumptions, and explanations carry units and tables through every step.",
+  "tags": [
+    "gas dynamics",
+    "compressible flow",
+    "shock waves",
+    "mach number",
+    "nozzles",
+    "aerospace",
+    "fluid mechanics",
+    "thermodynamics",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Compressible Flow",
+    "Aerodynamics of Gases",
+    "High-Speed Aerodynamics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-quiomvale.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3055",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.quiomvale.app",
+    "appleId": "6846552801"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.quiomvale.app"
+  },
+  "developer": "EqualInformation"
+}

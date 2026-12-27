@@ -1,0 +1,48 @@
+{
+  "slug": "hydrogen-production-dodaro",
+  "name": "Hydrogen Production: Dodaro",
+  "subtitle": "Water electrolysis",
+  "categories": [
+    "chemical-engineering",
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "See how hydrogen is made today and tomorrow, and what each route costs and emits. Water electrolysis, steam methane reforming and more.",
+  "longDescription": "See how hydrogen is made today and tomorrow, and what each route costs and emits. Compare electrolysis, reforming with capture and biomass pathways by efficiency, feedstock and cost per kilogram.\n\nThe syllabus-style path runs from water electrolysis through steam methane reforming to biomass routes, finishing with production cost.\n\nBoth views of hydrogen production are adaptive. Do well on water electrolysis and the app moves on; struggle with steam methane reforming and it builds a short remedial path with worked explanations before you continue. This is a graduate subject app for hydrogen production: lessons, practice and quizzes with full explanations, in the Classical and Real-World views.",
+  "tags": [
+    "hydrogen production",
+    "hydrogen",
+    "production",
+    "water electrolysis",
+    "steam methane reforming",
+    "biomass routes",
+    "production cost",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Hydrogen Production",
+    "Hydrogen Production course",
+    "Hydrogen Production study",
+    "Hydrogen Production lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dodaro.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#52d826",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dodaro.app",
+    "appleId": "6846598151"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dodaro.app"
+  },
+  "developer": "EqualInformation"
+}

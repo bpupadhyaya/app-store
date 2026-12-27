@@ -1,0 +1,47 @@
+{
+  "slug": "biomed-instrumentation-kezora",
+  "name": "Biomed Instrumentation: Kezora",
+  "subtitle": "Medical measurement devices",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise ECG and EMG signals, transducers, amplifier gain, filtering, noise and patient safety limits in medical devices.",
+  "longDescription": "Biomedical instrumentation covers devices that measure the body. Learners study biopotentials like ECG and EMG, transducers, amplifier design, filtering, noise, patient safety, blood pressure and flow measurement, and signal processing basics.\n\nClassical view builds from sensors to complete measurement systems in order. Real-World view gives tasks like choosing gain and filter bands for a heart monitor that must reject mains interference.\n\nGain, bandwidth and noise calculations are common error sources; quizzes target them and link review. Explanations walk through each calculation and why a safety margin matters.",
+  "tags": [
+    "biomedical instrumentation",
+    "biosignals",
+    "ecg",
+    "sensors",
+    "amplifiers",
+    "medical devices",
+    "signal processing",
+    "patient safety",
+    "biomedical engineering",
+    "undergraduate"
+  ],
+  "aliases": [
+    "medical instrumentation",
+    "biomedical engineering instruments",
+    "clinical measurement"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kezora.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9f30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kezora.app",
+    "appleId": "6846550357"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kezora.app"
+  },
+  "developer": "EqualInformation"
+}

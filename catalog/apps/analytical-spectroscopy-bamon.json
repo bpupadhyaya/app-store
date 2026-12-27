@@ -1,0 +1,47 @@
+{
+  "slug": "analytical-spectroscopy-bamon",
+  "name": "Analytical Spectroscopy: Bamon",
+  "subtitle": "Atomic absorption",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn the instruments that identify and measure substances. Atomic absorption, mass spectrometry and more.",
+  "longDescription": "Learn the instruments that identify and measure substances. Practise calibration, detection limits and interpretation for atomic and mass spectrometry.\n\nThe syllabus-style path runs from atomic absorption through mass spectrometry to calibration, finishing with detection limits.\n\nBoth views of analytical spectroscopy are adaptive. Do well on atomic absorption and the app moves on; struggle with mass spectrometry and it builds a short remedial path with worked explanations before you continue.",
+  "tags": [
+    "analytical spectroscopy",
+    "analytical",
+    "spectroscopy",
+    "atomic absorption",
+    "mass spectrometry",
+    "calibration",
+    "detection limits",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Analytical Spectroscopy",
+    "Analytical Spectroscopy course",
+    "Analytical Spectroscopy study",
+    "Analytical Spectroscopy lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bamon.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d83726",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bamon.app",
+    "appleId": "6846578852"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bamon.app"
+  },
+  "developer": "EqualInformation"
+}

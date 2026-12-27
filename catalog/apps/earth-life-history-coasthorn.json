@@ -1,0 +1,46 @@
+{
+  "slug": "earth-life-history-coasthorn",
+  "name": "Earth Life History: Coasthorn",
+  "subtitle": "Deep time and living Earth",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Trace fossils, extinctions, plate movement and the evolution of life across geological time.",
+  "longDescription": "Earth Life History covers how the planet and its organisms changed together. You work with the geological time scale, fossils and dating methods, stratigraphy, mass extinctions, the rise of animals and plants, climate shifts, and the evolution of major groups.\n\nClassical view moves from the oldest eras forward. Real-World view could ask you to date a rock sequence from index fossils and decide what environment each layer records.\n\nLearners often mix up relative and absolute dating, so quizzes alternate them. Remediation revisits superposition and radiometric decay, and explanations walk through reasoning from evidence to conclusion.",
+  "tags": [
+    "earth history",
+    "paleontology",
+    "geology",
+    "fossils",
+    "evolution",
+    "extinction",
+    "stratigraphy",
+    "deep time",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Historical Geology",
+    "Earth and Life Through Time",
+    "Paleontology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-coasthorn.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6730ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.coasthorn.app",
+    "appleId": "6846562557"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.coasthorn.app"
+  },
+  "developer": "EqualInformation"
+}

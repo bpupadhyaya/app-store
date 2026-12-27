@@ -1,0 +1,46 @@
+{
+  "slug": "french-culture-culfen",
+  "name": "French Culture: Culfen",
+  "subtitle": "Life, arts and ideas of France",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Explore French history, regions, daily life, food, cinema, literature and civic ideas through short readings and quizzes.",
+  "longDescription": "French culture introduces the society behind the language. Topics include regions and landscape, historical milestones, republican values and laïcité, food and meals, cinema and music, literature, education, family and social life, and francophone ties beyond France.\n\nClassical view organises material by theme and period, from history to institutions to the arts. Real-World view sets practical situations, such as planning a respectful visit to a regional festival and understanding the customs involved.\n\nAdaptive quizzes catch stereotypes and date mix-ups. Remediation sends you to the relevant theme, and explanations give context so facts connect instead of being memorised in isolation.",
+  "tags": [
+    "french culture",
+    "france",
+    "francophone",
+    "french history",
+    "french cinema",
+    "french cuisine",
+    "civilisation",
+    "cultural studies",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Introduction to French Studies",
+    "Civilisation Française",
+    "French Civilization"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-culfen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ceb1",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.culfen.app",
+    "appleId": "6846557622"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.culfen.app"
+  },
+  "developer": "EqualInformation"
+}

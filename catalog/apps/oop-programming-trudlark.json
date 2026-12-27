@@ -1,0 +1,46 @@
+{
+  "slug": "oop-programming-trudlark",
+  "name": "OOP Programming: Trudlark",
+  "subtitle": "Object-Oriented Programming",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise classes, objects, inheritance, polymorphism, encapsulation and design patterns with quizzes.",
+  "longDescription": "Object-oriented Programming organises software around objects that combine data and behaviour. Learners write classes and constructors, use encapsulation, inheritance and polymorphism, interfaces, composition, exceptions and common design patterns.\n\nIn the Real-World view the same knowledge is tested on practical cases: a small inventory system where you model products as classes and add a new type without changing old code.\n\nPractice adjusts to you: questions get harder as you succeed and loop back when you miss, which helps with overusing inheritance when composition is the cleaner choice.",
+  "tags": [
+    "object oriented programming",
+    "oop",
+    "classes",
+    "inheritance",
+    "polymorphism",
+    "encapsulation",
+    "design patterns",
+    "software design",
+    "undergraduate"
+  ],
+  "aliases": [
+    "OOP",
+    "Object-Oriented Design",
+    "Programming with Objects"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-trudlark.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce305a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.trudlark.app",
+    "appleId": "6846548490"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.trudlark.app"
+  },
+  "developer": "EqualInformation"
+}

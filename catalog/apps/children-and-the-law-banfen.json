@@ -1,0 +1,47 @@
+{
+  "slug": "children-and-the-law-banfen",
+  "name": "Children and the Law: Banfen",
+  "subtitle": "Law and young people",
+  "categories": [
+    "law-policy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how law treats children in families, schools, courts and welfare systems. Topics include custody and best interests, child protection, juvenile justice.",
+  "longDescription": "At undergraduate level: Learn how law treats children in families, schools, courts and welfare systems. Topics include custody and best interests, child protection, juvenile justice, education rights, parental authority, children's speech and privacy and international rights.\n\nClassical view moves from legal basics to family, welfare, education and justice in turn. Real-World view poses applied problems: for example, you weigh a school search case, naming the rights of the student and the interests of the school.\n\nTypical stumbling blocks here are treating best interests as a single rule, and blurring the differences between criminal and welfare proceedings; when one shows up, the app routes you to targeted review and explains each answer step by step.",
+  "tags": [
+    "children and the law",
+    "child law",
+    "juvenile justice",
+    "child welfare",
+    "custody",
+    "education law",
+    "children's rights",
+    "family law",
+    "undergraduate"
+  ],
+  "aliases": [
+    "child law",
+    "law and childhood",
+    "juvenile law",
+    "children's rights law"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-banfen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce5930",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.banfen.app",
+    "appleId": "6846559169"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.banfen.app"
+  },
+  "developer": "EqualInformation"
+}

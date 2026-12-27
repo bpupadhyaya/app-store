@@ -1,0 +1,48 @@
+{
+  "slug": "occupational-safety-zavrow",
+  "name": "Occupational Safety: Zavrow",
+  "subtitle": "Keeping workplaces safe",
+  "categories": [
+    "economics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise identifying hazards, assessing risk and applying controls in occupational safety management.",
+  "longDescription": "Occupational safety management protects people at work. Topics include hazard identification, risk assessment, the hierarchy of controls, incident investigation, safety culture, workers' compensation, regulation, emergency planning and safety metrics.\n\nThe Classical view builds the framework in order. The Real-World view poses tasks such as investigating a near-miss on a loading dock and tracing root causes beyond the immediate error.\n\nLearners often jump to blaming individuals or pick weak controls first. Adaptive quizzes correct that, link you to refreshers and explain each answer by walking through the hierarchy.",
+  "tags": [
+    "occupational safety",
+    "workplace safety",
+    "risk assessment",
+    "hazard identification",
+    "hierarchy of controls",
+    "incident investigation",
+    "safety management",
+    "ergonomics",
+    "health and safety",
+    "undergraduate"
+  ],
+  "aliases": [
+    "occupational safety management",
+    "workplace health and safety",
+    "safety management",
+    "ohs"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zavrow.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5f30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zavrow.app",
+    "appleId": "6846547043"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zavrow.app"
+  },
+  "developer": "EqualInformation"
+}

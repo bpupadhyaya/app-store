@@ -1,0 +1,48 @@
+{
+  "slug": "economics-of-inequality-tufir",
+  "name": "Economics of Inequality: Tufir",
+  "subtitle": "Who gets what and why",
+  "categories": [
+    "economics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise measuring inequality, explaining its causes and weighing policies that change the distribution of income and wealth.",
+  "longDescription": "This subject examines why incomes and wealth are unevenly shared. Learners use the Lorenz curve and Gini coefficient, poverty measures, returns to education, discrimination, labour markets, intergenerational mobility, taxation and redistribution.\n\nThe Classical view moves through measures, causes and policies. The Real-World view sets tasks like interpreting new data showing rising top income shares and recommending which policy levers fit.\n\nLearners often confuse income with wealth or misread an inequality index. Adaptive quizzes expose those errors, link you to review and explain each answer with the calculation shown.",
+  "tags": [
+    "economics of inequality",
+    "income distribution",
+    "gini coefficient",
+    "lorenz curve",
+    "poverty",
+    "social mobility",
+    "redistribution",
+    "labor economics",
+    "wealth",
+    "undergraduate"
+  ],
+  "aliases": [
+    "economics of inequality",
+    "inequality and poverty",
+    "distributional economics",
+    "income distribution economics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tufir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4fce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tufir.app",
+    "appleId": "6846549292"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tufir.app"
+  },
+  "developer": "EqualInformation"
+}

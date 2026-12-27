@@ -1,0 +1,46 @@
+{
+  "slug": "evolutionary-medicine-zokax",
+  "name": "Evolutionary Medicine: Zokax",
+  "subtitle": "Why illness persists in humans",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Reason about why disease, ageing and trade-offs persist, using natural selection, mismatch and host-pathogen arms races.",
+  "longDescription": "Evolutionary medicine asks why bodies are vulnerable to disease despite selection. Topics include mismatch between ancestral and modern environments, antibiotic resistance, host-pathogen coevolution, fever and other defences, life-history trade-offs, ageing, sickle-cell and other balanced polymorphisms and cancer as a cellular evolutionary process.\n\nFor example, a hospital sees resistant infections rise and you reason about how dosing and duration changed the selective pressure on bacteria.\n\nA common slip is teleological thinking, treating traits as designed for health rather than shaped by reproductive success.",
+  "tags": [
+    "evolutionary medicine",
+    "darwinian medicine",
+    "natural selection",
+    "antibiotic resistance",
+    "host-pathogen",
+    "mismatch",
+    "ageing",
+    "human biology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "darwinian medicine",
+    "evolutionary health science",
+    "medical evolution"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zokax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30c8ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zokax.app",
+    "appleId": "6846565914"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zokax.app"
+  },
+  "developer": "EqualInformation"
+}

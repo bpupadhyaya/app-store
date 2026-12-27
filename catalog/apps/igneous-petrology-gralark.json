@@ -1,0 +1,47 @@
+{
+  "slug": "igneous-petrology-gralark",
+  "name": "Igneous Petrology: Gralark",
+  "subtitle": "Rocks from Fire",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise identifying igneous and metamorphic rocks, reading phase diagrams and tracing magma and metamorphic paths.",
+  "longDescription": "Petrology of igneous and metamorphic rocks links rock textures and minerals to the processes that formed them. Learners meet magma generation, Bowen reaction series, crystallisation and differentiation, phase diagrams, metamorphic facies, P-T-t paths, thin-section textures and tectonic settings.\n\nPick Classical to proceed unit by unit, mineral and texture identification, then phase equilibria, then tectonic interpretation of suites. Pick Real-World to meet applied situations, for instance you read a thin-section description and place the rock on a facies diagram to infer burial depth and temperature.\n\nExpect to wrestle with mixing up intrusive and extrusive textures, misreading eutectic points, and treating facies names as exact pressures.",
+  "tags": [
+    "petrology",
+    "igneous rocks",
+    "metamorphic rocks",
+    "magma",
+    "phase diagram",
+    "mineralogy",
+    "thin section",
+    "geology",
+    "metamorphic facies",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Igneous Petrology",
+    "Metamorphic Petrology",
+    "Petrology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gralark.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce6530",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gralark.app",
+    "appleId": "6846561260"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gralark.app"
+  },
+  "developer": "EqualInformation"
+}

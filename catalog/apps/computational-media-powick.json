@@ -1,0 +1,47 @@
+{
+  "slug": "computational-media-powick",
+  "name": "Computational Media: Powick",
+  "subtitle": "Code as a creative medium",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Make interactive, visual and audio work with code: sketches, data, generative art and interaction.",
+  "longDescription": "Introductory computational media teaches programming as expression. You use variables, loops, functions, randomness, event handling, simple data visualisation, image and sound processing and interaction design.\n\nClassical view builds programming concepts step by step. Real-World view might ask you to turn a dataset of city noise readings into a live visual display.\n\nOff-by-one errors and misunderstanding scope are frequent. Adaptive quizzes catch them, link small exercises, and explain each result.",
+  "tags": [
+    "creative coding",
+    "computational media",
+    "generative art",
+    "interactive media",
+    "programming",
+    "data visualization",
+    "digital art",
+    "design",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Introduction to Computational Media",
+    "Creative Computing",
+    "Media Computation",
+    "Creative Coding"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-powick.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6e30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.powick.app",
+    "appleId": "6846547882"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.powick.app"
+  },
+  "developer": "EqualInformation"
+}

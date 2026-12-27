@@ -1,0 +1,46 @@
+{
+  "slug": "intro-eng-technology-fleasrow",
+  "name": "Intro Eng Technology: Fleasrow",
+  "subtitle": "Engineering fundamentals",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Build a base in units, statics, circuits, materials, design process and engineering communication.",
+  "longDescription": "Introduction to engineering technology gives a broad grounding in the practical side of engineering. Learners cover units and significant figures, basic mechanics, electrical circuits and measurements, materials and manufacturing, tolerances, technical drawing, the design process, safety and reporting results.\n\nFor example, you choose a material and a fastener for a small bracket and justify the choice with load, cost and corrosion considerations.\n\nUnit conversions and significant figures cause quiet errors that carry through whole calculations.",
+  "tags": [
+    "engineering technology",
+    "engineering fundamentals",
+    "units",
+    "technical drawing",
+    "design process",
+    "circuits",
+    "materials",
+    "manufacturing",
+    "undergraduate"
+  ],
+  "aliases": [
+    "applied engineering",
+    "engineering basics",
+    "introduction to engineering"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fleasrow.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5ece30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fleasrow.app",
+    "appleId": "6846552210"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fleasrow.app"
+  },
+  "developer": "EqualInformation"
+}

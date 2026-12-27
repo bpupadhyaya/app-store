@@ -1,0 +1,47 @@
+{
+  "slug": "biochemical-engineering-kimen",
+  "name": "Biochemical Engineering: Kimen",
+  "subtitle": "Engineering Living Cells",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise enzyme kinetics, fermentation, bioreactor design, mass transfer and downstream purification.",
+  "longDescription": "Biochemical engineering scales biological processes to industry. Learners study microbial growth kinetics, enzyme reactions, fermenter and bioreactor design, oxygen transfer, sterilisation, product recovery and process scale-up.\n\nClassical view follows textbook order, from cell and enzyme kinetics, then reactors and transfer, then separation and scale-up. Real-World view poses applied problems from practice; you plan a fed-batch fermenter and choose agitation to meet an oxygen demand.\n\nSince confusing Monod growth with Michaelis-Menten rates, ignoring oxygen transfer limits, and scaling by volume alone are common sticking points, the app tests often, steers you to targeted review on weak spots, and explains every answer step by step.",
+  "tags": [
+    "biochemical engineering",
+    "bioprocess",
+    "fermentation",
+    "bioreactor",
+    "enzyme kinetics",
+    "chemical engineering",
+    "biotechnology",
+    "mass transfer",
+    "scale-up",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Bioprocess Engineering",
+    "Biochemical Process Engineering",
+    "Biotechnology Engineering"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kimen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4530ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kimen.app",
+    "appleId": "6846550364"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kimen.app"
+  },
+  "developer": "EqualInformation"
+}

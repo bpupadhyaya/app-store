@@ -1,0 +1,47 @@
+{
+  "slug": "data-and-society-groarvane",
+  "name": "Data and Society: Groarvane",
+  "subtitle": "Data, power and everyday life",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Look at how data collection, algorithms and platforms reshape privacy, work and fairness. Topics include surveillance, algorithmic bias, privacy law.",
+  "longDescription": "At undergraduate level: Look at how data collection, algorithms and platforms reshape privacy, work and fairness. Topics include surveillance, algorithmic bias, privacy law, data brokers, platform labour, digital divides, open data, consent and the politics of measurement.\n\nIn Classical view the study order starts with how data become social facts, then covers privacy and platform power before governance. In Real-World view you work from practice instead: you review a hiring algorithm's output and ask who is under-selected and which records produced the pattern.\n\nAdaptive quizzes notice where you slip, such as assuming data are neutral, and skipping from a biased sample straight to a claim about the whole population, and link straight to short remediation before moving on.",
+  "tags": [
+    "data and society",
+    "algorithmic bias",
+    "privacy",
+    "surveillance",
+    "digital divide",
+    "data ethics",
+    "platform economy",
+    "sociology of technology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "data ethics and society",
+    "critical data studies",
+    "technology and society",
+    "digital society"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-groarvane.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30bb",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.groarvane.app",
+    "appleId": "6846567105"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.groarvane.app"
+  },
+  "developer": "EqualInformation"
+}

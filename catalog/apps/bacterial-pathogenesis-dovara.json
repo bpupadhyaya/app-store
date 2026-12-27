@@ -1,0 +1,47 @@
+{
+  "slug": "bacterial-pathogenesis-dovara",
+  "name": "Bacterial Pathogenesis: Dovara",
+  "subtitle": "How bacteria cause disease",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise virulence factors, toxins, biofilms, immune evasion, quorum sensing and antibiotic resistance in bacteria.",
+  "longDescription": "Bacterial pathogenesis explains how bacteria cause disease. Learners meet adhesion and invasion, toxins, immune evasion, biofilms, quorum sensing, secretion systems, antibiotic resistance and key pathogens.\n\nClassical view works through mechanisms in order, from adhesion to tissue damage. Real-World view gives outbreak scenarios, such as identifying the likely pathogen from symptoms and lab results.\n\nToxin types and secretion systems are easy to confuse; quizzes revisit them and link a lesson on each mechanism. Explanations follow the infection step by step from attachment to damage.",
+  "tags": [
+    "bacterial pathogenesis",
+    "virulence",
+    "toxins",
+    "microbiology",
+    "biofilms",
+    "infection",
+    "antibiotic resistance",
+    "immune evasion",
+    "pathogens",
+    "undergraduate"
+  ],
+  "aliases": [
+    "microbial pathogenesis",
+    "medical microbiology",
+    "bacterial virulence"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dovara.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#306ece",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dovara.app",
+    "appleId": "6846545236"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dovara.app"
+  },
+  "developer": "EqualInformation"
+}

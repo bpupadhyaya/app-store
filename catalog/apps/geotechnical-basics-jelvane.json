@@ -1,0 +1,46 @@
+{
+  "slug": "geotechnical-basics-jelvane",
+  "name": "Geotechnical Basics: Jelvane",
+  "subtitle": "Soils and Foundations",
+  "categories": [
+    "civil-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise soil classification, effective stress, seepage, consolidation and foundation design.",
+  "longDescription": "Geotechnical engineering deals with soil and rock as engineering materials. Learners classify soils, compute effective stress, analyse seepage, consolidation and settlement, shear strength, earth pressure, slope stability and shallow foundations.\n\nReal-World view poses problems from practice, like a site investigation where you estimate settlement for a building on soft clay.\n\nQuizzes adapt to what you get wrong, such as forgetting to subtract pore pressure when computing effective stress, and point you to the exact lesson to revisit; full explanations follow every item.",
+  "tags": [
+    "geotechnical engineering",
+    "soil mechanics",
+    "effective stress",
+    "consolidation",
+    "shear strength",
+    "foundations",
+    "slope stability",
+    "civil engineering",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Soil Mechanics",
+    "Foundation Engineering",
+    "Geotechnics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-jelvane.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6a30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.jelvane.app",
+    "appleId": "6846549645"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.jelvane.app"
+  },
+  "developer": "EqualInformation"
+}

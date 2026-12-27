@@ -1,0 +1,46 @@
+{
+  "slug": "old-french-sleamwyn",
+  "name": "Old French: Sleamwyn",
+  "subtitle": "Medieval language of France",
+  "categories": [
+    "languages-linguistics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Read and parse early French texts, tracing sound changes from Latin, case endings, verb forms and medieval vocabulary.",
+  "longDescription": "Old French is the vernacular of medieval northern France. You learn its two-case noun system, verb conjugations, word order, pronouns, spelling conventions and vocabulary, plus the sound changes that carried Latin to Old French, the dialects, and reading short verse and prose passages.\n\nClassical view teaches grammar in a graded order, from nouns to verbs to syntax. Real-World view hands you a manuscript line to gloss and translate, working out forms from context and Latin ancestors.\n\nQuizzes catch case-ending mistakes and false friends with modern French. Remediation revisits the paradigm in question, and explanations break down each translated line.",
+  "tags": [
+    "old french",
+    "medieval french",
+    "historical linguistics",
+    "romance languages",
+    "philology",
+    "latin to french",
+    "medieval literature",
+    "grammar",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Medieval French",
+    "Langue d'oil",
+    "Old French Language"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sleamwyn.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#78ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sleamwyn.app",
+    "appleId": "6846558184"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sleamwyn.app"
+  },
+  "developer": "EqualInformation"
+}

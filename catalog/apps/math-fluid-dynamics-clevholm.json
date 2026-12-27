@@ -1,0 +1,49 @@
+{
+  "slug": "math-fluid-dynamics-clevholm",
+  "name": "Math Fluid Dynamics: Clevholm",
+  "subtitle": "Navier-Stokes and turbulence",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study the equations behind fluid motion. Navier-Stokes, turbulence and more.",
+  "longDescription": "Study the equations behind fluid motion. Work with Navier-Stokes, vorticity, turbulence and what is known about solutions.\n\nShort tasks build fluency in Navier-Stokes and turbulence; longer scenarios combine vorticity with existence theory.\n\nPick Classical for the syllabus order of mathematical fluid dynamics or Real-World for applied scenarios involving Navier-Stokes. Either way, quiz results on turbulence decide what the app serves next, and explanations show every step. A graduate introduction to mathematical fluid dynamics that adapts to what you answer, with step-by-step explanations after every item.",
+  "tags": [
+    "mathematical fluid dynamics",
+    "mathematical",
+    "fluid",
+    "dynamics",
+    "navier-stokes",
+    "turbulence",
+    "vorticity",
+    "existence theory",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Mathematical Fluid Dynamics",
+    "Mathematical Fluid Dynamics course",
+    "Mathematical Fluid Dynamics study",
+    "Mathematical Fluid Dynamics lessons",
+    "Math Fluid Dynamics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-clevholm.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30b7",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.clevholm.app",
+    "appleId": "6846577958"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.clevholm.app"
+  },
+  "developer": "EqualInformation"
+}

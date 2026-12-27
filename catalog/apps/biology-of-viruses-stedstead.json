@@ -1,0 +1,48 @@
+{
+  "slug": "biology-of-viruses-stedstead",
+  "name": "Biology of Viruses: Stedstead",
+  "subtitle": "Structure and spread",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise explaining viral structure, replication cycles, host defence and the spread of infection.",
+  "longDescription": "Virology introduces Viruses as biological entities. Topics include capsid and envelope structure, genome types, the replication cycle, entry and release, bacteriophages, host immune response, vaccines, antivirals, emerging Viruses and evolution.\n\nThe Classical view works from structure to cycle to disease. The Real-World view sets tasks such as reasoning about which step of the replication cycle an antiviral drug could block and why resistance may arise.\n\nLearners often mix up virus types or blur lytic and lysogenic cycles. Adaptive quizzes expose those errors, link you to review and explain each answer step by step.",
+  "tags": [
+    "virology",
+    "viruses",
+    "replication cycle",
+    "bacteriophage",
+    "vaccines",
+    "immune response",
+    "antivirals",
+    "emerging infections",
+    "microbiology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "biology of viruses",
+    "virology",
+    "viral biology",
+    "introductory virology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-stedstead.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ceca",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.stedstead.app",
+    "appleId": "6846545402"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.stedstead.app"
+  },
+  "developer": "EqualInformation"
+}

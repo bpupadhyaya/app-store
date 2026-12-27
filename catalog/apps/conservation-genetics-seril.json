@@ -1,0 +1,47 @@
+{
+  "slug": "conservation-genetics-seril",
+  "name": "Conservation Genetics: Seril",
+  "subtitle": "Saving species with genetics",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise genetic diversity, drift, inbreeding depression, effective population size and genetic rescue in conservation.",
+  "longDescription": "Conservation genetics applies genetics to protect species. Learners meet genetic diversity, drift, inbreeding depression, effective population size, fragmentation, genetic rescue and monitoring.\n\nClassical view builds the theory in order. Real-World view gives tasks like advising whether to move animals between two small isolated populations.\n\nEffective population size calculations are a common slip; quizzes target them and link review. Explanations show interpretation as well as arithmetic.",
+  "tags": [
+    "conservation genetics",
+    "genetic diversity",
+    "inbreeding",
+    "effective population size",
+    "endangered species",
+    "population genetics",
+    "biodiversity",
+    "wildlife management",
+    "genetics",
+    "undergraduate"
+  ],
+  "aliases": [
+    "genetics of conservation",
+    "conservation biology genetics",
+    "wildlife genetics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-seril.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b330ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.seril.app",
+    "appleId": "6846541660"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.seril.app"
+  },
+  "developer": "EqualInformation"
+}

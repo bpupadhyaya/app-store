@@ -1,0 +1,47 @@
+{
+  "slug": "behavioral-genetics-plotdell",
+  "name": "Behavioral Genetics: Plotdell",
+  "subtitle": "Genes, brains and behaviour",
+  "categories": [
+    "psychology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study heritability, twin and adoption designs, gene-environment interplay and the genetics of traits and disorders.",
+  "longDescription": "Behavioral genetics asks how much variation in behaviour comes from genes and how much from environment. Learners work with heritability, twin and adoption studies, polygenic scores, genome-wide association, epigenetics and gene-environment correlation.\n\nClassical view follows concepts from basic inheritance to quantitative methods. Real-World view might give twin correlations and ask you to estimate additive genetic and shared environment contributions for a trait.\n\nHeritability is routinely misread as fixed destiny. Adaptive quizzes catch this, link to clarifying reviews, and walk through the arithmetic in every explanation.",
+  "tags": [
+    "behavioral genetics",
+    "heritability",
+    "twin studies",
+    "polygenic scores",
+    "gwas",
+    "epigenetics",
+    "gene-environment interaction",
+    "psychology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Behavioral Genetics",
+    "Behaviour Genetics",
+    "Psychogenetics",
+    "Quantitative Genetics of Behavior"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-plotdell.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#bace30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.plotdell.app",
+    "appleId": "6846564153"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.plotdell.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "surface-water-hydrology-noter",
+  "name": "Surface Water Hydrology: Noter",
+  "subtitle": "Rainfall-runoff",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Trace water from rain to river: infiltration, runoff generation and flow routing at catchment scale. Rainfall-runoff, infiltration and more.",
+  "longDescription": "Trace water from rain to river: infiltration, runoff generation and flow routing at catchment scale. Practise water-balance accounting, hydrograph analysis and simple routing models using worked watersheds of different size and climate.\n\nEach unit starts from a concrete problem about rainfall-runoff, then widens to infiltration, streamflow routing and catchment water balance.\n\nClassical view gives a structured path through surface water hydrology. Real-World view poses realistic problems, weakest topics first, perhaps rainfall-runoff before infiltration. Quizzes and explanations adjust to what you already know about surface water hydrology.",
+  "tags": [
+    "surface water hydrology",
+    "surface",
+    "water",
+    "hydrology",
+    "rainfall-runoff",
+    "infiltration",
+    "streamflow routing",
+    "catchment water balance",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Surface Water Hydrology",
+    "Surface Water Hydrology course",
+    "Surface Water Hydrology study",
+    "Surface Water Hydrology lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-noter.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#26bad8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.noter.app",
+    "appleId": "6846598003"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.noter.app"
+  },
+  "developer": "EqualInformation"
+}

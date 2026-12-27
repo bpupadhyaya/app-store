@@ -1,0 +1,48 @@
+{
+  "slug": "drugs-and-behavior-broslune",
+  "name": "Drugs and Behavior: Broslune",
+  "subtitle": "Drugs, brain and behaviour",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise how psychoactive Drugs act in the brain, shape behaviour and are studied, regulated and treated.",
+  "longDescription": "This subject links pharmacology, psychology and society. Learners meet neurotransmitters and receptors, tolerance and dependence, stimulants, depressants and psychedelics, reward circuitry, risk factors, treatment approaches, and drug policy debates.\n\nClassical view builds from basic neuron signalling to each drug class in textbook order. Real-World view uses scenarios, such as interpreting a study on a new treatment and judging whether its design supports its claim.\n\nAdaptive quizzes catch confusion between mechanisms, like agonist versus antagonist, and link you to review. Explanations trace each effect from receptor to behaviour, which is where learners most often stumble.",
+  "tags": [
+    "psychopharmacology",
+    "drugs and behavior",
+    "addiction",
+    "neurotransmitters",
+    "dependence",
+    "tolerance",
+    "substance use",
+    "treatment",
+    "neuroscience",
+    "undergraduate"
+  ],
+  "aliases": [
+    "psychopharmacology",
+    "drug psychology",
+    "behavioral pharmacology",
+    "addiction science"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-broslune.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3049ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.broslune.app",
+    "appleId": "6846563830"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.broslune.app"
+  },
+  "developer": "EqualInformation"
+}

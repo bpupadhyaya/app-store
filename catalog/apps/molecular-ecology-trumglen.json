@@ -1,0 +1,47 @@
+{
+  "slug": "molecular-ecology-trumglen",
+  "name": "Molecular Ecology: Trumglen",
+  "subtitle": "Genes in wild populations",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise DNA markers, population structure, gene flow, phylogeography and environmental DNA in ecological studies.",
+  "longDescription": "Molecular ecology uses DNA to study nature. Learners meet markers, population structure, gene flow, phylogeography, environmental DNA, mating systems and conservation applications.\n\nClassical view builds methods in order, from markers to analysis. Real-World view gives tasks like reading marker data to decide if two wildlife populations are connected.\n\nPopulation genetic statistics are the usual stumbling block; quizzes check allele frequency and differentiation ideas and link review. Explanations show how to read a result and how uncertain it is.",
+  "tags": [
+    "molecular ecology",
+    "population genetics",
+    "dna markers",
+    "gene flow",
+    "phylogeography",
+    "environmental dna",
+    "conservation",
+    "ecology",
+    "genetics",
+    "undergraduate"
+  ],
+  "aliases": [
+    "ecological genetics",
+    "molecular population genetics",
+    "genetic ecology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-trumglen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#83ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.trumglen.app",
+    "appleId": "6846544413"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.trumglen.app"
+  },
+  "developer": "EqualInformation"
+}

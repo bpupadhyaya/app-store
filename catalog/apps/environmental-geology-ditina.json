@@ -1,0 +1,47 @@
+{
+  "slug": "environmental-geology-ditina",
+  "name": "Environmental Geology: Ditina",
+  "subtitle": "Geology and environment",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Connect rocks, groundwater, soils, erosion and contamination to environmental problems, land use and hazards.",
+  "longDescription": "Environmental geology applies earth science to human concerns. You study rock and mineral basics, weathering, groundwater flow, landslides, floodplains, contaminant transport, mineral resources and waste disposal.\n\nClassical view builds from earth materials up to hazards and resources. Real-World view could give you a proposed landfill site and ask what geology and groundwater data say about its risk.\n\nConfusing porosity with permeability is classic. Adaptive quizzes flag it, provide linked refreshers, and explain every answer in plain steps.",
+  "tags": [
+    "environmental geology",
+    "geology",
+    "groundwater",
+    "erosion",
+    "landslides",
+    "contamination",
+    "mineral resources",
+    "earth science",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Environmental Geology",
+    "Geoenvironmental Science",
+    "Applied Geology",
+    "Environmental Earth Science"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ditina.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce303b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ditina.app",
+    "appleId": "6846561104"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ditina.app"
+  },
+  "developer": "EqualInformation"
+}

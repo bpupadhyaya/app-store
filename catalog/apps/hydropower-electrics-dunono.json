@@ -1,0 +1,49 @@
+{
+  "slug": "hydropower-electrics-dunono",
+  "name": "Hydropower Electrics: Dunono",
+  "subtitle": "Generators and transformers",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn the electrical side of a Hydropower plant, from generator to grid. Generators, transformers and more.",
+  "longDescription": "Learn the electrical side of a Hydropower plant, from generator to grid.\n\nPractice sets move through generators, transformers, excitation and grid connection, each ending with a worked explanation of why the right answer is right and where the wrong ones go astray.\n\nSwitch between the Classical view, which follows a textbook order through Hydropower electrical systems, and the Real-World view, which frames generators as tasks you would meet in practice. Adaptive quizzes notice what you miss in transformers and steer you back to it.",
+  "tags": [
+    "hydropower electrical systems",
+    "hydropower",
+    "electrical",
+    "systems",
+    "generators",
+    "transformers",
+    "excitation",
+    "grid connection",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Hydropower Electrical Systems",
+    "Hydropower Electrical Systems course",
+    "Hydropower Electrical Systems study",
+    "Hydropower Electrical Systems lessons",
+    "Hydropower Electrics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dunono.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#60d826",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dunono.app",
+    "appleId": "6846598059"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dunono.app"
+  },
+  "developer": "EqualInformation"
+}

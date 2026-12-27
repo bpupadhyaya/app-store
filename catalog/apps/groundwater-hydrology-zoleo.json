@@ -1,0 +1,46 @@
+{
+  "slug": "groundwater-hydrology-zoleo",
+  "name": "Groundwater Hydrology: Zoleo",
+  "subtitle": "Aquifers, wells and flow",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Calculate Groundwater flow, aquifer properties, well drawdown, recharge and contaminant transport with worked problems.",
+  "longDescription": "Groundwater hydrology describes water beneath the surface. Learners work with porosity and permeability, Darcy's law, hydraulic head, confined and unconfined aquifers, flow nets, well hydraulics and drawdown, aquifer tests, recharge, contaminant transport and sustainable pumping.\n\nFor example, a farm well draws down the water table and you estimate the cone of depression and a safe pumping rate.\n\nLearners confuse porosity with permeability and misapply Darcy's law by mixing units or head gradients.",
+  "tags": [
+    "groundwater hydrology",
+    "hydrogeology",
+    "darcy's law",
+    "aquifer",
+    "well hydraulics",
+    "hydraulic head",
+    "porosity",
+    "water resources",
+    "undergraduate"
+  ],
+  "aliases": [
+    "hydrogeology",
+    "groundwater engineering",
+    "subsurface hydrology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zoleo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce309f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zoleo.app",
+    "appleId": "6846550026"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zoleo.app"
+  },
+  "developer": "EqualInformation"
+}

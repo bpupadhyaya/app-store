@@ -1,0 +1,46 @@
+{
+  "slug": "intermediate-mechanics-zekexo",
+  "name": "Intermediate Mechanics: Zekexo",
+  "subtitle": "Classical Mechanics II",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise Lagrangian methods, central forces, rotating frames and oscillations beyond introductory physics.",
+  "longDescription": "Intermediate mechanics extends introductory physics with more powerful mathematics. Learners meet Newtonian particle dynamics, oscillators and damping, central-force orbits, rotating frames, rigid-body rotation, generalised coordinates and Lagrangian equations.\n\nReal-World view flips this around and hands you applied problems, such as a design check on a pendulum clock that predicts its period and how damping changes it.\n\nPractice adjusts to you: questions get harder as you succeed and loop back when you miss, which helps with choosing coordinates poorly, which makes the equations of motion far harder.",
+  "tags": [
+    "classical mechanics",
+    "lagrangian",
+    "central forces",
+    "oscillations",
+    "rigid body",
+    "rotating frames",
+    "orbits",
+    "physics",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Intermediate Classical Mechanics",
+    "Analytical Mechanics",
+    "Lagrangian Mechanics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zekexo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5fce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zekexo.app",
+    "appleId": "6846562783"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zekexo.app"
+  },
+  "developer": "EqualInformation"
+}

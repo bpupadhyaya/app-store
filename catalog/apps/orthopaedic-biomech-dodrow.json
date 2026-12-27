@@ -1,0 +1,46 @@
+{
+  "slug": "orthopaedic-biomech-dodrow",
+  "name": "Orthopaedic Biomech: Dodrow",
+  "subtitle": "Orthopaedic Biomechanics",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise joint loading, bone and tissue mechanics, gait, implants and musculoskeletal modelling.",
+  "longDescription": "Orthopaedic biomechanics applies mechanics to bones, joints and implants. Learners analyse free-body diagrams of joints, bone and cartilage properties, stress and fatigue, gait loads, fracture fixation, joint replacements and load-sharing.\n\nReal-World view flips this around and hands you applied problems, such as a hip-joint calculation estimating muscle and contact forces during one-legged stance.\n\nA common snag is forgetting that muscle forces dominate joint loads.",
+  "tags": [
+    "biomechanics",
+    "orthopaedics",
+    "musculoskeletal",
+    "gait",
+    "bone mechanics",
+    "implants",
+    "joint loads",
+    "biomedical engineering",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Orthopedic Biomechanics",
+    "Musculoskeletal Biomechanics",
+    "Biomechanics of Bones and Joints"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dodrow.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ceae",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dodrow.app",
+    "appleId": "6846551750"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dodrow.app"
+  },
+  "developer": "EqualInformation"
+}

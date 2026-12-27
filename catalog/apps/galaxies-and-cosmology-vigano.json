@@ -1,0 +1,48 @@
+{
+  "slug": "galaxies-and-cosmology-vigano",
+  "name": "Galaxies and Cosmology: Vigano",
+  "subtitle": "Galaxies and the universe",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise estimating galaxy masses, distances and expansion using redshift, rotation curves and cosmological models.",
+  "longDescription": "This subject scales up from stars to the whole universe. Learners study galaxy types and structure, rotation curves and dark matter, active galactic nuclei, redshift and cosmic expansion, the cosmic microwave background, big bang nucleosynthesis and models of expansion.\n\nThe Classical view builds from the Milky Way outward to cosmology in textbook order. The Real-World view poses observing-style problems, such as converting a measured redshift into a distance and a recession velocity and checking the result for sense.\n\nStumbling blocks include unit slips, confusing redshift types and misreading rotation curves. Adaptive quizzes detect these slips, send you to focused review and show each calculation line by line.",
+  "tags": [
+    "galaxies",
+    "cosmology",
+    "redshift",
+    "expansion of the universe",
+    "dark matter",
+    "cosmic microwave background",
+    "big bang",
+    "rotation curves",
+    "astrophysics",
+    "undergraduate"
+  ],
+  "aliases": [
+    "galaxies and cosmology",
+    "extragalactic astronomy",
+    "cosmology",
+    "introductory astrophysics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vigano.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#304bce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vigano.app",
+    "appleId": "6846562788"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vigano.app"
+  },
+  "developer": "EqualInformation"
+}

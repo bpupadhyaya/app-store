@@ -1,0 +1,48 @@
+{
+  "slug": "kitchen-chemistry-farthorn",
+  "name": "Kitchen Chemistry: Farthorn",
+  "subtitle": "Cooking as applied chemistry",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise explaining emulsions, browning, gels, acids and bases and heat transfer through everyday cooking.",
+  "longDescription": "Kitchen chemistry uses cooking to teach real chemistry. Topics include states of matter, emulsions and foams, Maillard browning and caramelisation, protein denaturation, gels, acids and bases, fermentation, leavening and heat transfer.\n\nThe Classical view builds the chemistry concept by concept in textbook order. The Real-World view offers kitchen puzzles, such as working out why a vinaigrette splits and which ingredient or technique would stabilise it.\n\nTypical stumbling blocks are mixing up physical and chemical change and misjudging how temperature affects reactions. Adaptive quizzes find those gaps, link you to refreshers and explain each answer with the underlying chemistry.",
+  "tags": [
+    "kitchen chemistry",
+    "food chemistry",
+    "emulsions",
+    "maillard reaction",
+    "acids and bases",
+    "protein denaturation",
+    "fermentation",
+    "heat transfer",
+    "culinary science",
+    "undergraduate"
+  ],
+  "aliases": [
+    "kitchen chemistry",
+    "food chemistry",
+    "culinary chemistry",
+    "chemistry of cooking"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-farthorn.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce56",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.farthorn.app",
+    "appleId": "6846560750"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.farthorn.app"
+  },
+  "developer": "EqualInformation"
+}

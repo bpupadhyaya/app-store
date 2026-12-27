@@ -1,0 +1,47 @@
+{
+  "slug": "marine-conservation-metfen",
+  "name": "Marine Conservation: Metfen",
+  "subtitle": "Protecting life in the sea",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study threats to marine ecosystems and the science of conserving them. Topics include coral reefs, overfishing, marine protected areas, bycatch.",
+  "longDescription": "Study threats to marine ecosystems and the science of conserving them. Topics include coral reefs, overfishing, marine protected areas, bycatch, ocean acidification, fisheries stock assessment, invasive species and coastal restoration.\n\nClassical view works from ocean ecology basics through threats to management and policy. Real-World view poses applied problems: for example, you size a marine reserve and decide how fishing limits should change using catch and population data.\n\nAdaptive quizzes notice where you slip, such as mixing up sustainable yield with maximum yield, and attributing reef decline to a single stressor, and link straight to short remediation before moving on.",
+  "tags": [
+    "marine conservation",
+    "marine biology",
+    "coral reefs",
+    "overfishing",
+    "marine protected areas",
+    "fisheries",
+    "ocean acidification",
+    "conservation biology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "conservation of the oceans",
+    "marine conservation biology",
+    "ocean conservation",
+    "fisheries and conservation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-metfen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30bcce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.metfen.app",
+    "appleId": "6846563199"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.metfen.app"
+  },
+  "developer": "EqualInformation"
+}

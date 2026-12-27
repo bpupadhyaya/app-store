@@ -1,0 +1,48 @@
+{
+  "slug": "water-quality-modeling-fodalo",
+  "name": "Water Quality Modeling: Fodalo",
+  "subtitle": "Dissolved oxygen",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Predict how rivers and lakes respond to pollution and warming. Dissolved oxygen, nutrient loading and more.",
+  "longDescription": "Predict how rivers and lakes respond to pollution and warming. Build simple models for dissolved oxygen, nutrient loads and temperature, and test management options.\n\nThe syllabus-style path runs from dissolved oxygen through nutrient loading to river models, finishing with temperature.\n\nBoth views of water quality modeling are adaptive. Do well on dissolved oxygen and the app moves on; struggle with nutrient loading and it builds a short remedial path with worked explanations before you continue. This is a graduate subject app for water quality modeling: lessons, practice and quizzes with full explanations, in the Classical and Real-World views.",
+  "tags": [
+    "water quality modeling",
+    "water",
+    "quality",
+    "modeling",
+    "dissolved oxygen",
+    "nutrient loading",
+    "river models",
+    "temperature",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Water Quality Modeling",
+    "Water Quality Modeling course",
+    "Water Quality Modeling study",
+    "Water Quality Modeling lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fodalo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2651d8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fodalo.app",
+    "appleId": "6846597524"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fodalo.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "civil-systems-loamdell",
+  "name": "Civil Systems: Loamdell",
+  "subtitle": "Systems behind civil works",
+  "categories": [
+    "civil-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "See how roads, water, structures and cities work as connected Systems. Topics include infrastructure planning, structures, water supply, transport.",
+  "longDescription": "See how roads, water, structures and cities work as connected Systems. Topics include infrastructure planning, structures, water supply, transport, environmental impact, cost-benefit analysis, risk and lifecycle design.\n\nChoose Classical view and the material takes Systems thinking first, then each infrastructure sector in turn; choose Real-World view and you get tasks such as this one, where you compare two bridge options on cost over life, safety and community effects.\n\nTypical stumbling blocks here are ignoring lifecycle costs, and optimising one subsystem while harming another; when one shows up, the app routes you to targeted review and explains each answer step by step.",
+  "tags": [
+    "civil engineering",
+    "infrastructure",
+    "systems engineering",
+    "water supply",
+    "transportation",
+    "cost benefit",
+    "structures",
+    "planning",
+    "undergraduate"
+  ],
+  "aliases": [
+    "civil engineering systems",
+    "infrastructure systems",
+    "civil systems analysis",
+    "engineering systems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-loamdell.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30cebc",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.loamdell.app",
+    "appleId": "6846550906"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.loamdell.app"
+  },
+  "developer": "EqualInformation"
+}

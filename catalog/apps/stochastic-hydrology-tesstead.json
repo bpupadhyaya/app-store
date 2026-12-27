@@ -1,0 +1,47 @@
+{
+  "slug": "stochastic-hydrology-tesstead",
+  "name": "Stochastic Hydrology: Tesstead",
+  "subtitle": "Time series",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Model water with probability. Time series, rainfall generation and more.",
+  "longDescription": "Model water with probability.\n\nWork through time series, rainfall generation, streamflow models and uncertainty, checking yourself with quizzes after every block.\n\nLearn stochastic hydrology in Classical order, or tackle it through Real-World problems that put time series and rainfall generation to work. Frequent quizzes tune the next stochastic hydrology lesson to you, and explanations accompany every answer. A graduate introduction to stochastic hydrology that adapts to what you answer, with step-by-step explanations after every item.",
+  "tags": [
+    "stochastic hydrology",
+    "stochastic",
+    "hydrology",
+    "time series",
+    "rainfall generation",
+    "streamflow models",
+    "uncertainty",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Stochastic Hydrology",
+    "Stochastic Hydrology course",
+    "Stochastic Hydrology study",
+    "Stochastic Hydrology lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tesstead.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce7030",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tesstead.app",
+    "appleId": "6846575276"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tesstead.app"
+  },
+  "developer": "EqualInformation"
+}

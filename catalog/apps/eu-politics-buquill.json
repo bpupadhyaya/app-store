@@ -1,0 +1,47 @@
+{
+  "slug": "eu-politics-buquill",
+  "name": "EU Politics: Buquill",
+  "subtitle": "How the EU governs",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the institutions, decision rules, integration theories and policy fights of the European Union.",
+  "longDescription": "EU politics explains how a union of sovereign states makes shared decisions. Topics include the Commission, Council, Parliament and Court, qualified majority voting, the single market, the euro, enlargement, subsidiarity and integration theories.\n\nClassical view builds from treaty history to institutional design. Real-World view could give you a proposed directive and ask which legislative procedure applies and which states are likely to block it.\n\nLearners often swap institution roles or misapply voting rules. Adaptive quizzes catch these errors, point to short refreshers, and explain each answer in steps.",
+  "tags": [
+    "european union",
+    "eu institutions",
+    "integration theory",
+    "comparative politics",
+    "single market",
+    "eurozone",
+    "enlargement",
+    "supranationalism",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Politics of the European Union",
+    "European Integration",
+    "EU Studies",
+    "European Politics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-buquill.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3060ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.buquill.app",
+    "appleId": "6846565280"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.buquill.app"
+  },
+  "developer": "EqualInformation"
+}

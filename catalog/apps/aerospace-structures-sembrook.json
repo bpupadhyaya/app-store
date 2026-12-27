@@ -1,0 +1,47 @@
+{
+  "slug": "aerospace-structures-sembrook",
+  "name": "Aerospace Structures: Sembrook",
+  "subtitle": "Airframe loads and strength",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Analyse how aircraft and spacecraft Structures carry loads. Topics include thin-walled beams, shear flow, buckling, stiffened panels, fatigue.",
+  "longDescription": "Analyse how aircraft and spacecraft Structures carry loads. Topics include thin-walled beams, shear flow, buckling, stiffened panels, fatigue, load paths and material choice.\n\nIn Classical view the study order proceeds from stress and strain basics to beams, panels and then failure. In Real-World view you work from practice instead: you size a wing spar cap to carry bending load with a safety margin.\n\nWatch for mixing shear centre with centroid, and forgetting buckling in thin sheets.",
+  "tags": [
+    "aerospace structures",
+    "thin-walled beams",
+    "buckling",
+    "shear flow",
+    "fatigue",
+    "aircraft design",
+    "mechanics of materials",
+    "load paths",
+    "undergraduate"
+  ],
+  "aliases": [
+    "aircraft structures",
+    "aerospace structural analysis",
+    "airframe structures",
+    "structural mechanics aerospace"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sembrook.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a030ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sembrook.app",
+    "appleId": "6846549505"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sembrook.app"
+  },
+  "developer": "EqualInformation"
+}

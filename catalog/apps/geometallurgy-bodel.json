@@ -1,0 +1,47 @@
+{
+  "slug": "geometallurgy-bodel",
+  "name": "Geometallurgy: Bodel",
+  "subtitle": "Ore variability",
+  "categories": [
+    "materials-science",
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Join geology to processing so a mine knows how its ore will actually behave in the plant. Ore variability, comminution testing and more.",
+  "longDescription": "Join geology to processing so a mine knows how its ore will actually behave in the plant. Use comminution tests and variability data to forecast throughput and recovery block by block.\n\nTopics include ore variability, comminution testing and process modelling, with recovery forecasts as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in Geometallurgy. A slip on ore variability returns as targeted practice, and you can read a complete explanation for every Geometallurgy item in either the Classical or the Real-World view, including comminution testing.",
+  "tags": [
+    "geometallurgy",
+    "ore variability",
+    "comminution testing",
+    "process modelling",
+    "recovery forecasts",
+    "graduate course",
+    "adaptive learning",
+    "practice quizzes"
+  ],
+  "aliases": [
+    "Geometallurgy",
+    "Geometallurgy course",
+    "Geometallurgy study",
+    "Geometallurgy lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bodel.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce52",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bodel.app",
+    "appleId": "6846599244"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bodel.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "functional-genomics-fevbrook",
+  "name": "Functional Genomics: Fevbrook",
+  "subtitle": "Genes in action",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Analyse genome-wide data, expression, gene networks, variants and the tools used to assign gene function.",
+  "longDescription": "Functional Genomics studies what genes do on a genome scale. You examine RNA sequencing and microarrays, differential expression, gene ontology enrichment, CRISPR screens, regulatory elements, protein interaction networks, variant interpretation and multiple-testing control.\n\nClassical view builds from technologies to analysis to biology. Real-World view gives data problems, such as shortlisting candidate genes behind a drug response.\n\nNormalisation and p-value interpretation are where analyses go astray. Adaptive items target them, remediation revisits the method, and explanations clarify the statistics.",
+  "tags": [
+    "functional genomics",
+    "genomics",
+    "rna-seq",
+    "gene expression",
+    "crispr",
+    "bioinformatics",
+    "gene ontology",
+    "genetics",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Genomics",
+    "Gene Function Analysis",
+    "Genome-Scale Biology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fevbrook.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3035",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fevbrook.app",
+    "appleId": "6846545078"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fevbrook.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "investigative-reporting-zoper",
+  "name": "Investigative Reporting: Zoper",
+  "subtitle": "Digging for the story",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Plan an investigation: find public records, build and protect sources, verify documents, interview well and weigh legal and ethical limits.",
+  "longDescription": "Investigative Reporting covers in-depth journalism. You study public records and data, source development, interviewing, verification, document analysis, legal and ethical issues, story structure, and protecting sources.\n\nClassical view follows the Reporting workflow. Real-World view might ask you to plan how to verify a leaked document before publishing.\n\nWeak sourcing is a typical error, so quizzes test which evidence is sufficient. Remediation revisits verification steps, and explanations show the reasoning.",
+  "tags": [
+    "investigative journalism",
+    "reporting",
+    "public records",
+    "verification",
+    "media ethics",
+    "interviewing",
+    "news",
+    "journalism",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Investigative Journalism",
+    "Watchdog Reporting",
+    "News Investigation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zoper.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30c2",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zoper.app",
+    "appleId": "6846547564"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zoper.app"
+  },
+  "developer": "EqualInformation"
+}

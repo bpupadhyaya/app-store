@@ -1,0 +1,46 @@
+{
+  "slug": "industrial-robotics-virfen",
+  "name": "Industrial Robotics: Virfen",
+  "subtitle": "Robot arms on the factory",
+  "categories": [
+    "artificial-intelligence",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Calculate arm kinematics, joint torques, trajectories, sensors and safe programming for industrial robot cells.",
+  "longDescription": "Industrial Robotics covers the manipulators used in manufacturing. You work with coordinate frames and homogeneous transforms, forward and inverse kinematics, Jacobians, joint-space and Cartesian trajectories, actuators and grippers, vision and force sensing, cell layout, offline programming and safety standards.\n\nClassical view builds the mathematics first, then hardware and control. Real-World view hands you plant-style problems, such as choosing reach and payload for a palletising cell and planning a path around a fixture.\n\nRotation-order mistakes and sign errors in transforms are the usual traps. Adaptive quizzes expose them, linked remediation returns you to the frame concept, and each explanation multiplies the matrices out step by step.",
+  "tags": [
+    "industrial robotics",
+    "robot kinematics",
+    "manipulators",
+    "jacobian",
+    "trajectory planning",
+    "automation",
+    "end effector",
+    "robot safety",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Robot Manipulators",
+    "Manufacturing Robotics",
+    "Robotics for Industry"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-virfen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#73ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.virfen.app",
+    "appleId": "6846552860"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.virfen.app"
+  },
+  "developer": "EqualInformation"
+}

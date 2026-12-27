@@ -1,0 +1,47 @@
+{
+  "slug": "mass-energy-balances-cimglen",
+  "name": "Mass Energy Balances: Cimglen",
+  "subtitle": "Conservation in process plants",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise material and energy Balances with reactions, recycle and purge streams, humidity and enthalpy calculations.",
+  "longDescription": "Material and energy Balances are the backbone of process calculation. Learners handle degrees of freedom, single and multiple units, recycle and purge, reactions with conversion, humidity, sensible and latent heat and enthalpy Balances.\n\nClassical view works from simple single-unit Balances to multi-unit plants in order. Real-World view gives tasks like finding the fuel needed to heat a process stream or the purge rate that keeps an impurity in check.\n\nChoosing a basis and tracking recycle streams are the usual traps; quizzes target them and link review. Explanations show each balance line by line.",
+  "tags": [
+    "mass balance",
+    "energy balance",
+    "process calculations",
+    "chemical engineering",
+    "stoichiometry",
+    "recycle streams",
+    "enthalpy",
+    "degrees of freedom",
+    "thermodynamics",
+    "undergraduate"
+  ],
+  "aliases": [
+    "material and energy balances",
+    "process balances",
+    "chemical process calculations"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-cimglen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3096",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.cimglen.app",
+    "appleId": "6846549984"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.cimglen.app"
+  },
+  "developer": "EqualInformation"
+}

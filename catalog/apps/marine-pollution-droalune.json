@@ -1,0 +1,46 @@
+{
+  "slug": "marine-pollution-droalune",
+  "name": "Marine Pollution: Droalune",
+  "subtitle": "Plastic, oil and ocean health",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Work with sources of ocean contamination, bioaccumulation, eutrophication and the policies that limit marine harm.",
+  "longDescription": "Marine pollution covers how substances reach the sea and what they do there. Learners study oil spills, plastics and microplastics, nutrient runoff and dead zones, heavy metals, persistent organic pollutants, bioaccumulation and biomagnification, ocean acidification and international rules on dumping and discharge.\n\nA typical scenario: a coastal bay turns oxygen-poor after a wet spring and you trace the runoff, bloom and decay chain and propose controls.\n\nLearners often mix up bioaccumulation, which happens within an organism, with biomagnification up the food chain.",
+  "tags": [
+    "marine pollution",
+    "ocean pollution",
+    "eutrophication",
+    "microplastics",
+    "oil spills",
+    "bioaccumulation",
+    "marine science",
+    "environmental science",
+    "undergraduate"
+  ],
+  "aliases": [
+    "ocean contamination",
+    "marine environmental science",
+    "coastal pollution"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-droalune.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30cea6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.droalune.app",
+    "appleId": "6846563320"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.droalune.app"
+  },
+  "developer": "EqualInformation"
+}

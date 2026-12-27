@@ -1,0 +1,47 @@
+{
+  "slug": "fuel-cells-kibexa",
+  "name": "Fuel Cells: Kibexa",
+  "subtitle": "PEM and solid oxide",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how fuel Cells convert fuel to electricity. PEM, solid oxide and more.",
+  "longDescription": "Study how fuel Cells convert fuel to electricity. Work with polarisation curves, losses and efficiency for PEM and solid oxide Cells, and see how stacks form systems.\n\nPractice sets move through PEM, solid oxide, polarisation curves and system integration, each ending with a worked explanation of why the right answer is right and where the wrong ones go astray.\n\nSwitch between the Classical view, which follows a textbook order through fuel Cells, and the Real-World view, which frames PEM as tasks you would meet in practice. Adaptive quizzes notice what you miss in solid oxide and steer you back to it. This is a graduate subject app for fuel Cells: lessons, practice and quizzes with full explanations, in the Classical and Real-World views.",
+  "tags": [
+    "fuel cells",
+    "fuel",
+    "cells",
+    "pem",
+    "solid oxide",
+    "polarisation curves",
+    "system integration",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Fuel Cells",
+    "Fuel Cells course",
+    "Fuel Cells study",
+    "Fuel Cells lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kibexa.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#26d827",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kibexa.app",
+    "appleId": "6846597929"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kibexa.app"
+  },
+  "developer": "EqualInformation"
+}

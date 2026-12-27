@@ -1,0 +1,46 @@
+{
+  "slug": "historical-ecology-giosthorn",
+  "name": "Historical Ecology: Giosthorn",
+  "subtitle": "Historical Ecology",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise long-term ecological change, land use history, palaeoecology and human impacts on ecosystems.",
+  "longDescription": "Historical ecology examines how past events shaped present ecosystems. Learners use pollen and charcoal records, tree rings, land-use history, disturbance regimes, baselines, extinction, species invasions and restoration targets.\n\nIn the Real-World view the same knowledge is tested on practical cases: a lake sediment record that you interpret to date when forests were cleared.\n\nWhere learners tend to stall is using a recent baseline and missing how much an ecosystem has already changed.",
+  "tags": [
+    "historical ecology",
+    "paleoecology",
+    "land use",
+    "disturbance",
+    "ecosystem change",
+    "restoration",
+    "baselines",
+    "ecology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Paleoecology",
+    "Ecological History",
+    "Long-Term Ecology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-giosthorn.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a230ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.giosthorn.app",
+    "appleId": "6846545108"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.giosthorn.app"
+  },
+  "developer": "EqualInformation"
+}

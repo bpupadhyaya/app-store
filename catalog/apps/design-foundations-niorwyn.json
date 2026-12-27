@@ -1,0 +1,46 @@
+{
+  "slug": "design-foundations-niorwyn",
+  "name": "Design Foundations: Niorwyn",
+  "subtitle": "Principles of design",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn line, shape, colour, typography, composition and critique across design disciplines.",
+  "longDescription": "Design Foundations teaches core visual principles. You practise composition, hierarchy, colour theory, typography, grids, balance, contrast, and design critique and process.\n\nClassical view follows elements then principles. Real-World view might ask you to improve a flyer so its hierarchy is clear.\n\nLearners decorate rather than organise, so quizzes judge function. Remediation revisits hierarchy, and explanations compare versions.",
+  "tags": [
+    "design",
+    "graphic design",
+    "typography",
+    "color theory",
+    "composition",
+    "layout",
+    "visual design",
+    "art",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Design Fundamentals",
+    "Basic Design",
+    "Foundation Design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-niorwyn.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4a30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.niorwyn.app",
+    "appleId": "6846543072"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.niorwyn.app"
+  },
+  "developer": "EqualInformation"
+}

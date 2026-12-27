@@ -1,0 +1,46 @@
+{
+  "slug": "air-pollution-control-dofera",
+  "name": "Air Pollution Control: Dofera",
+  "subtitle": "Air Pollution Control",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise emission sources, dispersion, scrubbers, filters, cyclones and regulatory standards.",
+  "longDescription": "Air pollution control covers how pollutants are formed, spread and removed. Learners study emission inventories, gaussian plume dispersion, particulate and gas control, cyclones, baghouses, scrubbers, catalytic systems and air-quality standards.\n\nStudy in Classical view when you want a steady syllabus path from foundations upward. Switch to Real-World view for practice-style tasks, for example a plant assessment choosing a control device to meet a particulate emission limit.\n\nAdaptive quizzes notice patterns in your slips, particularly applying plume models outside their valid stability and terrain conditions, and route you to short linked remediation before moving on.",
+  "tags": [
+    "air pollution",
+    "air quality",
+    "emissions",
+    "dispersion modeling",
+    "scrubbers",
+    "particulates",
+    "environmental engineering",
+    "pollution control",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Air Quality Engineering",
+    "Emission Control",
+    "Atmospheric Pollution Control"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dofera.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30a9",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dofera.app",
+    "appleId": "6846551181"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dofera.app"
+  },
+  "developer": "EqualInformation"
+}

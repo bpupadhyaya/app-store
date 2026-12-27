@@ -1,0 +1,47 @@
+{
+  "slug": "env-geochemistry-glelwyn",
+  "name": "Env Geochemistry: Glelwyn",
+  "subtitle": "Chemistry of the environment",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise how elements move through water, soil, rock and air, and how minerals and pollutants react.",
+  "longDescription": "Environmental geochemistry follows chemical elements through Earth's surface systems. Topics include weathering, mineral solubility, redox conditions, pH and alkalinity, trace metals, contaminant transport, isotopes, groundwater chemistry and biogeochemical cycles.\n\nClassical view builds the thermodynamic and kinetic basics in order. Real-World view presents cases, such as predicting how acid mine drainage will change a stream's metal content downstream.\n\nAdaptive quizzes expose gaps in equilibrium and speciation reasoning, then link review. Explanations show full calculations and diagram reading, helping you connect chemistry to field data.",
+  "tags": [
+    "environmental geochemistry",
+    "geochemistry",
+    "weathering",
+    "groundwater",
+    "biogeochemical cycles",
+    "trace metals",
+    "contaminants",
+    "isotopes",
+    "water chemistry",
+    "undergraduate"
+  ],
+  "aliases": [
+    "geochemistry of the environment",
+    "aqueous geochemistry",
+    "environmental earth chemistry"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-glelwyn.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8ace30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.glelwyn.app",
+    "appleId": "6846560983"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.glelwyn.app"
+  },
+  "developer": "EqualInformation"
+}

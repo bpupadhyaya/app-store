@@ -1,0 +1,46 @@
+{
+  "slug": "env-microbiology-granrow",
+  "name": "Env Microbiology: Granrow",
+  "subtitle": "Microbes in nature",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study microbial communities in soil, water and engineered systems, their metabolism and cycling roles.",
+  "longDescription": "Environmental microbiology explores microbes in nature and technology. Learners meet microbial diversity and metabolism, biogeochemical cycles, biofilms, bioremediation, wastewater treatment, extremophiles, microbial ecology methods such as sequencing and culture, and pathogens in water.\n\nA typical scenario: a contaminated aquifer is treated by biostimulation and you pick electron acceptors and monitor the community change.\n\nLearners remember organisms but not the metabolic logic of who uses which electron donor and acceptor.",
+  "tags": [
+    "environmental microbiology",
+    "microbial ecology",
+    "biogeochemical cycles",
+    "bioremediation",
+    "biofilms",
+    "wastewater",
+    "extremophiles",
+    "microbiology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "microbial ecology",
+    "applied microbiology",
+    "microbes and the environment"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-granrow.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce8a30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.granrow.app",
+    "appleId": "6846544584"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.granrow.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "philosophy-of-tech-beaswyn",
+  "name": "Philosophy of Tech: Beaswyn",
+  "subtitle": "Humans and Machines",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise analysing technology through philosophy: autonomy, values in design, responsibility and the machine age.",
+  "longDescription": "Philosophy of technology examines what technology is and how it shapes human life. Learners study technological determinism and social construction, artefacts and politics, responsibility for design, privacy and surveillance, automation and work, AI ethics and human enhancement.\n\nStudy in syllabus sequence with Classical view, moving from definitions and history of the field, then theories of technology and values, then applied ethical cases. Real-World view instead sets practical cases: you assess a hiring algorithm and argue where responsibility lies among designers, firms and users.\n\nSince assuming technology is neutral, mixing prediction with ethical argument, and overlooking how design choices embed values are common sticking points, the app tests often, steers you to targeted review on weak spots, and explains every answer step by step.",
+  "tags": [
+    "philosophy of technology",
+    "technology ethics",
+    "ai ethics",
+    "determinism",
+    "automation",
+    "surveillance",
+    "responsibility",
+    "design",
+    "philosophy",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Technology Philosophy",
+    "Ethics of Technology",
+    "Philosophy and Technology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-beaswyn.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#61ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.beaswyn.app",
+    "appleId": "6846553460"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.beaswyn.app"
+  },
+  "developer": "EqualInformation"
+}

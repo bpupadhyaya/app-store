@@ -1,0 +1,47 @@
+{
+  "slug": "bio-heat-mass-transfer-nuvu",
+  "name": "Bio Heat Mass Transfer: Nuvu",
+  "subtitle": "Heat and mass in living tissue",
+  "categories": [
+    "chemical-engineering",
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Solve diffusion, conduction, convection and bioheat problems for tissues, organs and medical devices.",
+  "longDescription": "This subject applies transport phenomena to biology. You work with conduction, diffusion, convection coefficients, the bioheat equation, oxygen and drug transport in tissue, perfusion, membrane transport and dimensionless groups such as Biot and Sherwood numbers.\n\nClassical view develops the governing equations before biological cases. Real-World view poses design questions, such as estimating how deep a topical drug penetrates skin in an hour.\n\nWrong boundary conditions and slipped units sink many solutions. Questions adapt until those habits are fixed, and every explanation solves the problem fully from the governing equation down.",
+  "tags": [
+    "bioheat transfer",
+    "mass transfer",
+    "diffusion",
+    "biotransport",
+    "transport phenomena",
+    "biomedical engineering",
+    "perfusion",
+    "drug delivery",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Biotransport",
+    "Transport in Biological Systems",
+    "Biomedical Transport Phenomena"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nuvu.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3039ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nuvu.app",
+    "appleId": "6846550446"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nuvu.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "health-determinants-sparlune",
+  "name": "Health Determinants: Sparlune",
+  "subtitle": "Why health differs by group",
+  "categories": [
+    "psychology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise linking income, housing, education and neighbourhood to health outcomes and judging public-health responses.",
+  "longDescription": "Health outcomes track the conditions people live in as much as the care they receive. This subject covers the social gradient in health, income and education, housing and neighbourhood effects, work conditions, racism and discrimination, life-course exposure and measures of inequality.\n\nThe Classical view moves concept by concept through frameworks and evidence. The Real-World view puts you in a health department weighing why two nearby districts have different asthma rates, then asking which intervention targets the cause rather than the symptom.\n\nLearners often mistake correlation for causal pathway or blame individual behaviour for structural effects. Adaptive quizzes catch those slips and send you to focused review, and each explanation walks through the reasoning behind the correct answer.",
+  "tags": [
+    "social determinants of health",
+    "health inequality",
+    "public health",
+    "epidemiology",
+    "health disparities",
+    "socioeconomic status",
+    "life course",
+    "health policy",
+    "social epidemiology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "social determinants of health",
+    "health disparities",
+    "health equity",
+    "social epidemiology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sparlune.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#aa30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sparlune.app",
+    "appleId": "6846571001"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sparlune.app"
+  },
+  "developer": "EqualInformation"
+}

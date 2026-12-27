@@ -1,0 +1,46 @@
+{
+  "slug": "consumer-insights-hulwick",
+  "name": "Consumer Insights: Hulwick",
+  "subtitle": "Consumer Insights",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise segmentation, motivation, research methods, decision journeys and behavioural analysis of buyers.",
+  "longDescription": "Consumer Insights turns data about people into marketing decisions. Learners study buying motivation, perception and attitudes, segmentation, decision journeys, surveys and interviews, A/B tests, analytics and ethical use of data.\n\nClassical view keeps things in textbook order with clear unit boundaries; Real-World view turns the same ideas into working tasks, among them a brief that uses survey results to choose a target segment for a new product.\n\nExpect to be nudged toward weak areas, especially treating stated intentions as proof of actual purchase behaviour.",
+  "tags": [
+    "consumer behavior",
+    "market research",
+    "segmentation",
+    "consumer psychology",
+    "surveys",
+    "analytics",
+    "marketing",
+    "decision making",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Consumer Behavior",
+    "Market Research",
+    "Buyer Behavior"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-hulwick.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9630ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.hulwick.app",
+    "appleId": "6846542952"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.hulwick.app"
+  },
+  "developer": "EqualInformation"
+}

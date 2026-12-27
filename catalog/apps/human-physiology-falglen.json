@@ -1,0 +1,48 @@
+{
+  "slug": "human-physiology-falglen",
+  "name": "Human Physiology: Falglen",
+  "subtitle": "How the body works",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Explore nervous, cardiovascular, respiratory, renal, endocrine and digestive function and their control.",
+  "longDescription": "Human physiology explains normal body function. You study membrane potentials, muscle contraction, cardiac output, blood pressure, gas exchange, kidney filtration, hormones, digestion and homeostasis.\n\nReal-World view might ask you to predict how the body adjusts to climbing at altitude.\n\nFeedback loops and pressure-flow relationships confuse many. Adaptive quizzes detect it, link refreshers, and explain each mechanism.",
+  "tags": [
+    "physiology",
+    "human body",
+    "homeostasis",
+    "cardiovascular",
+    "respiratory",
+    "renal",
+    "endocrine",
+    "anatomy",
+    "biology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Human Physiology",
+    "Physiology",
+    "Systems Physiology",
+    "Body Systems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-falglen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ab30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.falglen.app",
+    "appleId": "6846544368"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.falglen.app"
+  },
+  "developer": "EqualInformation"
+}

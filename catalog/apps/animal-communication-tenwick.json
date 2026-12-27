@@ -1,0 +1,46 @@
+{
+  "slug": "animal-communication-tenwick",
+  "name": "Animal Communication: Tenwick",
+  "subtitle": "How animals signal",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Decode alarm calls, courtship displays and chemical cues, and ask why signals evolved and what keeps them honest.",
+  "longDescription": "Animal Communication examines how animals exchange information. You study signal types, honest signalling, mating displays, alarm calls, chemical and acoustic cues, learning, and links to language.\n\nClassical view follows signal channels. Real-World view might ask you to interpret a recorded call sequence from a field study.\n\nConfusing function with mechanism is typical, so quizzes separate them. Remediation revisits both, and explanations reason from evidence.",
+  "tags": [
+    "animal communication",
+    "animal behavior",
+    "ethology",
+    "signals",
+    "evolution",
+    "bioacoustics",
+    "zoology",
+    "biology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Animal Behavior Signals",
+    "Zoosemiotics",
+    "Ethology of Communication"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tenwick.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3063",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tenwick.app",
+    "appleId": "6846544500"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tenwick.app"
+  },
+  "developer": "EqualInformation"
+}

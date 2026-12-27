@@ -1,0 +1,47 @@
+{
+  "slug": "energy-and-climate-niosrow",
+  "name": "Energy and Climate: Niosrow",
+  "subtitle": "Energy systems and warming",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Connect how we make and use energy to carbon emissions and climate change. You work with fossil fuels, renewables, the greenhouse effect, energy balance.",
+  "longDescription": "At undergraduate level: Connect how we make and use energy to carbon emissions and climate change. You work with fossil fuels, renewables, the greenhouse effect, energy balance, carbon budgets, emission factors, grid storage, efficiency and carbon pricing.\n\nIn Classical view the study order builds physical energy and climate basics first, then technologies and policy. In Real-World view you work from practice instead: you estimate a household's yearly emissions and compare switching to heat pumps with adding insulation.\n\nAdaptive quizzes notice where you slip, such as mixing energy with power units, forgetting conversion losses, and comparing emissions without the same boundary, and link straight to short remediation before moving on.",
+  "tags": [
+    "energy and climate",
+    "climate change",
+    "renewable energy",
+    "greenhouse gases",
+    "carbon budget",
+    "energy systems",
+    "decarbonization",
+    "carbon pricing",
+    "undergraduate"
+  ],
+  "aliases": [
+    "climate and energy",
+    "energy and the environment",
+    "energy policy and climate",
+    "sustainable energy"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-niosrow.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce48",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.niosrow.app",
+    "appleId": "6846562535"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.niosrow.app"
+  },
+  "developer": "EqualInformation"
+}

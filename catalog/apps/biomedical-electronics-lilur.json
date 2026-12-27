@@ -1,0 +1,47 @@
+{
+  "slug": "biomedical-electronics-lilur",
+  "name": "Biomedical Electronics: Lilur",
+  "subtitle": "Electronics for the Body",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise biosignal amplifiers, ECG front ends, filters and safety design for medical devices.",
+  "longDescription": "Biomedical electronics applies circuit design to measuring and stimulating living tissue. Learners work with biopotentials, electrodes, instrumentation amplifiers, filtering, ECG and EMG acquisition, isolation and patient safety, sensors and signal conditioning.\n\nClassical view takes the conventional route, circuit foundations, then biopotential amplifiers and filters, then complete device chains. In Real-World view the problems arrive as they do in practice, so you design a front end that amplifies a millivolt ECG and rejects mains interference.\n\nTypical stumbling blocks here include overlooking common-mode noise, wrong filter cut-offs for the signal band, and leakage-current limits for patient safety.",
+  "tags": [
+    "biomedical electronics",
+    "biomedical engineering",
+    "ecg",
+    "instrumentation amplifier",
+    "biosignals",
+    "medical devices",
+    "filters",
+    "sensors",
+    "electronics",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Medical Electronics",
+    "Biomedical Instrumentation",
+    "Bioelectronics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lilur.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#42ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lilur.app",
+    "appleId": "6846551570"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lilur.app"
+  },
+  "developer": "EqualInformation"
+}

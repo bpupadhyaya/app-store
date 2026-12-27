@@ -1,0 +1,48 @@
+{
+  "slug": "stochastic-optimization-mebao",
+  "name": "Stochastic Optimization: Mebao",
+  "subtitle": "Stochastic gradients",
+  "categories": [
+    "statistics-data",
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to optimise when data is random. Stochastic gradients, sample average and more.",
+  "longDescription": "Learn to optimise when data is random.\n\nExpect questions on stochastic gradients and sample average early, then harder mixed problems that pull in scenario trees and risk measures.\n\nIn Classical view stochastic optimization follows a standard teaching sequence; in Real-World view the same skills appear as practical jobs, starting where you are weakest, such as stochastic gradients. Every answer on sample average comes with a full explanation.",
+  "tags": [
+    "stochastic optimization",
+    "stochastic",
+    "optimization",
+    "stochastic gradients",
+    "sample average",
+    "scenario trees",
+    "risk measures",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Stochastic Optimization",
+    "Stochastic Optimization course",
+    "Stochastic Optimization study",
+    "Stochastic Optimization lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mebao.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6230ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mebao.app",
+    "appleId": "6846575518"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mebao.app"
+  },
+  "developer": "EqualInformation"
+}

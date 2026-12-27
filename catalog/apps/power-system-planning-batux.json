@@ -1,0 +1,48 @@
+{
+  "slug": "power-system-planning-batux",
+  "name": "Power System Planning: Batux",
+  "subtitle": "Load forecasting",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Plan where and when a grid should grow. Load forecasting, expansion options and more.",
+  "longDescription": "Plan where and when a grid should grow. Forecast load, compare expansion options and test plans against reliability criteria and budgets.\n\nEach unit starts from a concrete problem about load forecasting, then widens to expansion options, reliability criteria and investment ranking.\n\nClassical view gives a structured path through power system Planning. Real-World view poses realistic problems, weakest topics first, perhaps load forecasting before expansion options. Quizzes and explanations adjust to what you already know about power system Planning.",
+  "tags": [
+    "power system planning",
+    "power",
+    "system",
+    "planning",
+    "load forecasting",
+    "expansion options",
+    "reliability criteria",
+    "investment ranking",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Power System Planning",
+    "Power System Planning course",
+    "Power System Planning study",
+    "Power System Planning lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-batux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d82642",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.batux.app",
+    "appleId": "6846597016"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.batux.app"
+  },
+  "developer": "EqualInformation"
+}

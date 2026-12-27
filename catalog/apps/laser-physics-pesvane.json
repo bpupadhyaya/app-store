@@ -1,0 +1,47 @@
+{
+  "slug": "laser-physics-pesvane",
+  "name": "Laser Physics: Pesvane",
+  "subtitle": "Population inversion",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how lasers work and what shapes their light. Population inversion, cavities and more.",
+  "longDescription": "Study how lasers work and what shapes their light.\n\nPractice sets move through population inversion, cavities, pulsed lasers and mode locking, each ending with a worked explanation of why the right answer is right and where the wrong ones go astray.\n\nSwitch between the Classical view, which follows a textbook order through laser physics, and the Real-World view, which frames population inversion as tasks you would meet in practice. Adaptive quizzes notice what you miss in cavities and steer you back to it.",
+  "tags": [
+    "laser physics",
+    "laser",
+    "physics",
+    "population inversion",
+    "cavities",
+    "pulsed lasers",
+    "mode locking",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Laser Physics",
+    "Laser Physics course",
+    "Laser Physics study",
+    "Laser Physics lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pesvane.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9f26d8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pesvane.app",
+    "appleId": "6846579119"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pesvane.app"
+  },
+  "developer": "EqualInformation"
+}

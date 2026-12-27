@@ -1,0 +1,47 @@
+{
+  "slug": "crop-physiology-floawick",
+  "name": "Crop Physiology: Floawick",
+  "subtitle": "Yield formation",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how crops make yield. Yield formation, growth analysis and more.",
+  "longDescription": "Study how crops make yield.\n\nPractice sets move through yield formation, growth analysis, stress physiology and modelling, each ending with a worked explanation of why the right answer is right and where the wrong ones go astray.\n\nSwitch between the Classical view, which follows a textbook order through crop physiology, and the Real-World view, which frames yield formation as tasks you would meet in practice. Adaptive quizzes notice what you miss in growth analysis and steer you back to it.",
+  "tags": [
+    "crop physiology",
+    "crop",
+    "physiology",
+    "yield formation",
+    "growth analysis",
+    "stress physiology",
+    "modelling",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Crop Physiology",
+    "Crop Physiology course",
+    "Crop Physiology study",
+    "Crop Physiology lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-floawick.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d8265b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.floawick.app",
+    "appleId": "6846571907"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.floawick.app"
+  },
+  "developer": "EqualInformation"
+}

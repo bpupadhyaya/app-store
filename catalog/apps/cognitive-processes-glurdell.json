@@ -1,0 +1,46 @@
+{
+  "slug": "cognitive-processes-glurdell",
+  "name": "Cognitive Processes: Glurdell",
+  "subtitle": "Cognitive Processes",
+  "categories": [
+    "neuroscience",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise attention, perception, memory, reasoning and decision-making experiments, backed by adaptive quizzes and full explanations.",
+  "longDescription": "Cognitive psychology investigates how the mind takes in and uses information. Learners work with attention, perception, working and long-term memory, encoding and retrieval, categories, problem solving, judgement biases and experimental design.\n\nClassical view keeps things in textbook order with clear unit boundaries; Real-World view turns the same ideas into working tasks, among them a short experiment write-up asking why distraction lowers recall and what a control condition should be.\n\nWhere learners tend to stall is mistaking correlation in reaction-time data for a causal mechanism.",
+  "tags": [
+    "cognitive psychology",
+    "attention",
+    "memory",
+    "perception",
+    "decision making",
+    "problem solving",
+    "reasoning",
+    "cognition",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Cognitive Psychology",
+    "Cognition",
+    "Mind and Information Processing"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-glurdell.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c930ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.glurdell.app",
+    "appleId": "6846564604"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.glurdell.app"
+  },
+  "developer": "EqualInformation"
+}

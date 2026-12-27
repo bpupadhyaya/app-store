@@ -1,0 +1,48 @@
+{
+  "slug": "geobiology-mosford",
+  "name": "Geobiology: Mosford",
+  "subtitle": "Life and the living Earth",
+  "categories": [
+    "earth-environment",
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study how life shaped Earth and how rocks and chemistry record it. Learners cover microbial metabolism, stromatolites, the Great Oxidation Event.",
+  "longDescription": "At undergraduate level: Study how life shaped Earth and how rocks and chemistry record it. Learners cover microbial metabolism, stromatolites, the Great Oxidation Event, biogeochemical cycles, isotopes as biosignatures, mass extinctions and the search for life elsewhere.\n\nClassical view follows geologic time from early Earth to the present before exploring cycles and biosignatures. Real-World view poses applied problems: for example, you interpret a carbon isotope shift in a rock sequence and propose a biological cause.\n\nTypical stumbling blocks here are confusing the order of major events in deep time, and reading isotope values as direct proof of life; when one shows up, the app routes you to targeted review and explains each answer step by step.",
+  "tags": [
+    "geobiology",
+    "biogeochemistry",
+    "microbial life",
+    "stromatolites",
+    "great oxidation",
+    "isotopes",
+    "astrobiology",
+    "earth history",
+    "undergraduate"
+  ],
+  "aliases": [
+    "earth and life history",
+    "biogeoscience",
+    "geomicrobiology",
+    "paleobiology and earth systems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mosford.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce9f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mosford.app",
+    "appleId": "6846561369"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mosford.app"
+  },
+  "developer": "EqualInformation"
+}

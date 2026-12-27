@@ -1,0 +1,46 @@
+{
+  "slug": "freshwater-ecology-jilwick",
+  "name": "Freshwater Ecology: Jilwick",
+  "subtitle": "Life in lakes and rivers",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Interpret lake layers, nutrient loading, oxygen readings, stream flow and food webs to understand how Freshwater ecosystems function.",
+  "longDescription": "Freshwater Ecology covers inland waters. You study lake stratification, nutrients and eutrophication, stream flow, food webs, plankton, fish and invertebrates, wetlands, and pollution and conservation.\n\nClassical view follows lakes then streams. Real-World view might ask you to interpret oxygen readings to diagnose why fish died.\n\nNutrient cycle confusion is common, so quizzes use diagrams. Remediation revisits cycles, and explanations trace cause and effect.",
+  "tags": [
+    "freshwater ecology",
+    "limnology",
+    "lakes",
+    "rivers",
+    "eutrophication",
+    "aquatic biology",
+    "ecology",
+    "conservation",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Limnology",
+    "Aquatic Ecology",
+    "Inland Water Ecology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-jilwick.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3036ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.jilwick.app",
+    "appleId": "6846545681"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.jilwick.app"
+  },
+  "developer": "EqualInformation"
+}

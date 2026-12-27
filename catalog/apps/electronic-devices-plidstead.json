@@ -1,0 +1,47 @@
+{
+  "slug": "electronic-devices-plidstead",
+  "name": "Electronic Devices: Plidstead",
+  "subtitle": "Chips, Junctions and Materials",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise semiconductor physics, p-n junctions, transistors and the materials behind electronic Devices.",
+  "longDescription": "Electronic materials and Devices connects solid-state physics to working components. Learners study band structure, doping, carrier transport, p-n junctions, bipolar and MOS transistors, LEDs and photodetectors, dielectrics and fabrication basics.\n\nClassical view follows textbook order, from band theory and carriers, then junctions, then transistors and optoelectronic Devices. Real-World view poses applied problems from practice; you read a diode I-V curve and extract the ideality factor and saturation current.\n\nAdaptive quizzes catch slips such as confusing electron and hole currents, misjudging Fermi level position with doping, and applying ideal equations outside their range, and linked remediation sends you back to exactly the right material before you move on.",
+  "tags": [
+    "electronic devices",
+    "semiconductors",
+    "p-n junction",
+    "transistor",
+    "band theory",
+    "doping",
+    "mosfet",
+    "materials science",
+    "solid state",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Semiconductor Devices",
+    "Electronic Materials",
+    "Solid-State Electronics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-plidstead.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3075ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.plidstead.app",
+    "appleId": "6846552208"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.plidstead.app"
+  },
+  "developer": "EqualInformation"
+}

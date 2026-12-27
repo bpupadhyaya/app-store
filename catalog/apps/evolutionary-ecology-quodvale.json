@@ -1,0 +1,47 @@
+{
+  "slug": "evolutionary-ecology-quodvale",
+  "name": "Evolutionary Ecology: Quodvale",
+  "subtitle": "Evolution meets ecology",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study how natural selection shapes life histories, interactions and communities in changing environments.",
+  "longDescription": "Evolutionary ecology joins two big ideas. You cover fitness, adaptation, life-history trade-offs, population growth, competition, predation, mutualism, sexual selection and coevolution.\n\nClassical view builds from principles to communities. Real-World view might ask you to predict how a fishery's size limit selects for smaller adult fish.\n\nGroup-benefit thinking is a common error. Adaptive quizzes catch it, link refreshers, and explain the selection logic.",
+  "tags": [
+    "ecology",
+    "evolution",
+    "natural selection",
+    "life history",
+    "population ecology",
+    "adaptation",
+    "coevolution",
+    "biology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Evolutionary Ecology",
+    "Ecology and Evolution",
+    "Evolutionary Biology",
+    "Population Ecology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-quodvale.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3049ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.quodvale.app",
+    "appleId": "6846544700"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.quodvale.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "game-ai-cavlark",
+  "name": "Game AI: Cavlark",
+  "subtitle": "Behaviour trees",
+  "categories": [
+    "artificial-intelligence",
+    "law-policy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn the AI behind game characters. Behaviour trees, pathfinding and more.",
+  "longDescription": "Learn the AI behind game characters.\n\nShort tasks build fluency in behaviour trees and pathfinding; longer scenarios combine planning with learning agents.\n\nPick Classical for the syllabus order of game artificial intelligence or Real-World for applied scenarios involving behaviour trees. Either way, quiz results on pathfinding decide what the app serves next, and explanations show every step.",
+  "tags": [
+    "game artificial intelligence",
+    "game",
+    "artificial",
+    "intelligence",
+    "behaviour trees",
+    "pathfinding",
+    "planning",
+    "learning agents",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Game Artificial Intelligence",
+    "Game Artificial Intelligence course",
+    "Game Artificial Intelligence study",
+    "Game Artificial Intelligence lessons",
+    "Game AI"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-cavlark.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3080ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.cavlark.app",
+    "appleId": "6846573766"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.cavlark.app"
+  },
+  "developer": "EqualInformation"
+}

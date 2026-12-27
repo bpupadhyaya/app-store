@@ -1,0 +1,48 @@
+{
+  "slug": "power-system-analysis-lefar",
+  "name": "Power System Analysis: Lefar",
+  "subtitle": "Load flow and fault analysis",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how power networks behave in steady state: solve load flows, locate faults and keep voltages inside limits. Load flow, fault analysis and more.",
+  "longDescription": "Study how power networks behave in steady state: solve load flows, locate faults and keep voltages inside limits. Work from per-unit modelling and bus admittance matrices through Newton-Raphson load flow and symmetrical-component fault studies, then judge whether a network case is secure.\n\nPractice sets move through load flow, fault analysis, per-unit systems and network matrices, each ending with a worked explanation of why the right answer is right and where the wrong ones go astray.\n\nSwitch between the Classical view, which follows a textbook order through power system analysis, and the Real-World view, which frames load flow as tasks you would meet in practice. Adaptive quizzes notice what you miss in fault analysis and steer you back to it. This is a graduate subject app for power system analysis: lessons, practice and quizzes with full explanations, in the Classical and Real-World views.",
+  "tags": [
+    "power system analysis",
+    "power",
+    "system",
+    "analysis",
+    "load flow",
+    "fault analysis",
+    "per-unit systems",
+    "network matrices",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Power System Analysis",
+    "Power System Analysis course",
+    "Power System Analysis study",
+    "Power System Analysis lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lefar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d82626",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lefar.app",
+    "appleId": "6846598193"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lefar.app"
+  },
+  "developer": "EqualInformation"
+}

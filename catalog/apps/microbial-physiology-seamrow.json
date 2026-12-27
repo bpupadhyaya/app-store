@@ -1,0 +1,46 @@
+{
+  "slug": "microbial-physiology-seamrow",
+  "name": "Microbial Physiology: Seamrow",
+  "subtitle": "How microbes live and grow",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Examine bacterial growth curves, metabolism, energy generation, stress responses, transport and regulation.",
+  "longDescription": "Microbial physiology explores how microorganisms function. Topics include growth kinetics, nutrient uptake and transport, fermentation and respiration, ATP generation, biosynthesis, regulation of gene expression, stress responses, quorum sensing and sporulation.\n\nClassical view moves from cell structure to metabolism to regulation. Real-World view gives bench problems, such as predicting how a culture behaves after glucose runs out.\n\nConfusing growth rate with yield, or misplacing a pathway step, is common. Quizzes adapt to these, and explanations follow the biochemistry so each answer is explained from first principles.",
+  "tags": [
+    "microbial physiology",
+    "microbiology",
+    "bacterial growth",
+    "metabolism",
+    "fermentation",
+    "quorum sensing",
+    "gene regulation",
+    "microbes",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Bacterial Physiology",
+    "Microbiology Physiology",
+    "Physiology of Microorganisms"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-seamrow.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#bb30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.seamrow.app",
+    "appleId": "6846545803"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.seamrow.app"
+  },
+  "developer": "EqualInformation"
+}

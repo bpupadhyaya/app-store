@@ -1,0 +1,49 @@
+{
+  "slug": "molecular-bioe-slaiwick",
+  "name": "Molecular BioE: Slaiwick",
+  "subtitle": "Protein design",
+  "categories": [
+    "biomedical-engineering",
+    "biology",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to engineer biology at the molecular level. Protein design, synthetic circuits and more.",
+  "longDescription": "Learn to engineer biology at the molecular level.\n\nPractice sets move through protein design, synthetic circuits, metabolic pathways and genome editing, each ending with a worked explanation of why the right answer is right and where the wrong ones go astray.\n\nSwitch between the Classical view, which follows a textbook order through molecular bioengineering, and the Real-World view, which frames protein design as tasks you would meet in practice. Adaptive quizzes notice what you miss in synthetic circuits and steer you back to it. This is a graduate subject app for molecular bioengineering: lessons, practice and quizzes with full explanations, in the Classical and Real-World views.",
+  "tags": [
+    "molecular bioengineering",
+    "molecular",
+    "bioengineering",
+    "protein design",
+    "synthetic circuits",
+    "metabolic pathways",
+    "genome editing",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Molecular Bioengineering",
+    "Molecular Bioengineering course",
+    "Molecular Bioengineering study",
+    "Molecular Bioengineering lessons",
+    "Molecular BioE"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-slaiwick.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#26d3d8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.slaiwick.app",
+    "appleId": "6846574976"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.slaiwick.app"
+  },
+  "developer": "EqualInformation"
+}

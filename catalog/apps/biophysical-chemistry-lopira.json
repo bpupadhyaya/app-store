@@ -1,0 +1,47 @@
+{
+  "slug": "biophysical-chemistry-lopira",
+  "name": "Biophysical Chemistry: Lopira",
+  "subtitle": "Physics of Biomolecules",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise protein folding energetics, binding thermodynamics, spectroscopy and kinetics for biological molecules.",
+  "longDescription": "Biophysical chemistry applies thermodynamics, kinetics and spectroscopy to biomolecules. Topics include free energy and binding equilibria, protein folding and stability, enzyme kinetics, macromolecular hydrodynamics, fluorescence and circular dichroism, membrane transport and statistical mechanics of polymers.\n\nStudy in syllabus sequence with Classical view, moving from thermodynamic foundations, then kinetics and transport, then spectroscopic methods applied to biomolecules. Real-World view instead sets practical cases: you fit a binding isotherm from titration data and extract a dissociation constant with its uncertainty.\n\nSince confusing enthalpy and entropy contributions to binding, misapplying equilibrium to non-equilibrium systems, and unit errors in rate constants are common sticking points, the app tests often, steers you to targeted review on weak spots, and explains every answer step by step.",
+  "tags": [
+    "biophysical chemistry",
+    "biophysics",
+    "thermodynamics",
+    "protein folding",
+    "binding",
+    "spectroscopy",
+    "enzyme kinetics",
+    "biomolecules",
+    "physical chemistry",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Biophysics",
+    "Molecular Biophysics",
+    "Physical Biochemistry"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lopira.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce6130",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lopira.app",
+    "appleId": "6846562366"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lopira.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "climate-and-health-closbrook",
+  "name": "Climate and Health: Closbrook",
+  "subtitle": "Warming and human health",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Link heatwaves, air pollution, vector-borne disease and food security to climate change and public health response.",
+  "longDescription": "This subject connects a changing climate to human wellbeing. Learners cover heat stress, air quality, infectious disease ranges, extreme weather, nutrition, mental health, vulnerability, adaptation and mitigation co-benefits.\n\nClassical view works through exposure pathways one system at a time. Real-World view might ask you to draft priorities for a city health department facing longer heatwaves, with elderly residents and limited cooling access.\n\nMistaking correlation for attributable burden is a frequent trap. Adaptive quizzes detect it, send you to short refreshers on risk measures, and explain each result with reasoning.",
+  "tags": [
+    "climate change",
+    "public health",
+    "environmental health",
+    "heat stress",
+    "air pollution",
+    "vector-borne disease",
+    "adaptation",
+    "planetary health",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Climate Change and Health",
+    "Climate and Public Health",
+    "Environmental Health",
+    "Planetary Health"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-closbrook.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce77",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.closbrook.app",
+    "appleId": "6846568968"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.closbrook.app"
+  },
+  "developer": "EqualInformation"
+}

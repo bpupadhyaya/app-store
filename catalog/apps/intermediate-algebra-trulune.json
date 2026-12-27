@@ -1,0 +1,46 @@
+{
+  "slug": "intermediate-algebra-trulune",
+  "name": "Intermediate Algebra: Trulune",
+  "subtitle": "Intermediate Algebra",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise factoring, quadratics, rational and radical expressions, exponents and function graphs.",
+  "longDescription": "Intermediate algebra builds on the basics toward precalculus. Learners solve linear and quadratic equations, factor polynomials, simplify rational and radical expressions, work with exponents and logarithms, and graph functions and inequalities.\n\nSwitch to Real-World view for practice-style tasks, for example a budget model where you solve a quadratic for the break-even production level.\n\nPractice adjusts to you: questions get harder as you succeed and loop back when you miss, which helps with dropping negative signs when expanding or squaring binomials.",
+  "tags": [
+    "intermediate algebra",
+    "quadratic equations",
+    "factoring",
+    "polynomials",
+    "rational expressions",
+    "radicals",
+    "exponents",
+    "functions",
+    "undergraduate"
+  ],
+  "aliases": [
+    "College Algebra",
+    "Algebra II",
+    "Precalculus Algebra"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-trulune.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3044",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.trulune.app",
+    "appleId": "6846559974"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.trulune.app"
+  },
+  "developer": "EqualInformation"
+}

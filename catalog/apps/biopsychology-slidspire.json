@@ -1,0 +1,46 @@
+{
+  "slug": "biopsychology-slidspire",
+  "name": "Biopsychology: Slidspire",
+  "subtitle": "Brain, body and behaviour",
+  "categories": [
+    "psychology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn neurons, hormones, sleep, emotion and brain regions linked to behaviour, with diagrams and short quizzes.",
+  "longDescription": "Biopsychology links biology to behaviour and mind. You study neuron signalling, brain structure, neurotransmitters, the endocrine system, sensation, sleep and circadian rhythms, stress, emotion, learning and memory, and the effects of drugs and brain injury.\n\nClassical view progresses from cells to systems to behaviour. In Real-World view you might reason about why a patient with damage to one brain area loses a particular skill, and what a scan or case history would show.\n\nTypical difficulties are mixing up regions and function, or excitatory and inhibitory effects. Adaptive quizzes revisit the weak mapping, and explanations trace the pathway step by step from stimulus to behaviour.",
+  "tags": [
+    "biopsychology",
+    "neuroscience",
+    "physiological psychology",
+    "neurons",
+    "brain",
+    "hormones",
+    "sleep",
+    "behaviour",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Behavioural Neuroscience",
+    "Physiological Psychology",
+    "Psychobiology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-slidspire.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3b30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.slidspire.app",
+    "appleId": "6846564431"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.slidspire.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "environment-sensing-pliolune",
+  "name": "Environment Sensing: Pliolune",
+  "subtitle": "Reading Earth from above",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Interpret satellite imagery, spectral signatures, vegetation indices, resolution and classification for environmental monitoring.",
+  "longDescription": "Remote Sensing of the environment extracts information about Earth from sensors at a distance. You work through the electromagnetic spectrum, atmospheric effects, spectral signatures, vegetation indices, optical and radar sensors, spatial and temporal resolution, image classification, change detection and accuracy assessment.\n\nClassical view moves from physics of radiation to sensors to image analysis. Real-World view gives tasks such as choosing bands and dates to map wetland loss and checking the result against ground samples.\n\nQuizzes catch errors such as mixing spatial with spectral resolution or computing an index with the wrong bands. Remediation sends you to the relevant principle, with explanations that show worked calculations.",
+  "tags": [
+    "remote sensing",
+    "satellite imagery",
+    "gis",
+    "ndvi",
+    "spectral signature",
+    "land cover",
+    "earth observation",
+    "image classification",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Earth Observation",
+    "Environmental Remote Sensing",
+    "Satellite Image Analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pliolune.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5430ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pliolune.app",
+    "appleId": "6846560227"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pliolune.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "substation-engineering-lidula",
+  "name": "Substation Engineering: Lidula",
+  "subtitle": "Bus layouts and switchgear",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Design the nodes of the power grid. Bus layouts, switchgear and more.",
+  "longDescription": "Design the nodes of the power grid. Learn bus arrangements, switchgear, grounding and protection schemes and how a substation is laid out and tested.\n\nShort tasks build fluency in bus layouts and switchgear; longer scenarios combine grounding with control systems.\n\nPick Classical for the syllabus order of substation engineering or Real-World for applied scenarios involving bus layouts. Either way, quiz results on switchgear decide what the app serves next, and explanations show every step.",
+  "tags": [
+    "substation engineering",
+    "substation",
+    "engineering",
+    "bus layouts",
+    "switchgear",
+    "grounding",
+    "control systems",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Substation Engineering",
+    "Substation Engineering course",
+    "Substation Engineering study",
+    "Substation Engineering lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lidula.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#50ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lidula.app",
+    "appleId": "6846597282"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lidula.app"
+  },
+  "developer": "EqualInformation"
+}

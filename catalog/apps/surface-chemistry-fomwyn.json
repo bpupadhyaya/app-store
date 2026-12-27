@@ -1,0 +1,47 @@
+{
+  "slug": "surface-chemistry-fomwyn",
+  "name": "Surface Chemistry: Fomwyn",
+  "subtitle": "Adsorption and catalysis",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study chemistry at interfaces where reactions often begin. Adsorption, catalysis and more.",
+  "longDescription": "Study chemistry at interfaces where reactions often begin. Work with adsorption isotherms, monolayers, wetting and catalytic surfaces.\n\nTopics include adsorption, catalysis and monolayers, with wetting as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in surface chemistry. A slip on adsorption returns as targeted practice, and you can read a complete explanation for every surface chemistry item in either the Classical or the Real-World view, including catalysis.",
+  "tags": [
+    "surface chemistry",
+    "surface",
+    "chemistry",
+    "adsorption",
+    "catalysis",
+    "monolayers",
+    "wetting",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Surface Chemistry",
+    "Surface Chemistry course",
+    "Surface Chemistry study",
+    "Surface Chemistry lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fomwyn.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30ab",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fomwyn.app",
+    "appleId": "6846579124"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fomwyn.app"
+  },
+  "developer": "EqualInformation"
+}

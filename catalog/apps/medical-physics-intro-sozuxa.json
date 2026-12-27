@@ -1,0 +1,46 @@
+{
+  "slug": "medical-physics-intro-sozuxa",
+  "name": "Medical Physics Intro: Sozuxa",
+  "subtitle": "Physics at work in medicine",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study radiation, imaging, ultrasound and dose with physics problems drawn from clinical settings.",
+  "longDescription": "Medical Physics Intro applies physics to diagnosis and treatment. You work with radiation and attenuation, X-ray and CT imaging, ultrasound, MRI principles, nuclear medicine and decay, radiation dose and protection, and the basics of radiotherapy.\n\nClassical view follows the physics from waves and atoms to each imaging modality. Real-World view might ask you to estimate how much a beam weakens through a given tissue thickness and what that means for image contrast.\n\nExponential attenuation and unit confusion trip many learners. Adaptive quizzes rehearse these calculations, and explanations derive each result so the logic behind half-value layers and decay constants is clear.",
+  "tags": [
+    "medical physics",
+    "radiation",
+    "imaging",
+    "ultrasound",
+    "mri",
+    "x-ray",
+    "radiotherapy",
+    "dosimetry",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Introduction to Medical Physics",
+    "Radiological Physics",
+    "Physics of Medical Imaging"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sozuxa.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3084ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sozuxa.app",
+    "appleId": "6846562949"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sozuxa.app"
+  },
+  "developer": "EqualInformation"
+}

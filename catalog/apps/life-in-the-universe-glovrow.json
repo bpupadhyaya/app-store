@@ -1,0 +1,48 @@
+{
+  "slug": "life-in-the-universe-glovrow",
+  "name": "Life in the Universe: Glovrow",
+  "subtitle": "Searching for other life",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise reasoning about habitable zones, biosignatures, extremophiles and the odds of life elsewhere.",
+  "longDescription": "This subject asks where life might exist and how we could tell. Learners explore the origin of life, extremophiles, habitable zones, planetary atmospheres, exoplanet detection, biosignatures, the Drake equation and the search for intelligent signals.\n\nThe Classical view follows the story from chemistry to biology to astronomy. The Real-World view offers tasks like judging whether a gas detected in an exoplanet atmosphere is convincing evidence of biology or has plausible non-living sources.\n\nCommon pitfalls include treating estimates as facts and ignoring false positives. Adaptive quizzes catch these habits, route you to linked review and explain each answer in plain, careful steps.",
+  "tags": [
+    "astrobiology",
+    "habitable zone",
+    "exoplanets",
+    "extremophiles",
+    "origin of life",
+    "biosignatures",
+    "drake equation",
+    "planetary science",
+    "search for extraterrestrial life",
+    "undergraduate"
+  ],
+  "aliases": [
+    "astrobiology",
+    "life in the universe",
+    "exobiology",
+    "search for extraterrestrial life"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-glovrow.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce91",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.glovrow.app",
+    "appleId": "6846561616"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.glovrow.app"
+  },
+  "developer": "EqualInformation"
+}

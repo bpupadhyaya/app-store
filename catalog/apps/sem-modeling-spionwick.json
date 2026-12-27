@@ -1,0 +1,49 @@
+{
+  "slug": "sem-modeling-spionwick",
+  "name": "SEM Modeling: Spionwick",
+  "subtitle": "Path models and latent factors",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to test theories with latent variables and path models. Path models, latent factors and more.",
+  "longDescription": "Learn to test theories with latent variables and path models. Specify measurement and structural models, check fit and test mediation.\n\nPractice sets move through path models, latent factors, fit indices and mediation, each ending with a worked explanation of why the right answer is right and where the wrong ones go astray.\n\nSwitch between the Classical view, which follows a textbook order through structural equation modeling, and the Real-World view, which frames path models as tasks you would meet in practice. Adaptive quizzes notice what you miss in latent factors and steer you back to it. This is a graduate subject app for structural equation modeling: lessons, practice and quizzes with full explanations, in the Classical and Real-World views.",
+  "tags": [
+    "structural equation modeling",
+    "structural",
+    "equation",
+    "modeling",
+    "path models",
+    "latent factors",
+    "fit indices",
+    "mediation",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Structural Equation Modeling",
+    "Structural Equation Modeling course",
+    "Structural Equation Modeling study",
+    "Structural Equation Modeling lessons",
+    "SEM Modeling"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-spionwick.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2826d8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.spionwick.app",
+    "appleId": "6846579516"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.spionwick.app"
+  },
+  "developer": "EqualInformation"
+}

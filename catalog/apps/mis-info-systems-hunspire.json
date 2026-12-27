@@ -1,0 +1,47 @@
+{
+  "slug": "mis-info-systems-hunspire",
+  "name": "MIS Info Systems: Hunspire",
+  "subtitle": "Business information systems",
+  "categories": [
+    "economics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how organisations use databases, enterprise Systems, analytics and security to run operations and decide.",
+  "longDescription": "Management information Systems connects technology to business decisions. You cover databases and SQL basics, enterprise resource planning, process modelling, analytics, Systems development, cybersecurity and IT governance.\n\nClassical view progresses from components to strategy. Real-World view might ask you to design a small retailer's inventory data model and a report that flags reorders.\n\nNormalisation and requirements gathering stump many. Adaptive quizzes detect it, link practice, and explain each design choice.",
+  "tags": [
+    "management information systems",
+    "mis",
+    "business information systems",
+    "databases",
+    "erp",
+    "analytics",
+    "systems analysis",
+    "it management",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Management Information Systems",
+    "MIS",
+    "Business Information Systems",
+    "Information Systems Management"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-hunspire.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6930ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.hunspire.app",
+    "appleId": "6846548452"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.hunspire.app"
+  },
+  "developer": "EqualInformation"
+}

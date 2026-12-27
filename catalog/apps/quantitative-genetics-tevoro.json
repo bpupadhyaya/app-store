@@ -1,0 +1,47 @@
+{
+  "slug": "quantitative-genetics-tevoro",
+  "name": "Quantitative Genetics: Tevoro",
+  "subtitle": "Heritability",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how traits are inherited in populations and how breeders use it. Heritability, breeding values and more.",
+  "longDescription": "Learn how traits are inherited in populations and how breeders use it. Estimate heritability and breeding values, map quantitative trait loci and predict selection response.\n\nEach unit starts from a concrete problem about heritability, then widens to breeding values, QTL mapping and selection response.\n\nClassical view gives a structured path through quantitative genetics. Real-World view poses realistic problems, weakest topics first, perhaps heritability before breeding values. Quizzes and explanations adjust to what you already know about quantitative genetics.",
+  "tags": [
+    "quantitative genetics",
+    "quantitative",
+    "genetics",
+    "heritability",
+    "breeding values",
+    "qtl mapping",
+    "selection response",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Quantitative Genetics",
+    "Quantitative Genetics course",
+    "Quantitative Genetics study",
+    "Quantitative Genetics lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tevoro.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#41d826",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tevoro.app",
+    "appleId": "6846578532"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tevoro.app"
+  },
+  "developer": "EqualInformation"
+}

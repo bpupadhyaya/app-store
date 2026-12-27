@@ -1,0 +1,46 @@
+{
+  "slug": "online-communities-surfen",
+  "name": "Online Communities: Surfen",
+  "subtitle": "How online groups form",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study how forums and platforms build norms, roles, trust and moderation, and judge which design choices keep Communities healthy.",
+  "longDescription": "Online Communities explores how people gather and govern themselves on the internet. You study group formation, norms and moderation, roles and reputation, participation inequality, trust and identity, platform design, harassment, and community health metrics.\n\nClassical view follows social theory then design principles. Real-World view might ask you to propose moderation rules for a hobby forum that is growing quickly.\n\nLearners mix up platform features and community outcomes, so quizzes separate cause from design. Remediation revisits examples, and explanations tie each claim to evidence.",
+  "tags": [
+    "online communities",
+    "social computing",
+    "moderation",
+    "digital media",
+    "social media",
+    "communication",
+    "hci",
+    "internet culture",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Virtual Communities",
+    "Social Computing",
+    "Online Social Groups"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-surfen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6530ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.surfen.app",
+    "appleId": "6846548550"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.surfen.app"
+  },
+  "developer": "EqualInformation"
+}

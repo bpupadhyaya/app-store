@@ -1,0 +1,48 @@
+{
+  "slug": "energy-economics-spaillark",
+  "name": "Energy Economics: Spaillark",
+  "subtitle": "Fuel, power and prices",
+  "categories": [
+    "economics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise analysing energy markets, pricing, supply costs and policy for oil, gas, electricity and renewables.",
+  "longDescription": "Energy economics applies economic reasoning to fuels and power. Topics include supply and demand for energy, market structure, cost curves, electricity markets, carbon pricing, subsidies, renewables integration and energy security.\n\nThe Classical view builds market models in order. The Real-World view sets problems such as estimating how a carbon price would shift the merit-order of power plants and what happens to wholesale prices.\n\nLearners often ignore marginal cost or misread elasticity effects. Adaptive quizzes catch these, link you to refreshers and explain each answer with the economics laid out.",
+  "tags": [
+    "energy economics",
+    "electricity markets",
+    "carbon pricing",
+    "oil and gas",
+    "renewable energy",
+    "market structure",
+    "energy policy",
+    "environmental economics",
+    "marginal cost",
+    "undergraduate"
+  ],
+  "aliases": [
+    "energy economics",
+    "economics of energy",
+    "energy markets",
+    "energy and environmental economics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-spaillark.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7330ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.spaillark.app",
+    "appleId": "6846548634"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.spaillark.app"
+  },
+  "developer": "EqualInformation"
+}

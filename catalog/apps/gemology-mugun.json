@@ -1,0 +1,46 @@
+{
+  "slug": "gemology-mugun",
+  "name": "Gemology: Mugun",
+  "subtitle": "Gem identification",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn the science of gemstones: how they form, how they are identified and how they are graded. Gem identification, refractive index and more.",
+  "longDescription": "Learn the science of gemstones: how they form, how they are identified and how they are graded. Use refractive index, specific gravity and inclusions to identify stones, and learn which treatments change value.\n\nYou will meet gem identification, refractive index, treatments and grading as short lessons followed by checks, so gaps show up before they grow.\n\nTwo views, one subject: Classical for ordered study of Gemology, Real-World for applied problems on gem identification. Quizzes adapt to your results on refractive index, and each explanation opens in full so you can follow the reasoning.",
+  "tags": [
+    "gemology",
+    "gem identification",
+    "refractive index",
+    "treatments",
+    "grading",
+    "graduate course",
+    "adaptive learning",
+    "practice quizzes"
+  ],
+  "aliases": [
+    "Gemology",
+    "Gemology course",
+    "Gemology study",
+    "Gemology lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mugun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d82634",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mugun.app",
+    "appleId": "6846599059"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mugun.app"
+  },
+  "developer": "EqualInformation"
+}

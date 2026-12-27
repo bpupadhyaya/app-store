@@ -1,0 +1,50 @@
+{
+  "slug": "env-organic-chemistry-pegiro",
+  "name": "Env Organic Chemistry: Pegiro",
+  "subtitle": "Partitioning and sorption",
+  "categories": [
+    "earth-environment",
+    "chemistry",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how organic chemicals behave in the environment. Partitioning, sorption and more.",
+  "longDescription": "Study how organic chemicals behave in the environment.\n\nPractice sets move through partitioning, sorption, volatilisation and degradation, each ending with a worked explanation of why the right answer is right and where the wrong ones go astray.\n\nSwitch between the Classical view, which follows a textbook order through environmental organic chemistry, and the Real-World view, which frames partitioning as tasks you would meet in practice. Adaptive quizzes notice what you miss in sorption and steer you back to it.",
+  "tags": [
+    "environmental organic chemistry",
+    "environmental",
+    "organic",
+    "chemistry",
+    "partitioning",
+    "sorption",
+    "volatilisation",
+    "degradation",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Environmental Organic Chemistry",
+    "Environmental Organic Chemistry course",
+    "Environmental Organic Chemistry study",
+    "Environmental Organic Chemistry lessons",
+    "Env Organic Chemistry"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pegiro.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2697d8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pegiro.app",
+    "appleId": "6846574625"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pegiro.app"
+  },
+  "developer": "EqualInformation"
+}

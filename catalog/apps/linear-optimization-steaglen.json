@@ -1,0 +1,47 @@
+{
+  "slug": "linear-optimization-steaglen",
+  "name": "Linear Optimization: Steaglen",
+  "subtitle": "Optimising with linear models",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise formulating linear programs, solving with simplex and interpreting duality and sensitivity.",
+  "longDescription": "Linear optimization finds the best outcome under linear constraints. Learners meet formulation of models, graphical solutions, the simplex method, duality, sensitivity analysis, network flows, transportation and assignment problems and integer programming basics.\n\nClassical view builds the theory and algorithms step by step. Real-World view offers cases like planning a production mix that maximises profit given machine hours and material limits.\n\nTypical stumbling blocks are turning a word problem into constraints and making pivot errors in the simplex tableau; quizzes target both and send you to a worked example. Every explanation shows the tableau steps and what a shadow price means.",
+  "tags": [
+    "linear programming",
+    "simplex method",
+    "duality",
+    "sensitivity analysis",
+    "optimization",
+    "operations research",
+    "network flows",
+    "integer programming",
+    "mathematics",
+    "undergraduate"
+  ],
+  "aliases": [
+    "linear programming",
+    "operations research basics",
+    "mathematical optimization"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-steaglen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7e30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.steaglen.app",
+    "appleId": "6846560071"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.steaglen.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "philosophy-literature-tivola",
+  "name": "Philosophy Literature: Tivola",
+  "subtitle": "Thinking Through Stories",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise reading philosophical questions in fiction and testing literary arguments with logic.",
+  "longDescription": "Philosophy and literature asks how stories can raise and test philosophical problems. Learners explore the ethics of narrative, personal identity, free will in fiction, absurdism and existentialism, thought experiments versus novels, moral perception, tragedy and the limits of language.\n\nStudy in syllabus sequence with Classical view, moving from concepts and method, then paired readings of philosophical and literary texts, then evaluation of arguments. Real-World view instead sets practical cases: you read a scene of moral choice and set out the argument it implies, then test it against an objection.\n\nAdaptive quizzes catch slips such as treating a character’s view as the work’s thesis, summarising instead of arguing, and skipping the premises of an inferred argument, and linked remediation sends you back to exactly the right material before you move on.",
+  "tags": [
+    "philosophy",
+    "literature",
+    "ethics",
+    "existentialism",
+    "free will",
+    "personal identity",
+    "narrative",
+    "thought experiment",
+    "critical reading",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Philosophy and Literature",
+    "Literary Philosophy",
+    "Philosophical Fiction"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tivola.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3055",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tivola.app",
+    "appleId": "6846554872"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tivola.app"
+  },
+  "developer": "EqualInformation"
+}

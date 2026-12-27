@@ -1,0 +1,48 @@
+{
+  "slug": "contaminant-hydrogeol-fufena",
+  "name": "Contaminant Hydrogeol: Fufena",
+  "subtitle": "Plume transport and sorption",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Follow contaminants through groundwater and decide how to clean them up. Plume transport, sorption and more.",
+  "longDescription": "Follow contaminants through groundwater and decide how to clean them up. Model advection, dispersion and sorption of plumes, and compare remediation approaches.\n\nPractice sets move through plume transport, sorption, degradation and remediation, each ending with a worked explanation of why the right answer is right and where the wrong ones go astray.\n\nSwitch between the Classical view, which follows a textbook order through contaminant hydrogeology, and the Real-World view, which frames plume transport as tasks you would meet in practice. Adaptive quizzes notice what you miss in sorption and steer you back to it.",
+  "tags": [
+    "contaminant hydrogeology",
+    "contaminant",
+    "hydrogeology",
+    "plume transport",
+    "sorption",
+    "degradation",
+    "remediation",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Contaminant Hydrogeology",
+    "Contaminant Hydrogeology course",
+    "Contaminant Hydrogeology study",
+    "Contaminant Hydrogeology lessons",
+    "Contaminant Hydrogeol"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fufena.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#26d863",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fufena.app",
+    "appleId": "6846597379"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fufena.app"
+  },
+  "developer": "EqualInformation"
+}

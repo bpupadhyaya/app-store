@@ -1,0 +1,46 @@
+{
+  "slug": "intro-industrial-eng-honcrest",
+  "name": "Intro Industrial Eng: Honcrest",
+  "subtitle": "Quality and operations",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise process flow, work measurement, queueing, quality control, scheduling and cost optimisation.",
+  "longDescription": "Introduction to industrial engineering is about making systems more efficient. Learners study process analysis, time and motion study, facility layout, forecasting, inventory models, queueing and waiting lines, quality control charts, linear programming, scheduling and human factors.\n\nA typical scenario: a clinic has long waiting times and you compute utilisation and propose a staffing change to reduce delay.\n\nLearners apply a formula without checking assumptions such as arrival distribution and steady state.",
+  "tags": [
+    "industrial engineering",
+    "operations",
+    "queueing",
+    "quality control",
+    "lean",
+    "scheduling",
+    "linear programming",
+    "systems engineering",
+    "undergraduate"
+  ],
+  "aliases": [
+    "industrial and systems engineering",
+    "operations engineering",
+    "process engineering"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-honcrest.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#47ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.honcrest.app",
+    "appleId": "6846552423"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.honcrest.app"
+  },
+  "developer": "EqualInformation"
+}

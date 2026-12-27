@@ -1,0 +1,47 @@
+{
+  "slug": "nonlinear-dynamics-pellark",
+  "name": "Nonlinear Dynamics: Pellark",
+  "subtitle": "Chaos and bifurcations",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Explore systems whose behaviour is not simply proportional to cause. Chaos, bifurcations and more.",
+  "longDescription": "Explore systems whose behaviour is not simply proportional to cause. Study bifurcations, chaos and attractors with simple models and numerical experiments.\n\nShort tasks build fluency in chaos and bifurcations; longer scenarios combine attractors with stability.\n\nPick Classical for the syllabus order of nonlinear dynamics or Real-World for applied scenarios involving chaos. Either way, quiz results on bifurcations decide what the app serves next, and explanations show every step.",
+  "tags": [
+    "nonlinear dynamics",
+    "nonlinear",
+    "dynamics",
+    "chaos",
+    "bifurcations",
+    "attractors",
+    "stability",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Nonlinear Dynamics",
+    "Nonlinear Dynamics course",
+    "Nonlinear Dynamics study",
+    "Nonlinear Dynamics lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pellark.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#304fce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pellark.app",
+    "appleId": "6846578920"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pellark.app"
+  },
+  "developer": "EqualInformation"
+}

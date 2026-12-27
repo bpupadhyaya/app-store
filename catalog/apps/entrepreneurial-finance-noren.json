@@ -1,0 +1,47 @@
+{
+  "slug": "entrepreneurial-finance-noren",
+  "name": "Entrepreneurial Finance: Noren",
+  "subtitle": "Funding startups",
+  "categories": [
+    "engineering-practice",
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Value ventures, structure funding rounds, read term sheets and model dilution and cash runway.",
+  "longDescription": "Entrepreneurial finance covers how new ventures raise and use money. Learners practise valuation methods, burn rate and runway, venture rounds and dilution, convertible notes, term sheet terms, option pools, debt versus equity, exit scenarios and return metrics such as IRR and multiples.\n\nA typical scenario: a startup raises a seed round and you calculate the founders' ownership after the round and an option pool increase.\n\nPre-money and post-money get swapped, and learners forget that dilution compounds over rounds.",
+  "tags": [
+    "entrepreneurial finance",
+    "venture capital",
+    "startup funding",
+    "valuation",
+    "dilution",
+    "term sheet",
+    "cash runway",
+    "corporate finance",
+    "undergraduate"
+  ],
+  "aliases": [
+    "startup finance",
+    "venture finance",
+    "finance for entrepreneurs"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-noren.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9d30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.noren.app",
+    "appleId": "6846546014"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.noren.app"
+  },
+  "developer": "EqualInformation"
+}

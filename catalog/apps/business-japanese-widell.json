@@ -1,0 +1,46 @@
+{
+  "slug": "business-japanese-widell",
+  "name": "Business Japanese: Widell",
+  "subtitle": "Japanese for Business",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise keigo, business etiquette, meetings, emails and workplace vocabulary in Japanese with quizzes.",
+  "longDescription": "Business Japanese prepares learners for professional communication. Learners practise honorific and humble forms, introductions and business cards, phone and email phrasing, meetings, reporting, negotiation vocabulary and workplace culture.\n\nReal-World view poses problems from practice, like a scenario where you write a polite email declining a meeting and proposing another date.\n\nA common snag is mixing up honorific and humble verb forms when addressing clients.",
+  "tags": [
+    "business japanese",
+    "keigo",
+    "japanese",
+    "honorifics",
+    "business etiquette",
+    "workplace language",
+    "japanese vocabulary",
+    "professional communication",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Japanese for Professionals",
+    "Keigo Japanese",
+    "Workplace Japanese"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-widell.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3037ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.widell.app",
+    "appleId": "6846557151"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.widell.app"
+  },
+  "developer": "EqualInformation"
+}

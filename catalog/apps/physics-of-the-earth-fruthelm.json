@@ -1,0 +1,46 @@
+{
+  "slug": "physics-of-the-earth-fruthelm",
+  "name": "Physics of the Earth: Fruthelm",
+  "subtitle": "Interior, waves and gravity",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Use seismic waves, gravity and heat flow to reason about Earth's interior, plate motion and geophysical fields.",
+  "longDescription": "Physics of the Earth applies physics to a whole planet. Learners study seismic P and S waves and travel-time curves, the layered interior, gravity anomalies and isostasy, the geomagnetic field, heat flow, mantle convection, plate kinematics and the physics of earthquakes.\n\nFor example, you read P and S arrival times from three stations and locate an earthquake by triangulating the epicentre.\n\nWave behaviour at boundaries is confusing, and learners forget that S waves cannot cross a liquid layer.",
+  "tags": [
+    "geophysics",
+    "physics of the earth",
+    "seismology",
+    "gravity anomaly",
+    "plate tectonics",
+    "geomagnetism",
+    "mantle convection",
+    "earth interior",
+    "undergraduate"
+  ],
+  "aliases": [
+    "geophysics",
+    "solid earth physics",
+    "earth physics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fruthelm.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30cea1",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fruthelm.app",
+    "appleId": "6846561726"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fruthelm.app"
+  },
+  "developer": "EqualInformation"
+}

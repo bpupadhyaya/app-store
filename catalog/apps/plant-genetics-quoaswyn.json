@@ -1,0 +1,47 @@
+{
+  "slug": "plant-genetics-quoaswyn",
+  "name": "Plant Genetics: Quoaswyn",
+  "subtitle": "Crop and plant heredity",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study plant inheritance ratios, breeding, polyploidy, markers and genetic engineering of crops for better traits.",
+  "longDescription": "Plant genetics explains how traits pass through plant generations. You examine inheritance ratios, linkage, polyploidy, hybrid vigour, breeding methods, molecular markers, genetic engineering and genome editing.\n\nClassical view moves from basic crosses to modern tools. Real-World view might ask you to plan a breeding programme to add disease resistance to a crop.\n\nRatio bookkeeping errors are frequent. Adaptive quizzes catch them, link practice, and explain each step.",
+  "tags": [
+    "plant genetics",
+    "plant breeding",
+    "genetics",
+    "crop science",
+    "polyploidy",
+    "genome editing",
+    "agriculture",
+    "biology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Plant Genetics",
+    "Plant Breeding",
+    "Crop Genetics",
+    "Genetics of Plants"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-quoaswyn.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6ece30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.quoaswyn.app",
+    "appleId": "6846541183"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.quoaswyn.app"
+  },
+  "developer": "EqualInformation"
+}

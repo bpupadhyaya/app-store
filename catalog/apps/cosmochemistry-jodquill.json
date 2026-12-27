@@ -1,0 +1,46 @@
+{
+  "slug": "cosmochemistry-jodquill",
+  "name": "Cosmochemistry: Jodquill",
+  "subtitle": "Cosmochemistry and Meteorites",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise elemental abundances, nucleosynthesis, meteorite classes and isotopic clues to solar system history.",
+  "longDescription": "Cosmochemistry reads the chemical record of the early solar system. Learners meet nucleosynthesis, solar abundances, condensation sequences, meteorite classes, chondrules, isotopic dating, presolar grains and planetary differentiation.\n\nSwitch to Real-World view for practice-style tasks, for example a dataset of isotope ratios from a meteorite that you use to estimate its formation age.\n\nA common snag is mixing up abundance in the Sun with abundance in rocky planets.",
+  "tags": [
+    "cosmochemistry",
+    "meteorites",
+    "nucleosynthesis",
+    "isotopes",
+    "solar system",
+    "chondrites",
+    "geochemistry",
+    "astrochemistry",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Meteoritics",
+    "Astrochemistry",
+    "Planetary Chemistry"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-jodquill.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30afce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.jodquill.app",
+    "appleId": "6846562183"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.jodquill.app"
+  },
+  "developer": "EqualInformation"
+}

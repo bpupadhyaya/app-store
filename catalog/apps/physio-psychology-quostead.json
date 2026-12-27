@@ -1,0 +1,46 @@
+{
+  "slug": "physio-psychology-quostead",
+  "name": "Physio Psychology: Quostead",
+  "subtitle": "Brain and behaviour",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Link neurons, synapses, hormones, sensory systems, sleep, emotion and memory to the behaviour they produce.",
+  "longDescription": "Physiological psychology explains behaviour through the nervous and endocrine systems. You study neuron structure, action potentials, synaptic transmission, neurotransmitters, brain anatomy, sensory pathways, sleep and rhythms, motivation, stress hormones, learning and memory, and the effects of drugs and lesions.\n\nClassical view builds from cells to systems to behaviour, as a textbook would. Real-World view gives clinical-style puzzles such as predicting which deficits follow damage to a specific brain region.\n\nQuizzes catch typical muddles such as confusing excitatory and inhibitory potentials or mislabelling brain lobes. Remediation revisits the mechanism, and explanations trace each signal step by step.",
+  "tags": [
+    "physiological psychology",
+    "biological psychology",
+    "neuroscience",
+    "neurotransmitters",
+    "brain",
+    "synapse",
+    "behavioral neuroscience",
+    "hormones",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Biopsychology",
+    "Behavioral Neuroscience",
+    "Physiology of Behavior"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-quostead.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce304b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.quostead.app",
+    "appleId": "6846563653"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.quostead.app"
+  },
+  "developer": "EqualInformation"
+}

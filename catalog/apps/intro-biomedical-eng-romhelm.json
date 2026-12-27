@@ -1,0 +1,47 @@
+{
+  "slug": "intro-biomedical-eng-romhelm",
+  "name": "Intro Biomedical Eng: Romhelm",
+  "subtitle": "Engineering meets medicine",
+  "categories": [
+    "biomedical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Survey Biomedical engineering: biosignals, imaging, biomechanics, devices and how engineers solve clinical problems.",
+  "longDescription": "Introductory Biomedical engineering joins engineering methods to medicine. You encounter ECG and EEG signals, imaging principles, biomechanics, transport in tissue, device design, regulation and clinical needs.\n\nClassical view surveys subfields in order. Real-World view might ask you to filter noise from a recorded heart signal to find the rhythm.\n\nUnits and signal concepts trip many. Adaptive quizzes flag these, link refreshers, and explain each answer.",
+  "tags": [
+    "biomedical engineering",
+    "biosignals",
+    "medical devices",
+    "biomechanics",
+    "medical imaging",
+    "physiology",
+    "bioinstrumentation",
+    "engineering",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Introduction to Biomedical Engineering",
+    "Biomedical Engineering",
+    "Bioengineering Basics",
+    "Medical Engineering"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-romhelm.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3430",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.romhelm.app",
+    "appleId": "6846549539"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.romhelm.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "medical-microbiology-zurlune",
+  "name": "Medical Microbiology: Zurlune",
+  "subtitle": "Germs that cause disease",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study pathogens, virulence, infection routes, immunity, diagnosis and antimicrobial treatment.",
+  "longDescription": "Medical microbiology examines the microbes that affect human health. You cover bacteria, viruses, fungi and parasites, Gram staining, virulence factors, transmission, host defences, culture and molecular diagnosis, antibiotics and resistance, and infection control.\n\nClassical view organises material by organism group. Real-World view gives clinical-style cases, such as selecting tests for a patient with suspected pneumonia.\n\nLook-alike organisms and their features are the big memory load. Quizzes space and adapt that review, and explanations connect each laboratory finding to the disease it signals.",
+  "tags": [
+    "medical microbiology",
+    "pathogens",
+    "bacteriology",
+    "virology",
+    "antibiotics",
+    "infection",
+    "immunology",
+    "diagnostics",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Clinical Microbiology",
+    "Infectious Disease Microbiology",
+    "Microbiology for Health"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zurlune.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7830ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zurlune.app",
+    "appleId": "6846544537"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zurlune.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "coastal-oceanography-skidell",
+  "name": "Coastal Oceanography: Skidell",
+  "subtitle": "Shores, tides and waves",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Analyse waves, tides, longshore transport, estuaries, beach profiles and coastal hazards with simple calculations.",
+  "longDescription": "Coastal oceanography explains the physical processes at the edge of the sea. Topics include wave generation and shoaling, breaking and runup, tides and harmonic constituents, longshore currents and sediment transport, estuarine circulation, storm surge, sea level rise and shoreline protection.\n\nClassical view builds from wave mechanics through tides to sediment and estuaries. Real-World view gives problems such as estimating how a new breakwater would shift sand along a nearby beach.\n\nQuizzes target slips such as mixing wavelength with period or misusing the dispersion relation. Remediation returns to the formula's meaning, and explanations show each calculation and its units.",
+  "tags": [
+    "coastal oceanography",
+    "waves",
+    "tides",
+    "estuaries",
+    "sediment transport",
+    "shoreline",
+    "storm surge",
+    "physical oceanography",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Coastal Processes",
+    "Nearshore Oceanography",
+    "Coastal Science"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-skidell.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce71",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.skidell.app",
+    "appleId": "6846562175"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.skidell.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "pyrometallurgy-podon",
+  "name": "Pyrometallurgy: Podon",
+  "subtitle": "Smelting and roasting",
+  "categories": [
+    "materials-science",
+    "chemical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study the high-temperature routes that turn concentrates into metal. Smelting, roasting and more.",
+  "longDescription": "Study the high-temperature routes that turn concentrates into metal. Handle roasting, smelting, converting and slag chemistry with mass and energy balances for each stage.\n\nPractice sets move through smelting, roasting, slag chemistry and converting, each ending with a worked explanation of why the right answer is right and where the wrong ones go astray.\n\nSwitch between the Classical view, which follows a textbook order through pyrometallurgy, and the Real-World view, which frames smelting as tasks you would meet in practice. Adaptive quizzes notice what you miss in roasting and steer you back to it.",
+  "tags": [
+    "pyrometallurgy",
+    "smelting",
+    "roasting",
+    "slag chemistry",
+    "converting",
+    "graduate course",
+    "adaptive learning",
+    "practice quizzes"
+  ],
+  "aliases": [
+    "Pyrometallurgy",
+    "Pyrometallurgy course",
+    "Pyrometallurgy study",
+    "Pyrometallurgy lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-podon.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9cd826",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.podon.app",
+    "appleId": "6846599186"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.podon.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "forest-pathology-dotlune",
+  "name": "Forest Pathology: Dotlune",
+  "subtitle": "Diseases of trees",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Diagnose diseases and decay in forests and trees. Topics include fungal pathogens, root rots, cankers, rusts, insect vectors, decay.",
+  "longDescription": "Diagnose diseases and decay in forests and trees. Topics include fungal pathogens, root rots, cankers, rusts, insect vectors, decay, disease cycles and management.\n\nChoose Classical view and the material takes disease basics first, then agents and management; choose Real-World view and you get tasks such as this one, where you inspect a stand with dying pines and decide whether the cause is rot, beetles or drought.\n\nTypical stumbling blocks here are mistaking symptoms for causes, and treating a secondary invader as the primary pathogen; when one shows up, the app routes you to targeted review and explains each answer step by step.",
+  "tags": [
+    "forest pathology",
+    "plant pathology",
+    "tree diseases",
+    "fungi",
+    "forestry",
+    "disease management",
+    "decay",
+    "forest health",
+    "undergraduate"
+  ],
+  "aliases": [
+    "tree pathology",
+    "forest health",
+    "plant disease forestry",
+    "forest disease"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dotlune.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#92ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dotlune.app",
+    "appleId": "6846542052"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dotlune.app"
+  },
+  "developer": "EqualInformation"
+}

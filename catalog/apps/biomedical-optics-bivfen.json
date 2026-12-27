@@ -1,0 +1,47 @@
+{
+  "slug": "biomedical-optics-bivfen",
+  "name": "Biomedical Optics: Bivfen",
+  "subtitle": "Light scattering",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how light is used to image and measure tissue. Light scattering, tissue imaging and more.",
+  "longDescription": "Learn how light is used to image and measure tissue.\n\nYou will meet light scattering, tissue imaging, fluorescence and optical coherence as short lessons followed by checks, so gaps show up before they grow.\n\nTwo views, one subject: Classical for ordered study of Biomedical optics, Real-World for applied problems on light scattering. Quizzes adapt to your results on tissue imaging, and each explanation opens in full so you can follow the reasoning.",
+  "tags": [
+    "biomedical optics",
+    "biomedical",
+    "optics",
+    "light scattering",
+    "tissue imaging",
+    "fluorescence",
+    "optical coherence",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Biomedical Optics",
+    "Biomedical Optics course",
+    "Biomedical Optics study",
+    "Biomedical Optics lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bivfen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#26d8cc",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bivfen.app",
+    "appleId": "6846579200"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bivfen.app"
+  },
+  "developer": "EqualInformation"
+}

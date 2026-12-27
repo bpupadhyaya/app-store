@@ -1,0 +1,46 @@
+{
+  "slug": "literature-and-medicine-vuvua",
+  "name": "Literature and Medicine: Vuvua",
+  "subtitle": "Stories of illness and care",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Read narratives of illness, doctors and patients to explore empathy, ethics, metaphor and the humanities in health.",
+  "longDescription": "Literature and medicine uses stories, poems and memoirs to examine health and healing. Topics include illness narratives, the physician as character, metaphors of disease, patient voice, disability, caregiving, narrative ethics, close reading and reflective writing for clinicians.\n\nClassical view moves by theme, from illness experience to the clinical encounter to ethics. Real-World view sets tasks such as analysing a clinic dialogue for what the patient's story reveals that charts omit.\n\nAdaptive quizzes catch weak close-reading habits, such as summarising instead of interpreting. Remediation returns to the literary device involved, and explanations model evidence-based interpretation.",
+  "tags": [
+    "literature and medicine",
+    "medical humanities",
+    "narrative medicine",
+    "illness narratives",
+    "close reading",
+    "bioethics",
+    "empathy",
+    "health humanities",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Medical Humanities",
+    "Narrative Medicine",
+    "Literature and Health"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vuvua.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce7d30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vuvua.app",
+    "appleId": "6846555493"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vuvua.app"
+  },
+  "developer": "EqualInformation"
+}

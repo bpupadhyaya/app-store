@@ -1,0 +1,47 @@
+{
+  "slug": "soil-behavior-peglen",
+  "name": "Soil Behavior: Peglen",
+  "subtitle": "Effective stress",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Understand how soils behave under load. Effective stress, shear strength and more.",
+  "longDescription": "Understand how soils behave under load.\n\nShort tasks build fluency in effective stress and shear strength; longer scenarios combine consolidation with clay and sand response.\n\nPick Classical for the syllabus order of soil behavior or Real-World for applied scenarios involving effective stress. Either way, quiz results on shear strength decide what the app serves next, and explanations show every step.",
+  "tags": [
+    "soil behavior",
+    "soil",
+    "behavior",
+    "effective stress",
+    "shear strength",
+    "consolidation",
+    "clay and sand response",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Soil Behavior",
+    "Soil Behavior course",
+    "Soil Behavior study",
+    "Soil Behavior lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-peglen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce7d",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.peglen.app",
+    "appleId": "6846574708"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.peglen.app"
+  },
+  "developer": "EqualInformation"
+}

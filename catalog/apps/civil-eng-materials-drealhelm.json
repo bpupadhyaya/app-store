@@ -1,0 +1,48 @@
+{
+  "slug": "civil-eng-materials-drealhelm",
+  "name": "Civil Eng Materials: Drealhelm",
+  "subtitle": "Concrete, steel, soil",
+  "categories": [
+    "materials-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise choosing and testing concrete, steel, asphalt and other construction Materials for strength, durability and cost.",
+  "longDescription": "Civil engineering Materials covers what structures are built from. Learners study cement and concrete mix design, aggregates, steel, asphalt, timber, masonry, mechanical testing, durability and sustainable material choices.\n\nThe Classical view works through each material in turn. The Real-World view sets tasks, like adjusting a concrete mix to hit a target strength while managing workability and the water-cement ratio.\n\nCommon errors include mishandling water-cement ratio effects or misreading test data. Adaptive quizzes find these, link you to review and explain each answer with worked steps.",
+  "tags": [
+    "civil engineering materials",
+    "concrete",
+    "steel",
+    "asphalt",
+    "mix design",
+    "aggregates",
+    "materials testing",
+    "durability",
+    "construction materials",
+    "undergraduate"
+  ],
+  "aliases": [
+    "civil engineering materials",
+    "construction materials",
+    "materials of construction",
+    "concrete and asphalt technology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-drealhelm.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce6b30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.drealhelm.app",
+    "appleId": "6846550096"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.drealhelm.app"
+  },
+  "developer": "EqualInformation"
+}

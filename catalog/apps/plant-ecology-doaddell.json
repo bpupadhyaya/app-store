@@ -1,0 +1,48 @@
+{
+  "slug": "plant-ecology-doaddell",
+  "name": "Plant Ecology: Doaddell",
+  "subtitle": "Plants and their communities",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise explaining plant distribution, succession, competition, disturbance and ecosystem processes in plant communities.",
+  "longDescription": "Plant ecology studies how plants interact with environment and each other. Topics include limiting factors, plant strategies, competition and facilitation, succession, disturbance, community structure, nutrient cycling, vegetation sampling and restoration.\n\nThe Classical view builds from individuals to communities to ecosystems. The Real-World view sets tasks, like designing a quadrat survey to compare plant diversity between a burned and an unburned meadow.\n\nLearners often misread diversity indices or mix up primary and secondary succession. Adaptive quizzes catch those, link you to review and explain each answer with worked steps.",
+  "tags": [
+    "plant ecology",
+    "succession",
+    "plant communities",
+    "competition",
+    "disturbance",
+    "vegetation sampling",
+    "biodiversity",
+    "nutrient cycling",
+    "restoration ecology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "plant ecology",
+    "vegetation ecology",
+    "botanical ecology",
+    "ecology of plants"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-doaddell.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a530ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.doaddell.app",
+    "appleId": "6846544472"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.doaddell.app"
+  },
+  "developer": "EqualInformation"
+}

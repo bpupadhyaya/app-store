@@ -1,0 +1,46 @@
+{
+  "slug": "electronic-materials-tuvford",
+  "name": "Electronic Materials: Tuvford",
+  "subtitle": "Semiconductors and devices",
+  "categories": [
+    "materials-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Understand band structure, doping, junctions and Materials behind electronic and photonic devices.",
+  "longDescription": "Electronic Materials explains why some solids conduct, insulate or switch. Learners study band theory and the Fermi level, intrinsic and doped semiconductors, carrier transport, p-n junctions, metal contacts, dielectrics, thin-film deposition, LEDs and solar cells and failure of electronic Materials.\n\nFor example, you pick a dopant and concentration for a diode and sketch the band diagram for forward and reverse bias.\n\nBand diagrams look abstract, and learners confuse electrons and holes when signs and directions change.",
+  "tags": [
+    "electronic materials",
+    "semiconductors",
+    "band theory",
+    "doping",
+    "p-n junction",
+    "dielectrics",
+    "solid state physics",
+    "materials science",
+    "undergraduate"
+  ],
+  "aliases": [
+    "semiconductor materials",
+    "electronic materials science",
+    "solid-state electronics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tuvford.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#307dce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tuvford.app",
+    "appleId": "6846551201"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tuvford.app"
+  },
+  "developer": "EqualInformation"
+}

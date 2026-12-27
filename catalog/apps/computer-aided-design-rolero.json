@@ -1,0 +1,46 @@
+{
+  "slug": "computer-aided-design-rolero",
+  "name": "Computer-Aided Design: Rolero",
+  "subtitle": "CAD modelling and drawing",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise 2D sketching, 3D solid modelling, constraints, assemblies and producing technical drawings.",
+  "longDescription": "Computer-aided design is how products are modelled digitally. Learners work on sketch constraints and dimensions, extrusions, revolves and fillets, parametric design, assemblies and mates, tolerances, technical drawings, rendering and exporting for 3D printing or machining.\n\nA typical scenario: you model a bracket with holes, then change one dimension and check that the constraints keep the design valid.\n\nUnder-constrained sketches break when edited, and learners model geometry without any design intent.",
+  "tags": [
+    "computer-aided design",
+    "cad",
+    "3d modelling",
+    "parametric design",
+    "technical drawing",
+    "assemblies",
+    "engineering graphics",
+    "design",
+    "undergraduate"
+  ],
+  "aliases": [
+    "cad",
+    "computer aided drafting",
+    "engineering design software"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rolero.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#89ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rolero.app",
+    "appleId": "6846542566"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rolero.app"
+  },
+  "developer": "EqualInformation"
+}

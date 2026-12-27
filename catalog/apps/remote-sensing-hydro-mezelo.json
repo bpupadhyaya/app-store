@@ -1,0 +1,49 @@
+{
+  "slug": "remote-sensing-hydro-mezelo",
+  "name": "Remote Sensing Hydro: Mezelo",
+  "subtitle": "Satellite rainfall",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Use satellites and radar to measure the water cycle from above. Satellite rainfall, soil moisture mapping and more.",
+  "longDescription": "Use satellites and radar to measure the water cycle from above. Learn how rainfall, soil moisture and evapotranspiration are mapped and fed into hydrological models.\n\nYou will meet satellite rainfall, soil moisture mapping, evapotranspiration and data assimilation as short lessons followed by checks, so gaps show up before they grow.\n\nTwo views, one subject: Classical for ordered study of hydrologic remote Sensing, Real-World for applied problems on satellite rainfall. Quizzes adapt to your results on soil moisture mapping, and each explanation opens in full so you can follow the reasoning.",
+  "tags": [
+    "hydrologic remote sensing",
+    "hydrologic",
+    "remote",
+    "sensing",
+    "satellite rainfall",
+    "soil moisture mapping",
+    "evapotranspiration",
+    "data assimilation",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Hydrologic Remote Sensing",
+    "Hydrologic Remote Sensing course",
+    "Hydrologic Remote Sensing study",
+    "Hydrologic Remote Sensing lessons",
+    "Remote Sensing Hydro"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mezelo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9cd826",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mezelo.app",
+    "appleId": "6846597666"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mezelo.app"
+  },
+  "developer": "EqualInformation"
+}

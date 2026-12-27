@@ -1,0 +1,46 @@
+{
+  "slug": "intermediate-latin-i-flumholm",
+  "name": "Intermediate Latin I: Flumholm",
+  "subtitle": "Latin prose and verse reading",
+  "categories": [
+    "languages-linguistics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Build Latin reading skills: cases, verb forms, subordinate clauses and translating continuous prose and verse.",
+  "longDescription": "Intermediate Latin I develops fluent reading of authentic texts. Learners revise noun and verb paradigms, then work on the subjunctive, indirect statement, ablative absolutes, participles, gerunds and gerundives, relative and purpose clauses, word order, scansion of hexameter and translating longer passages.\n\nFor example, you parse a sentence with an ablative absolute and an indirect statement and then give a smooth English translation.\n\nLong Latin sentences hide the main verb, so learners translate word by word and mistake cases for each other.",
+  "tags": [
+    "latin",
+    "intermediate latin",
+    "latin grammar",
+    "ablative absolute",
+    "subjunctive",
+    "indirect statement",
+    "hexameter",
+    "translation",
+    "undergraduate"
+  ],
+  "aliases": [
+    "latin reading",
+    "second-year latin",
+    "classical latin"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-flumholm.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.flumholm.app",
+    "appleId": "6846555964"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.flumholm.app"
+  },
+  "developer": "EqualInformation"
+}

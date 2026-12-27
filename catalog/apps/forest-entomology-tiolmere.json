@@ -1,0 +1,46 @@
+{
+  "slug": "forest-entomology-tiolmere",
+  "name": "Forest Entomology: Tiolmere",
+  "subtitle": "Insects of woodlands",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Identify forest insects, life cycles, pests, beneficial species, damage patterns and management.",
+  "longDescription": "Forest entomology studies insects in woodlands. You learn insect orders and anatomy, life cycles, bark beetles, defoliators, borers, pollinators and decomposers, damage diagnosis, monitoring traps, population dynamics and integrated pest management.\n\nClassical view moves from insect biology to groups to management. Real-World view gives scouting tasks, such as deciding whether needle loss signals a pest outbreak.\n\nLife-stage and order mix-ups are typical. Quizzes cycle through identification features, and explanations connect the damage you see to the insect responsible.",
+  "tags": [
+    "forest entomology",
+    "entomology",
+    "forest pests",
+    "bark beetles",
+    "integrated pest management",
+    "forestry",
+    "insects",
+    "ecology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Forest Insects",
+    "Forestry Entomology",
+    "Insect Pest Management"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tiolmere.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30c7",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tiolmere.app",
+    "appleId": "6846542047"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tiolmere.app"
+  },
+  "developer": "EqualInformation"
+}

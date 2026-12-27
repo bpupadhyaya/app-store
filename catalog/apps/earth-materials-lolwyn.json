@@ -1,0 +1,48 @@
+{
+  "slug": "earth-materials-lolwyn",
+  "name": "Earth Materials: Lolwyn",
+  "subtitle": "Minerals, rocks, solid Earth",
+  "categories": [
+    "materials-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise identifying minerals, classifying rocks and reading what they reveal about Earth processes.",
+  "longDescription": "Earth Materials are the building blocks of geology. Learners study crystal structure and mineral groups, physical identification properties, igneous, sedimentary and metamorphic rocks, the rock cycle, phase diagrams and ore and industrial minerals.\n\nThe Classical view works from atoms to minerals to rock families in order. The Real-World view sets practical tasks, such as identifying a hand sample by hardness, streak and cleavage and inferring the conditions under which it formed.\n\nLearners often mix up similar minerals or misread texture clues. Adaptive quizzes spot those confusions, link you to short reviews and explain every identification with the evidence used.",
+  "tags": [
+    "minerals",
+    "rocks",
+    "mineralogy",
+    "petrology",
+    "igneous rocks",
+    "sedimentary rocks",
+    "metamorphic rocks",
+    "rock cycle",
+    "geology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "earth materials",
+    "mineralogy and petrology",
+    "introductory geology",
+    "minerals and rocks"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lolwyn.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3330",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lolwyn.app",
+    "appleId": "6846561067"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lolwyn.app"
+  },
+  "developer": "EqualInformation"
+}

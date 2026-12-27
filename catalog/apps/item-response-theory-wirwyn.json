@@ -1,0 +1,49 @@
+{
+  "slug": "item-response-theory-wirwyn",
+  "name": "Item Response Theory: Wirwyn",
+  "subtitle": "Item parameters",
+  "categories": [
+    "statistics-data",
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn the modern theory of testing. Item parameters, ability estimates and more.",
+  "longDescription": "Learn the modern theory of testing.\n\nTopics include item parameters, ability estimates and test equating, with adaptive testing as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in item response theory. A slip on item parameters returns as targeted practice, and you can read a complete explanation for every item response theory item in either the Classical or the Real-World view, including ability estimates.",
+  "tags": [
+    "item response theory",
+    "item",
+    "response",
+    "theory",
+    "item parameters",
+    "ability estimates",
+    "test equating",
+    "adaptive testing",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Item Response Theory",
+    "Item Response Theory course",
+    "Item Response Theory study",
+    "Item Response Theory lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-wirwyn.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8b30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.wirwyn.app",
+    "appleId": "6846573954"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.wirwyn.app"
+  },
+  "developer": "EqualInformation"
+}

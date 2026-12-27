@@ -1,0 +1,46 @@
+{
+  "slug": "hydraulics-naloro",
+  "name": "Hydraulics: Naloro",
+  "subtitle": "Pipe flow and pumps",
+  "categories": [
+    "civil-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Build a clear base in how water moves in pipes and channels. Pipe flow, pumps and more.",
+  "longDescription": "Build a clear base in how water moves in pipes and channels. Apply continuity, energy and momentum, compute head losses and size pumps and pipes for working systems.\n\nEach unit starts from a concrete problem about pipe flow, then widens to pumps, energy and momentum and head loss.\n\nClassical view gives a structured path through hydraulics. Real-World view poses realistic problems, weakest topics first, perhaps pipe flow before pumps. Quizzes and explanations adjust to what you already know about hydraulics. This is a graduate subject app for hydraulics: lessons, practice and quizzes with full explanations, in the Classical and Real-World views.",
+  "tags": [
+    "hydraulics",
+    "pipe flow",
+    "pumps",
+    "energy and momentum",
+    "head loss",
+    "graduate course",
+    "adaptive learning",
+    "practice quizzes"
+  ],
+  "aliases": [
+    "Hydraulics",
+    "Hydraulics course",
+    "Hydraulics study",
+    "Hydraulics lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-naloro.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8026d8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.naloro.app",
+    "appleId": "6846598135"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.naloro.app"
+  },
+  "developer": "EqualInformation"
+}

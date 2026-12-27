@@ -1,0 +1,47 @@
+{
+  "slug": "digital-ic-design-trotmere",
+  "name": "Digital IC Design: Trotmere",
+  "subtitle": "Chips from gates up",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Design digital integrated circuits at the transistor and gate level. Topics include CMOS logic, static and dynamic gates, delay, power, layout.",
+  "longDescription": "At undergraduate level: Design digital integrated circuits at the transistor and gate level. Topics include CMOS logic, static and dynamic gates, delay, power, layout, sequential circuits, adders and memory arrays.\n\nChoose Classical view and the material proceeds from transistors to gates, timing, power and then larger blocks; choose Real-World view and you get tasks such as this one, where you size gates on a critical path to reduce delay while watching power.\n\nWatch for mixing static and dynamic power, and forgetting that wire capacitance dominates delay.",
+  "tags": [
+    "digital integrated circuits",
+    "cmos",
+    "vlsi",
+    "logic design",
+    "timing",
+    "power",
+    "electronics",
+    "chip design",
+    "undergraduate"
+  ],
+  "aliases": [
+    "VLSI design",
+    "CMOS digital design",
+    "digital IC design",
+    "integrated circuit design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-trotmere.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5230ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.trotmere.app",
+    "appleId": "6846552159"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.trotmere.app"
+  },
+  "developer": "EqualInformation"
+}

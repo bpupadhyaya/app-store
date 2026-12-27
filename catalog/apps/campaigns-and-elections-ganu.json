@@ -1,0 +1,46 @@
+{
+  "slug": "campaigns-and-elections-ganu",
+  "name": "Campaigns and Elections: Ganu",
+  "subtitle": "How campaigns win votes",
+  "categories": [
+    "law-policy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how Campaigns are built and Elections decided: voters, money, media, districts and turnout.",
+  "longDescription": "Campaigns and Elections covers how candidates seek office. You work with electoral systems and districting, voter behaviour and turnout, campaign finance, polling and forecasting, messaging and advertising, primaries, field operations, and the role of the media and incumbency.\n\nClassical view runs through the topics in textbook order, from institutions to voter psychology. In Real-World view you might plan a small campaign budget for a local race, deciding how to split money among mailers, canvassing and digital ads given a poll.\n\nTypical errors include misreading margins of error and confusing correlation in polls with causation. Adaptive quizzes revisit sampling and turnout arithmetic, and explanations show each calculation so you can see where a forecast went wrong.",
+  "tags": [
+    "campaigns",
+    "elections",
+    "voting",
+    "polling",
+    "electoral systems",
+    "campaign finance",
+    "political science",
+    "turnout",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Election Campaigns",
+    "Electoral Politics",
+    "Campaign Management"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ganu.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30c8ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ganu.app",
+    "appleId": "6846568905"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ganu.app"
+  },
+  "developer": "EqualInformation"
+}

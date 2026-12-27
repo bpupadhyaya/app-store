@@ -1,0 +1,46 @@
+{
+  "slug": "planet-earth-vitspire",
+  "name": "Planet Earth: Vitspire",
+  "subtitle": "Earth systems and landscapes",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Survey Earth's spheres, rocks, oceans, atmosphere and the forces that shape landscapes and climates.",
+  "longDescription": "Planet Earth is a broad introduction to how the planet works as a connected system. Learners meet plate tectonics, the rock cycle, minerals, weathering and erosion, the water cycle, ocean circulation, atmospheric layers, climate zones and geological time.\n\nA typical scenario: you examine a mountain-front photograph and explain how uplift, erosion and sediment transport produced the landforms.\n\nDeep time and slow processes are hard to picture, so learners mix up the order of events and the agents behind them.",
+  "tags": [
+    "planet earth",
+    "earth science",
+    "geology",
+    "plate tectonics",
+    "rock cycle",
+    "oceans",
+    "atmosphere",
+    "physical geography",
+    "undergraduate"
+  ],
+  "aliases": [
+    "earth science",
+    "physical geology",
+    "earth systems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vitspire.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30a3",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vitspire.app",
+    "appleId": "6846561376"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vitspire.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "environmental-hydrology-lota",
+  "name": "Environmental Hydrology: Lota",
+  "subtitle": "Hydrology and the Environment",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise the water cycle, runoff, groundwater, flooding and watershed-scale water management.",
+  "longDescription": "Environmental hydrology follows water through landscapes. Learners analyse precipitation and evapotranspiration, infiltration and runoff, hydrographs, groundwater flow, flood frequency, watershed management and water quality.\n\nTwo ways in: Classical lays topics out in the order a lecture sequence would, while Real-World drops you into situations like a catchment study that predicts peak flow after a field is paved.\n\nPractice adjusts to you: questions get harder as you succeed and loop back when you miss, which helps with forgetting evapotranspiration when closing a water balance.",
+  "tags": [
+    "hydrology",
+    "water cycle",
+    "runoff",
+    "groundwater",
+    "hydrograph",
+    "watershed",
+    "flood frequency",
+    "water resources",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Watershed Hydrology",
+    "Surface and Groundwater Hydrology",
+    "Water Resources Basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lota.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30cd",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lota.app",
+    "appleId": "6846541645"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lota.app"
+  },
+  "developer": "EqualInformation"
+}

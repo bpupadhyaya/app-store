@@ -1,0 +1,47 @@
+{
+  "slug": "economic-forecasting-skioholm",
+  "name": "Economic Forecasting: Skioholm",
+  "subtitle": "Predicting economic trends",
+  "categories": [
+    "economics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise time series, trend and seasonality, exponential smoothing, ARIMA and judging forecast error for economic data.",
+  "longDescription": "Economic forecasting estimates future conditions. Learners meet time series, trend and seasonality, moving averages, exponential smoothing, ARIMA, regression forecasts, indicators, forecast error and uncertainty.\n\nClassical view builds methods in order, from moving averages to regression-based forecasts. Real-World view gives tasks like projecting next quarter's retail sales and stating a defensible range.\n\nModel choice and error measures such as RMSE confuse many learners; quizzes target them and link review. Explanations show each computation and how to read the result.",
+  "tags": [
+    "economic forecasting",
+    "time series",
+    "arima",
+    "exponential smoothing",
+    "regression",
+    "economics",
+    "econometrics",
+    "seasonality",
+    "prediction",
+    "undergraduate"
+  ],
+  "aliases": [
+    "forecasting economics",
+    "time series forecasting",
+    "economic prediction"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-skioholm.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce79",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.skioholm.app",
+    "appleId": "6846548809"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.skioholm.app"
+  },
+  "developer": "EqualInformation"
+}

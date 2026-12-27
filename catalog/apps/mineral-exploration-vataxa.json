@@ -1,0 +1,47 @@
+{
+  "slug": "mineral-exploration-vataxa",
+  "name": "Mineral Exploration: Vataxa",
+  "subtitle": "Geochemical sampling",
+  "categories": [
+    "civil-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Follow the exploration chain from hunch to drill target to resource estimate. Geochemical sampling, geophysical surveys and more.",
+  "longDescription": "Follow the exploration chain from hunch to drill target to resource estimate. Interpret geochemical and geophysical survey data, plan drilling and understand how a resource is estimated and classified.\n\nThe syllabus-style path runs from geochemical sampling through geophysical surveys to drill targeting, finishing with resource estimates.\n\nBoth views of mineral exploration are adaptive. Do well on geochemical sampling and the app moves on; struggle with geophysical surveys and it builds a short remedial path with worked explanations before you continue.",
+  "tags": [
+    "mineral exploration",
+    "mineral",
+    "exploration",
+    "geochemical sampling",
+    "geophysical surveys",
+    "drill targeting",
+    "resource estimates",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Mineral Exploration",
+    "Mineral Exploration course",
+    "Mineral Exploration study",
+    "Mineral Exploration lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vataxa.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#26d871",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vataxa.app",
+    "appleId": "6846598790"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vataxa.app"
+  },
+  "developer": "EqualInformation"
+}

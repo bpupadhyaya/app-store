@@ -1,0 +1,47 @@
+{
+  "slug": "biodiversity-britspire",
+  "name": "Biodiversity: Britspire",
+  "subtitle": "Variety of life",
+  "categories": [
+    "earth-environment",
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Measure species richness, genetic and ecosystem diversity, threats, conservation priorities and hotspots.",
+  "longDescription": "Biodiversity covers life's variety at gene, species and ecosystem levels. Topics include species richness and diversity indices, speciation and extinction, latitudinal gradients, island biogeography, habitat loss, invasive species, ecosystem services and conservation strategies.\n\nClassical view moves from definitions to patterns to threats. Real-World view sets tasks, such as comparing two forest plots by diversity index to prioritise protection.\n\nRichness and evenness are easily confused. Questions adapt until you separate them, and explanations compute each index so you see why two plots with equal species counts can differ.",
+  "tags": [
+    "biodiversity",
+    "conservation biology",
+    "ecology",
+    "species richness",
+    "extinction",
+    "island biogeography",
+    "ecosystem services",
+    "diversity indices",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Conservation Biology",
+    "Biological Diversity",
+    "Ecology of Diversity"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-britspire.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7ace30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.britspire.app",
+    "appleId": "6846544893"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.britspire.app"
+  },
+  "developer": "EqualInformation"
+}

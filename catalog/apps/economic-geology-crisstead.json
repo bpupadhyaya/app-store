@@ -1,0 +1,46 @@
+{
+  "slug": "economic-geology-crisstead",
+  "name": "Economic Geology: Crisstead",
+  "subtitle": "Finding and valuing minerals",
+  "categories": [
+    "economics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study ore deposits, resource estimation, extraction economics and the geology behind mining.",
+  "longDescription": "Economic Geology looks at how mineral and energy resources form and are exploited. You meet ore-forming processes, hydrothermal and magmatic deposits, sedimentary resources, exploration methods, grade and tonnage, reserve estimation, and mining economics.\n\nClassical view follows deposit types in a standard order. In Real-World view you might evaluate whether a drilled prospect justifies development, comparing grade, tonnage, metal price and cost.\n\nCut-off grade and reserve calculations cause many slips. Adaptive quizzes rehearse them, and explanations show every step from drill intercepts to estimated contained metal.",
+  "tags": [
+    "economic geology",
+    "ore deposits",
+    "mining",
+    "mineral exploration",
+    "resources",
+    "geochemistry",
+    "reserves",
+    "geology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Mineral Resources",
+    "Ore Geology",
+    "Resource Geology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-crisstead.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce38",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.crisstead.app",
+    "appleId": "6846561499"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.crisstead.app"
+  },
+  "developer": "EqualInformation"
+}

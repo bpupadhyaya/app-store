@@ -1,0 +1,47 @@
+{
+  "slug": "material-testing-croaslune",
+  "name": "Material Testing: Croaslune",
+  "subtitle": "Testing material properties",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise tensile and hardness testing, fatigue, microscopy, X-ray diffraction and reading stress-strain curves.",
+  "longDescription": "Material testing characterises how materials behave and are built. Learners study stress-strain curves, hardness, impact and fatigue tests, optical and electron microscopy, X-ray diffraction, thermal analysis and interpretation of test data.\n\nClassical view covers each test method in turn, with what it measures and its limits. Real-World view gives tasks like choosing a set of tests to find out why a metal bracket fractured in service.\n\nReading elastic versus plastic regions and converting units cause errors; quizzes target them and link review. Explanations say what each measurement tells you about the material.",
+  "tags": [
+    "materials testing",
+    "materials characterization",
+    "stress strain",
+    "hardness",
+    "microscopy",
+    "x-ray diffraction",
+    "fatigue",
+    "tensile test",
+    "materials science",
+    "undergraduate"
+  ],
+  "aliases": [
+    "materials characterization",
+    "mechanical testing",
+    "materials science lab"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-croaslune.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#bfce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.croaslune.app",
+    "appleId": "6846551292"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.croaslune.app"
+  },
+  "developer": "EqualInformation"
+}

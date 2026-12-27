@@ -1,0 +1,46 @@
+{
+  "slug": "mass-communication-law-fobi",
+  "name": "Mass Communication Law: Fobi",
+  "subtitle": "Media and Communication Law",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise free expression, defamation, privacy, copyright and regulation of media, backed by adaptive quizzes and full explanations.",
+  "longDescription": "Mass communication law covers the legal framework around media and speech. Learners study First Amendment principles, defamation, privacy, obscenity, copyright, broadcast regulation, access to information and journalists' protections.\n\nReal-World view flips this around and hands you applied problems, such as a newsroom scenario where you decide whether a story risks a defamation claim.\n\nPractice adjusts to you: questions get harder as you succeed and loop back when you miss, which helps with assuming free speech has no limits, or that every limit is censorship.",
+  "tags": [
+    "media law",
+    "communication law",
+    "first amendment",
+    "defamation",
+    "privacy",
+    "copyright",
+    "free speech",
+    "journalism",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Law of Mass Communication",
+    "Communications Law",
+    "Media Regulation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fobi.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3075ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fobi.app",
+    "appleId": "6846548059"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fobi.app"
+  },
+  "developer": "EqualInformation"
+}

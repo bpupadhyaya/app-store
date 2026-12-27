@@ -1,0 +1,47 @@
+{
+  "slug": "experimental-economics-dedura",
+  "name": "Experimental Economics: Dedura",
+  "subtitle": "Economics by experiment",
+  "categories": [
+    "economics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Test economic theories with controlled experiments and games. Topics include auctions, public goods, ultimatum games, markets, risk preferences.",
+  "longDescription": "At undergraduate level: Test economic theories with controlled experiments and games. Topics include auctions, public goods, ultimatum games, markets, risk preferences, behavioural anomalies, design of experiments and incentives.\n\nChoose Classical view and the material covers methodology first, then classic experiments by topic; choose Real-World view and you get tasks such as this one, where you design a public goods game and predict how contributions change when punishment is added.\n\nWatch for confusing a lab result with a real market, and ignoring how incentive size affects behaviour.",
+  "tags": [
+    "experimental economics",
+    "behavioral economics",
+    "auctions",
+    "public goods",
+    "game theory",
+    "experiment design",
+    "incentives",
+    "economics",
+    "undergraduate"
+  ],
+  "aliases": [
+    "behavioral economics experiments",
+    "lab experiments economics",
+    "economic experiments",
+    "game theory experiments"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dedura.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3063ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dedura.app",
+    "appleId": "6846548701"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dedura.app"
+  },
+  "developer": "EqualInformation"
+}

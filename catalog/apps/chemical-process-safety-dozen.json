@@ -1,0 +1,46 @@
+{
+  "slug": "chemical-process-safety-dozen",
+  "name": "Chemical Process Safety: Dozen",
+  "subtitle": "Preventing plant disasters",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Assess hazards, relief systems, flammability, toxic release, risk analysis and safe operation of chemical plants.",
+  "longDescription": "Chemical process safety teaches how incidents in process industries are prevented and controlled. You cover hazard identification, flammability limits, explosions, relief sizing, toxic release and dispersion, HAZOP studies, layers of protection, fault trees and safety culture.\n\nClassical view moves from hazards to calculations to management systems. Real-World view gives plant scenarios, such as sizing a relief valve and choosing safeguards for an exothermic reactor.\n\nLimit-value look-ups, unit conversions and protection-layer logic are where errors creep in. Adaptive practice finds yours, and explanations show worked numbers and the reasoning for each safeguard.",
+  "tags": [
+    "chemical process safety",
+    "hazop",
+    "process safety",
+    "relief valve",
+    "flammability",
+    "risk assessment",
+    "chemical engineering",
+    "toxic release",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Process Safety Engineering",
+    "Chemical Plant Safety",
+    "Loss Prevention"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dozen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce6b30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dozen.app",
+    "appleId": "6846550064"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dozen.app"
+  },
+  "developer": "EqualInformation"
+}

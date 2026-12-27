@@ -1,0 +1,46 @@
+{
+  "slug": "ecohydrology-sombrook",
+  "name": "Ecohydrology: Sombrook",
+  "subtitle": "Water meets living systems",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study how plants, soil, atmosphere and water interact: evapotranspiration, runoff and ecosystems.",
+  "longDescription": "Ecohydrology connects ecology and the water cycle. You study evapotranspiration, soil moisture, infiltration, runoff, groundwater, vegetation water use, wetlands, catchment water balance, and effects of land use and climate.\n\nClassical view moves from water cycle basics to vegetation and landscapes. Real-World view might ask you to balance inflows and outflows for a catchment after a forest is cleared.\n\nWater balance bookkeeping causes errors, so quizzes check each term. Remediation revisits budget setup, and explanations show unit handling step by step.",
+  "tags": [
+    "ecohydrology",
+    "hydrology",
+    "ecology",
+    "water cycle",
+    "evapotranspiration",
+    "soil moisture",
+    "watershed",
+    "environmental engineering",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Ecological Hydrology",
+    "Eco-Hydrology",
+    "Hydroecology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sombrook.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce7d30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sombrook.app",
+    "appleId": "6846552389"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sombrook.app"
+  },
+  "developer": "EqualInformation"
+}

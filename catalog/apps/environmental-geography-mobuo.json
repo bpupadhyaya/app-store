@@ -1,0 +1,47 @@
+{
+  "slug": "environmental-geography-mobuo",
+  "name": "Environmental Geography: Mobuo",
+  "subtitle": "People and the land",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study human impact on environment and place. Topics include land use change, water and soil, biodiversity, climate, remote sensing.",
+  "longDescription": "At undergraduate level: Study human impact on environment and place. Topics include land use change, water and soil, biodiversity, climate, remote sensing, mapping and resource management.\n\nClassical view takes physical processes first, then human impact. Real-World view poses applied problems: for example, you compare two satellite images of a region and describe the change in cover.\n\nTypical stumbling blocks here are treating human and physical factors as separate, and misreading maps at different scales; when one shows up, the app routes you to targeted review and explains each answer step by step.",
+  "tags": [
+    "environmental geography",
+    "land use",
+    "remote sensing",
+    "mapping",
+    "water resources",
+    "biodiversity",
+    "human geography",
+    "physical geography",
+    "undergraduate"
+  ],
+  "aliases": [
+    "geography of the environment",
+    "physical and human geography",
+    "human-environment geography",
+    "environmental studies geography"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mobuo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3030",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mobuo.app",
+    "appleId": "6846541818"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mobuo.app"
+  },
+  "developer": "EqualInformation"
+}

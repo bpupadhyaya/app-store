@@ -1,0 +1,47 @@
+{
+  "slug": "digital-photography-meathelm",
+  "name": "Digital Photography: Meathelm",
+  "subtitle": "Making Better Photographs",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise exposure, composition, lighting, raw editing and digital workflow in photography.",
+  "longDescription": "Digital photography teaches how to capture and process images. Learners practise the exposure triangle of aperture, shutter speed and ISO, depth of field, composition, light, white balance, raw development, colour management and file organisation.\n\nPick Classical to proceed unit by unit, camera and exposure, then composition and light, then editing and output. Pick Real-World to meet applied situations, for instance you plan a portrait in window light and set exposure and white balance to preserve skin tones.\n\nTypical stumbling blocks here include mixing aperture and depth of field effects, clipping highlights, and editing without a calibrated workflow.",
+  "tags": [
+    "digital photography",
+    "photography",
+    "exposure",
+    "aperture",
+    "iso",
+    "composition",
+    "raw editing",
+    "lighting",
+    "camera",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Photography",
+    "Camera Basics",
+    "Digital Imaging"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-meathelm.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce308e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.meathelm.app",
+    "appleId": "6846542399"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.meathelm.app"
+  },
+  "developer": "EqualInformation"
+}

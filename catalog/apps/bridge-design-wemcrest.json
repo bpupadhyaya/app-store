@@ -1,0 +1,47 @@
+{
+  "slug": "bridge-design-wemcrest",
+  "name": "Bridge Design: Wemcrest",
+  "subtitle": "Girders and loads",
+  "categories": [
+    "civil-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Design bridges. Girders, loads and more.",
+  "longDescription": "Design bridges.\n\nWork through girders, loads, bearings and fatigue, checking yourself with quizzes after every block.\n\nLearn bridge design in Classical order, or tackle it through Real-World problems that put girders and loads to work. Frequent quizzes tune the next bridge design lesson to you, and explanations accompany every answer.",
+  "tags": [
+    "bridge design",
+    "bridge",
+    "design",
+    "girders",
+    "loads",
+    "bearings",
+    "fatigue",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Bridge Design",
+    "Bridge Design course",
+    "Bridge Design study",
+    "Bridge Design lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-wemcrest.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4cce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.wemcrest.app",
+    "appleId": "6846574387"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.wemcrest.app"
+  },
+  "developer": "EqualInformation"
+}

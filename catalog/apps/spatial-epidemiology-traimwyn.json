@@ -1,0 +1,47 @@
+{
+  "slug": "spatial-epidemiology-traimwyn",
+  "name": "Spatial Epidemiology: Traimwyn",
+  "subtitle": "Disease mapping and clusters",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Map disease across places and time. Disease mapping, clusters and more.",
+  "longDescription": "Map disease across places and time. Detect clusters, use GIS tools and relate environmental exposure to health outcomes.\n\nTopics include disease mapping, clusters and GIS, with environmental exposure as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in spatial epidemiology. A slip on disease mapping returns as targeted practice, and you can read a complete explanation for every spatial epidemiology item in either the Classical or the Real-World view, including clusters. A graduate introduction to spatial epidemiology that adapts to what you answer, with step-by-step explanations after every item.",
+  "tags": [
+    "spatial epidemiology",
+    "spatial",
+    "epidemiology",
+    "disease mapping",
+    "clusters",
+    "gis",
+    "environmental exposure",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Spatial Epidemiology",
+    "Spatial Epidemiology course",
+    "Spatial Epidemiology study",
+    "Spatial Epidemiology lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-traimwyn.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3041",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.traimwyn.app",
+    "appleId": "6846578572"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.traimwyn.app"
+  },
+  "developer": "EqualInformation"
+}

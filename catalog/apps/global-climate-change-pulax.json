@@ -1,0 +1,46 @@
+{
+  "slug": "global-climate-change-pulax",
+  "name": "Global Climate Change: Pulax",
+  "subtitle": "Warming science and responses",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise greenhouse forcing, carbon budgets, feedbacks, impacts and the mitigation and adaptation options.",
+  "longDescription": "Global climate change integrates physical science, impacts and policy. Learners work with the greenhouse effect, radiative forcing, the carbon cycle, climate feedbacks, paleoclimate evidence, climate models and scenarios, sea-level rise, extreme events, mitigation, adaptation and carbon pricing.\n\nFor example, you estimate how much a given emissions pathway uses up a remaining carbon budget and compare it with a net-zero target year.\n\nWeather and climate get conflated, and so do forcing, feedback and response when reading a climate diagram.",
+  "tags": [
+    "climate change",
+    "global warming",
+    "greenhouse effect",
+    "carbon cycle",
+    "radiative forcing",
+    "mitigation",
+    "adaptation",
+    "climate models",
+    "undergraduate"
+  ],
+  "aliases": [
+    "climatology",
+    "climate science",
+    "global warming studies"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pulax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#76ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pulax.app",
+    "appleId": "6846562921"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pulax.app"
+  },
+  "developer": "EqualInformation"
+}

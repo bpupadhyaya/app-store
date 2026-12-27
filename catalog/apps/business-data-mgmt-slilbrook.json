@@ -1,0 +1,47 @@
+{
+  "slug": "business-data-mgmt-slilbrook",
+  "name": "Business Data Mgmt: Slilbrook",
+  "subtitle": "Organising Business Data",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise relational design, SQL queries, normalisation and data governance for business systems.",
+  "longDescription": "Business data management covers how organisations store, structure and use data. Learners practise entity-relationship modelling, relational schemas, normalisation, SQL queries and joins, data warehouses, data quality, governance and privacy.\n\nPick Classical to proceed unit by unit, data concepts and modelling, then SQL and normalisation, then warehousing and governance. Pick Real-World to meet applied situations, for instance you design tables for an order system and write a query that reports monthly sales by region.\n\nExpect to wrestle with missing a many-to-many junction table, writing joins that duplicate rows, and normalising too far or not far enough.",
+  "tags": [
+    "business data",
+    "database management",
+    "sql",
+    "relational model",
+    "data modeling",
+    "normalization",
+    "data warehouse",
+    "data governance",
+    "information systems",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Database Management",
+    "Business Databases",
+    "Data Management for Business"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-slilbrook.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30ba",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.slilbrook.app",
+    "appleId": "6846548237"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.slilbrook.app"
+  },
+  "developer": "EqualInformation"
+}

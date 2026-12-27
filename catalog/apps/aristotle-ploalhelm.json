@@ -1,0 +1,47 @@
+{
+  "slug": "aristotle-ploalhelm",
+  "name": "Aristotle: Ploalhelm",
+  "subtitle": "The philosopher of Stagira",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study Aristotle's logic, physics, ethics and politics. Topics include syllogisms, the four causes, substance and form, virtue ethics, the mean, happiness.",
+  "longDescription": "At undergraduate level: Study Aristotle's logic, physics, ethics and politics. Topics include syllogisms, the four causes, substance and form, virtue ethics, the mean, happiness, friendship, the polis and rhetoric.\n\nChoose Classical view and the material follows the standard order from logic through nature and metaphysics to ethics and politics; choose Real-World view and you get tasks such as this one, where you apply the doctrine of the mean to a dilemma about courage and decide what counts as rash or cowardly.\n\nWatch for confusing a syllogism's validity with its truth, and translating key terms like eudaimonia as mere pleasure.",
+  "tags": [
+    "aristotle",
+    "ancient philosophy",
+    "virtue ethics",
+    "syllogism",
+    "metaphysics",
+    "four causes",
+    "politics",
+    "logic",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Aristotelian philosophy",
+    "Aristotle's philosophy",
+    "ancient Greek philosophy",
+    "Aristotelian ethics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ploalhelm.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce41",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ploalhelm.app",
+    "appleId": "6846554545"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ploalhelm.app"
+  },
+  "developer": "EqualInformation"
+}

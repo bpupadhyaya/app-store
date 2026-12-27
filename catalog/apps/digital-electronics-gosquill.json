@@ -1,0 +1,48 @@
+{
+  "slug": "digital-electronics-gosquill",
+  "name": "Digital Electronics: Gosquill",
+  "subtitle": "Gates to working circuits",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise Boolean algebra, Karnaugh maps, adders, flip-flops, counters and state machines in digital circuit design.",
+  "longDescription": "Digital electronics is the foundation of computers. Learners work with number systems, Boolean algebra, logic gates, Karnaugh maps, adders and multiplexers, latches and flip-flops, counters, registers and finite state machines.\n\nThe Classical view moves from gates to systems in textbook order. The Real-World view sets design tasks, such as building a traffic-light controller as a state machine and checking each state transition.\n\nLearners often make errors simplifying expressions or confusing level with edge triggering. Adaptive quizzes spot these, link you to refreshers and explain each design step by step.",
+  "tags": [
+    "digital electronics",
+    "logic gates",
+    "boolean algebra",
+    "karnaugh map",
+    "flip-flops",
+    "counters",
+    "state machines",
+    "combinational logic",
+    "sequential logic",
+    "undergraduate"
+  ],
+  "aliases": [
+    "digital electronics",
+    "digital logic design",
+    "digital circuits",
+    "logic design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gosquill.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce32",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gosquill.app",
+    "appleId": "6846550926"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gosquill.app"
+  },
+  "developer": "EqualInformation"
+}

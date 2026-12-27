@@ -1,0 +1,46 @@
+{
+  "slug": "financial-institutions-vapuna",
+  "name": "Financial Institutions: Vapuna",
+  "subtitle": "Banks, markets and risk",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study banks, bond and equity markets, interest rates, intermediation, regulation and financial crises.",
+  "longDescription": "Financial markets and Institutions explains how funds flow between savers and borrowers. You cover interest rate determination, bond pricing, yield curves, equity and money markets, bank balance sheets, insurance, central banks, derivatives basics, regulation and crises.\n\nClassical view builds from markets to Institutions. Real-World view gives problems, such as predicting how a rate rise changes a bank's margin and bond holdings.\n\nPrice-yield direction and compounding are classic traps. Adaptive practice returns to them until they are automatic, with explanations that show the arithmetic and the economic intuition.",
+  "tags": [
+    "financial markets",
+    "financial institutions",
+    "banking",
+    "bonds",
+    "interest rates",
+    "yield curve",
+    "regulation",
+    "derivatives",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Money and Banking",
+    "Markets and Institutions",
+    "Financial Intermediation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vapuna.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#bd30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vapuna.app",
+    "appleId": "6846546541"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vapuna.app"
+  },
+  "developer": "EqualInformation"
+}

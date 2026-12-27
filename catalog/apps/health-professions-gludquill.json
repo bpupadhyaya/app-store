@@ -1,0 +1,46 @@
+{
+  "slug": "health-professions-gludquill",
+  "name": "Health Professions: Gludquill",
+  "subtitle": "Careers in Health Professions",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise roles, training paths, ethics, teamwork and systems across health careers, backed by adaptive quizzes and full explanations.",
+  "longDescription": "This introduction surveys the health workforce and how its members collaborate. Learners compare Professions and training routes, professional ethics, communication, interprofessional teamwork, health systems, patient safety and cultural competence.\n\nReal-World view flips this around and hands you applied problems, such as a case where a patient's care plan involves nursing, pharmacy and therapy, and you assign responsibilities.\n\nWhere learners tend to stall is confusing the scope of practice of similar roles.",
+  "tags": [
+    "health professions",
+    "healthcare careers",
+    "medical ethics",
+    "interprofessional teamwork",
+    "patient safety",
+    "health systems",
+    "allied health",
+    "nursing",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Health Careers",
+    "Intro to Healthcare",
+    "Allied Health Overview"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gludquill.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b6ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gludquill.app",
+    "appleId": "6846560110"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gludquill.app"
+  },
+  "developer": "EqualInformation"
+}

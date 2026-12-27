@@ -1,0 +1,47 @@
+{
+  "slug": "field-geophysics-criovholm",
+  "name": "Field Geophysics: Criovholm",
+  "subtitle": "Measuring the Earth Underfoot",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise gravity, magnetic, seismic and resistivity surveys, from planning lines to reducing and interpreting data.",
+  "longDescription": "Field geophysics acquires and interprets measurements of the subsurface from the surface. Learners plan gravity, magnetic, resistivity, seismic refraction and ground-penetrating radar surveys, apply drift and terrain corrections, assess noise and invert profiles for buried structure.\n\nClassical view follows textbook order, from physical principles of each method, then survey design and corrections, then interpretation. Real-World view poses applied problems from practice; you design a resistivity line to find a water-bearing layer and judge the quality of the apparent-resistivity pseudosection.\n\nSince skipping base-station drift corrections, mis-spacing stations, and treating non-unique models as a single answer are common sticking points, the app tests often, steers you to targeted review on weak spots, and explains every answer step by step.",
+  "tags": [
+    "geophysics",
+    "field methods",
+    "gravity survey",
+    "magnetics",
+    "resistivity",
+    "seismic refraction",
+    "ground penetrating radar",
+    "earth science",
+    "inversion",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Applied Geophysics",
+    "Exploration Geophysics",
+    "Geophysical Surveying"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-criovholm.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7830ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.criovholm.app",
+    "appleId": "6846562861"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.criovholm.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "power-system-transients-zafir",
+  "name": "Power System Transients: Zafir",
+  "subtitle": "Switching surges",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Understand the fast electrical events that stress grid equipment: switching surges, travelling waves and lightning strikes. Switching surges, travelling wave...",
+  "longDescription": "Understand the fast electrical events that stress grid equipment: switching surges, travelling waves and lightning strikes. Follow a wave along a line, see how reflections raise voltage at open ends and pick arresters and insulation levels that survive them.\n\nYou will meet switching surges, travelling waves, lightning overvoltages and insulation coordination as short lessons followed by checks, so gaps show up before they grow.\n\nTwo views, one subject: Classical for ordered study of power system Transients, Real-World for applied problems on switching surges. Quizzes adapt to your results on travelling waves, and each explanation opens in full so you can follow the reasoning.",
+  "tags": [
+    "power system transients",
+    "power",
+    "system",
+    "transients",
+    "switching surges",
+    "travelling waves",
+    "lightning overvoltages",
+    "insulation coordination",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Power System Transients",
+    "Power System Transients course",
+    "Power System Transients study",
+    "Power System Transients lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zafir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8e26d8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zafir.app",
+    "appleId": "6846598144"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zafir.app"
+  },
+  "developer": "EqualInformation"
+}

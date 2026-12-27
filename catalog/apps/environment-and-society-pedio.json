@@ -1,0 +1,46 @@
+{
+  "slug": "environment-and-society-pedio",
+  "name": "Environment and Society: Pedio",
+  "subtitle": "Nature, people and policy",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Explore ecosystem services, resource use, environmental justice and the policy tools that govern human impact on nature.",
+  "longDescription": "Environment and society looks at how human systems depend on and reshape the natural world. Learners work with ecosystem services, the tragedy of the commons, carbon footprints, environmental justice, risk perception, sustainability indicators, regulation versus market instruments and the politics of conservation.\n\nFor example, a town debates a new landfill near a low-income district and you weigh costs, health risk, fairness and the permits that apply.\n\nIt is easy to treat environmental problems as purely scientific and overlook the distribution of costs and the incentives behind behaviour.",
+  "tags": [
+    "environment and society",
+    "environmental studies",
+    "sustainability",
+    "environmental policy",
+    "environmental justice",
+    "ecosystem services",
+    "commons",
+    "human ecology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "environmental studies",
+    "human-environment relations",
+    "sustainability studies"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pedio.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce50",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pedio.app",
+    "appleId": "6846567459"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pedio.app"
+  },
+  "developer": "EqualInformation"
+}

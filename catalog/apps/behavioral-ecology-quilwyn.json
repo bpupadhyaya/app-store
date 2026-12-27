@@ -1,0 +1,47 @@
+{
+  "slug": "behavioral-ecology-quilwyn",
+  "name": "Behavioral Ecology: Quilwyn",
+  "subtitle": "Why animals act as they do",
+  "categories": [
+    "psychology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Explain animal behaviour through evolution and ecology. Topics include foraging theory, mate choice, kin selection, territoriality, communication.",
+  "longDescription": "At undergraduate level: Explain animal behaviour through evolution and ecology. Topics include foraging theory, mate choice, kin selection, territoriality, communication, predator avoidance and cooperation.\n\nIn Classical view the study order takes the evolutionary basis first, then each behaviour class. In Real-World view you work from practice instead: you predict how long a bird should stay in a patch using a marginal value rule.\n\nAdaptive quizzes notice where you slip, such as explaining behaviour for the good of the species, and mixing proximate with ultimate causes, and link straight to short remediation before moving on.",
+  "tags": [
+    "behavioral ecology",
+    "animal behaviour",
+    "foraging",
+    "sexual selection",
+    "kin selection",
+    "evolution",
+    "ecology",
+    "ethology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "animal behaviour ecology",
+    "evolutionary ecology behaviour",
+    "ethology",
+    "behavioural ecology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-quilwyn.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a130ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.quilwyn.app",
+    "appleId": "6846544593"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.quilwyn.app"
+  },
+  "developer": "EqualInformation"
+}

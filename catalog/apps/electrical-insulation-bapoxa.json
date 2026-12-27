@@ -1,0 +1,47 @@
+{
+  "slug": "electrical-insulation-bapoxa",
+  "name": "Electrical Insulation: Bapoxa",
+  "subtitle": "Dielectric breakdown",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Explore why insulating materials fail and how engineers choose and test them for cables, transformers and switchgear. Dielectric breakdown, partial discharge...",
+  "longDescription": "Explore why insulating materials fail and how engineers choose and test them for cables, transformers and switchgear. Compare gas, liquid and solid dielectrics, read partial-discharge patterns and relate ageing mechanisms to expected equipment life.\n\nTopics include dielectric breakdown, partial discharge and cable ageing, with solid and liquid insulants as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in electrical insulation. A slip on dielectric breakdown returns as targeted practice, and you can read a complete explanation for every electrical insulation item in either the Classical or the Real-World view, including partial discharge. A graduate introduction to electrical insulation that adapts to what you answer, with step-by-step explanations after every item.",
+  "tags": [
+    "electrical insulation",
+    "electrical",
+    "insulation",
+    "dielectric breakdown",
+    "partial discharge",
+    "cable ageing",
+    "solid and liquid insulants",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Electrical Insulation",
+    "Electrical Insulation course",
+    "Electrical Insulation study",
+    "Electrical Insulation lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bapoxa.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6bce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bapoxa.app",
+    "appleId": "6846598227"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bapoxa.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "livestock-evaluation-prinlark",
+  "name": "Livestock Evaluation: Prinlark",
+  "subtitle": "Judging Farm Animals",
+  "categories": [
+    "agriculture-food",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise assessing livestock for type, structure, performance and market value, and explaining your ranking.",
+  "longDescription": "Livestock evaluation trains the assessment of animals for breeding and market. Learners practise reading conformation and structure, growth and carcass traits, breeding values and performance records, comparing animals within a class and giving oral reasons.\n\nStudy in syllabus sequence with Classical view, moving from anatomy and terminology, then evaluating species, then records and selection. Real-World view instead sets practical cases: you rank four market animals and justify your placing with comparative reasons.\n\nSince confusing structural soundness with show appeal, ignoring performance data, and giving reasons that do not compare animals are common sticking points, the app tests often, steers you to targeted review on weak spots, and explains every answer step by step.",
+  "tags": [
+    "livestock evaluation",
+    "animal science",
+    "conformation",
+    "breeding",
+    "carcass",
+    "beef",
+    "swine",
+    "agriculture",
+    "selection",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Livestock Judging",
+    "Animal Evaluation",
+    "Livestock Selection"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-prinlark.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ceb4",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.prinlark.app",
+    "appleId": "6846542201"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.prinlark.app"
+  },
+  "developer": "EqualInformation"
+}

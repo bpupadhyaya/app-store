@@ -1,0 +1,49 @@
+{
+  "slug": "manager-analytics-sonrow",
+  "name": "Manager Analytics: Sonrow",
+  "subtitle": "Descriptive analytics",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to use data to run a business. Descriptive analytics, regression and more.",
+  "longDescription": "Learn to use data to run a business.\n\nThe syllabus-style path runs from descriptive analytics through regression to forecasting, finishing with dashboards.\n\nBoth views of business analytics for managers are adaptive. Do well on descriptive analytics and the app moves on; struggle with regression and it builds a short remedial path with worked explanations before you continue.",
+  "tags": [
+    "business analytics for managers",
+    "business",
+    "analytics",
+    "managers",
+    "descriptive analytics",
+    "regression",
+    "forecasting",
+    "dashboards",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Business Analytics for Managers",
+    "Business Analytics for Managers course",
+    "Business Analytics for Managers study",
+    "Business Analytics for Managers lessons",
+    "Manager Analytics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sonrow.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d87626",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sonrow.app",
+    "appleId": "6846573061"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sonrow.app"
+  },
+  "developer": "EqualInformation"
+}

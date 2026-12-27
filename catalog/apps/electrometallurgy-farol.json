@@ -1,0 +1,47 @@
+{
+  "slug": "electrometallurgy-farol",
+  "name": "Electrometallurgy: Farol",
+  "subtitle": "Electrowinning",
+  "categories": [
+    "materials-science",
+    "chemical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how electricity refines and recovers metals in cells. Electrowinning, electrorefining and more.",
+  "longDescription": "Learn how electricity refines and recovers metals in cells. Calculate current efficiency and energy use for electrowinning and electrorefining, and see how cell design affects purity.\n\nExpect questions on electrowinning and electrorefining early, then harder mixed problems that pull in cell design and current efficiency.\n\nIn Classical view electrometallurgy follows a standard teaching sequence; in Real-World view the same skills appear as practical jobs, starting where you are weakest, such as electrowinning. Every answer on electrorefining comes with a full explanation. A graduate introduction to electrometallurgy that adapts to what you answer, with step-by-step explanations after every item.",
+  "tags": [
+    "electrometallurgy",
+    "electrowinning",
+    "electrorefining",
+    "cell design",
+    "current efficiency",
+    "graduate course",
+    "adaptive learning",
+    "practice quizzes"
+  ],
+  "aliases": [
+    "Electrometallurgy",
+    "Electrometallurgy course",
+    "Electrometallurgy study",
+    "Electrometallurgy lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-farol.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#306bce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.farol.app",
+    "appleId": "6846598835"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.farol.app"
+  },
+  "developer": "EqualInformation"
+}

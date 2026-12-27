@@ -1,0 +1,48 @@
+{
+  "slug": "commercial-law-mavthorn",
+  "name": "Commercial Law: Mavthorn",
+  "subtitle": "Contracts, sales and credit",
+  "categories": [
+    "law-policy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise applying commercial law rules on contracts, sales, secured credit and negotiable instruments to business disputes.",
+  "longDescription": "Commercial law governs everyday business transactions. Learners study contract formation, sale of goods, warranties, secured transactions, payment and negotiable instruments, agency, bankruptcy basics and remedies for breach.\n\nThe Classical view follows the main doctrines in sequence. The Real-World view sets business scenarios, for example deciding whether a supplier who delivered late goods can be held to damages when the buyer accepted them without objection.\n\nLearners often misapply rules by skipping a threshold question such as whether a contract is for goods or services. Adaptive quizzes expose those shortcuts, link you to review and give reasoned explanations.",
+  "tags": [
+    "commercial law",
+    "contract law",
+    "sale of goods",
+    "secured transactions",
+    "negotiable instruments",
+    "business law",
+    "remedies",
+    "bankruptcy",
+    "agency",
+    "undergraduate"
+  ],
+  "aliases": [
+    "commercial law",
+    "business law",
+    "law of commercial transactions",
+    "uniform commercial code studies"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mavthorn.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9ace30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mavthorn.app",
+    "appleId": "6846559309"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mavthorn.app"
+  },
+  "developer": "EqualInformation"
+}

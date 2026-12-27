@@ -1,0 +1,46 @@
+{
+  "slug": "atmosphere-thermo-wudstead",
+  "name": "Atmosphere Thermo: Wudstead",
+  "subtitle": "Heat and air in motion",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Apply the gas laws, lapse rates, moist processes, stability and the first and second laws to atmospheric problems.",
+  "longDescription": "Atmospheric thermodynamics applies heat and energy principles to air. You work with the ideal gas law, hydrostatic balance, adiabatic processes, dry and moist lapse rates, potential temperature, saturation vapour pressure, humidity measures, atmospheric stability and thermodynamic diagrams.\n\nClassical view develops the laws first, then moist processes and stability. Real-World view gives forecasting-style problems, such as deciding whether a rising air parcel will reach its condensation level and form clouds.\n\nQuizzes catch trouble with sign conventions and with mixing dry and saturated lapse rates. Remediation returns to the relevant derivation, and explanations carry units and algebra in every step.",
+  "tags": [
+    "atmospheric thermodynamics",
+    "meteorology",
+    "lapse rate",
+    "adiabatic process",
+    "humidity",
+    "atmospheric stability",
+    "potential temperature",
+    "skew-t",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Atmospheric Physics",
+    "Thermodynamics of the Atmosphere",
+    "Meteorological Thermodynamics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-wudstead.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3095ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.wudstead.app",
+    "appleId": "6846561296"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.wudstead.app"
+  },
+  "developer": "EqualInformation"
+}

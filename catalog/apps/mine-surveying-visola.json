@@ -1,0 +1,47 @@
+{
+  "slug": "mine-surveying-visola",
+  "name": "Mine Surveying: Visola",
+  "subtitle": "Traverses and total stations",
+  "categories": [
+    "civil-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Practise the measuring skills that keep a mine on plan: traverses, levelling and underground control. Traverses, total stations and more.",
+  "longDescription": "Practise the measuring skills that keep a mine on plan: traverses, levelling and underground control. Compute coordinates from total-station data, close traverses, calculate stockpile and excavation volumes and check surveys for error.\n\nThe syllabus-style path runs from traverses through total stations to volume calculations, finishing with underground control.\n\nBoth views of mine surveying are adaptive. Do well on traverses and the app moves on; struggle with total stations and it builds a short remedial path with worked explanations before you continue.",
+  "tags": [
+    "mine surveying",
+    "mine",
+    "surveying",
+    "traverses",
+    "total stations",
+    "volume calculations",
+    "underground control",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Mine Surveying",
+    "Mine Surveying course",
+    "Mine Surveying study",
+    "Mine Surveying lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-visola.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#26d835",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.visola.app",
+    "appleId": "6846598444"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.visola.app"
+  },
+  "developer": "EqualInformation"
+}

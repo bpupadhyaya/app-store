@@ -1,0 +1,47 @@
+{
+  "slug": "engineering-leadership-zevua",
+  "name": "Engineering Leadership: Zevua",
+  "subtitle": "Leading engineering teams",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the people skills and decisions that lead technical teams well. Topics include motivation, team roles, conflict, communication, decision-making, ethics.",
+  "longDescription": "At undergraduate level: Learn the people skills and decisions that lead technical teams well. Topics include motivation, team roles, conflict, communication, decision-making, ethics, project leadership and managing technical change.\n\nIn Classical view the study order moves from personal leadership to teams to organisations. In Real-World view you work from practice instead: you decide how to handle a missed milestone while two engineers disagree on cause.\n\nAdaptive quizzes notice where you slip, such as treating leadership as personality alone, and leaving out the ethical side of engineering choices, and link straight to short remediation before moving on.",
+  "tags": [
+    "engineering leadership",
+    "team leadership",
+    "project management",
+    "decision making",
+    "technical teams",
+    "ethics",
+    "communication",
+    "management",
+    "undergraduate"
+  ],
+  "aliases": [
+    "leadership for engineers",
+    "technical leadership",
+    "engineering management",
+    "team leadership"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zevua.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a130ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zevua.app",
+    "appleId": "6846551258"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zevua.app"
+  },
+  "developer": "EqualInformation"
+}

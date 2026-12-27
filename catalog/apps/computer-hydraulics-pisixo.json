@@ -1,0 +1,48 @@
+{
+  "slug": "computer-hydraulics-pisixo",
+  "name": "Computer Hydraulics: Pisixo",
+  "subtitle": "Shallow water equations",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to simulate free-surface flows numerically. Shallow water equations, finite volumes and more.",
+  "longDescription": "Learn to simulate free-surface flows numerically. Set up shallow-water equations with finite volumes, build meshes, calibrate models and judge their errors.\n\nShort tasks build fluency in shallow water equations and finite volumes; longer scenarios combine mesh design with model calibration.\n\nPick Classical for the syllabus order of computational hydraulics or Real-World for applied scenarios involving shallow water equations. Either way, quiz results on finite volumes decide what the app serves next, and explanations show every step.",
+  "tags": [
+    "computational hydraulics",
+    "computational",
+    "hydraulics",
+    "shallow water equations",
+    "finite volumes",
+    "mesh design",
+    "model calibration",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Computational Hydraulics",
+    "Computational Hydraulics course",
+    "Computational Hydraulics study",
+    "Computational Hydraulics lessons",
+    "Computer Hydraulics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pisixo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce7a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pisixo.app",
+    "appleId": "6846596826"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pisixo.app"
+  },
+  "developer": "EqualInformation"
+}

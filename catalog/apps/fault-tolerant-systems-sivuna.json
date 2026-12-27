@@ -1,0 +1,48 @@
+{
+  "slug": "fault-tolerant-systems-sivuna",
+  "name": "Fault-Tolerant Systems: Sivuna",
+  "subtitle": "Redundancy and error detection",
+  "categories": [
+    "computer-science",
+    "engineering-practice",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to build Systems that survive failures. Redundancy, error detection and more.",
+  "longDescription": "Learn to build Systems that survive failures.\n\nYou will meet redundancy, error detection, consensus and recovery as short lessons followed by checks, so gaps show up before they grow.\n\nTwo views, one subject: Classical for ordered study of fault-tolerant Systems, Real-World for applied problems on redundancy. Quizzes adapt to your results on error detection, and each explanation opens in full so you can follow the reasoning.",
+  "tags": [
+    "fault-tolerant systems",
+    "fault-tolerant",
+    "systems",
+    "redundancy",
+    "error detection",
+    "consensus",
+    "recovery",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Fault-Tolerant Systems",
+    "Fault-Tolerant Systems course",
+    "Fault-Tolerant Systems study",
+    "Fault-Tolerant Systems lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sivuna.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5cd826",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sivuna.app",
+    "appleId": "6846575133"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sivuna.app"
+  },
+  "developer": "EqualInformation"
+}

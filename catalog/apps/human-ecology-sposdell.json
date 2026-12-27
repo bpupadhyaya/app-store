@@ -1,0 +1,46 @@
+{
+  "slug": "human-ecology-sposdell",
+  "name": "Human Ecology: Sposdell",
+  "subtitle": "People and environment",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study how humans shape and depend on ecosystems: population, resources and sustainability.",
+  "longDescription": "Human Ecology links people and environment. You study population dynamics, resource use, ecosystem services, urban systems, health and environment, and sustainability.\n\nClassical view moves from concepts to cases. Real-World view might ask you to estimate a city’s footprint.\n\nMixing scales is common, so quizzes check units. Remediation revisits calculations, and explanations show each step.",
+  "tags": [
+    "human ecology",
+    "environmental science",
+    "sustainability",
+    "population",
+    "ecosystem services",
+    "ecology",
+    "resources",
+    "environment",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Human Environment Systems",
+    "Social Ecology",
+    "Environmental Studies"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sposdell.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#81ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sposdell.app",
+    "appleId": "6846541999"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sposdell.app"
+  },
+  "developer": "EqualInformation"
+}

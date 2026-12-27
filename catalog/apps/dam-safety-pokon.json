@@ -1,0 +1,46 @@
+{
+  "slug": "dam-safety-pokon",
+  "name": "Dam Safety: Pokon",
+  "subtitle": "Failure modes",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn what keeps dams safe over their long lives. Failure modes, spillway capacity and more.",
+  "longDescription": "Learn what keeps dams safe over their long lives.\n\nTopics include failure modes, spillway capacity and monitoring, with emergency plans as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in dam safety. A slip on failure modes returns as targeted practice, and you can read a complete explanation for every dam safety item in either the Classical or the Real-World view, including spillway capacity. A graduate introduction to dam safety that adapts to what you answer, with step-by-step explanations after every item.",
+  "tags": [
+    "dam safety",
+    "safety",
+    "failure modes",
+    "spillway capacity",
+    "monitoring",
+    "emergency plans",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Dam Safety",
+    "Dam Safety course",
+    "Dam Safety study",
+    "Dam Safety lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pokon.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3042ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pokon.app",
+    "appleId": "6846596918"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pokon.app"
+  },
+  "developer": "EqualInformation"
+}

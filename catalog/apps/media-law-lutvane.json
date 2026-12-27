@@ -1,0 +1,47 @@
+{
+  "slug": "media-law-lutvane",
+  "name": "Media Law: Lutvane",
+  "subtitle": "Law of Press and Screen",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise defamation, privacy, copyright, broadcasting regulation and free-speech limits for media.",
+  "longDescription": "Media law looks at the legal rules that apply to journalism, broadcasting and online publishing. Topics include defamation and defences, privacy and confidentiality, contempt, copyright and fair use, freedom of expression and its limits, platform liability, source protection and broadcast regulation.\n\nClassical view follows textbook order, from free expression principles, then the main torts and offences, then regulation and platforms. Real-World view poses applied problems from practice; you decide whether a published allegation about a local official is protected as opinion or is defamatory.\n\nSince confusing opinion with fact in defamation, assuming truth is always enough, and mixing privacy with confidentiality are common sticking points, the app tests often, steers you to targeted review on weak spots, and explains every answer step by step.",
+  "tags": [
+    "media law",
+    "defamation",
+    "privacy",
+    "copyright",
+    "free speech",
+    "journalism law",
+    "broadcasting",
+    "contempt",
+    "communications law",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Communications Law",
+    "Law of the Media",
+    "Press Law"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lutvane.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30bdce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lutvane.app",
+    "appleId": "6846559241"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lutvane.app"
+  },
+  "developer": "EqualInformation"
+}

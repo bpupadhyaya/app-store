@@ -1,0 +1,47 @@
+{
+  "slug": "death-archaeology-frasvane",
+  "name": "Death Archaeology: Frasvane",
+  "subtitle": "Burial, Ritual and Mortality",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise reading grave goods, burial rites, cemetery layouts and skeletal clues to interpret how past societies treated death.",
+  "longDescription": "Death archaeology studies how past peoples dealt with the dead through graves, cemeteries, monuments and ritual deposits. Learners meet burial typologies, grave goods and status, cremation versus inhumation, mortuary landscapes, commingled remains, funerary monuments and the interpretation of ritual from material traces.\n\nClassical view follows textbook order, from single graves and typologies, then cemeteries and landscapes, then social interpretation of ritual. Real-World view poses applied problems from practice; you are given a cemetery plan with grave goods and body positions and must argue what it shows about social rank.\n\nAdaptive quizzes catch slips such as treating grave goods as a direct mirror of wealth, over-reading ritual from one burial, and confusing disturbed deposits with intentional ones, and linked remediation sends you back to exactly the right material before you move on.",
+  "tags": [
+    "archaeology",
+    "death",
+    "burial",
+    "mortuary",
+    "funerary",
+    "ritual",
+    "grave goods",
+    "cemetery",
+    "anthropology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Mortuary Archaeology",
+    "Archaeology of Burial",
+    "Funerary Archaeology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-frasvane.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#96ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.frasvane.app",
+    "appleId": "6846571858"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.frasvane.app"
+  },
+  "developer": "EqualInformation"
+}

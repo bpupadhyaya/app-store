@@ -1,0 +1,47 @@
+{
+  "slug": "soil-dynamics-wenholm",
+  "name": "Soil Dynamics: Wenholm",
+  "subtitle": "Wave propagation",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study soil under vibration and earthquakes. Wave propagation, liquefaction and more.",
+  "longDescription": "Study soil under vibration and earthquakes.\n\nExpect questions on wave propagation and liquefaction early, then harder mixed problems that pull in machine foundations and damping.\n\nIn Classical view soil dynamics follows a standard teaching sequence; in Real-World view the same skills appear as practical jobs, starting where you are weakest, such as wave propagation. Every answer on liquefaction comes with a full explanation.",
+  "tags": [
+    "soil dynamics",
+    "soil",
+    "dynamics",
+    "wave propagation",
+    "liquefaction",
+    "machine foundations",
+    "damping",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Soil Dynamics",
+    "Soil Dynamics course",
+    "Soil Dynamics study",
+    "Soil Dynamics lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-wenholm.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#cc30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.wenholm.app",
+    "appleId": "6846575272"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.wenholm.app"
+  },
+  "developer": "EqualInformation"
+}

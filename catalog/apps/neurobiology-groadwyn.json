@@ -1,0 +1,46 @@
+{
+  "slug": "neurobiology-groadwyn",
+  "name": "Neurobiology: Groadwyn",
+  "subtitle": "Neurons to circuits",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Calculate membrane potentials, follow action potentials and synapses, and map sensory and motor circuits to behaviour and disease.",
+  "longDescription": "Neurobiology covers how nervous systems work. You study membrane potentials, ion channels, synaptic transmission, plasticity, sensory pathways, motor control, development, and disease.\n\nClassical view moves from cell to circuit. Real-World view might ask you to predict how blocking one channel changes firing.\n\nMembrane potential calculations are a hurdle, so quizzes drill them. Remediation revisits gradients, and explanations show each step.",
+  "tags": [
+    "neurobiology",
+    "neuroscience",
+    "neurons",
+    "synapse",
+    "action potential",
+    "brain",
+    "plasticity",
+    "biology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Cellular Neuroscience",
+    "Neural Biology",
+    "Introduction to Neuroscience"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-groadwyn.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3051ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.groadwyn.app",
+    "appleId": "6846544362"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.groadwyn.app"
+  },
+  "developer": "EqualInformation"
+}

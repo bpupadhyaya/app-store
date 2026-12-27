@@ -1,0 +1,47 @@
+{
+  "slug": "geological-oceanography-kunex",
+  "name": "Geological Oceanography: Kunex",
+  "subtitle": "Seafloor and ocean geology",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Explore plate tectonics at sea, seafloor spreading, marine sediments, margins and ocean basin history.",
+  "longDescription": "Geological oceanography studies the solid Earth beneath the sea. Topics include seafloor spreading, mid-ocean ridges, subduction trenches, hydrothermal vents, continental margins, turbidity currents, marine sediments and sea-level change.\n\nClassical view traces ocean basin structure from ridge to trench. Real-World view might give core and magnetic anomaly data and ask you to date a spreading rate or interpret a sediment sequence.\n\nLearners often mix isostasy with thermal subsidence and misread age patterns. Adaptive quizzes catch that, assign linked reviews, and explain each interpretation.",
+  "tags": [
+    "oceanography",
+    "marine geology",
+    "plate tectonics",
+    "seafloor spreading",
+    "marine sediments",
+    "continental margins",
+    "hydrothermal vents",
+    "earth science",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Geological Oceanography",
+    "Marine Geology",
+    "Ocean Geoscience",
+    "Solid Earth Oceanography"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kunex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce7730",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kunex.app",
+    "appleId": "6846562717"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kunex.app"
+  },
+  "developer": "EqualInformation"
+}

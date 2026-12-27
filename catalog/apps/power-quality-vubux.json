@@ -1,0 +1,47 @@
+{
+  "slug": "power-quality-vubux",
+  "name": "Power Quality: Vubux",
+  "subtitle": "Harmonics and voltage sags",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn what clean power means and how to restore it when it is not. Harmonics, voltage sags and more.",
+  "longDescription": "Learn what clean power means and how to restore it when it is not. Measure harmonics, sags and flicker, find their sources and size filters and mitigation.\n\nPractice sets move through harmonics, voltage sags, flicker and filtering, each ending with a worked explanation of why the right answer is right and where the wrong ones go astray.\n\nSwitch between the Classical view, which follows a textbook order through power quality, and the Real-World view, which frames harmonics as tasks you would meet in practice. Adaptive quizzes notice what you miss in voltage sags and steer you back to it.",
+  "tags": [
+    "power quality",
+    "power",
+    "quality",
+    "harmonics",
+    "voltage sags",
+    "flicker",
+    "filtering",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Power Quality",
+    "Power Quality course",
+    "Power Quality study",
+    "Power Quality lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vubux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#26d89e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vubux.app",
+    "appleId": "6846597216"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vubux.app"
+  },
+  "developer": "EqualInformation"
+}

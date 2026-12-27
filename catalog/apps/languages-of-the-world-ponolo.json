@@ -1,0 +1,47 @@
+{
+  "slug": "languages-of-the-world-ponolo",
+  "name": "Languages of the World: Ponolo",
+  "subtitle": "The world's many languages",
+  "categories": [
+    "languages-linguistics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Survey the world's Languages and what they share and differ in. Topics include language families, typology, word order, writing systems, endangered Languages.",
+  "longDescription": "Survey the world's Languages and what they share and differ in. Topics include language families, typology, word order, writing systems, endangered Languages, tone and sound inventories, language contact and universals.\n\nChoose Classical view and the material takes a tour from sounds to grammar to families and spread; choose Real-World view and you get tasks such as this one, where you compare how three Languages mark past time and decide what the pattern says about their structure.\n\nTypical stumbling blocks here are treating written forms as the language itself, and ranking Languages as more or less complex; when one shows up, the app routes you to targeted review and explains each answer step by step.",
+  "tags": [
+    "languages of the world",
+    "linguistic typology",
+    "language families",
+    "endangered languages",
+    "writing systems",
+    "phonology",
+    "linguistics",
+    "language contact",
+    "undergraduate"
+  ],
+  "aliases": [
+    "world languages",
+    "linguistic diversity",
+    "language typology",
+    "introduction to world languages"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ponolo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30b5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ponolo.app",
+    "appleId": "6846555558"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ponolo.app"
+  },
+  "developer": "EqualInformation"
+}

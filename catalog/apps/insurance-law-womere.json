@@ -1,0 +1,47 @@
+{
+  "slug": "insurance-law-womere",
+  "name": "Insurance Law: Womere",
+  "subtitle": "Law of risk and coverage",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Understand insurance contracts, insurable interest, disclosure, claims, bad faith and regulation.",
+  "longDescription": "Insurance law governs contracts that transfer risk. Topics include insurable interest, utmost good faith, disclosure and misrepresentation, policy interpretation, exclusions, subrogation, duty to defend, claims handling and regulation.\n\nClassical view follows doctrine from formation to claims. Real-World view could give a homeowner whose claim is denied after a pipe burst and ask which clause, duty or defence decides the outcome.\n\nLearners often confuse exclusions with conditions. Adaptive quizzes catch it, route you to linked refreshers, and explain each answer with the governing principle.",
+  "tags": [
+    "insurance law",
+    "contract law",
+    "risk",
+    "insurable interest",
+    "subrogation",
+    "claims",
+    "liability insurance",
+    "business law",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Insurance Law",
+    "Law of Insurance",
+    "Insurance Contracts",
+    "Risk and Insurance Law"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-womere.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce3f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.womere.app",
+    "appleId": "6846559434"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.womere.app"
+  },
+  "developer": "EqualInformation"
+}

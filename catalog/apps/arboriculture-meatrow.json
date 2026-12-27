@@ -1,0 +1,46 @@
+{
+  "slug": "arboriculture-meatrow",
+  "name": "Arboriculture: Meatrow",
+  "subtitle": "Care of trees",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Identify trees, diagnose pests and decay, choose correct pruning cuts, plant well and assess risk in urban settings.",
+  "longDescription": "Arboriculture is the care of individual trees. You study tree biology, identification, soils, planting, pruning, diseases and pests, risk assessment, and urban forestry.\n\nClassical view follows biology then care. Real-World view might ask you to decide how to prune a storm-damaged street tree.\n\nPruning cut errors are common, so quizzes test cut placement. Remediation revisits it, and explanations give reasons.",
+  "tags": [
+    "arboriculture",
+    "trees",
+    "forestry",
+    "pruning",
+    "urban forestry",
+    "horticulture",
+    "plant biology",
+    "landscape",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Tree Care",
+    "Urban Forestry",
+    "Tree Science"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-meatrow.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#96ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.meatrow.app",
+    "appleId": "6846541382"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.meatrow.app"
+  },
+  "developer": "EqualInformation"
+}

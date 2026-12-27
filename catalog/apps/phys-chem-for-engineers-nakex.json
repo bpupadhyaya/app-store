@@ -1,0 +1,46 @@
+{
+  "slug": "phys-chem-for-engineers-nakex",
+  "name": "Phys Chem for Engineers: Nakex",
+  "subtitle": "Chemistry for engineers",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Apply thermodynamics, kinetics, phase equilibria and electrochemistry to engineering problems in energy and processes.",
+  "longDescription": "Physical chemistry for Engineers gives quantitative tools for energy and reactions. Topics include the laws of thermodynamics, free energy, chemical equilibrium, phase diagrams, reaction rate laws, activation energy and electrochemical cells.\n\nClassical view develops theory and derivations in sequence. Real-World view might ask you to size a reaction temperature for a process where equilibrium and rate pull in opposite directions.\n\nSign conventions, units and choosing the right state function trip learners. Adaptive quizzes detect these, link to worked refreshers, and walk each step in the explanation.",
+  "tags": [
+    "physical chemistry",
+    "thermodynamics",
+    "chemical kinetics",
+    "phase equilibrium",
+    "electrochemistry",
+    "free energy",
+    "engineering chemistry",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Physical Chemistry for Engineers",
+    "Engineering Physical Chemistry",
+    "Chemical Thermodynamics and Kinetics",
+    "Physical Chemistry"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nakex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#86ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nakex.app",
+    "appleId": "6846561521"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nakex.app"
+  },
+  "developer": "EqualInformation"
+}

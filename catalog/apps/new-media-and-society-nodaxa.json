@@ -1,0 +1,48 @@
+{
+  "slug": "new-media-and-society-nodaxa",
+  "name": "New Media and Society: Nodaxa",
+  "subtitle": "Media, platforms, life",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise analysing how digital platforms, algorithms and social media shape information, identity, politics and culture.",
+  "longDescription": "New media and society studies how digital communication changes social life. Learners explore the history of media technologies, social platforms, attention economies, misinformation, participatory culture, algorithms, privacy and media regulation.\n\nThe Classical view follows the concepts in sequence. The Real-World view sets tasks, like evaluating how a platform's recommendation design could amplify rumours during a crisis and what mitigations are realistic.\n\nLearners often treat platforms as neutral channels. Adaptive quizzes challenge that, link you to refreshers and explain each answer with clear reasoning.",
+  "tags": [
+    "new media",
+    "social media",
+    "digital culture",
+    "media studies",
+    "misinformation",
+    "attention economy",
+    "algorithms",
+    "communication",
+    "platform studies",
+    "undergraduate"
+  ],
+  "aliases": [
+    "new media and society",
+    "digital media studies",
+    "media and society",
+    "social media studies"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nodaxa.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#74ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nodaxa.app",
+    "appleId": "6846548087"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nodaxa.app"
+  },
+  "developer": "EqualInformation"
+}

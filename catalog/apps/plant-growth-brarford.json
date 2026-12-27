@@ -1,0 +1,46 @@
+{
+  "slug": "plant-growth-brarford",
+  "name": "Plant Growth: Brarford",
+  "subtitle": "How plants grow",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study germination, hormones, photosynthesis, light responses, water relations and organ development.",
+  "longDescription": "Plant growth and development covers how plants form and respond to their surroundings. Topics include seed germination, auxin and other hormones, cell expansion, meristems, photoperiod and phototropism, water and nutrient transport, flowering control, dormancy and stress responses.\n\nClassical view moves from seed to mature plant. Real-World view gives horticultural problems, such as diagnosing leggy seedlings under poor light.\n\nHormone effects are easy to swap. Adaptive questions test cause and response, and explanations trace each signal through to the growth outcome.",
+  "tags": [
+    "plant growth",
+    "plant physiology",
+    "plant hormones",
+    "photosynthesis",
+    "germination",
+    "photoperiod",
+    "botany",
+    "horticulture",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Plant Physiology",
+    "Plant Development",
+    "Botany of Growth"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-brarford.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce7a30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.brarford.app",
+    "appleId": "6846542294"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.brarford.app"
+  },
+  "developer": "EqualInformation"
+}

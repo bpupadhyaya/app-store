@@ -1,0 +1,48 @@
+{
+  "slug": "occupational-biomech-kespire",
+  "name": "Occupational Biomech: Kespire",
+  "subtitle": "Lifting limits and posture",
+  "categories": [
+    "biomedical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how work affects the body. Lifting limits, posture and more.",
+  "longDescription": "Learn how work affects the body.\n\nTopics include lifting limits, posture and repetitive strain, with workstation design as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in occupational biomechanics. A slip on lifting limits returns as targeted practice, and you can read a complete explanation for every occupational biomechanics item in either the Classical or the Real-World view, including posture. A graduate introduction to occupational biomechanics that adapts to what you answer, with step-by-step explanations after every item.",
+  "tags": [
+    "occupational biomechanics",
+    "occupational",
+    "biomechanics",
+    "lifting limits",
+    "posture",
+    "repetitive strain",
+    "workstation design",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Occupational Biomechanics",
+    "Occupational Biomechanics course",
+    "Occupational Biomechanics study",
+    "Occupational Biomechanics lessons",
+    "Occupational Biomech"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kespire.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#303fce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kespire.app",
+    "appleId": "6846574882"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kespire.app"
+  },
+  "developer": "EqualInformation"
+}

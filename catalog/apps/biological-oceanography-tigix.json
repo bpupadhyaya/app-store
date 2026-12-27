@@ -1,0 +1,46 @@
+{
+  "slug": "biological-oceanography-tigix",
+  "name": "Biological Oceanography: Tigix",
+  "subtitle": "Life in the sea",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study plankton, primary production, food webs, nutrient cycles, marine habitats and ocean ecosystems.",
+  "longDescription": "Biological oceanography is the study of marine life and its interaction with the physical sea. Topics include phytoplankton and photosynthesis, zooplankton, food webs, nutrient limitation, upwelling, coral reef and deep-sea ecosystems, fisheries, the biological carbon pump and ocean acidification.\n\nClassical view runs from the ocean environment to organisms to ecosystem function. Real-World view presents cases such as explaining why a coastal fishery collapsed after a change in upwelling strength.\n\nAdaptive quizzes expose confusion between production and biomass or between nutrients and light limits. Remediation revisits the process involved, and explanations follow energy and nutrients through the food web.",
+  "tags": [
+    "biological oceanography",
+    "marine biology",
+    "plankton",
+    "primary production",
+    "food webs",
+    "coral reefs",
+    "upwelling",
+    "ocean ecosystems",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Marine Ecology",
+    "Ocean Biology",
+    "Biological Marine Science"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tigix.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3071ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tigix.app",
+    "appleId": "6846560793"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tigix.app"
+  },
+  "developer": "EqualInformation"
+}

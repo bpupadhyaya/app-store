@@ -1,0 +1,47 @@
+{
+  "slug": "climate-change-freamwyn",
+  "name": "Climate Change: Freamwyn",
+  "subtitle": "Science of climate change",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Understand greenhouse physics, carbon cycles, climate models, evidence, impacts and mitigation solutions.",
+  "longDescription": "Climate change science explains why the planet is warming. You study radiative forcing, the greenhouse effect, carbon and water cycles, feedbacks, paleoclimate records, climate models, sea-level rise and mitigation options.\n\nClassical view follows physical science before impacts. Real-World view might ask you to compare emissions scenarios and estimate what each means for coastal flooding in a harbour city.\n\nWeather and climate get confused, as do stocks and flows of carbon. Adaptive quizzes flag these and explain every answer.",
+  "tags": [
+    "climate change",
+    "global warming",
+    "greenhouse effect",
+    "carbon cycle",
+    "climate models",
+    "sea level",
+    "mitigation",
+    "earth science",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Climate Change",
+    "Climate Science",
+    "Global Warming Science",
+    "Earth Climate System"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-freamwyn.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce7130",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.freamwyn.app",
+    "appleId": "6846552267"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.freamwyn.app"
+  },
+  "developer": "EqualInformation"
+}

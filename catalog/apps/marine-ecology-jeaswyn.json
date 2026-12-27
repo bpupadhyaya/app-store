@@ -1,0 +1,46 @@
+{
+  "slug": "marine-ecology-jeaswyn",
+  "name": "Marine Ecology: Jeaswyn",
+  "subtitle": "Marine Ecology",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise food webs, productivity, tides, reefs, fisheries and marine ecosystem dynamics with quizzes.",
+  "longDescription": "Marine ecology studies life in the ocean and its coasts. Learners analyse plankton and primary production, food webs, rocky shores, coral reefs, estuaries, population dynamics, fisheries and the effects of warming and acidification.\n\nSwitch to Real-World view for practice-style tasks, for example a coastal survey where you explain why a kelp forest shifted to urchin barren.\n\nPractice adjusts to you: questions get harder as you succeed and loop back when you miss, which helps with ignoring top-down effects when explaining a food-web change.",
+  "tags": [
+    "marine ecology",
+    "oceanography",
+    "food webs",
+    "coral reefs",
+    "plankton",
+    "fisheries",
+    "estuaries",
+    "ocean acidification",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Ocean Ecology",
+    "Marine Biology Ecology",
+    "Coastal Ecology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-jeaswyn.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30a4",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.jeaswyn.app",
+    "appleId": "6846544200"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.jeaswyn.app"
+  },
+  "developer": "EqualInformation"
+}

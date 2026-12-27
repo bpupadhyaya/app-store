@@ -1,0 +1,46 @@
+{
+  "slug": "computational-bioe-foaglen",
+  "name": "Computational BioE: Foaglen",
+  "subtitle": "Modelling living systems",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Build and simulate models of cells and tissues, from kinetics and gene networks to parameter fitting and prediction.",
+  "longDescription": "Computational bioengineering uses models to understand and design biological systems. Topics include differential-equation models of reaction kinetics, gene regulatory networks, stochastic simulation, parameter estimation, sensitivity analysis, biomechanics, flux balance analysis and image-based modelling.\n\nClassical view develops methods before applications. Real-World view gives design questions, such as predicting how changing a promoter's strength alters protein output in a synthetic circuit.\n\nUnit mismatches and misread steady states trip up many learners. The adaptive engine targets those gaps, sends you back to the modelling step involved, and explains each equation alongside its biological meaning.",
+  "tags": [
+    "computational bioengineering",
+    "systems biology",
+    "biomedical modeling",
+    "simulation",
+    "kinetics",
+    "gene networks",
+    "bioinformatics",
+    "numerical methods",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Computational Biology Engineering",
+    "Biological Systems Modeling",
+    "Bioengineering Modeling"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-foaglen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce79",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.foaglen.app",
+    "appleId": "6846551436"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.foaglen.app"
+  },
+  "developer": "EqualInformation"
+}

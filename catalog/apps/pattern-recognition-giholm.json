@@ -1,0 +1,48 @@
+{
+  "slug": "pattern-recognition-giholm",
+  "name": "Pattern Recognition: Giholm",
+  "subtitle": "Classifiers",
+  "categories": [
+    "artificial-intelligence",
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how machines recognise patterns. Classifiers, feature extraction and more.",
+  "longDescription": "Learn how machines recognise patterns.\n\nYou will meet classifiers, feature extraction, clustering and neural networks as short lessons followed by checks, so gaps show up before they grow.\n\nTwo views, one subject: Classical for ordered study of pattern recognition, Real-World for applied problems on classifiers. Quizzes adapt to your results on feature extraction, and each explanation opens in full so you can follow the reasoning.",
+  "tags": [
+    "pattern recognition",
+    "pattern",
+    "recognition",
+    "classifiers",
+    "feature extraction",
+    "clustering",
+    "neural networks",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Pattern Recognition",
+    "Pattern Recognition course",
+    "Pattern Recognition study",
+    "Pattern Recognition lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-giholm.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6bd826",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.giholm.app",
+    "appleId": "6846574716"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.giholm.app"
+  },
+  "developer": "EqualInformation"
+}

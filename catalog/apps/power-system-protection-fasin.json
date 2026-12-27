@@ -1,0 +1,48 @@
+{
+  "slug": "power-system-protection-fasin",
+  "name": "Power System Protection: Fasin",
+  "subtitle": "Relays and fault detection",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how grids detect and isolate faults. Relays, fault detection and more.",
+  "longDescription": "Learn how grids detect and isolate faults.\n\nEach unit starts from a concrete problem about relays, then widens to fault detection, coordination and transformers.\n\nClassical view gives a structured path through power system protection. Real-World view poses realistic problems, weakest topics first, perhaps relays before fault detection. Quizzes and explanations adjust to what you already know about power system protection. This is a graduate subject app for power system protection: lessons, practice and quizzes with full explanations, in the Classical and Real-World views.",
+  "tags": [
+    "power system protection",
+    "power",
+    "system",
+    "protection",
+    "relays",
+    "fault detection",
+    "coordination",
+    "transformers",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Power System Protection",
+    "Power System Protection course",
+    "Power System Protection study",
+    "Power System Protection lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fasin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d8267a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fasin.app",
+    "appleId": "6846575334"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fasin.app"
+  },
+  "developer": "EqualInformation"
+}

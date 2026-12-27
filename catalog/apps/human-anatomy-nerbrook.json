@@ -1,0 +1,46 @@
+{
+  "slug": "human-anatomy-nerbrook",
+  "name": "Human Anatomy: Nerbrook",
+  "subtitle": "Structure of the body",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn bones, muscles, organ systems, regions and anatomical terms through labelled, system-by-system practice.",
+  "longDescription": "Human anatomy covers the structure of the body from tissues to organ systems. You learn anatomical position and directional terms, the skeleton and joints, major muscles and their actions, the nervous, cardiovascular, respiratory, digestive, urinary and reproductive systems, and surface landmarks.\n\nClassical view follows the body system by system in a standard order. Real-World view uses applied cases, such as working out which structures lie behind a described injury site and what function could be affected.\n\nAdaptive quizzes catch left-right and proximal-distal mix-ups and similar-sounding terms. Remediation revisits the region or system involved, and explanations link structure to function.",
+  "tags": [
+    "human anatomy",
+    "anatomy",
+    "skeleton",
+    "muscles",
+    "organ systems",
+    "anatomical terminology",
+    "physiology",
+    "body structure",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Anatomy",
+    "Gross Anatomy",
+    "Structure of the Human Body"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nerbrook.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce6430",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nerbrook.app",
+    "appleId": "6846560108"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nerbrook.app"
+  },
+  "developer": "EqualInformation"
+}

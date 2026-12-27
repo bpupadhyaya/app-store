@@ -1,0 +1,47 @@
+{
+  "slug": "multilevel-modeling-jurdell",
+  "name": "Multilevel Modeling: Jurdell",
+  "subtitle": "Nested data and random effects",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to analyse data where people sit inside groups. Nested data, random effects and more.",
+  "longDescription": "Learn to analyse data where people sit inside groups. Fit random-effects and growth models, interpret intraclass correlation and read model output with care.\n\nWork through nested data, random effects, intraclass correlation and growth curves, checking yourself with quizzes after every block.\n\nLearn Multilevel modeling in Classical order, or tackle it through Real-World problems that put nested data and random effects to work. Frequent quizzes tune the next Multilevel modeling lesson to you, and explanations accompany every answer.",
+  "tags": [
+    "multilevel modeling",
+    "multilevel",
+    "modeling",
+    "nested data",
+    "random effects",
+    "intraclass correlation",
+    "growth curves",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Multilevel Modeling",
+    "Multilevel Modeling course",
+    "Multilevel Modeling study",
+    "Multilevel Modeling lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-jurdell.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5cce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.jurdell.app",
+    "appleId": "6846579363"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.jurdell.app"
+  },
+  "developer": "EqualInformation"
+}

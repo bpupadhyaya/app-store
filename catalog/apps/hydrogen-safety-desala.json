@@ -1,0 +1,47 @@
+{
+  "slug": "hydrogen-safety-desala",
+  "name": "Hydrogen Safety: Desala",
+  "subtitle": "Leak detection",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to handle hydrogen hazards before they become incidents. Leak detection, ignition sources and more.",
+  "longDescription": "Learn to handle hydrogen hazards before they become incidents.\n\nEach unit starts from a concrete problem about leak detection, then widens to ignition sources, codes and risk assessment.\n\nClassical view gives a structured path through hydrogen safety. Real-World view poses realistic problems, weakest topics first, perhaps leak detection before ignition sources. Quizzes and explanations adjust to what you already know about hydrogen safety.",
+  "tags": [
+    "hydrogen safety",
+    "hydrogen",
+    "safety",
+    "leak detection",
+    "ignition sources",
+    "codes",
+    "risk assessment",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Hydrogen Safety",
+    "Hydrogen Safety course",
+    "Hydrogen Safety study",
+    "Hydrogen Safety lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-desala.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#bc26d8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.desala.app",
+    "appleId": "6846597874"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.desala.app"
+  },
+  "developer": "EqualInformation"
+}

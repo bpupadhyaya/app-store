@@ -1,0 +1,47 @@
+{
+  "slug": "aquatic-ecology-roatspire",
+  "name": "Aquatic Ecology: Roatspire",
+  "subtitle": "Life in lakes, rivers, seas",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise food webs, nutrient cycles, dissolved oxygen, plankton and eutrophication in lakes, rivers and seas.",
+  "longDescription": "Aquatic ecology studies life in water. Learners meet light and temperature layers, dissolved oxygen, nutrient cycles, plankton, food webs, eutrophication, wetlands and fisheries.\n\nClassical view follows habitats in order, from ponds and streams to oceans. Real-World view gives tasks like diagnosing the cause of an algal bloom in a reservoir.\n\nNutrient limits and oxygen dynamics get tangled; quizzes target them and link review. Explanations show cause chains from nutrients to fish kills.",
+  "tags": [
+    "aquatic ecology",
+    "limnology",
+    "plankton",
+    "eutrophication",
+    "food webs",
+    "freshwater",
+    "marine ecology",
+    "wetlands",
+    "ecology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "freshwater ecology",
+    "aquatic biology",
+    "limnology and oceanography"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-roatspire.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#305ace",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.roatspire.app",
+    "appleId": "6846544783"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.roatspire.app"
+  },
+  "developer": "EqualInformation"
+}

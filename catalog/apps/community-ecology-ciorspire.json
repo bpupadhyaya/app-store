@@ -1,0 +1,47 @@
+{
+  "slug": "community-ecology-ciorspire",
+  "name": "Community Ecology: Ciorspire",
+  "subtitle": "Who Lives Together and Why",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise competition, predation, niche theory, food webs and diversity patterns in ecological communities.",
+  "longDescription": "Community ecology studies assemblages of species living together. Learners cover niches and competition, predation and food webs, trophic cascades, succession, species diversity indices, island biogeography, keystone species and stability.\n\nClassical view follows textbook order, from populations and interactions, then food webs, then diversity and assembly. Real-World view poses applied problems from practice; you analyse a species-abundance dataset and compare Shannon diversity between two habitats.\n\nSince mixing competition with predation outcomes, calculating diversity indices incorrectly, and assuming communities are static are common sticking points, the app tests often, steers you to targeted review on weak spots, and explains every answer step by step.",
+  "tags": [
+    "community ecology",
+    "ecology",
+    "niche",
+    "competition",
+    "food webs",
+    "diversity",
+    "keystone species",
+    "succession",
+    "island biogeography",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Ecological Communities",
+    "Community Dynamics",
+    "Ecology of Communities"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ciorspire.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#72ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ciorspire.app",
+    "appleId": "6846545349"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ciorspire.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "differential-topology-segino",
+  "name": "Differential Topology: Segino",
+  "subtitle": "Manifolds and transversality",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study smooth manifolds and the maps between them. Manifolds, transversality and more.",
+  "longDescription": "Study smooth manifolds and the maps between them. Work with transversality, Morse theory and cobordism through concrete examples.\n\nThe syllabus-style path runs from manifolds through transversality to Morse theory, finishing with cobordism.\n\nBoth views of differential topology are adaptive. Do well on manifolds and the app moves on; struggle with transversality and it builds a short remedial path with worked explanations before you continue.",
+  "tags": [
+    "differential topology",
+    "differential",
+    "topology",
+    "manifolds",
+    "transversality",
+    "morse theory",
+    "cobordism",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Differential Topology",
+    "Differential Topology course",
+    "Differential Topology study",
+    "Differential Topology lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-segino.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8ad826",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.segino.app",
+    "appleId": "6846578015"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.segino.app"
+  },
+  "developer": "EqualInformation"
+}

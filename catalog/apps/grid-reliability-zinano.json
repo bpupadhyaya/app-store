@@ -1,0 +1,50 @@
+{
+  "slug": "grid-reliability-zinano",
+  "name": "Grid Reliability: Zinano",
+  "subtitle": "Outage statistics",
+  "categories": [
+    "electrical-engineering",
+    "engineering-practice",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to put numbers on how often the lights stay on, from component failure rates to system adequacy indices. Outage statistics, adequacy assessment and more.",
+  "longDescription": "Learn to put numbers on how often the lights stay on, from component failure rates to system adequacy indices. Build outage models, compute loss-of-load measures and compare redundancy options so you can defend a reliability target for a grid or feeder.\n\nExpect questions on outage statistics and adequacy assessment early, then harder mixed problems that pull in failure rates and redundancy planning.\n\nIn Classical view power system reliability follows a standard teaching sequence; in Real-World view the same skills appear as practical jobs, starting where you are weakest, such as outage statistics. Every answer on adequacy assessment comes with a full explanation.",
+  "tags": [
+    "power system reliability",
+    "power",
+    "system",
+    "reliability",
+    "outage statistics",
+    "adequacy assessment",
+    "failure rates",
+    "redundancy planning",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Power System Reliability",
+    "Power System Reliability course",
+    "Power System Reliability study",
+    "Power System Reliability lessons",
+    "Grid Reliability"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zinano.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce5e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zinano.app",
+    "appleId": "6846598254"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zinano.app"
+  },
+  "developer": "EqualInformation"
+}

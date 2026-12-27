@@ -1,0 +1,46 @@
+{
+  "slug": "global-env-politics-limvane",
+  "name": "Global Env Politics: Limvane",
+  "subtitle": "Politics of the planet",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study climate treaties, resource conflict, environmental justice and how states and groups bargain over the planet.",
+  "longDescription": "Global Environmental Politics explores how the world governs shared ecosystems. Topics include the tragedy of the commons, climate negotiations and treaties, the North-South divide, environmental justice, trade and the environment, transnational advocacy, carbon markets, and enforcement problems.\n\nClassical view moves from concepts like collective action to major regimes in sequence. Real-World view could place you on a delegation weighing a binding emissions target against domestic job losses and asking what concessions are credible.\n\nCommon stumbling blocks are mixing up regime types and ignoring free-rider logic. Adaptive quizzes check these ideas repeatedly, and explanations trace how incentives lead states to cooperate or defect.",
+  "tags": [
+    "environmental politics",
+    "climate policy",
+    "international relations",
+    "commons",
+    "sustainability",
+    "environmental justice",
+    "treaties",
+    "global governance",
+    "undergraduate"
+  ],
+  "aliases": [
+    "International Environmental Politics",
+    "Environmental Governance",
+    "Global Climate Politics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-limvane.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce6a30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.limvane.app",
+    "appleId": "6846566035"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.limvane.app"
+  },
+  "developer": "EqualInformation"
+}

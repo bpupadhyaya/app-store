@@ -1,0 +1,46 @@
+{
+  "slug": "criminal-law-procedure-luru",
+  "name": "Criminal Law Procedure: Luru",
+  "subtitle": "Criminal Law and Procedure",
+  "categories": [
+    "law-policy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise elements of crimes, defences, arrest, search, trial rights and plea bargaining with quizzes.",
+  "longDescription": "This subject covers what makes conduct criminal and how cases are processed. Learners study actus reus and mens rea, homicide and property offences, defences, arrest and search rules, interrogation, bail, trial rights and sentencing.\n\nTwo ways in: Classical lays topics out in the order a lecture sequence would, while Real-World drops you into situations like a fact pattern where you decide which offence is charged and whether evidence was obtained lawfully.\n\nA common snag is blending the substantive offence with the procedural question of how it is prosecuted.",
+  "tags": [
+    "criminal law",
+    "criminal procedure",
+    "mens rea",
+    "actus reus",
+    "defences",
+    "search and seizure",
+    "trial rights",
+    "sentencing",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Criminal Procedure",
+    "Criminal Justice Law",
+    "Law of Crimes"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-luru.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7430ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.luru.app",
+    "appleId": "6846559245"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.luru.app"
+  },
+  "developer": "EqualInformation"
+}

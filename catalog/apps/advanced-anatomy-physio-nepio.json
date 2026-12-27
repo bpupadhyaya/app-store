@@ -1,0 +1,46 @@
+{
+  "slug": "advanced-anatomy-physio-nepio",
+  "name": "Advanced Anatomy Physio: Nepio",
+  "subtitle": "Body systems in depth",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Trace feedback loops across heart, lung, kidney and hormonal systems and explain how the body keeps blood pressure, pH and fluid in balance.",
+  "longDescription": "Advanced Human Anatomy and Physiology goes deeper into body systems. You study cardiovascular, respiratory, renal, endocrine and nervous function, feedback and homeostasis, acid-base balance, and integration across systems.\n\nClassical view follows system by system. Real-World view might ask you to explain how the body responds to blood loss.\n\nFeedback loops confuse learners, so quizzes trace them. Remediation revisits one loop at a time, and explanations follow each step.",
+  "tags": [
+    "anatomy",
+    "physiology",
+    "human body",
+    "homeostasis",
+    "cardiovascular",
+    "renal",
+    "endocrine",
+    "health science",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Human Anatomy and Physiology II",
+    "Advanced Physiology",
+    "A&P II"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nepio.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6ace30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nepio.app",
+    "appleId": "6846545285"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nepio.app"
+  },
+  "developer": "EqualInformation"
+}

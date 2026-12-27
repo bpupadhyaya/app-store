@@ -1,0 +1,47 @@
+{
+  "slug": "nonlinear-optimization-kelol",
+  "name": "Nonlinear Optimization: Kelol",
+  "subtitle": "Constraints",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to optimise with curved objectives and constraints. Constraints, penalty methods and more.",
+  "longDescription": "Learn to optimise with curved objectives and constraints.\n\nExpect questions on constraints and penalty methods early, then harder mixed problems that pull in duality and convergence.\n\nIn Classical view nonlinear optimization follows a standard teaching sequence; in Real-World view the same skills appear as practical jobs, starting where you are weakest, such as constraints. Every answer on penalty methods comes with a full explanation. A graduate introduction to nonlinear optimization that adapts to what you answer, with step-by-step explanations after every item.",
+  "tags": [
+    "nonlinear optimization",
+    "nonlinear",
+    "optimization",
+    "constraints",
+    "penalty methods",
+    "duality",
+    "convergence",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Nonlinear Optimization",
+    "Nonlinear Optimization course",
+    "Nonlinear Optimization study",
+    "Nonlinear Optimization lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kelol.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3066",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kelol.app",
+    "appleId": "6846574329"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kelol.app"
+  },
+  "developer": "EqualInformation"
+}

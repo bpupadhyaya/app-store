@@ -1,0 +1,47 @@
+{
+  "slug": "food-product-design-glomford",
+  "name": "Food Product Design: Glomford",
+  "subtitle": "Designing food products",
+  "categories": [
+    "agriculture-food",
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Develop foods from concept to shelf: formulation, processing, sensory testing, safety and shelf life.",
+  "longDescription": "Food product design turns ideas into marketable foods. Learners practise formulation and ingredient functions, processing methods, sensory evaluation, shelf-life testing, preservation, packaging, nutrition labelling, food safety and HACCP, costing, scale-up and consumer research.\n\nFor example, you reformulate a snack to cut sugar by a quarter and check texture, taste and shelf life.\n\nIngredient functions interact, so changing one ingredient shifts texture, water activity and safety all at once.",
+  "tags": [
+    "food product design",
+    "food science",
+    "formulation",
+    "sensory evaluation",
+    "shelf life",
+    "haccp",
+    "food safety",
+    "product development",
+    "undergraduate"
+  ],
+  "aliases": [
+    "food product development",
+    "food technology",
+    "food formulation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-glomford.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30a4",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.glomford.app",
+    "appleId": "6846541181"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.glomford.app"
+  },
+  "developer": "EqualInformation"
+}
