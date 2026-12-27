@@ -1,0 +1,48 @@
+{
+  "slug": "infection-therapy-stewardox",
+  "name": "Infection Therapy: Stewardox",
+  "subtitle": "Treating infections wisely",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise choosing antibiotics, dosing, spectrum, resistance and stewardship for common infections.",
+  "longDescription": "Infection therapy teaches how to match drug to bug and patient. Learners cover antibacterial classes, antifungal and antiviral agents, empiric versus targeted therapy, pharmacokinetics for antimicrobials, resistance mechanisms, culture results, and treatment of pneumonia, urinary and skin infections.\n\nClassical view works through drug classes and organisms in order. Real-World view offers cases, such as selecting and adjusting therapy for a patient with kidney impairment and a urinary infection.\n\nAdaptive quizzes catch confusion on spectrum, allergies and renal dosing, then link review. Explanations justify each choice step by step and highlight stewardship reasons for stopping or narrowing treatment.",
+  "tags": [
+    "infectious disease",
+    "antibiotics",
+    "antimicrobial stewardship",
+    "pharmacotherapy",
+    "resistance",
+    "antifungals",
+    "antivirals",
+    "dosing",
+    "pharmacology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "antimicrobial therapy",
+    "infectious disease pharmacotherapy",
+    "antibiotic therapy",
+    "anti-infective pharmacology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pharm-pharmacotherapy-infectious.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3045",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pharm-pharmacotherapy-infectious.app",
+    "appleId": "6843524047"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pharm-pharmacotherapy-infectious.app"
+  },
+  "developer": "EqualInformation"
+}

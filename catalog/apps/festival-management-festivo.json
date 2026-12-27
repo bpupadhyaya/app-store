@@ -1,0 +1,47 @@
+{
+  "slug": "festival-management-festivo",
+  "name": "Festival Management: Festivo",
+  "subtitle": "Festival Management study",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn programming alongside vendors; adaptive questions in Festival Management find your weak spots and revisit them.",
+  "longDescription": "Made for undergraduate-level students, this app covers programming, vendors, permits and ticketing.\n\nLessons on programming and vendors are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on permits turns into something you can learn from.\n\nTwo ways to study vendors: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to safety and community partnership if that is where you need it.",
+  "tags": [
+    "festival management",
+    "museum and arts management",
+    "programming",
+    "vendors",
+    "permits",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Festival Management course",
+    "Museum and Arts Management Festival Management",
+    "Festival Management for beginners",
+    "Festival Management revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-msm-live-events-arts.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3088ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-msm-live-events-arts.app",
+    "appleId": "6843772419"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-msm-live-events-arts.app"
+  },
+  "developer": "EqualInformation"
+}

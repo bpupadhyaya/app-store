@@ -1,0 +1,47 @@
+{
+  "slug": "ship-propulsion-screwrace",
+  "name": "Ship Propulsion: Screwrace",
+  "subtitle": "Ship Propulsion study",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A study companion for undergraduate-level students: propellers, engines, shaft lines, and quizzes that adapt to what you know.",
+  "longDescription": "Start with propellers. Move on to engines, then matching power and hull. Return to shaft lines once the basics feel steady. That is the rhythm of Ship Propulsion, a practice app for undergraduate-level students.\n\nEvery quiz item on propellers or engines comes with an explanation, and the app notes which ideas you handle well. If efficiency is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving engines. Both views use the same adaptive engine, so your progress on matching power and hull counts either way.",
+  "tags": [
+    "ship propulsion",
+    "naval and marine engineering",
+    "propellers",
+    "engines",
+    "shaft lines",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Ship Propulsion course",
+    "Naval and Marine Engineering Ship Propulsion",
+    "Ship Propulsion for beginners",
+    "Ship Propulsion revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-ship-resistance.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce306f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-ship-resistance.app",
+    "appleId": "6843568441"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-ship-resistance.app"
+  },
+  "developer": "EqualInformation"
+}

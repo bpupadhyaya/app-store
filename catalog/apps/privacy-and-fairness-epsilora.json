@@ -1,0 +1,51 @@
+{
+  "slug": "privacy-and-fairness-epsilora",
+  "name": "Privacy and Fairness: Epsilora",
+  "subtitle": "Graduate: Privacy and Fairness",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Epsilora: study Privacy and Fairness at graduate level through tasks such as auditing a lending model, or in classical syllabus order, with adaptive quizzes.",
+  "longDescription": "What does Epsilora cover? Differential privacy, fairness criteria, trade-offs between privacy and accuracy, and auditing models. All of it is Privacy and Fairness at graduate level.\n\nLearning happens through two views: Classical for a structured, syllabus-style run, and Real-World for scenarios like auditing a lending model.\n\nQuiz results steer the lessons. Anything you miss comes back in a different form, and every answer comes with an explanation you can read at your own pace.\n\nEpsilora is on its way, free at the core with an optional monthly Plus plan for extra features.",
+  "tags": [
+    "privacy and fairness",
+    "privacy and fairness course",
+    "privacy and fairness practice",
+    "privacy and fairness quiz",
+    "statistics and data science",
+    "graduate privacy and fairness",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "differential privacy",
+    "fairness criteria",
+    "auditing models"
+  ],
+  "aliases": [
+    "Privacy and Fairness",
+    "Privacy and Fairness course",
+    "Privacy and Fairness graduate",
+    "graduate Privacy and Fairness",
+    "Privacy and Fairness study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-sds-grad-privacy-fairness.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6225c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-sds-grad-privacy-fairness.app",
+    "appleId": "6842833603"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-sds-grad-privacy-fairness.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "coaching-science-playbooky",
+  "name": "Coaching Science: Playbooky",
+  "subtitle": "Coaching Science study",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn training principles alongside skill acquisition; adaptive questions in Coaching Science find your weak spots and revisit them.",
+  "longDescription": "Made for undergraduate-level students, this app covers training principles, skill acquisition, feedback and planning seasons.\n\nLessons on training principles and skill acquisition are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on feedback turns into something you can learn from.\n\nTwo ways to study skill acquisition: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to training principles if that is where you need it.",
+  "tags": [
+    "coaching science",
+    "sport management",
+    "training principles",
+    "skill acquisition",
+    "feedback",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Coaching Science course",
+    "Sport Management Coaching Science",
+    "Coaching Science for beginners",
+    "Coaching Science revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-spm-sport-coaching.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30c5ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-spm-sport-coaching.app",
+    "appleId": "6843753568"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-spm-sport-coaching.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "neuroimaging-scanlyth",
+  "name": "Neuroimaging: Scanlyth",
+  "subtitle": "FMRI and EEG",
+  "categories": [
+    "psychology",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how brains are imaged. FMRI, EEG and more.",
+  "longDescription": "Learn how brains are imaged.\n\nWork through fMRI, EEG, image analysis and experimental design, checking yourself with quizzes after every block.\n\nLearn Neuroimaging in Classical order, or tackle it through Real-World problems that put fMRI and EEG to work. Frequent quizzes tune the next Neuroimaging lesson to you, and explanations accompany every answer.",
+  "tags": [
+    "neuroimaging",
+    "fmri",
+    "eeg",
+    "image analysis",
+    "experimental design",
+    "graduate course",
+    "adaptive learning",
+    "practice quizzes"
+  ],
+  "aliases": [
+    "Neuroimaging",
+    "Neuroimaging course",
+    "Neuroimaging study",
+    "Neuroimaging lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-psy-grad-neuroimaging-methods.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30be",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-psy-grad-neuroimaging-methods.app",
+    "appleId": "6842832912"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-psy-grad-neuroimaging-methods.app"
+  },
+  "developer": "EqualInformation"
+}

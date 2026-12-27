@@ -1,0 +1,47 @@
+{
+  "slug": "stage-management-promptwyn",
+  "name": "Stage Management: Promptwyn",
+  "subtitle": "Stage Management study",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn calling cues alongside prompt books; adaptive questions in Stage Management find your weak spots and revisit them.",
+  "longDescription": "Made for undergraduate-level students, this app covers calling cues, prompt books, rehearsal logistics and running a show backstage.\n\nLessons on calling cues and prompt books are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on rehearsal logistics turns into something you can learn from.\n\nTwo ways to study prompt books: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to calling cues if that is where you need it.",
+  "tags": [
+    "stage management",
+    "theatre, film and dance",
+    "calling cues",
+    "prompt books",
+    "rehearsal logistics",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Stage Management course",
+    "Theatre, Film and Dance Stage Management",
+    "Stage Management for beginners",
+    "Stage Management revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-tfd-stage-management.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3075",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-tfd-stage-management.app",
+    "appleId": "6843560866"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-tfd-stage-management.app"
+  },
+  "developer": "EqualInformation"
+}

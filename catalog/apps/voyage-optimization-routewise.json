@@ -1,0 +1,48 @@
+{
+  "slug": "voyage-optimization-routewise",
+  "name": "Voyage Optimization: Routewise",
+  "subtitle": "Voyage Optimization · Graduate",
+  "categories": [
+    "mechanical-engineering",
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Build skill in weather routing, then fuel optimisation; short quizzes with detailed explanations steer you to what needs work.",
+  "longDescription": "Struggling with fuel optimisation? Curious about weather routing? Voyage Optimization lets graduate-level students practise both, along with schedules and planning efficient voyages.\n\nAdaptive quizzes pay attention to your mistakes in weather routing, schedules and the rest. Miss a question on weather routing and you will see an explanation, a related example and another try later on.\n\nSwitch between Classical, which follows the standard order from weather routing onward, and Real-World, which sets tasks around planning efficient voyages the way they appear in daily life or work.",
+  "tags": [
+    "voyage optimization",
+    "naval and marine engineering",
+    "weather routing",
+    "fuel optimisation",
+    "schedules",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Voyage Optimization course",
+    "Naval and Marine Engineering Voyage Optimization",
+    "Voyage Optimization for beginners",
+    "Voyage Optimization revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-grad-voyage-optimization.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#73ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-grad-voyage-optimization.app",
+    "appleId": "6843576062"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-grad-voyage-optimization.app"
+  },
+  "developer": "EqualInformation"
+}

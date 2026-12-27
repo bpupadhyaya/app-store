@@ -1,0 +1,47 @@
+{
+  "slug": "stagecraft-flyspace",
+  "name": "Stagecraft: Flyspace",
+  "subtitle": "Stagecraft · Undergraduate",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn scenery construction alongside rigging; adaptive questions in Stagecraft find your weak spots and revisit them.",
+  "longDescription": "Made for undergraduate-level students, this app covers scenery construction, rigging, tools and safety.\n\nLessons on scenery construction and rigging are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on tools turns into something you can learn from.\n\nTwo ways to study rigging: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to working backstage if that is where you need it.",
+  "tags": [
+    "stagecraft",
+    "theatre, film and dance",
+    "scenery construction",
+    "rigging",
+    "tools",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Stagecraft course",
+    "Theatre, Film and Dance Stagecraft",
+    "Stagecraft for beginners",
+    "Stagecraft revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-tfd-stagecraft.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3060",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-tfd-stagecraft.app",
+    "appleId": "6843560816"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-tfd-stagecraft.app"
+  },
+  "developer": "EqualInformation"
+}

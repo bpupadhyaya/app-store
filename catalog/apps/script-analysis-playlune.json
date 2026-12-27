@@ -1,0 +1,48 @@
+{
+  "slug": "script-analysis-playlune",
+  "name": "Script Analysis: Playlune",
+  "subtitle": "Script Analysis study",
+  "categories": [
+    "arts-design",
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Build skill in story structure, then character; short quizzes with detailed explanations steer you to what needs work.",
+  "longDescription": "Struggling with character? Curious about story structure? Script Analysis lets undergraduate-level students practise both, along with subtext and close reading for performance.\n\nAdaptive quizzes pay attention to your mistakes in story structure, subtext and the rest. Miss a question on story structure and you will see an explanation, a related example and another try later on.\n\nSwitch between Classical, which follows the standard order from story structure onward, and Real-World, which sets tasks around close reading for performance the way they appear in daily life or work.",
+  "tags": [
+    "script analysis",
+    "theatre, film and dance",
+    "story structure",
+    "character",
+    "subtext",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Script Analysis course",
+    "Theatre, Film and Dance Script Analysis",
+    "Script Analysis for beginners",
+    "Script Analysis revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-tfd-script-analysis.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7c30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-tfd-script-analysis.app",
+    "appleId": "6843560754"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-tfd-script-analysis.app"
+  },
+  "developer": "EqualInformation"
+}

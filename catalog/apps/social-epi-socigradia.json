@@ -1,0 +1,47 @@
+{
+  "slug": "social-epi-socigradia",
+  "name": "Social Epi: Socigradia",
+  "subtitle": "Social Roots of Health",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Practise analysing how income, race, neighbourhood and policy shape disease patterns. Quizzes explain every answer.",
+  "longDescription": "Social epidemiology studies how social conditions affect population health. Graduate learners meet social determinants, health inequalities, life-course exposures, neighbourhood effects, stress and embodiment, structural racism, multilevel models and policy interventions.\n\nStudy in syllabus sequence with Classical view, moving from concepts of social determinants, then measurement and methods, then interventions. Real-World view instead sets practical cases: you compare mortality across income groups and test whether neighbourhood explains part of the gap.\n\nAdaptive quizzes catch slips such as treating race as a biological risk factor, ignoring selection and reverse causation, and mixing individual and area-level effects, and linked remediation sends you back to exactly the right material before you move on.",
+  "tags": [
+    "social epidemiology",
+    "health inequalities",
+    "social determinants of health",
+    "public health",
+    "epidemiology",
+    "life course",
+    "neighbourhood",
+    "structural racism",
+    "multilevel",
+    "graduate"
+  ],
+  "aliases": [
+    "Social Determinants of Health",
+    "Health Disparities",
+    "Epidemiology of Inequality"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pubh-grad-social-epidemiology.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce305a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pubh-grad-social-epidemiology.app",
+    "appleId": "6843520690"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pubh-grad-social-epidemiology.app"
+  },
+  "developer": "EqualInformation"
+}

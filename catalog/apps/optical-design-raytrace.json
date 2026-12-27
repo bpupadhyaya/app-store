@@ -1,0 +1,51 @@
+{
+  "slug": "optical-design-raytrace",
+  "name": "Optical Design: Raytrace",
+  "subtitle": "Graduate: Optical Design",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Raytrace: study Optical Design at graduate level through tasks such as tracing a lens system, or in classical syllabus order, with adaptive quizzes.",
+  "longDescription": "Raytrace teaches Optical Design at graduate level. The material covers designing optical systems, ray tracing, aberrations, lenses and mirrors, and optimisation.\n\nClassical view walks through Optical Design in textbook order. Real-World view turns the same material into situations such as tracing a lens system.\n\nShort adaptive quizzes check each idea, and every answer, right or wrong, is followed by a full explanation. When optimisation proves tricky, more practice on it comes back until it is secure.\n\nRaytrace is coming soon. The core will be free to use, with an optional monthly Plus subscription adding more.",
+  "tags": [
+    "optical design",
+    "optical design course",
+    "optical design practice",
+    "optical design quiz",
+    "specialty engineering",
+    "graduate optical design",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "designing optical systems",
+    "ray tracing",
+    "aberrations"
+  ],
+  "aliases": [
+    "Optical Design",
+    "Optical Design course",
+    "Optical Design graduate",
+    "graduate Optical Design",
+    "Optical Design study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-spec-grad-optical-system-design.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9425c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-spec-grad-optical-system-design.app",
+    "appleId": "6843570720"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-spec-grad-optical-system-design.app"
+  },
+  "developer": "EqualInformation"
+}

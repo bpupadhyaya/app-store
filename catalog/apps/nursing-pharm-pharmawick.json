@@ -1,0 +1,47 @@
+{
+  "slug": "nursing-pharm-pharmawick",
+  "name": "Nursing Pharm: Pharmawick",
+  "subtitle": "Drug classes and dosing",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn medication knowledge for safe nursing. Drug classes, dosing and more.",
+  "longDescription": "Learn medication knowledge for safe nursing.\n\nPractice sets move through drug classes, dosing, interactions and safe administration, each ending with a worked explanation of why the right answer is right and where the wrong ones go astray.\n\nSwitch between the Classical view, which follows a textbook order through nursing Pharm, and the Real-World view, which frames drug classes as tasks you would meet in practice. Adaptive quizzes notice what you miss in dosing and steer you back to it.",
+  "tags": [
+    "nursing pharm",
+    "nursing",
+    "pharm",
+    "drug classes",
+    "dosing",
+    "interactions",
+    "safe administration",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Nursing Pharm",
+    "Nursing Pharm course",
+    "Nursing Pharm study",
+    "Nursing Pharm lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nur-nursing-pharmacology.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8ed826",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nur-nursing-pharmacology.app",
+    "appleId": "6843519693"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nur-nursing-pharmacology.app"
+  },
+  "developer": "EqualInformation"
+}

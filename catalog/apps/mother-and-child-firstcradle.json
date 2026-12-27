@@ -1,0 +1,46 @@
+{
+  "slug": "mother-and-child-firstcradle",
+  "name": "Mother and Child: Firstcradle",
+  "subtitle": "Birth and early childhood",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn maternal and child health: antenatal care, nutrition, immunisation, growth and key indicators.",
+  "longDescription": "Maternal and child health is about the wellbeing of mothers, infants and children. Learners study antenatal and postnatal care, safe delivery, breastfeeding and complementary feeding, growth monitoring, immunisation schedules, maternal mortality ratios, infant mortality and the main causes of child deaths.\n\nA typical scenario: a clinic reports a rise in low birth weight and you identify likely causes and an outreach plan.\n\nLearners confuse rates with counts and mix up neonatal, infant and under-five mortality definitions.",
+  "tags": [
+    "maternal and child health",
+    "maternal mortality",
+    "infant mortality",
+    "immunisation",
+    "breastfeeding",
+    "antenatal care",
+    "public health",
+    "global health",
+    "undergraduate"
+  ],
+  "aliases": [
+    "mch",
+    "maternal health",
+    "child health"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pubh-maternal-child-health.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30a4",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pubh-maternal-child-health.app",
+    "appleId": "6843521773"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pubh-maternal-child-health.app"
+  },
+  "developer": "EqualInformation"
+}

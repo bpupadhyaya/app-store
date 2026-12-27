@@ -1,0 +1,51 @@
+{
+  "slug": "optical-engineering-lensforge",
+  "name": "Optical Engineering: Lensforge",
+  "subtitle": "Optical Engineering",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Lensforge: study Optical Engineering at undergraduate level through tasks such as designing an imaging system, or in classical syllabus order, with adaptive.",
+  "longDescription": "A typical task: designing an imaging system. That is the sort of problem Lensforge builds Optical Engineering skills with, at undergraduate level.\n\nAlongside it, the Classical view gives a textbook-ordered path through optical engineering: lenses, interferometry, detectors, lasers, and fibres.\n\nAdaptive quizzes return to fibres and other weak spots until they are secure, and explanations after every answer show the steps.\n\nLensforge is coming soon. The core will be free to use, with an optional monthly Plus subscription adding more.",
+  "tags": [
+    "optical engineering",
+    "optical engineering course",
+    "optical engineering practice",
+    "optical engineering quiz",
+    "specialty engineering",
+    "undergraduate optical engineering",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "lenses",
+    "interferometry",
+    "detectors"
+  ],
+  "aliases": [
+    "Optical Engineering",
+    "Optical Engineering course",
+    "Optical Engineering undergraduate",
+    "undergraduate Optical Engineering",
+    "Optical Engineering study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-spec-optical-engineering.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c5259f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-spec-optical-engineering.app",
+    "appleId": "6843571119"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-spec-optical-engineering.app"
+  },
+  "developer": "EqualInformation"
+}

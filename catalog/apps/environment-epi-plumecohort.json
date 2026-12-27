@@ -1,0 +1,47 @@
+{
+  "slug": "environment-epi-plumecohort",
+  "name": "Environment Epi: Plumecohort",
+  "subtitle": "Exposure and disease",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Link environmental exposures to health outcomes using study designs. Topics include exposure assessment, cohort and case-control designs, confounding.",
+  "longDescription": "Link environmental exposures to health outcomes using study designs. Topics include exposure assessment, cohort and case-control designs, confounding, dose-response, air and water exposures, spatial analysis and risk assessment.\n\nChoose Classical view and the material takes design and measurement first, then exposures one by one; choose Real-World view and you get tasks such as this one, where you estimate a relative risk for a lung outcome among people near a smelter and test for confounding.\n\nTypical stumbling blocks here are misclassification of exposure, and reading an association as proof of cause; when one shows up, the app routes you to targeted review and explains each answer step by step.",
+  "tags": [
+    "environmental epidemiology",
+    "exposure assessment",
+    "confounding",
+    "cohort study",
+    "dose response",
+    "risk assessment",
+    "public health",
+    "epidemiology",
+    "graduate"
+  ],
+  "aliases": [
+    "environmental health epidemiology",
+    "epidemiology of environmental exposures",
+    "environmental exposure studies",
+    "risk assessment epidemiology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pubh-grad-environmental-epidemiology.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3050ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pubh-grad-environmental-epidemiology.app",
+    "appleId": "6843520308"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pubh-grad-environmental-epidemiology.app"
+  },
+  "developer": "EqualInformation"
+}

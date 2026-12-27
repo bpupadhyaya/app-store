@@ -1,0 +1,47 @@
+{
+  "slug": "ship-stability-buoyline",
+  "name": "Ship Stability: Buoyline",
+  "subtitle": "Ship Stability · Undergraduate",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise buoyancy and metacentric height with adaptive quizzes and full explanations in Ship Stability.",
+  "longDescription": "Ship Stability is a study app for undergraduate-level students. You practise buoyancy, metacentric height and righting arm, with questions that become harder or easier as the app learns where you are strong and where you slip.\n\nIn the Classical view the material follows a familiar syllabus order, so the syllabus order puts buoyancy ahead of damage stability. The Real-World view instead sets problems the way they turn up outside the classroom, such as a task built around metacentric height.\n\nAfter each answer on buoyancy or metacentric height, a full explanation shows why it works. Weak areas such as loading are brought back in later quizzes until they stick.",
+  "tags": [
+    "ship stability",
+    "naval and marine engineering",
+    "buoyancy",
+    "metacentric height",
+    "righting arm",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Ship Stability course",
+    "Naval and Marine Engineering Ship Stability",
+    "Ship Stability for beginners",
+    "Ship Stability revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-hydrostatics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a330ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-hydrostatics.app",
+    "appleId": "6843568366"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-hydrostatics.app"
+  },
+  "developer": "EqualInformation"
+}

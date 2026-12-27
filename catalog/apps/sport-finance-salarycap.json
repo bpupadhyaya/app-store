@@ -1,0 +1,47 @@
+{
+  "slug": "sport-finance-salarycap",
+  "name": "Sport Finance: Salarycap",
+  "subtitle": "Sport Finance · Undergraduate",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A study companion for undergraduate-level students: budgets, revenue streams, facility finance, and quizzes that adapt to what you know.",
+  "longDescription": "Start with budgets. Move on to revenue streams, then budgets. Return to facility finance once the basics feel steady. That is the rhythm of Sport Finance, a practice app for undergraduate-level students.\n\nEvery quiz item on budgets or revenue streams comes with an explanation, and the app notes which ideas you handle well. If ticketing and sponsorship is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving revenue streams. Both views use the same adaptive engine, so your progress on budgets counts either way.",
+  "tags": [
+    "sport finance",
+    "sport management",
+    "budgets",
+    "revenue streams",
+    "facility finance",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Sport Finance course",
+    "Sport Management Sport Finance",
+    "Sport Finance for beginners",
+    "Sport Finance revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-spm-sport-finance.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3097",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-spm-sport-finance.app",
+    "appleId": "6843753637"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-spm-sport-finance.app"
+  },
+  "developer": "EqualInformation"
+}

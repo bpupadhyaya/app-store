@@ -1,0 +1,51 @@
+{
+  "slug": "network-stats-sbmvale",
+  "name": "Network Stats: Sbmvale",
+  "subtitle": "Graduate: Network Stats",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Sbmvale: study Network Stats at graduate level through tasks such as testing a network hypothesis, or in classical syllabus order, with adaptive quizzes.",
+  "longDescription": "Network Stats is the focus of Sbmvale, written at graduate level. Expect practice on statistical analysis of networks, random graph models, community detection, and inference.\n\nThe Real-World view frames the work around tasks such as testing a network hypothesis. The Classical view keeps to the familiar order of a syllabus.\n\nQuizzes adapt as you go, spending time where you are weakest, and each one ends with explanations that show how an answer is reached.\n\nNot yet released: Sbmvale will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "network stats",
+    "network stats course",
+    "network stats practice",
+    "network stats quiz",
+    "statistics and data science",
+    "graduate network stats",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "statistical analysis of networks",
+    "random graph models",
+    "community detection"
+  ],
+  "aliases": [
+    "Network Stats",
+    "Network Stats course",
+    "Network Stats graduate",
+    "graduate Network Stats",
+    "Network Stats study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-sds-grad-network-statistics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c5ab",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-sds-grad-network-statistics.app",
+    "appleId": "6842833969"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-sds-grad-network-statistics.app"
+  },
+  "developer": "EqualInformation"
+}

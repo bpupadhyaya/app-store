@@ -1,0 +1,46 @@
+{
+  "slug": "outbreak-science-contagia",
+  "name": "Outbreak Science: Contagia",
+  "subtitle": "Tracking outbreaks",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Measure incidence, R0, attack rates, transmission, surveillance and control of infectious disease.",
+  "longDescription": "Outbreak science and infectious disease epidemiology study how disease spreads. You use incidence and prevalence, epidemic curves, reproduction numbers, attack rates, case-control and cohort studies, surveillance, contact tracing, vaccination effects and the steps of an outbreak investigation.\n\nClassical view builds from measures to designs to control. Real-World view gives investigation tasks, such as working from a line list to identify a likely source.\n\nRate and ratio mix-ups are common. Quizzes adapt, and explanations show the tables behind each answer.",
+  "tags": [
+    "infectious disease epidemiology",
+    "outbreak investigation",
+    "r0",
+    "incidence",
+    "surveillance",
+    "public health",
+    "contact tracing",
+    "vaccination",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Epidemiology of Infection",
+    "Outbreak Epidemiology",
+    "Communicable Disease Epidemiology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pubh-infectious-disease-epidemiology.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3b30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pubh-infectious-disease-epidemiology.app",
+    "appleId": "6843521520"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pubh-infectious-disease-epidemiology.app"
+  },
+  "developer": "EqualInformation"
+}

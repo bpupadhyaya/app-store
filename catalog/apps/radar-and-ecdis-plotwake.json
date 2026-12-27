@@ -1,0 +1,47 @@
+{
+  "slug": "radar-and-ecdis-plotwake",
+  "name": "Radar and ECDIS: Plotwake",
+  "subtitle": "Radar and ECDIS study",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Radar and ECDIS: work through radar plotting, electronic charts and sensor fusion, with every answer explained step by step.",
+  "longDescription": "What do you actually do in Radar and ECDIS? You work through radar plotting, electronic charts and sensor fusion, one short quiz at a time, and see exactly how each correct answer is reached.\n\nClassical view keeps to textbook sequence, so radar plotting and electronic charts come in their usual places. Real-World view starts from a situation, for example one that needs bridge watchkeeping, and asks what you would do.\n\nQuizzes in Radar and ECDIS adapt: a miss on electronic charts sends you to a short refresher before the next set, and later questions return to radar plotting so it is not forgotten.",
+  "tags": [
+    "radar and ecdis",
+    "naval and marine engineering",
+    "radar plotting",
+    "electronic charts",
+    "sensor fusion",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Radar and ECDIS course",
+    "Naval and Marine Engineering Radar and ECDIS",
+    "Radar and ECDIS for beginners",
+    "Radar and ECDIS revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-radar-ecdis-navigation.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce306d",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-radar-ecdis-navigation.app",
+    "appleId": "6843576596"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-radar-ecdis-navigation.app"
+  },
+  "developer": "EqualInformation"
+}

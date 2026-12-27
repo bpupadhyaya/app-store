@@ -1,0 +1,48 @@
+{
+  "slug": "seamanship-knotward",
+  "name": "Seamanship: Knotward",
+  "subtitle": "Seamanship · Undergraduate",
+  "categories": [
+    "mechanical-engineering",
+    "transport-logistics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Seamanship: work through knots, rigging and anchoring, with every answer explained step by step.",
+  "longDescription": "What do you actually do in Seamanship? You work through knots, rigging and anchoring, one short quiz at a time, and see exactly how each correct answer is reached.\n\nClassical view keeps to textbook sequence, so knots and rigging come in their usual places. Real-World view starts from a situation, for example one that needs watchkeeping, and asks what you would do.\n\nQuizzes in Seamanship adapt: a miss on rigging sends you to a short refresher before the next set, and later questions return to practical seamanship so it is not forgotten.",
+  "tags": [
+    "seamanship",
+    "naval and marine engineering",
+    "knots",
+    "rigging",
+    "anchoring",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Seamanship course",
+    "Naval and Marine Engineering Seamanship",
+    "Seamanship for beginners",
+    "Seamanship revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-seamanship-basics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#307ace",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-seamanship-basics.app",
+    "appleId": "6843576622"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-seamanship-basics.app"
+  },
+  "developer": "EqualInformation"
+}

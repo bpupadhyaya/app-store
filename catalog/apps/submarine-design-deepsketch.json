@@ -1,0 +1,47 @@
+{
+  "slug": "submarine-design-deepsketch",
+  "name": "Submarine Design: Deepsketch",
+  "subtitle": "Submarine Design study",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "From pressure hull layout to stability: structured practice for undergraduate-level students, in a Classical syllabus view or a Real-World view.",
+  "longDescription": "Submarine Design helps undergraduate-level students build confidence in pressure hull layout and trim. Topics also include stability, payload and endurance trade-offs and pressure hull layout.\n\nA placement-style first quiz on trim and stability estimates your starting point. From there the app picks questions that stretch you without overwhelming you, and explains each answer in plain steps, whether it concerns payload and endurance trade-offs or pressure hull layout.\n\nThe Classical view mirrors a standard teaching sequence for pressure hull layout. The Real-World view turns the same material into practical problems, such as applying stability to a realistic situation.",
+  "tags": [
+    "submarine design",
+    "naval and marine engineering",
+    "pressure hull layout",
+    "trim",
+    "stability",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Submarine Design course",
+    "Naval and Marine Engineering Submarine Design",
+    "Submarine Design for beginners",
+    "Submarine Design revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-sub-design-intro.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce6930",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-sub-design-intro.app",
+    "appleId": "6843751892"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-sub-design-intro.app"
+  },
+  "developer": "EqualInformation"
+}

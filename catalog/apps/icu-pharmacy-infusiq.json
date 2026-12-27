@@ -1,0 +1,46 @@
+{
+  "slug": "icu-pharmacy-infusiq",
+  "name": "ICU Pharmacy: Infusiq",
+  "subtitle": "Medicines in intensive care",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study sedation, vasopressors, antimicrobials, dosing and monitoring for critically ill patients.",
+  "longDescription": "ICU Pharmacy covers drug therapy in critical illness. You study sedation and analgesia, vasoactive drugs, antimicrobial stewardship, renal dosing, nutrition, fluids, and monitoring.\n\nClassical view follows drug classes then conditions. Real-World view might ask you to adjust an antibiotic for failing kidneys.\n\nDose adjustment errors are common, so quizzes drill calculations. Remediation revisits them, and explanations show each step.",
+  "tags": [
+    "critical care",
+    "icu",
+    "pharmacy",
+    "pharmacology",
+    "sepsis",
+    "vasopressors",
+    "dosing",
+    "clinical pharmacy",
+    "graduate"
+  ],
+  "aliases": [
+    "Critical Care Pharmacy",
+    "Intensive Care Pharmacotherapy",
+    "ICU Pharmacotherapy"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pharm-grad-critical-care-pharmacy.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30a8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pharm-grad-critical-care-pharmacy.app",
+    "appleId": "6843522776"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pharm-grad-critical-care-pharmacy.app"
+  },
+  "developer": "EqualInformation"
+}

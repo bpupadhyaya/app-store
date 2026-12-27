@@ -1,0 +1,49 @@
+{
+  "slug": "marine-control-helmloop",
+  "name": "Marine Control: Helmloop",
+  "subtitle": "Adaptive Marine Control",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Graduate marine control: feedback loops, stability and autopilots.",
+  "longDescription": "Graduate marine control: feedback loops, stability and autopilots. You tune a loop.\n\nTopics include feedback loops, stability and autopilots. In Marine Control, the Classical view follows the usual teaching order while the Real-World view puts the same ideas into practical situations.\n\nMarine Control tests adapt as you go and send you back to the specific idea you missed, with worked explanations after every question. Marine Control is pitched at the graduate level.",
+  "tags": [
+    "marine control",
+    "naval architecture, marine and ocean engineering",
+    "graduate course",
+    "study guide",
+    "practice quiz",
+    "feedback loops",
+    "stability",
+    "autopilots",
+    "marine control quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Marine Control",
+    "Marine Control course",
+    "Marine Control study app"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-grad-marine-control-systems.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6a2cbe",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-grad-marine-control-systems.app",
+    "appleId": "6843574373"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-grad-marine-control-systems.app"
+  },
+  "developer": "EqualInformation"
+}

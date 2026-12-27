@@ -1,0 +1,50 @@
+{
+  "slug": "marine-cfd-meshwake",
+  "name": "Marine CFD: Meshwake",
+  "subtitle": "Marine CFD practice",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Graduate marine CFD: meshing, turbulence models and hull flows.",
+  "longDescription": "Graduate marine CFD: meshing, turbulence models and hull flows. You choose a mesh strategy.\n\nCoverage runs from meshing through turbulence models to hull flows, in a Classical syllabus view of Marine CFD and a Real-World problem view.\n\nShort adaptive quizzes find what you have not yet mastered in Marine CFD and steer you to the next lesson, and every answer comes with a full explanation. Marine CFD is pitched at the graduate level.",
+  "tags": [
+    "marine cfd",
+    "naval architecture, marine and ocean engineering",
+    "graduate course",
+    "study guide",
+    "practice quiz",
+    "meshing",
+    "turbulence models",
+    "hull flows",
+    "marine cfd quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Marine CFD",
+    "Marine CFD course",
+    "Marine CFD study app",
+    "Naval Architecture, Marine And Ocean Engineering Marine CFD"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-grad-marine-cfd.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#be2c43",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-grad-marine-cfd.app",
+    "appleId": "6843574490"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-grad-marine-cfd.app"
+  },
+  "developer": "EqualInformation"
+}

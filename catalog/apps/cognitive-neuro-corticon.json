@@ -1,0 +1,47 @@
+{
+  "slug": "cognitive-neuro-corticon",
+  "name": "Cognitive Neuro: Corticon",
+  "subtitle": "Neural systems and attention",
+  "categories": [
+    "neuroscience",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study how brain systems support thought. Neural systems, attention and more.",
+  "longDescription": "Study how brain systems support thought.\n\nTopics include neural systems, attention and memory, with language areas as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in cognitive Neuro. A slip on neural systems returns as targeted practice, and you can read a complete explanation for every cognitive Neuro item in either the Classical or the Real-World view, including attention.",
+  "tags": [
+    "cognitive neuro",
+    "cognitive",
+    "neuro",
+    "neural systems",
+    "attention",
+    "memory",
+    "language areas",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Cognitive Neuro",
+    "Cognitive Neuro course",
+    "Cognitive Neuro study",
+    "Cognitive Neuro lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-psy-cognitive-neuroscience.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce5b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-psy-cognitive-neuroscience.app",
+    "appleId": "6842834298"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-psy-cognitive-neuroscience.app"
+  },
+  "developer": "EqualInformation"
+}

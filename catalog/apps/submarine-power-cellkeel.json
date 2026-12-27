@@ -1,0 +1,47 @@
+{
+  "slug": "submarine-power-cellkeel",
+  "name": "Submarine Power: Cellkeel",
+  "subtitle": "Submarine Power study",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A study companion for undergraduate-level students: batteries, diesel-electric and nuclear plants, propulsion and endurance, and quizzes that adapt to what",
+  "longDescription": "Start with batteries. Move on to diesel-electric and nuclear plants, then diesel-electric and nuclear plants. Return to propulsion and endurance once the basics feel steady. That is the rhythm of Submarine Power, a practice app for undergraduate-level students.\n\nEvery quiz item on batteries or diesel-electric and nuclear plants comes with an explanation, and the app notes which ideas you handle well. If batteries is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving diesel-electric and nuclear plants. Both views use the same adaptive engine, so your progress on diesel-electric and nuclear plants counts either way.",
+  "tags": [
+    "submarine power",
+    "naval and marine engineering",
+    "batteries",
+    "diesel-electric and nuclear",
+    "propulsion and endurance",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Submarine Power course",
+    "Naval and Marine Engineering Submarine Power",
+    "Submarine Power for beginners",
+    "Submarine Power revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-sub-power-propulsion.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce4930",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-sub-power-propulsion.app",
+    "appleId": "6843752177"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-sub-power-propulsion.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "medication-safety-errorguard",
+  "name": "Medication Safety: Errorguard",
+  "subtitle": "Preventing medication harm",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Spot medication errors, adverse events, interactions and system-level fixes that keep medicine use safe for patients.",
+  "longDescription": "Medication safety studies how harm from drugs happens and how to prevent it. You cover error types, adverse drug events, high-alert medications, look-alike names, reconciliation, interactions, reporting systems and root cause analysis.\n\nClassical view follows the medication-use process. Real-World view might ask you to review a discharge list and flag duplication and interaction risks.\n\nBlaming individuals instead of systems is common.",
+  "tags": [
+    "medication safety",
+    "adverse drug events",
+    "medication errors",
+    "patient safety",
+    "pharmacy",
+    "drug interactions",
+    "reconciliation",
+    "quality improvement",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Medication Safety",
+    "Patient Medication Safety",
+    "Drug Safety",
+    "Medication Error Prevention"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pharm-medication-safety.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3d30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pharm-medication-safety.app",
+    "appleId": "6843523259"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pharm-medication-safety.app"
+  },
+  "developer": "EqualInformation"
+}

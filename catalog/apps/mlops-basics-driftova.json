@@ -1,0 +1,51 @@
+{
+  "slug": "mlops-basics-driftova",
+  "name": "MLOps Basics: Driftova",
+  "subtitle": "Undergraduate: MLOps Basics",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn MLOps Basics at undergraduate level with adaptive quizzes and explained answers: designing a retraining pipeline.",
+  "longDescription": "Think of tasks such as designing a retraining pipeline. That is the kind of work Driftova uses to make MLOps Basics concrete, at undergraduate level.\n\nBehind it sits a full study path through deploying and monitoring models, pipelines, versioning, drift, and reproducibility. Prefer a conventional route? The Classical view follows the usual syllabus sequence instead.\n\nQuizzes arrive often and adapt: weak spots return with new questions, strong areas move on, and explanations show the reasoning behind every answer.\n\nComing soon, Driftova keeps its core free and offers Plus as an optional monthly subscription.",
+  "tags": [
+    "mlops basics",
+    "mlops basics course",
+    "mlops basics practice",
+    "mlops basics quiz",
+    "statistics and data science",
+    "undergraduate mlops basics",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "deploying and monitoring models",
+    "pipelines",
+    "versioning"
+  ],
+  "aliases": [
+    "MLOps Basics",
+    "MLOps Basics course",
+    "MLOps Basics undergraduate",
+    "undergraduate MLOps Basics",
+    "MLOps Basics study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-sds-mlops-basics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c57c25",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-sds-mlops-basics.app",
+    "appleId": "6842829219"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-sds-mlops-basics.app"
+  },
+  "developer": "EqualInformation"
+}

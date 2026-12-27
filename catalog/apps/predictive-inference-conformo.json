@@ -1,0 +1,51 @@
+{
+  "slug": "predictive-inference-conformo",
+  "name": "Predictive Inference: Conformo",
+  "subtitle": "Graduate: Predictive Inference",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Conformo: study Predictive Inference at graduate level through tasks such as building a prediction interval, or in classical syllabus order, with adaptive.",
+  "longDescription": "Conformo is a study app on Predictive Inference, at graduate level. Core themes: prediction intervals, conformal methods, cross-validation, and calibrating forecasts.\n\nTwo views, one subject. Classical lays Predictive Inference out in conventional order; Real-World drops you into tasks such as building a prediction interval.\n\nQuestions adapt to your results, so time goes to the topics that need it, and each answer carries a worked explanation.\n\nConformo is on its way, free at the core with an optional monthly Plus plan for extra features.",
+  "tags": [
+    "predictive inference",
+    "predictive inference course",
+    "predictive inference practice",
+    "predictive inference quiz",
+    "statistics and data science",
+    "graduate predictive inference",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "prediction intervals",
+    "conformal methods",
+    "cross-validation"
+  ],
+  "aliases": [
+    "Predictive Inference",
+    "Predictive Inference course",
+    "Predictive Inference graduate",
+    "graduate Predictive Inference",
+    "Predictive Inference study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-sds-grad-predictive-inference.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c58a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-sds-grad-predictive-inference.app",
+    "appleId": "6842833494"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-sds-grad-predictive-inference.app"
+  },
+  "developer": "EqualInformation"
+}

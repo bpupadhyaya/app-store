@@ -1,0 +1,48 @@
+{
+  "slug": "coastal-navigation-chartward",
+  "name": "Coastal Navigation: Chartward",
+  "subtitle": "Coastal Navigation study",
+  "categories": [
+    "mechanical-engineering",
+    "transport-logistics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise chart work and buoyage with adaptive quizzes and full explanations in Coastal Navigation.",
+  "longDescription": "Coastal Navigation is a study app for undergraduate-level students. You practise chart work, buoyage and bearings, with questions that become harder or easier as the app learns where you are strong and where you slip.\n\nIn the Classical view the material follows a familiar syllabus order, so the syllabus order puts chart work ahead of pilotage and keeping inshore positions. The Real-World view instead sets problems the way they turn up outside the classroom, such as a task built around buoyage.\n\nAfter each answer on chart work or buoyage, a full explanation shows why it works. Weak areas such as chart work are brought back in later quizzes until they stick.",
+  "tags": [
+    "coastal navigation",
+    "naval and marine engineering",
+    "chart work",
+    "buoyage",
+    "bearings",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Coastal Navigation course",
+    "Naval and Marine Engineering Coastal Navigation",
+    "Coastal Navigation for beginners",
+    "Coastal Navigation revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-coastal-navigation.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#94ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-coastal-navigation.app",
+    "appleId": "6843574561"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-coastal-navigation.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "mixed-models-blupora",
+  "name": "Mixed Models: Blupora",
+  "subtitle": "Graduate: Mixed Models",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Blupora: study Mixed Models at graduate level through tasks such as fitting a mixed model, or in classical syllabus order, with adaptive quizzes.",
+  "longDescription": "Mixed Models is the focus of Blupora, written at graduate level. Expect practice on random effects, hierarchical data, estimation, and model comparison.\n\nThe Real-World view frames the work around tasks such as fitting a mixed model. The Classical view keeps to the familiar order of a syllabus.\n\nQuizzes adapt as you go, spending time where you are weakest, and each one ends with explanations that show how an answer is reached.\n\nNot yet released: Blupora will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "mixed models",
+    "mixed models course",
+    "mixed models practice",
+    "mixed models quiz",
+    "statistics and data science",
+    "graduate mixed models",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "random effects",
+    "hierarchical data",
+    "estimation"
+  ],
+  "aliases": [
+    "Mixed Models",
+    "Mixed Models course",
+    "Mixed Models graduate",
+    "graduate Mixed Models",
+    "Mixed Models study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-sds-grad-mixed-models.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c5257b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-sds-grad-mixed-models.app",
+    "appleId": "6842830565"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-sds-grad-mixed-models.app"
+  },
+  "developer": "EqualInformation"
+}

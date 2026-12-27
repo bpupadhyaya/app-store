@@ -1,0 +1,48 @@
+{
+  "slug": "drug-information-monograf",
+  "name": "Drug Information: Monograf",
+  "subtitle": "Finding and judging evidence",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise searching drug references, appraising trials and answering clinical drug questions accurately.",
+  "longDescription": "Drug information is the skill of finding and judging evidence about medicines. Learners study primary, secondary and tertiary sources, search strategy, study design, bias, statistics, interpreting trial results and writing clear answers to clinicians.\n\nThe Classical view builds the skills in textbook order. The Real-World view sets requests, like answering a prescriber who asks whether a new drug truly lowers hospital admissions, by weighing the trial's endpoints and confidence intervals.\n\nLearners often trust headlines or confuse relative with absolute risk.",
+  "tags": [
+    "drug information",
+    "evidence-based medicine",
+    "literature evaluation",
+    "clinical trials",
+    "biostatistics",
+    "pharmacy",
+    "risk reduction",
+    "systematic reviews",
+    "pharmacy practice",
+    "undergraduate"
+  ],
+  "aliases": [
+    "drug information",
+    "drug literature evaluation",
+    "drug information and literature evaluation",
+    "pharmacy informatics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pharm-drug-information-evaluation.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3082",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pharm-drug-information-evaluation.app",
+    "appleId": "6843522323"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pharm-drug-information-evaluation.app"
+  },
+  "developer": "EqualInformation"
+}

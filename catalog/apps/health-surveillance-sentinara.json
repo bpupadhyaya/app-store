@@ -1,0 +1,46 @@
+{
+  "slug": "health-surveillance-sentinara",
+  "name": "Health Surveillance: Sentinara",
+  "subtitle": "Public Health Surveillance",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise case definitions, outbreak detection, data sources, rates and reporting systems with quizzes.",
+  "longDescription": "Public health surveillance tracks disease to guide action. Learners work with case definitions, notifiable disease systems, sentinel and syndromic surveillance, rates and trends, outbreak detection, data quality and communicating findings.\n\nIn the Real-World view the same knowledge is tested on practical cases: a weekly report where you decide whether a rise in cases is a real outbreak.\n\nAdaptive quizzes notice patterns in your slips, particularly mistaking more testing for more disease, and route you to short linked remediation before moving on.",
+  "tags": [
+    "public health",
+    "surveillance",
+    "epidemiology",
+    "outbreak detection",
+    "case definitions",
+    "disease rates",
+    "biostatistics",
+    "data systems",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Disease Surveillance",
+    "Epidemiologic Surveillance",
+    "Health Monitoring"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pubh-public-health-surveillance.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce6a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pubh-public-health-surveillance.app",
+    "appleId": "6843521887"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pubh-public-health-surveillance.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "ship-management-fleetyard",
+  "name": "Ship Management: Fleetyard",
+  "subtitle": "Ship Management study",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Build skill in crewing, then maintenance; short quizzes with detailed explanations steer you to what needs work.",
+  "longDescription": "Struggling with maintenance? Curious about crewing? Ship Management lets undergraduate-level students practise both, along with regulation and safety and environmental management.\n\nAdaptive quizzes pay attention to your mistakes in crewing, regulation and the rest. Miss a question on crewing and you will see an explanation, a related example and another try later on.\n\nSwitch between Classical, which follows the standard order from crewing onward, and Real-World, which sets tasks around safety and environmental management the way they appear in daily life or work.",
+  "tags": [
+    "ship management",
+    "naval and marine engineering",
+    "crewing",
+    "maintenance",
+    "regulation",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Ship Management course",
+    "Naval and Marine Engineering Ship Management",
+    "Ship Management for beginners",
+    "Ship Management revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-ship-management-operations.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#87ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-ship-management-operations.app",
+    "appleId": "6843751444"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-ship-management-operations.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "passage-planning-waylog",
+  "name": "Passage Planning: Waylog",
+  "subtitle": "Passage Planning study",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn route selection alongside waypoints; adaptive questions in Passage Planning find your weak spots and revisit them.",
+  "longDescription": "Made for undergraduate-level students, this app covers route selection, waypoints, tides and under-keel clearance.\n\nLessons on route selection and waypoints are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on tides turns into something you can learn from.\n\nTwo ways to study waypoints: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to voyage plans if that is where you need it.",
+  "tags": [
+    "passage planning",
+    "naval and marine engineering",
+    "route selection",
+    "waypoints",
+    "tides",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Passage Planning course",
+    "Naval and Marine Engineering Passage Planning",
+    "Passage Planning for beginners",
+    "Passage Planning revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-passage-planning-voyage.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3fce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-passage-planning-voyage.app",
+    "appleId": "6843576497"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-passage-planning-voyage.app"
+  },
+  "developer": "EqualInformation"
+}

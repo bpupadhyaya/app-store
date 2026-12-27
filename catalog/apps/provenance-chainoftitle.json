@@ -1,0 +1,47 @@
+{
+  "slug": "provenance-chainoftitle",
+  "name": "Provenance: Chainoftitle",
+  "subtitle": "Provenance · Undergraduate",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Ownership history, research methods and more: Provenance adapts its questions to you and explains every answer.",
+  "longDescription": "This app gives undergraduate-level students a focused place to study ownership history, research methods and ethics and restitution of art.\n\nQuestions are matched to your level and adjusted after each answer on ownership history. Detailed explanations walk through the reasoning behind every result, including the trickier points on ownership history.\n\nUse Classical when you want the syllabus in order, with ownership history early on. Use Real-World when you would rather meet research methods inside practical problems in Provenance.",
+  "tags": [
+    "provenance",
+    "museum and arts management",
+    "ownership history",
+    "research methods",
+    "ethics and restitution",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Provenance course",
+    "Museum and Arts Management Provenance",
+    "Provenance for beginners",
+    "Provenance revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-msm-provenance.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8230ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-msm-provenance.app",
+    "appleId": "6843772512"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-msm-provenance.app"
+  },
+  "developer": "EqualInformation"
+}

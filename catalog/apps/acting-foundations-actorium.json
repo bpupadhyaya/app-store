@@ -1,0 +1,47 @@
+{
+  "slug": "acting-foundations-actorium",
+  "name": "Acting Foundations: Actorium",
+  "subtitle": "Acting Foundations study",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise presence and relaxation with adaptive quizzes and full explanations in Acting Foundations.",
+  "longDescription": "Acting Foundations is a study app for undergraduate-level students. You practise presence, relaxation and objectives, with questions that become harder or easier as the app learns where you are strong and where you slip.\n\nIn the Classical view the material follows a familiar syllabus order, so the syllabus order puts presence ahead of imagination. The Real-World view instead sets problems the way they turn up outside the classroom, such as a task built around relaxation.\n\nAfter each answer on presence or relaxation, a full explanation shows why it works. Weak areas such as ensemble exercises are brought back in later quizzes until they stick.",
+  "tags": [
+    "acting foundations",
+    "theatre, film and dance",
+    "presence",
+    "relaxation",
+    "objectives",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Acting Foundations course",
+    "Theatre, Film and Dance Acting Foundations",
+    "Acting Foundations for beginners",
+    "Acting Foundations revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-tfd-acting-1.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30c3ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-tfd-acting-1.app",
+    "appleId": "6843559916"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-tfd-acting-1.app"
+  },
+  "developer": "EqualInformation"
+}

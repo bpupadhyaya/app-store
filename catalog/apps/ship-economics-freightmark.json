@@ -1,0 +1,48 @@
+{
+  "slug": "ship-economics-freightmark",
+  "name": "Ship Economics: Freightmark",
+  "subtitle": "Ship Economics · Undergraduate",
+  "categories": [
+    "mechanical-engineering",
+    "economics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn freight rates alongside operating costs; adaptive questions in Ship Economics find your weak spots and revisit them.",
+  "longDescription": "Made for undergraduate-level students, this app covers freight rates, operating costs, fleet decisions and life-cycle economics.\n\nLessons on freight rates and operating costs are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on fleet decisions turns into something you can learn from.\n\nTwo ways to study operating costs: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to freight rates if that is where you need it.",
+  "tags": [
+    "ship economics",
+    "naval and marine engineering",
+    "freight rates",
+    "operating costs",
+    "fleet decisions",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Ship Economics course",
+    "Naval and Marine Engineering Ship Economics",
+    "Ship Economics for beginners",
+    "Ship Economics revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-ship-economics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce304c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-ship-economics.app",
+    "appleId": "6843576740"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-ship-economics.app"
+  },
+  "developer": "EqualInformation"
+}

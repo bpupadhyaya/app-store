@@ -1,0 +1,47 @@
+{
+  "slug": "oncology-pharmacy-cytotarget",
+  "name": "Oncology Pharmacy: Cytotarget",
+  "subtitle": "Cancer drugs and care",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study how cancers are treated with drugs and how side effects are managed. Topics include cytotoxic chemotherapy, targeted agents, immunotherapy.",
+  "longDescription": "At undergraduate level: Study how cancers are treated with drugs and how side effects are managed. Topics include cytotoxic chemotherapy, targeted agents, immunotherapy, hormonal therapy, dose adjustment, nausea control, neutropenia and regimens.\n\nIn Classical view the study order proceeds from cancer biology to drug classes and then supportive care. In Real-World view you work from practice instead: you review a chemotherapy cycle and decide how to manage nausea and low blood counts.\n\nAdaptive quizzes notice where you slip, such as mixing drug mechanisms with toxicities, and misreading regimen cycles and body-surface-area doses, and link straight to short remediation before moving on.",
+  "tags": [
+    "oncology pharmacy",
+    "chemotherapy",
+    "cancer drugs",
+    "targeted therapy",
+    "immunotherapy",
+    "supportive care",
+    "pharmacology",
+    "pharmacy",
+    "undergraduate"
+  ],
+  "aliases": [
+    "oncology pharmacotherapy",
+    "cancer pharmacology",
+    "oncology drugs",
+    "chemotherapy pharmacy"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pharm-pharmacotherapy-oncology.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30c2ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pharm-pharmacotherapy-oncology.app",
+    "appleId": "6843524350"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pharm-pharmacotherapy-oncology.app"
+  },
+  "developer": "EqualInformation"
+}

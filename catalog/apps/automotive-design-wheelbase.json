@@ -1,0 +1,49 @@
+{
+  "slug": "automotive-design-wheelbase",
+  "name": "Automotive Design: Wheelbase",
+  "subtitle": "Packaging, ergonomics",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A undergraduate-level course on automotive design: packaging, ergonomics and design process, with adaptive quizzes.",
+  "longDescription": "This app teaches automotive design at undergraduate-level depth. Topics in automotive design include packaging, ergonomics and design process. Package a cabin.\n\nSwitch between the Classical view, which follows automotive design in its usual topic order, and the Real-World view, which poses the same ideas as practical problems. Adaptive quizzes track what you have mastered in automotive design, then steer the next questions towards your weakest area, such as ergonomics.\n\nThis automotive design app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "automotive design",
+    "packaging",
+    "ergonomics",
+    "design process",
+    "course",
+    "study",
+    "quiz",
+    "automotive design course",
+    "automotive design practice",
+    "learn automotive design",
+    "study automotive design",
+    "automotive design quiz"
+  ],
+  "aliases": [
+    "Automotive Design",
+    "Automotive design",
+    "design process"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-vehi-automotive-intro.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#db2d1c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-vehi-automotive-intro.app",
+    "appleId": "6843571509"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-vehi-automotive-intro.app"
+  },
+  "developer": "EqualInformation"
+}

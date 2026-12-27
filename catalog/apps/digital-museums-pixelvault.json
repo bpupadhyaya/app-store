@@ -1,0 +1,47 @@
+{
+  "slug": "digital-museums-pixelvault",
+  "name": "Digital Museums: Pixelvault",
+  "subtitle": "Digital Museums · Graduate",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A study companion for graduate-level students: online collections, interactive displays, digitisation, and quizzes that adapt to what you know.",
+  "longDescription": "Start with online collections. Move on to interactive displays, then online collections. Return to digitisation once the basics feel steady. That is the rhythm of Digital Museums, a practice app for graduate-level students.\n\nEvery quiz item on online collections or interactive displays comes with an explanation, and the app notes which ideas you handle well. If virtual access to culture is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving interactive displays. Both views use the same adaptive engine, so your progress on online collections counts either way.",
+  "tags": [
+    "digital museums",
+    "museum and arts management",
+    "online collections",
+    "interactive displays",
+    "digitisation",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Digital Museums course",
+    "Museum and Arts Management Digital Museums",
+    "Digital Museums for beginners",
+    "Digital Museums revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-msm-grad-digital-collections.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#61ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-msm-grad-digital-collections.app",
+    "appleId": "6843772182"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-msm-grad-digital-collections.app"
+  },
+  "developer": "EqualInformation"
+}

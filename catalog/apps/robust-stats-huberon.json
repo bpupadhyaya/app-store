@@ -1,0 +1,51 @@
+{
+  "slug": "robust-stats-huberon",
+  "name": "Robust Stats: Huberon",
+  "subtitle": "Graduate: Robust Stats",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Practise Robust Stats at graduate level: robust estimation, outlier handling and more, with Classical and Real-World views.",
+  "longDescription": "Studying Robust Stats at graduate level? Huberon works through robust estimation, M-estimators, breakdown points, influence functions, and outlier handling.\n\nUse the Classical view when you want the topics in their conventional order, and the Real-World view when you would rather learn through tasks such as comparing a mean and a median under contamination.\n\nFrequent checks keep the app honest about what you know. Missed questions lead to targeted practice, and explanations follow each answer so outlier handling and the rest make sense.\n\nHuberon is coming soon. The core will be free to use, with an optional monthly Plus subscription adding more.",
+  "tags": [
+    "robust stats",
+    "robust stats course",
+    "robust stats practice",
+    "robust stats quiz",
+    "statistics and data science",
+    "graduate robust stats",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "robust estimation",
+    "m-estimators",
+    "breakdown points"
+  ],
+  "aliases": [
+    "Robust Stats",
+    "Robust Stats course",
+    "Robust Stats graduate",
+    "graduate Robust Stats",
+    "Robust Stats study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-sds-grad-robust-statistics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c55b25",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-sds-grad-robust-statistics.app",
+    "appleId": "6842832909"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-sds-grad-robust-statistics.app"
+  },
+  "developer": "EqualInformation"
+}

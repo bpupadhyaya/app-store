@@ -1,0 +1,47 @@
+{
+  "slug": "computing-teaching-unplugly",
+  "name": "Computing Teaching: Unplugly",
+  "subtitle": "Programming basics",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to teach Computing. Programming basics, algorithms and more.",
+  "longDescription": "Learn to teach Computing.\n\nYou will meet programming basics, algorithms, projects and online safety as short lessons followed by checks, so gaps show up before they grow.\n\nTwo views, one subject: Classical for ordered study of Computing teaching, Real-World for applied problems on programming basics. Quizzes adapt to your results on algorithms, and each explanation opens in full so you can follow the reasoning.",
+  "tags": [
+    "computing teaching",
+    "computing",
+    "teaching",
+    "programming basics",
+    "algorithms",
+    "projects",
+    "online safety",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Computing Teaching",
+    "Computing Teaching course",
+    "Computing Teaching study",
+    "Computing Teaching lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-teach-computing-education.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2660d8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-teach-computing-education.app",
+    "appleId": "6843779354"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-teach-computing-education.app"
+  },
+  "developer": "EqualInformation"
+}

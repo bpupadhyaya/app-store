@@ -1,0 +1,48 @@
+{
+  "slug": "drug-analysis-assaylume",
+  "name": "Drug Analysis: Assaylume",
+  "subtitle": "Measuring drugs precisely",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Practise chromatography, spectroscopy, assay validation and quality testing of drug substances and products.",
+  "longDescription": "Drug analysis is the science of measuring what is in a medicine and how pure it is. Learners work with HPLC and gas chromatography, UV and infrared spectroscopy, mass spectrometry, titration, dissolution testing, impurity profiling, method validation and stability studies.\n\nClassical view builds from sample preparation and instrument principles to complete methods. Real-World view sets bench problems, such as choosing and defending a method to quantify an active ingredient in a tablet and its degradation products.\n\nAdaptive quizzes expose weak spots in calibration curves, detection limits and validation terms like accuracy versus precision, then link you to review. Explanations work each calculation through with units and show how to read a chromatogram.",
+  "tags": [
+    "drug analysis",
+    "pharmaceutical analysis",
+    "hplc",
+    "chromatography",
+    "spectroscopy",
+    "mass spectrometry",
+    "method validation",
+    "quality control",
+    "dissolution",
+    "graduate"
+  ],
+  "aliases": [
+    "pharmaceutical analysis",
+    "analytical pharmacy",
+    "drug quality control",
+    "pharmaceutical chemistry analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pharm-grad-pharmaceutical-analysis.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce6d",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pharm-grad-pharmaceutical-analysis.app",
+    "appleId": "6843522874"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pharm-grad-pharmaceutical-analysis.app"
+  },
+  "developer": "EqualInformation"
+}

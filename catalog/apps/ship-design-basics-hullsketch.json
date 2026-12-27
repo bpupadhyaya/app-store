@@ -1,0 +1,47 @@
+{
+  "slug": "ship-design-basics-hullsketch",
+  "name": "Ship Design Basics: Hullsketch",
+  "subtitle": "Ship Design Basics study",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "From requirements to weights: structured practice for undergraduate-level students, in a Classical syllabus view or a Real-World view.",
+  "longDescription": "Ship Design Basics helps undergraduate-level students build confidence in requirements and hull form. Topics also include weights, capacity and a first walkthrough of ship design.\n\nA placement-style first quiz on hull form and weights estimates your starting point. From there the app picks questions that stretch you without overwhelming you, and explains each answer in plain steps, whether it concerns capacity or a first walkthrough of ship design.\n\nThe Classical view mirrors a standard teaching sequence for requirements in Ship Design Basics. The Real-World view turns the same material into practical problems, such as applying weights to a realistic situation.",
+  "tags": [
+    "ship design basics",
+    "naval and marine engineering",
+    "requirements",
+    "hull form",
+    "weights",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Ship Design Basics course",
+    "Naval and Marine Engineering Ship Design Basics",
+    "Ship Design Basics for beginners",
+    "Ship Design Basics revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-ship-intro.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce303a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-ship-intro.app",
+    "appleId": "6843568503"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-ship-intro.app"
+  },
+  "developer": "EqualInformation"
+}

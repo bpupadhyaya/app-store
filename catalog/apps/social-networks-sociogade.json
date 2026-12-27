@@ -1,0 +1,46 @@
+{
+  "slug": "social-networks-sociogade",
+  "name": "Social Networks: Sociogade",
+  "subtitle": "Social Network Analysis",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise nodes, ties, centrality, communities, homophily and network measurement, backed by adaptive quizzes and full explanations.",
+  "longDescription": "Social network analysis maps relationships and studies their structure. Learners define nodes and edges, compute degree and betweenness centrality, find communities and structural holes, study homophily and diffusion, and visualise Networks.\n\nTwo ways in: Classical lays topics out in the order a lecture sequence would, while Real-World drops you into situations like a friendship map where you identify who bridges two groups.\n\nWhere learners tend to stall is reading a central node as always the most influential person.",
+  "tags": [
+    "social network analysis",
+    "sociology",
+    "centrality",
+    "communities",
+    "homophily",
+    "diffusion",
+    "graph theory",
+    "network science",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Network Analysis",
+    "Social Networks",
+    "Network Sociology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-soc-social-network-analysis.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3095ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-soc-social-network-analysis.app",
+    "appleId": "6843545293"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-soc-social-network-analysis.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "social-measurement-likerami",
+  "name": "Social Measurement: Likerami",
+  "subtitle": "Social Science Measurement",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Practise survey design, scales, validity, reliability and measurement error in social research.",
+  "longDescription": "Social measurement focuses on how concepts become data. Learners design questionnaires, build scales and indices, assess reliability and validity, handle response bias, sample and weight data, and explore factor-analytic and latent-variable ideas.\n\nClassical view keeps things in textbook order with clear unit boundaries; Real-World view turns the same ideas into working tasks, among them a survey where you reword a leading question and estimate reliability from a pilot.\n\nA common snag is confusing reliability with validity.",
+  "tags": [
+    "survey methodology",
+    "measurement",
+    "validity",
+    "reliability",
+    "scale construction",
+    "questionnaire design",
+    "sampling",
+    "quantitative methods",
+    "graduate"
+  ],
+  "aliases": [
+    "Survey Measurement",
+    "Psychometrics for Social Science",
+    "Research Methods in Measurement"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-soc-grad-survey-measurement.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce3e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-soc-grad-survey-measurement.app",
+    "appleId": "6843544622"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-soc-grad-survey-measurement.app"
+  },
+  "developer": "EqualInformation"
+}

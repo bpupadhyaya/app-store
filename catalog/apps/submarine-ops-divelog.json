@@ -1,0 +1,47 @@
+{
+  "slug": "submarine-ops-divelog",
+  "name": "Submarine Ops: Divelog",
+  "subtitle": "Submarine Ops · Undergraduate",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise mission planning and patrol routines with adaptive quizzes and full explanations in Submarine Ops.",
+  "longDescription": "Submarine Ops is a study app for undergraduate-level students. You practise mission planning, patrol routines and communications, with questions that become harder or easier as the app learns where you are strong and where you slip.\n\nIn the Classical view the material follows a familiar syllabus order, so the syllabus order puts mission planning ahead of crew coordination. The Real-World view instead sets problems the way they turn up outside the classroom, such as a task built around patrol routines.\n\nAfter each answer on mission planning or patrol routines, a full explanation shows why it works. Weak areas such as mission planning are brought back in later quizzes until they stick.",
+  "tags": [
+    "submarine ops",
+    "naval and marine engineering",
+    "mission planning",
+    "patrol routines",
+    "communications",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Submarine Ops course",
+    "Naval and Marine Engineering Submarine Ops",
+    "Submarine Ops for beginners",
+    "Submarine Ops revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-sub-operations.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30a2",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-sub-operations.app",
+    "appleId": "6843752214"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-sub-operations.app"
+  },
+  "developer": "EqualInformation"
+}

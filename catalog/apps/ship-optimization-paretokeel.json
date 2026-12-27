@@ -1,0 +1,47 @@
+{
+  "slug": "ship-optimization-paretokeel",
+  "name": "Ship Optimization: Paretokeel",
+  "subtitle": "Ship Optimization · Graduate",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn searching design spaces alongside trade-off analysis; adaptive questions in Ship Optimization find your weak spots and revisit them.",
+  "longDescription": "Made for graduate-level students, this app covers searching design spaces, trade-off analysis, optimising ships for cost and performance and searching design spaces.\n\nLessons on searching design spaces and trade-off analysis are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on optimising ships for cost and performance turns into something you can learn from.\n\nTwo ways to study trade-off analysis: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to trade-off analysis if that is where you need it.",
+  "tags": [
+    "ship optimization",
+    "naval and marine engineering",
+    "searching design spaces",
+    "trade-off analysis",
+    "optimising ships for",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Ship Optimization course",
+    "Naval and Marine Engineering Ship Optimization",
+    "Ship Optimization for beginners",
+    "Ship Optimization revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-grad-ship-design-optimization.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3045ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-grad-ship-design-optimization.app",
+    "appleId": "6843575909"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-grad-ship-design-optimization.app"
+  },
+  "developer": "EqualInformation"
+}

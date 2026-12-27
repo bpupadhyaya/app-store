@@ -1,0 +1,48 @@
+{
+  "slug": "cargo-operations-holdlane",
+  "name": "Cargo Operations: Holdlane",
+  "subtitle": "Cargo Operations study",
+  "categories": [
+    "mechanical-engineering",
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Build skill in loading and stowage, then tank Operations; short quizzes with detailed explanations steer you to what needs work.",
+  "longDescription": "Struggling with tank Operations? Curious about loading and stowage? Cargo Operations lets undergraduate-level students practise both, along with port procedures and securing cargo.\n\nAdaptive quizzes pay attention to your mistakes in loading and stowage, port procedures and the rest. Miss a question on loading and stowage and you will see an explanation, a related example and another try later on.\n\nSwitch between Classical, which follows the standard order from loading and stowage onward, and Real-World, which sets tasks around securing cargo the way they appear in daily life or work.",
+  "tags": [
+    "cargo operations",
+    "naval and marine engineering",
+    "loading and stowage",
+    "tank operations",
+    "port procedures",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Cargo Operations course",
+    "Naval and Marine Engineering Cargo Operations",
+    "Cargo Operations for beginners",
+    "Cargo Operations revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-cargo-operations.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a530ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-cargo-operations.app",
+    "appleId": "6843574708"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-cargo-operations.app"
+  },
+  "developer": "EqualInformation"
+}

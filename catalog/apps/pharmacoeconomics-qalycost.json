@@ -1,0 +1,46 @@
+{
+  "slug": "pharmacoeconomics-qalycost",
+  "name": "Pharmacoeconomics: Qalycost",
+  "subtitle": "Value for money in medicines",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Compare costs and outcomes with QALYs, ICERs, budget impact and decision models for drug choices.",
+  "longDescription": "Pharmacoeconomics weighs the costs and benefits of treatments. You study cost-minimisation, cost-effectiveness, cost-utility and cost-benefit analysis, QALYs, incremental cost-effectiveness ratios, decision trees, Markov models, budget impact and sensitivity analysis.\n\nClassical view builds from methods to models. Real-World view gives formulary decisions, such as comparing two drugs for a hospital by cost per QALY.\n\nICER arithmetic and choosing the right perspective trip many learners. Adaptive questions rehearse both, and explanations show every calculation.",
+  "tags": [
+    "pharmacoeconomics",
+    "cost effectiveness",
+    "qaly",
+    "icer",
+    "health economics",
+    "decision analysis",
+    "formulary",
+    "pharmacy",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Health Economics of Drugs",
+    "Pharmaceutical Economics",
+    "Cost-Effectiveness Analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pharm-pharmacoeconomics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce82",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pharm-pharmacoeconomics.app",
+    "appleId": "6843523733"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pharm-pharmacoeconomics.app"
+  },
+  "developer": "EqualInformation"
+}

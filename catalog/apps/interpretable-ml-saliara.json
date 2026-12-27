@@ -1,0 +1,51 @@
+{
+  "slug": "interpretable-ml-saliara",
+  "name": "Interpretable ML: Saliara",
+  "subtitle": "Graduate: Interpretable ML",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Practise Interpretable ML at graduate level: explaining models: feature importance, trade-offs and more, with Classical and Real-World views.",
+  "longDescription": "Saliara teaches Interpretable ML at graduate level. The material covers explaining models: feature importance, partial dependence, rule-based models, and trade-offs.\n\nClassical view walks through Interpretable ML in textbook order. Real-World view turns the same material into situations such as explaining a credit decision.\n\nShort adaptive quizzes check each idea, and every answer, right or wrong, is followed by a full explanation. When trade-offs proves tricky, more practice on it comes back until it is secure.\n\nWatch for Saliara: free to begin, with optional monthly Plus for those who want more.",
+  "tags": [
+    "interpretable ml",
+    "interpretable ml course",
+    "interpretable ml practice",
+    "interpretable ml quiz",
+    "statistics and data science",
+    "graduate interpretable ml",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "feature importance",
+    "partial dependence",
+    "rule-based models"
+  ],
+  "aliases": [
+    "Interpretable ML",
+    "Interpretable ML course",
+    "Interpretable ML graduate",
+    "graduate Interpretable ML",
+    "Interpretable ML study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-sds-grad-interpretable-ml.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c5255a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-sds-grad-interpretable-ml.app",
+    "appleId": "6842834662"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-sds-grad-interpretable-ml.app"
+  },
+  "developer": "EqualInformation"
+}

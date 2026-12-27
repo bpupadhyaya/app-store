@@ -1,0 +1,51 @@
+{
+  "slug": "hydrogen-systems-hydronaut",
+  "name": "Hydrogen Systems: Hydronaut",
+  "subtitle": "Hydrogen Systems",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise Hydrogen Systems at undergraduate level: hydrogen production, safety and more, with Classical and Real-World views.",
+  "longDescription": "Hydronaut is a study app on Hydrogen Systems, at undergraduate level. Core themes: hydrogen production, electrolysis, storage, fuel cells, and safety.\n\nTwo views, one subject. Classical lays Hydrogen Systems out in conventional order; Real-World drops you into tasks such as sizing an electrolyser.\n\nQuestions adapt to your results, so time goes to the topics that need it, and each answer carries a worked explanation.\n\nWatch for Hydronaut: free to begin, with optional monthly Plus for those who want more.",
+  "tags": [
+    "hydrogen systems",
+    "hydrogen systems course",
+    "hydrogen systems practice",
+    "hydrogen systems quiz",
+    "specialty engineering",
+    "undergraduate hydrogen systems",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "hydrogen production",
+    "electrolysis",
+    "storage"
+  ],
+  "aliases": [
+    "Hydrogen Systems",
+    "Hydrogen Systems course",
+    "Hydrogen Systems undergraduate",
+    "undergraduate Hydrogen Systems",
+    "Hydrogen Systems study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-spec-hydrogen-fuel-cells.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5cc525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-spec-hydrogen-fuel-cells.app",
+    "appleId": "6843570998"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-spec-hydrogen-fuel-cells.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "market-experiments-liftwise",
+  "name": "Market Experiments: Liftwise",
+  "subtitle": "Randomised tests",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate-level course on marketing Experiments: randomised tests, field Experiments and causal inference, with adaptive quizzes.",
+  "longDescription": "This app teaches marketing Experiments at graduate-level depth. Topics in marketing Experiments include randomised tests, field Experiments and causal inference. Design a field test.\n\nTwo ways in to marketing Experiments: a Classical view that follows the subject in its usual order, and a Real-World view built around practical problems in randomised tests. Adaptive quizzes track what you have mastered in marketing Experiments, then steer the next questions towards your weakest area, such as field Experiments.\n\nThis marketing Experiments app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "marketing experiments",
+    "market experiments",
+    "randomised tests",
+    "field experiments",
+    "causal inference",
+    "course",
+    "study",
+    "quiz",
+    "market experiments course",
+    "market experiments practice",
+    "learn market experiments",
+    "study market experiments"
+  ],
+  "aliases": [
+    "Market Experiments",
+    "Marketing experiments",
+    "causal inference"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-mkt-grad-marketing-experiments.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2054b5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-mkt-grad-marketing-experiments.app",
+    "appleId": "6843550519"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-mkt-grad-marketing-experiments.app"
+  },
+  "developer": "EqualInformation"
+}

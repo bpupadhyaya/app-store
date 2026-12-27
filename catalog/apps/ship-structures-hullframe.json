@@ -1,0 +1,47 @@
+{
+  "slug": "ship-structures-hullframe",
+  "name": "Ship Structures: Hullframe",
+  "subtitle": "Ship Structures study",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise bending and plating with adaptive quizzes and full explanations in Ship Structures.",
+  "longDescription": "Ship Structures is a study app for undergraduate-level students. You practise bending, plating and stiffeners, with questions that become harder or easier as the app learns where you are strong and where you slip.\n\nIn the Classical view the material follows a familiar syllabus order, so the syllabus order puts bending ahead of loads. The Real-World view instead sets problems the way they turn up outside the classroom, such as a task built around plating.\n\nAfter each answer on bending or plating, a full explanation shows why it works. Weak areas such as strength of the hull girder are brought back in later quizzes until they stick.",
+  "tags": [
+    "ship structures",
+    "naval and marine engineering",
+    "bending",
+    "plating",
+    "stiffeners",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Ship Structures course",
+    "Naval and Marine Engineering Ship Structures",
+    "Ship Structures for beginners",
+    "Ship Structures revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-ship-structures.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ceaa",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-ship-structures.app",
+    "appleId": "6843568694"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-ship-structures.app"
+  },
+  "developer": "EqualInformation"
+}

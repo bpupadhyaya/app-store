@@ -1,0 +1,48 @@
+{
+  "slug": "celestial-navigation-sextanta",
+  "name": "Celestial Navigation: Sextanta",
+  "subtitle": "Celestial Navigation study",
+  "categories": [
+    "mechanical-engineering",
+    "transport-logistics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Sextant sights, star identification and more: Celestial Navigation adapts its questions to you and explains every answer.",
+  "longDescription": "This app gives undergraduate-level students a focused place to study sextant sights, star identification and position lines.\n\nQuestions are matched to your level and adjusted after each answer on sextant sights. Detailed explanations walk through the reasoning behind every result, including the trickier points on the nautical almanac.\n\nUse Classical when you want the syllabus in order, with sextant sights early on. Use Real-World when you would rather meet sextant sights inside practical problems.",
+  "tags": [
+    "celestial navigation",
+    "naval and marine engineering",
+    "sextant sights",
+    "star identification",
+    "position lines",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Celestial Navigation course",
+    "Naval and Marine Engineering Celestial Navigation",
+    "Celestial Navigation for beginners",
+    "Celestial Navigation revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-celestial-navigation.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30c2",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-celestial-navigation.app",
+    "appleId": "6843574479"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-celestial-navigation.app"
+  },
+  "developer": "EqualInformation"
+}

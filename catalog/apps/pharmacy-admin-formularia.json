@@ -1,0 +1,46 @@
+{
+  "slug": "pharmacy-admin-formularia",
+  "name": "Pharmacy Admin: Formularia",
+  "subtitle": "Pharmacy management",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study pharmacy operations: formularies, reimbursement, inventory, quality systems and health-system policy.",
+  "longDescription": "Pharmacy administration covers the management side of pharmacy in health systems. Learners study formulary decisions, drug utilisation review, procurement and inventory, reimbursement and insurance, medication safety, quality improvement, regulations, staffing and the economics of pharmaceutical services.\n\nFor example, a hospital considers adding a costly drug to its formulary and you compare outcomes, cost and safety evidence.\n\nCost-effectiveness metrics are applied without considering budget impact and real-world use.",
+  "tags": [
+    "pharmacy administration",
+    "formulary",
+    "pharmacoeconomics",
+    "medication safety",
+    "inventory",
+    "health systems",
+    "drug policy",
+    "pharmacy management",
+    "undergraduate"
+  ],
+  "aliases": [
+    "pharmacy management",
+    "health-system pharmacy",
+    "pharmacy operations"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pharm-pharmacy-health-systems-management.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7ece30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pharm-pharmacy-health-systems-management.app",
+    "appleId": "6843524483"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pharm-pharmacy-health-systems-management.app"
+  },
+  "developer": "EqualInformation"
+}

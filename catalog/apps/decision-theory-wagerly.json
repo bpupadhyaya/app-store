@@ -1,0 +1,47 @@
+{
+  "slug": "decision-theory-wagerly",
+  "name": "Decision Theory: Wagerly",
+  "subtitle": "Choosing under uncertainty",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study rational choice with risk and uncertainty. Topics include expected utility, preferences, Dutch books, the Allais and Ellsberg paradoxes.",
+  "longDescription": "At undergraduate level: Study rational choice with risk and uncertainty. Topics include expected utility, preferences, Dutch books, the Allais and Ellsberg paradoxes, game theory basics and group decisions.\n\nChoose Classical view and the material proceeds from preferences to expected utility, then paradoxes and groups; choose Real-World view and you get tasks such as this one, where you rank two gambles and show why a plausible set of preferences breaks expected utility.\n\nWatch for confusing expected value with expected utility, and assuming rationality means maximising money.",
+  "tags": [
+    "decision theory",
+    "expected utility",
+    "rational choice",
+    "probability",
+    "game theory",
+    "paradoxes",
+    "uncertainty",
+    "philosophy",
+    "undergraduate"
+  ],
+  "aliases": [
+    "rational choice theory",
+    "choice under uncertainty",
+    "theory of decision",
+    "utility theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-phil-decision-theory.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#93ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-phil-decision-theory.app",
+    "appleId": "6843769272"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-phil-decision-theory.app"
+  },
+  "developer": "EqualInformation"
+}

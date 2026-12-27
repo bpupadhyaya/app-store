@@ -1,0 +1,49 @@
+{
+  "slug": "car-electronics-canframe",
+  "name": "Car Electronics: Canframe",
+  "subtitle": "CAN networks, sensors",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Automotive electronics (undergraduate-level): practise CAN networks, sensors and diagnostics with explained answers.",
+  "longDescription": "Work through automotive electronics, from CAN networks to diagnostics. Along the way: CAN networks, sensors and diagnostics. Decode a CAN frame.\n\nSwitch between the Classical view, which follows automotive electronics in its usual topic order, and the Real-World view, which poses the same ideas as practical problems. Adaptive quizzes track what you have mastered in automotive electronics, then steer the next questions towards your weakest area, such as sensors.\n\nThis automotive electronics app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "automotive electronics",
+    "car electronics",
+    "can networks",
+    "sensors",
+    "diagnostics",
+    "course",
+    "study",
+    "quiz",
+    "car electronics course",
+    "car electronics practice",
+    "learn car electronics",
+    "study car electronics"
+  ],
+  "aliases": [
+    "Car Electronics",
+    "Automotive electronics",
+    "diagnostics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-vehi-vehicle-electronics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#18bd87",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-vehi-vehicle-electronics.app",
+    "appleId": "6843572303"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-vehi-vehicle-electronics.app"
+  },
+  "developer": "EqualInformation"
+}

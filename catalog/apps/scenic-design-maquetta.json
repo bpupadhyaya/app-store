@@ -1,0 +1,47 @@
+{
+  "slug": "scenic-design-maquetta",
+  "name": "Scenic Design: Maquetta",
+  "subtitle": "Scenic Design · Undergraduate",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A study companion for undergraduate-level students: designing sets, model making, drafting, and quizzes that adapt to what you know.",
+  "longDescription": "Start with designing sets. Move on to model making, then designing sets. Return to drafting once the basics feel steady. That is the rhythm of Scenic Design, a practice app for undergraduate-level students.\n\nEvery quiz item on designing sets or model making comes with an explanation, and the app notes which ideas you handle well. If space and meaning is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving model making. Both views use the same adaptive engine, so your progress on designing sets counts either way.",
+  "tags": [
+    "scenic design",
+    "theatre, film and dance",
+    "designing sets",
+    "model making",
+    "drafting",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Scenic Design course",
+    "Theatre, Film and Dance Scenic Design",
+    "Scenic Design for beginners",
+    "Scenic Design revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-tfd-scenic-design.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#32ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-tfd-scenic-design.app",
+    "appleId": "6843560728"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-tfd-scenic-design.app"
+  },
+  "developer": "EqualInformation"
+}

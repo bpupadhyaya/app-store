@@ -1,0 +1,49 @@
+{
+  "slug": "ship-fatigue-hullproof",
+  "name": "Ship Fatigue: Hullproof",
+  "subtitle": "Ship Fatigue study",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Graduate ship fatigue: cyclic stress, crack growth and design life.",
+  "longDescription": "Graduate ship fatigue: cyclic stress, crack growth and design life. You estimate fatigue life.\n\nCoverage runs from cyclic stress through crack growth to design life, in a Classical syllabus view of Ship Fatigue and a Real-World problem view.\n\nFrequent Ship Fatigue quizzes decide what you see next, and explanations after each item show the reasoning rather than only the answer. Ship Fatigue is pitched at the graduate level.",
+  "tags": [
+    "ship fatigue",
+    "naval architecture, marine and ocean engineering",
+    "graduate course",
+    "study guide",
+    "practice quiz",
+    "cyclic stress",
+    "crack growth",
+    "design life",
+    "ship fatigue quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Ship Fatigue",
+    "Ship Fatigue course",
+    "Ship Fatigue study app"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-grad-ship-structural-reliability.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#98be2c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-grad-ship-structural-reliability.app",
+    "appleId": "6843574626"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-grad-ship-structural-reliability.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "ship-safety-musterly",
+  "name": "Ship Safety: Musterly",
+  "subtitle": "Ship Safety · Undergraduate",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Stability criteria, fire protection and more: Ship Safety adapts its questions to you and explains every answer.",
+  "longDescription": "This app gives undergraduate-level students a focused place to study stability criteria, fire protection and damage control.\n\nQuestions are matched to your level and adjusted after each answer on stability criteria. Detailed explanations walk through the reasoning behind every result, including the trickier points on life-saving appliances.\n\nUse Classical when you want the syllabus in order, with stability criteria early on. Use Real-World when you would rather meet stability criteria inside practical problems.",
+  "tags": [
+    "ship safety",
+    "naval and marine engineering",
+    "stability criteria",
+    "fire protection",
+    "damage control",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Ship Safety course",
+    "Naval and Marine Engineering Ship Safety",
+    "Ship Safety for beginners",
+    "Ship Safety revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-ship-safety-emergency.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c530ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-ship-safety-emergency.app",
+    "appleId": "6843751811"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-ship-safety-emergency.app"
+  },
+  "developer": "EqualInformation"
+}

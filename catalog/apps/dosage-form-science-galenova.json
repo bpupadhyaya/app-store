@@ -1,0 +1,46 @@
+{
+  "slug": "dosage-form-science-galenova",
+  "name": "Dosage Form Science: Galenova",
+  "subtitle": "Turning drugs into medicines",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study tablets, capsules, solutions, creams, excipients, release profiles and stability testing.",
+  "longDescription": "Dosage form science explains how active ingredients become usable medicines. You cover solubility and dissolution, excipients, tablet compression, capsules, liquids and suspensions, semisolids, parenterals, controlled release, bioavailability and stability.\n\nClassical view moves by dosage type. Real-World view gives formulation problems, such as picking a form for a poorly soluble drug.\n\nDissolution and dosing calculations cause errors. Questions adapt until they are secure, and explanations show each step.",
+  "tags": [
+    "dosage forms",
+    "pharmaceutics",
+    "formulation",
+    "tablets",
+    "drug delivery",
+    "dissolution",
+    "bioavailability",
+    "excipients",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Pharmaceutics",
+    "Drug Formulation",
+    "Dosage Form Design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pharm-pharmaceutics-dosage-forms.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6930ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pharm-pharmaceutics-dosage-forms.app",
+    "appleId": "6843523608"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pharm-pharmaceutics-dosage-forms.app"
+  },
+  "developer": "EqualInformation"
+}

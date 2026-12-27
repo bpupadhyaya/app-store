@@ -1,0 +1,46 @@
+{
+  "slug": "pharmacy-practice-apothecard",
+  "name": "Pharmacy Practice: Apothecard",
+  "subtitle": "Counselling and communication",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise patient counselling, medication histories, communication skills and professional pharmacy practice.",
+  "longDescription": "Pharmacy practice and communication prepares learners for the patient-facing side of the profession. Topics include medication histories, counselling on dosing and side effects, adherence, health literacy, motivational interviewing, over-the-counter advice, dispensing checks, legal and ethical duties and working with prescribers.\n\nA typical scenario: a patient asks why they should keep taking a statin they feel no benefit from, and you decide how to explain and respond.\n\nLearners recite facts at the patient instead of checking understanding and addressing the concerns behind non-adherence.",
+  "tags": [
+    "pharmacy practice",
+    "patient counselling",
+    "communication skills",
+    "adherence",
+    "medication history",
+    "health literacy",
+    "dispensing",
+    "pharmacy",
+    "undergraduate"
+  ],
+  "aliases": [
+    "community pharmacy practice",
+    "pharmacist communication",
+    "pharmaceutical care"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pharm-pharmacy-practice-communication.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8bce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pharm-pharmacy-practice-communication.app",
+    "appleId": "6843524626"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pharm-pharmacy-practice-communication.app"
+  },
+  "developer": "EqualInformation"
+}

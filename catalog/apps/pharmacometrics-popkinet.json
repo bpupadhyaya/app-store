@@ -1,0 +1,47 @@
+{
+  "slug": "pharmacometrics-popkinet",
+  "name": "Pharmacometrics: Popkinet",
+  "subtitle": "Modelling Dose and Response",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Practise population PK/PD models, covariates, simulation and dosing optimisation. Quizzes explain every answer.",
+  "longDescription": "Pharmacometrics uses mathematical models to describe how drugs behave and act in populations. Learners cover compartment models, population PK, nonlinear mixed-effects, covariate modelling, exposure-response, simulation, model diagnostics and dose optimisation.\n\nPick Classical to proceed unit by unit, PK/PD basics, then population models, then simulation and decision making. Pick Real-World to meet applied situations, for instance you evaluate a goodness-of-fit plot and decide whether to add a body-weight covariate on clearance.\n\nTypical stumbling blocks here include over-fitting with too many covariates, misreading diagnostic plots, and mixing between- and within-subject variability.",
+  "tags": [
+    "pharmacometrics",
+    "pharmacokinetics",
+    "pharmacodynamics",
+    "population pk",
+    "mixed effects",
+    "modeling",
+    "simulation",
+    "dosing",
+    "pharmaceutical sciences",
+    "graduate"
+  ],
+  "aliases": [
+    "Population Pharmacokinetics",
+    "PK/PD Modelling",
+    "Quantitative Pharmacology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pharm-grad-pharmacometrics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30cec8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pharm-grad-pharmacometrics.app",
+    "appleId": "6843523043"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pharm-grad-pharmacometrics.app"
+  },
+  "developer": "EqualInformation"
+}

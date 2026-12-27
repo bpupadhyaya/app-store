@@ -1,0 +1,47 @@
+{
+  "slug": "psych-statistics-cohenize",
+  "name": "Psych Statistics: Cohenize",
+  "subtitle": "Descriptive statistics",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn statistics for psychology. Descriptive statistics, t tests and more.",
+  "longDescription": "Learn statistics for psychology.\n\nTopics include descriptive statistics, t tests and ANOVA, with correlation as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in psych statistics. A slip on descriptive statistics returns as targeted practice, and you can read a complete explanation for every psych statistics item in either the Classical or the Real-World view, including t tests.",
+  "tags": [
+    "psych statistics",
+    "psych",
+    "statistics",
+    "descriptive statistics",
+    "t tests",
+    "anova",
+    "correlation",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Psych Statistics",
+    "Psych Statistics course",
+    "Psych Statistics study",
+    "Psych Statistics lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-psy-psychological-statistics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30a3ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-psy-psychological-statistics.app",
+    "appleId": "6842830720"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-psy-psychological-statistics.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "pharmacokinetics-halflyfe",
+  "name": "Pharmacokinetics: Halflyfe",
+  "subtitle": "How the body handles a dose",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise absorption, distribution, clearance, half-life and dosing calculations for common drugs.",
+  "longDescription": "Pharmacokinetics describes what the body does to a drug. Learners work with absorption and bioavailability, volume of distribution, clearance, half-life, first-order elimination, compartment models, steady state and dosing regimen design.\n\nThe Classical view moves from single dose to multiple dosing. The Real-World view sets tasks such as calculating a loading and maintenance dose for a patient with reduced kidney function.\n\nTypical stumbling blocks are unit errors and mixing up clearance with half-life.",
+  "tags": [
+    "pharmacokinetics",
+    "half-life",
+    "clearance",
+    "bioavailability",
+    "volume of distribution",
+    "steady state",
+    "dosing",
+    "compartment models",
+    "pharmacy",
+    "undergraduate"
+  ],
+  "aliases": [
+    "pharmacokinetics",
+    "clinical pharmacokinetics",
+    "pk",
+    "biopharmaceutics and pharmacokinetics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pharm-pharmacokinetics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3076ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pharm-pharmacokinetics.app",
+    "appleId": "6843523808"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pharm-pharmacokinetics.app"
+  },
+  "developer": "EqualInformation"
+}

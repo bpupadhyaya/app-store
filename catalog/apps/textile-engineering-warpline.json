@@ -1,0 +1,52 @@
+{
+  "slug": "textile-engineering-warpline",
+  "name": "Textile Engineering: Warpline",
+  "subtitle": "Textile Engineering",
+  "categories": [
+    "mechanical-engineering",
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Warpline: study Textile Engineering at undergraduate level through tasks such as planning a fabric process, or in classical syllabus order, with adaptive.",
+  "longDescription": "Warpline is a study app on Textile Engineering, at undergraduate level. Core themes: textile engineering: yarn and fabric formation, finishing, quality, and processes.\n\nTwo views, one subject. Classical lays Textile Engineering out in conventional order; Real-World drops you into tasks such as planning a fabric process.\n\nQuestions adapt to your results, so time goes to the topics that need it, and each answer carries a worked explanation.\n\nComing soon, Warpline keeps its core free and offers Plus as an optional monthly subscription.",
+  "tags": [
+    "textile engineering",
+    "textile engineering course",
+    "textile engineering practice",
+    "textile engineering quiz",
+    "specialty engineering",
+    "undergraduate textile engineering",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "yarn and fabric formation",
+    "finishing",
+    "quality"
+  ],
+  "aliases": [
+    "Textile Engineering",
+    "Textile Engineering course",
+    "Textile Engineering undergraduate",
+    "undergraduate Textile Engineering",
+    "Textile Engineering study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-spec-textile-processes.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5f25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-spec-textile-processes.app",
+    "appleId": "6843571433"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-spec-textile-processes.app"
+  },
+  "developer": "EqualInformation"
+}

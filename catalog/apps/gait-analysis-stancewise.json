@@ -1,0 +1,50 @@
+{
+  "slug": "gait-analysis-stancewise",
+  "name": "Gait Analysis: Stancewise",
+  "subtitle": "Adaptive Gait Analysis",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study gait analysis: the gait cycle, pressure measurement and movement faults.",
+  "longDescription": "Study gait analysis: the gait cycle, pressure measurement and movement faults. You read a pressure map.\n\nYou will work through gait cycle, pressure measurement and movement faults. Switch between the Classical sequence and Real-World Gait Analysis cases whenever it helps.\n\nGait Analysis tests adapt as you go and send you back to the specific idea you missed, with worked explanations after every question. Gait Analysis is pitched at the undergraduate level. This Gait Analysis app is an independent study aid and is not affiliated with any licensing or accrediting body.",
+  "tags": [
+    "gait analysis",
+    "podiatry",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "gait cycle",
+    "pressure measurement",
+    "movement faults",
+    "gait analysis quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Gait Analysis",
+    "Gait Analysis course",
+    "Gait Analysis study app",
+    "Podiatry Gait Analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pod-gait-biomechanics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#59be2c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pod-gait-biomechanics.app",
+    "appleId": "6843762404"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pod-gait-biomechanics.app"
+  },
+  "developer": "EqualInformation"
+}

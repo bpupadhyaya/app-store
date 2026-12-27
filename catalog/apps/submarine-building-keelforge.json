@@ -1,0 +1,47 @@
+{
+  "slug": "submarine-building-keelforge",
+  "name": "Submarine Building: Keelforge",
+  "subtitle": "Submarine Building study",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Hull fabrication, welding and more: Submarine Building adapts its questions to you and explains every answer.",
+  "longDescription": "This app gives undergraduate-level students a focused place to study hull fabrication, welding and outfitting.\n\nQuestions are matched to your level and adjusted after each answer on hull fabrication. Detailed explanations walk through the reasoning behind every result, including the trickier points on quality control and sea trials.\n\nUse Classical when you want the syllabus in order, with hull fabrication early on. Use Real-World when you would rather meet hull fabrication inside practical problems.",
+  "tags": [
+    "submarine building",
+    "naval and marine engineering",
+    "hull fabrication",
+    "welding",
+    "outfitting",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Submarine Building course",
+    "Naval and Marine Engineering Submarine Building",
+    "Submarine Building for beginners",
+    "Submarine Building revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-sub-construction.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30cecc",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-sub-construction.app",
+    "appleId": "6843751965"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-sub-construction.app"
+  },
+  "developer": "EqualInformation"
+}

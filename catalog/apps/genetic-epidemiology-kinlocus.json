@@ -1,0 +1,48 @@
+{
+  "slug": "genetic-epidemiology-kinlocus",
+  "name": "Genetic Epidemiology: Kinlocus",
+  "subtitle": "Genes and disease, in groups",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Practise heritability, linkage, association studies, Hardy-Weinberg, polygenic risk and gene-environment interaction in disease.",
+  "longDescription": "Genetic epidemiology studies how inherited variation affects disease. Learners meet familial aggregation, heritability, linkage, association and GWAS, Hardy-Weinberg, population stratification, polygenic risk, gene-environment interaction and ethics.\n\nClassical view builds from genetics basics to study design. Real-World view gives tasks like interpreting an odds ratio from a case-control genetic study.\n\nAllele frequency, Hardy-Weinberg and odds ratio calculations are common error sources; quizzes drill them and link review. Explanations show the calculation and the caveats, such as population stratification.",
+  "tags": [
+    "genetic epidemiology",
+    "gwas",
+    "heritability",
+    "linkage",
+    "hardy-weinberg",
+    "polygenic risk",
+    "association studies",
+    "epidemiology",
+    "genetics",
+    "graduate"
+  ],
+  "aliases": [
+    "genetic association studies",
+    "molecular epidemiology genetics",
+    "statistical genetics epidemiology",
+    "genomic epidemiology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pubh-grad-genetic-epidemiology.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30cebe",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pubh-grad-genetic-epidemiology.app",
+    "appleId": "6843520289"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pubh-grad-genetic-epidemiology.app"
+  },
+  "developer": "EqualInformation"
+}

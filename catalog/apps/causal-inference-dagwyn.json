@@ -1,0 +1,51 @@
+{
+  "slug": "causal-inference-dagwyn",
+  "name": "Causal Inference: Dagwyn",
+  "subtitle": "Causal Inference",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Dagwyn: study Causal Inference at undergraduate level through tasks such as choosing a causal design, or in classical syllabus order, with adaptive quizzes.",
+  "longDescription": "Dagwyn teaches Causal Inference at undergraduate level. The material covers identifying causes from data, confounding, natural experiments, and regression adjustment.\n\nClassical view walks through Causal Inference in textbook order. Real-World view turns the same material into situations such as choosing a causal design.\n\nShort adaptive quizzes check each idea, and every answer, right or wrong, is followed by a full explanation. When regression adjustment proves tricky, more practice on it comes back until it is secure.\n\nComing soon, Dagwyn keeps its core free and offers Plus as an optional monthly subscription.",
+  "tags": [
+    "causal inference",
+    "causal inference course",
+    "causal inference practice",
+    "causal inference quiz",
+    "statistics and data science",
+    "undergraduate causal inference",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "identifying causes from data",
+    "confounding",
+    "natural experiments"
+  ],
+  "aliases": [
+    "Causal Inference",
+    "Causal Inference course",
+    "Causal Inference undergraduate",
+    "undergraduate Causal Inference",
+    "Causal Inference study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-sds-causal-inference.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#60c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-sds-causal-inference.app",
+    "appleId": "6842827720"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-sds-causal-inference.app"
+  },
+  "developer": "EqualInformation"
+}

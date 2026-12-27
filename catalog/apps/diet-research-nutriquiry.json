@@ -1,0 +1,48 @@
+{
+  "slug": "diet-research-nutriquiry",
+  "name": "Diet Research: Nutriquiry",
+  "subtitle": "Studying what people eat",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise dietary recalls, food frequency questionnaires, biomarkers, study design, bias and confounding in nutrition research.",
+  "longDescription": "Diet research teaches how nutrition science finds answers. Learners meet food records and recalls, frequency questionnaires, biomarkers, observational and trial designs, bias and confounding, sample size, statistics and critical reading of studies.\n\nClassical view builds from design to analysis. Real-World view gives tasks like critiquing a headline linking one food to disease.\n\nConfounding, bias and the limits of self-reported diet are the main stumbling blocks; quizzes target them and link review. Explanations show how to judge whether a study supports its claim.",
+  "tags": [
+    "nutrition research methods",
+    "dietary assessment",
+    "food frequency questionnaire",
+    "study design",
+    "confounding",
+    "bias",
+    "biomarkers",
+    "statistics",
+    "nutrition",
+    "undergraduate"
+  ],
+  "aliases": [
+    "dietary research methods",
+    "nutrition epidemiology methods",
+    "research methods in nutrition",
+    "nutrition science methods"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nutr-nutrition-research-methods.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#306ece",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nutr-nutrition-research-methods.app",
+    "appleId": "6843505646"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nutr-nutrition-research-methods.app"
+  },
+  "developer": "EqualInformation"
+}

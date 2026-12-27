@@ -1,0 +1,47 @@
+{
+  "slug": "health-ethics-commonwarden",
+  "name": "Health Ethics: Commonwarden",
+  "subtitle": "Public health ethics, law",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Weigh ethical principles and laws behind public health action. Topics include autonomy and the common good, quarantine, vaccination mandates, privacy, justice.",
+  "longDescription": "At undergraduate level: Weigh ethical principles and laws behind public health action. Topics include autonomy and the common good, quarantine, vaccination mandates, privacy, justice, consent, surveillance and regulation.\n\nIn Classical view the study order covers ethical principles first, then legal authority and cases. In Real-World view you work from practice instead: you decide whether a mandatory screening can be justified and write the least restrictive alternative.\n\nAdaptive quizzes notice where you slip, such as treating individual liberty as always dominant, and mixing what is legal with what is ethical, and link straight to short remediation before moving on.",
+  "tags": [
+    "public health ethics",
+    "health law",
+    "quarantine",
+    "vaccination",
+    "informed consent",
+    "privacy",
+    "common good",
+    "bioethics",
+    "undergraduate"
+  ],
+  "aliases": [
+    "health ethics and law",
+    "bioethics public health",
+    "public health law",
+    "ethics of public health"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pubh-public-health-ethics-law.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce305a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pubh-public-health-ethics-law.app",
+    "appleId": "6843521988"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pubh-public-health-ethics-law.app"
+  },
+  "developer": "EqualInformation"
+}

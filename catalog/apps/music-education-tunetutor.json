@@ -1,0 +1,47 @@
+{
+  "slug": "music-education-tunetutor",
+  "name": "Music Education: Tunetutor",
+  "subtitle": "Singing and instruments",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to teach music. Singing, instruments and more.",
+  "longDescription": "Learn to teach music.\n\nEach unit starts from a concrete problem about singing, then widens to instruments, lesson planning and listening.\n\nClassical view gives a structured path through music education. Real-World view poses realistic problems, weakest topics first, perhaps singing before instruments. Quizzes and explanations adjust to what you already know about music education. This is a undergraduate subject app for music education: lessons, practice and quizzes with full explanations, in the Classical and Real-World views.",
+  "tags": [
+    "music education",
+    "music",
+    "education",
+    "singing",
+    "instruments",
+    "lesson planning",
+    "listening",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Music Education",
+    "Music Education course",
+    "Music Education study",
+    "Music Education lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-teach-music-education.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6fd826",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-teach-music-education.app",
+    "appleId": "6843780122"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-teach-music-education.app"
+  },
+  "developer": "EqualInformation"
+}

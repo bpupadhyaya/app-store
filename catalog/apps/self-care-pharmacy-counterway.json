@@ -1,0 +1,48 @@
+{
+  "slug": "self-care-pharmacy-counterway",
+  "name": "Self-Care Pharmacy: Counterway",
+  "subtitle": "Over-the-counter care advice",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise recommending OTC medicines, spotting red flags, counselling and referral for minor ailments.",
+  "longDescription": "Self-care pharmacy covers advice on conditions people manage without a prescription. Learners meet pain and fever, coughs and colds, allergies, heartburn, constipation and diarrhoea, skin complaints, first aid, vitamins and supplements, and when symptoms need a clinician.\n\nClassical view moves through body systems and product classes in order. Real-World view puts you at the counter, for example helping a customer with a persistent cough who also takes a blood pressure tablet.\n\nAdaptive quizzes expose gaps in ingredient interactions, dosing limits and red-flag recognition, then link remediation. Explanations spell out why one product suits the case and another does not.",
+  "tags": [
+    "self-care",
+    "nonprescription drugs",
+    "otc medicines",
+    "pharmacy",
+    "minor ailments",
+    "counselling",
+    "drug interactions",
+    "supplements",
+    "patient advice",
+    "undergraduate"
+  ],
+  "aliases": [
+    "over-the-counter pharmacy",
+    "nonprescription therapeutics",
+    "community pharmacy self-care",
+    "otc counselling"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pharm-self-care-nonprescription.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3083",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pharm-self-care-nonprescription.app",
+    "appleId": "6843524719"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pharm-self-care-nonprescription.app"
+  },
+  "developer": "EqualInformation"
+}

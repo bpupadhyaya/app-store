@@ -1,0 +1,46 @@
+{
+  "slug": "culinary-food-science-gelatra",
+  "name": "Culinary Food Science: Gelatra",
+  "subtitle": "Culinary Food Science",
+  "categories": [
+    "agriculture-food",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise heat transfer, emulsions, gels, proteins, starches and why recipes work, backed by adaptive quizzes and full explanations.",
+  "longDescription": "Culinary food science explains the chemistry and physics of cooking. Learners study proteins and denaturation, starch gelatinisation, emulsions and foams, gels, Maillard browning, heat transfer, food safety and ingredient functions.\n\nIn the Real-World view the same knowledge is tested on practical cases: a kitchen problem where you diagnose why a sauce broke and how to rescue it.\n\nA common snag is treating a recipe as arbitrary instead of reasoning from ingredient function.",
+  "tags": [
+    "food science",
+    "cooking",
+    "emulsions",
+    "maillard reaction",
+    "proteins",
+    "starches",
+    "gels",
+    "culinary arts",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Science of Cooking",
+    "Food Chemistry for Cooks",
+    "Culinary Science"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nutr-food-science-for-dietitians.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8530ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nutr-food-science-for-dietitians.app",
+    "appleId": "6843500108"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nutr-food-science-for-dietitians.app"
+  },
+  "developer": "EqualInformation"
+}

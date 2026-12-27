@@ -1,0 +1,47 @@
+{
+  "slug": "care-research-accessmetric",
+  "name": "Care Research: Accessmetric",
+  "subtitle": "Studying How Care Works",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Practise measuring access, quality and cost of care and evaluating health policy. Quizzes explain every answer.",
+  "longDescription": "Health services research studies how people get care and what it costs and achieves. Graduate learners cover access and utilisation, quality measurement, cost and cost-effectiveness, health insurance and payment, observational study designs, disparities and policy evaluation.\n\nClassical view follows textbook order, from frameworks of care and access, then quality and cost, then evaluation methods. Real-World view poses applied problems from practice; you analyse claims data to compare readmission rates across hospitals after risk adjustment.\n\nAdaptive quizzes catch slips such as forgetting case-mix adjustment, over-reading associations in administrative data, and confusing efficiency with effectiveness, and linked remediation sends you back to exactly the right material before you move on.",
+  "tags": [
+    "health services research",
+    "health policy",
+    "quality of care",
+    "health economics",
+    "access to care",
+    "cost-effectiveness",
+    "public health",
+    "healthcare delivery",
+    "evaluation",
+    "graduate"
+  ],
+  "aliases": [
+    "Health Services Research",
+    "Healthcare Research",
+    "Health Policy Evaluation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pubh-grad-health-services-research.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce5830",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pubh-grad-health-services-research.app",
+    "appleId": "6843520562"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pubh-grad-health-services-research.app"
+  },
+  "developer": "EqualInformation"
+}

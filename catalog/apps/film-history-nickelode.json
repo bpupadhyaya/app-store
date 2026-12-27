@@ -1,0 +1,48 @@
+{
+  "slug": "film-history-nickelode",
+  "name": "Film History: Nickelode",
+  "subtitle": "Film History · Undergraduate",
+  "categories": [
+    "arts-design",
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A study companion for undergraduate-level students: silent film, studio eras, new waves, and quizzes that adapt to what you know.",
+  "longDescription": "Start with silent film. Move on to studio eras, then historic milestones. Return to new waves once the basics feel steady. That is the rhythm of Film History, a practice app for undergraduate-level students.\n\nEvery quiz item on silent film or studio eras comes with an explanation, and the app notes which ideas you handle well. If digital change is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving studio eras. Both views use the same adaptive engine, so your progress on historic milestones counts either way.",
+  "tags": [
+    "film history",
+    "theatre, film and dance",
+    "silent film",
+    "studio eras",
+    "new waves",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Film History course",
+    "Theatre, Film and Dance Film History",
+    "Film History for beginners",
+    "Film History revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-tfd-film-history.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3430",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-tfd-film-history.app",
+    "appleId": "6843560188"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-tfd-film-history.app"
+  },
+  "developer": "EqualInformation"
+}

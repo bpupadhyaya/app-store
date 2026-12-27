@@ -1,0 +1,52 @@
+{
+  "slug": "energy-storage-joulebank",
+  "name": "Energy Storage: Joulebank",
+  "subtitle": "Undergraduate: Energy Storage",
+  "categories": [
+    "mechanical-engineering",
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise Energy Storage at undergraduate level: storing energy: batteries, sizing and more, with Classical and Real-World views.",
+  "longDescription": "Studying Energy Storage at undergraduate level? Joulebank works through storing energy: batteries, pumped hydro, thermal and hydrogen storage, and sizing.\n\nUse the Classical view when you want the topics in their conventional order, and the Real-World view when you would rather learn through tasks such as sizing a battery.\n\nFrequent checks keep the app honest about what you know. Missed questions lead to targeted practice, and explanations follow each answer so sizing and the rest make sense.\n\nComing soon, Joulebank keeps its core free and offers Plus as an optional monthly subscription.",
+  "tags": [
+    "energy storage",
+    "energy storage course",
+    "energy storage practice",
+    "energy storage quiz",
+    "specialty engineering",
+    "undergraduate energy storage",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "batteries",
+    "pumped hydro",
+    "thermal and hydrogen storage"
+  ],
+  "aliases": [
+    "Energy Storage",
+    "Energy Storage course",
+    "Energy Storage undergraduate",
+    "undergraduate Energy Storage",
+    "Energy Storage study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-spec-energy-storage.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c56c25",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-spec-energy-storage.app",
+    "appleId": "6843570593"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-spec-energy-storage.app"
+  },
+  "developer": "EqualInformation"
+}

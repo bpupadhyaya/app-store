@@ -1,0 +1,52 @@
+{
+  "slug": "data-mining-itemvale",
+  "name": "Data Mining: Itemvale",
+  "subtitle": "Undergraduate: Data Mining",
+  "categories": [
+    "statistics-data",
+    "artificial-intelligence",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Itemvale: study Data Mining at undergraduate level through tasks such as clustering customer data, or in classical syllabus order, with adaptive quizzes.",
+  "longDescription": "Data Mining is the focus of Itemvale, written at undergraduate level. Expect practice on frequent patterns, clustering, anomaly detection, classification, and evaluating discoveries.\n\nThe Real-World view frames the work around tasks such as clustering customer data. The Classical view keeps to the familiar order of a syllabus.\n\nQuizzes adapt as you go, spending time where you are weakest, and each one ends with explanations that show how an answer is reached.\n\nItemvale is coming soon. The core will be free to use, with an optional monthly Plus subscription adding more.",
+  "tags": [
+    "data mining",
+    "data mining course",
+    "data mining practice",
+    "data mining quiz",
+    "statistics and data science",
+    "undergraduate data mining",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "frequent patterns",
+    "clustering",
+    "anomaly detection"
+  ],
+  "aliases": [
+    "Data Mining",
+    "Data Mining course",
+    "Data Mining undergraduate",
+    "undergraduate Data Mining",
+    "Data Mining study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-sds-data-mining.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2588c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-sds-data-mining.app",
+    "appleId": "6842828194"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-sds-data-mining.app"
+  },
+  "developer": "EqualInformation"
+}

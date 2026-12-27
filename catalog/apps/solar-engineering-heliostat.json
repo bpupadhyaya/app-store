@@ -1,0 +1,51 @@
+{
+  "slug": "solar-engineering-heliostat",
+  "name": "Solar Engineering: Heliostat",
+  "subtitle": "Solar Engineering",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Heliostat: study Solar Engineering at undergraduate level through tasks such as sizing a rooftop system, or in classical syllabus order, with adaptive quizzes.",
+  "longDescription": "Studying Solar Engineering at undergraduate level? Heliostat works through solar power: irradiance, PV cells and modules, system sizing, and economics.\n\nUse the Classical view when you want the topics in their conventional order, and the Real-World view when you would rather learn through tasks such as sizing a rooftop system.\n\nFrequent checks keep the app honest about what you know. Missed questions lead to targeted practice, and explanations follow each answer so economics and the rest make sense.\n\nHeliostat is on its way, free at the core with an optional monthly Plus plan for extra features.",
+  "tags": [
+    "solar engineering",
+    "solar engineering course",
+    "solar engineering practice",
+    "solar engineering quiz",
+    "specialty engineering",
+    "undergraduate solar engineering",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "irradiance",
+    "pv cells and modules",
+    "system sizing"
+  ],
+  "aliases": [
+    "Solar Engineering",
+    "Solar Engineering course",
+    "Solar Engineering undergraduate",
+    "undergraduate Solar Engineering",
+    "Solar Engineering study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-spec-solar-engineering.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c59b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-spec-solar-engineering.app",
+    "appleId": "6843571209"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-spec-solar-engineering.app"
+  },
+  "developer": "EqualInformation"
+}

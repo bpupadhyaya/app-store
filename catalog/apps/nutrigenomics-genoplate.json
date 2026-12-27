@@ -1,0 +1,47 @@
+{
+  "slug": "nutrigenomics-genoplate",
+  "name": "Nutrigenomics: Genoplate",
+  "subtitle": "Genes Meet Food",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Practise gene-diet interactions, SNPs, epigenetics and personalised nutrition evidence. Quizzes explain every answer.",
+  "longDescription": "Nutrigenomics studies how nutrients and genes influence each other. Graduate learners cover SNPs and nutrient metabolism, gene-diet interaction, epigenetic regulation, omics tools, nutrient-sensing pathways, personalised nutrition, study design and ethical issues.\n\nClassical view takes the conventional route, genetics and nutrient basics, then gene-nutrient interactions, then evidence and personalisation. In Real-World view the problems arrive as they do in practice, so you evaluate a claim that a genotype changes a nutrient requirement and weigh the study’s design and effect size.\n\nExpect to wrestle with over-trusting small genetic association studies, mixing association with mechanism, and confusing nutrigenetics with Nutrigenomics.",
+  "tags": [
+    "nutrigenomics",
+    "nutrigenetics",
+    "gene-diet interaction",
+    "epigenetics",
+    "personalized nutrition",
+    "snp",
+    "omics",
+    "nutrition science",
+    "dietetics",
+    "graduate"
+  ],
+  "aliases": [
+    "Nutrigenetics",
+    "Nutritional Genomics",
+    "Personalised Nutrition Science"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nutr-grad-nutrigenomics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nutr-grad-nutrigenomics.app",
+    "appleId": "6843500417"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nutr-grad-nutrigenomics.app"
+  },
+  "developer": "EqualInformation"
+}

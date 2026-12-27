@@ -1,0 +1,47 @@
+{
+  "slug": "pharmacoepidemiology-rxcohort",
+  "name": "Pharmacoepidemiology: Rxcohort",
+  "subtitle": "Drug use in populations",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study drug safety and effectiveness in real populations using cohort, case-control and database designs.",
+  "longDescription": "Pharmacoepidemiology applies epidemiology to medicines after they reach the market. You work with cohort and case-control designs, confounding by indication, immortal time bias, relative risk, hazard ratios, claims databases, signal detection and risk-benefit assessment.\n\nClassical view follows study designs and biases in textbook order. Real-World view might give you a database question, such as whether a drug is linked to fractures, and ask how to design the study and handle confounders.\n\nBias types are easy to mix up. Adaptive quizzes detect which you confuse, link refreshers on design, and explain each effect estimate step by step.",
+  "tags": [
+    "pharmacoepidemiology",
+    "drug safety",
+    "pharmacovigilance",
+    "epidemiology",
+    "cohort studies",
+    "confounding",
+    "real-world evidence",
+    "pharmacy",
+    "graduate"
+  ],
+  "aliases": [
+    "Pharmacoepidemiology",
+    "Drug Safety Epidemiology",
+    "Pharmacovigilance Methods",
+    "Medication Use Research"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pharm-grad-pharmacoepidemiology.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ceab",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pharm-grad-pharmacoepidemiology.app",
+    "appleId": "6843523095"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pharm-grad-pharmacoepidemiology.app"
+  },
+  "developer": "EqualInformation"
+}

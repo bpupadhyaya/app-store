@@ -1,0 +1,47 @@
+{
+  "slug": "sound-synthesis-wavetabla",
+  "name": "Sound Synthesis: Wavetabla",
+  "subtitle": "Oscillators and filters",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to build sounds from scratch. Oscillators, filters and more.",
+  "longDescription": "Learn to build sounds from scratch.\n\nShort tasks build fluency in oscillators and filters; longer scenarios combine envelopes with FM.\n\nPick Classical for the syllabus order of sound synthesis or Real-World for applied scenarios involving oscillators. Either way, quiz results on filters decide what the app serves next, and explanations show every step. A undergraduate introduction to sound synthesis that adapts to what you answer, with step-by-step explanations after every item.",
+  "tags": [
+    "sound synthesis",
+    "sound",
+    "synthesis",
+    "oscillators",
+    "filters",
+    "envelopes",
+    "fm",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Sound Synthesis",
+    "Sound Synthesis course",
+    "Sound Synthesis study",
+    "Sound Synthesis lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-mus-sound-synthesis.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4f30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-mus-sound-synthesis.app",
+    "appleId": "6843559677"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-mus-sound-synthesis.app"
+  },
+  "developer": "EqualInformation"
+}

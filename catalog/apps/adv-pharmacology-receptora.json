@@ -1,0 +1,48 @@
+{
+  "slug": "adv-pharmacology-receptora",
+  "name": "Adv Pharmacology: Receptora",
+  "subtitle": "Receptors and drug action",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Practise explaining receptor theory, signalling, dose-response and drug interactions at graduate depth.",
+  "longDescription": "Advanced pharmacology examines how drugs act at molecular and systems levels. Topics include receptor theory, agonists and antagonists, G protein and enzyme-linked signalling, dose-response analysis, ion channels, tolerance, drug interactions and mechanisms of major drug classes.\n\nThe Classical view builds from receptor principles to organ systems. The Real-World view sets research-style problems, like interpreting a shifted dose-response curve to tell competitive from noncompetitive antagonism.\n\nLearners often misread curve shifts or mix up potency and efficacy. Adaptive quizzes catch these, link you to review and explain each interpretation step by step.",
+  "tags": [
+    "pharmacology",
+    "receptors",
+    "dose-response",
+    "agonists",
+    "antagonists",
+    "signal transduction",
+    "drug interactions",
+    "potency and efficacy",
+    "pharmacodynamics",
+    "graduate"
+  ],
+  "aliases": [
+    "advanced pharmacology",
+    "molecular pharmacology",
+    "graduate pharmacology",
+    "pharmacodynamics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pharm-grad-advanced-pharmacology.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30cd",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pharm-grad-advanced-pharmacology.app",
+    "appleId": "6843522296"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pharm-grad-advanced-pharmacology.app"
+  },
+  "developer": "EqualInformation"
+}

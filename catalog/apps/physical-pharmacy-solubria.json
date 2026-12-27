@@ -1,0 +1,47 @@
+{
+  "slug": "physical-pharmacy-solubria",
+  "name": "Physical Pharmacy: Solubria",
+  "subtitle": "Why Drugs Dissolve and Last",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise solubility, pH and pKa, partitioning, kinetics and stability calculations for drug products.",
+  "longDescription": "Physical pharmacy applies physical chemistry to drugs and dosage forms. Learners work with solubility and dissolution, pH, pKa and ionisation, partition coefficients, buffers, complexation, rheology, colloids and reaction kinetics for drug stability.\n\nClassical view takes the conventional route, states of matter and solutions, then equilibria, then kinetics and dispersions. In Real-World view the problems arrive as they do in practice, so you use the Henderson-Hasselbalch equation to predict a weak acid drug’s ionisation at stomach pH.\n\nTypical stumbling blocks here include swapping acid and base forms in pH equations, misapplying zero- and first-order kinetics, and unit slips.",
+  "tags": [
+    "physical pharmacy",
+    "pharmaceutics",
+    "solubility",
+    "pka",
+    "drug stability",
+    "dissolution",
+    "buffers",
+    "rheology",
+    "pharmaceutical sciences",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Pharmaceutical Physical Chemistry",
+    "Pharmaceutics",
+    "Dosage Form Science"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pharm-physical-pharmacy.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7e30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pharm-physical-pharmacy.app",
+    "appleId": "6843524647"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pharm-physical-pharmacy.app"
+  },
+  "developer": "EqualInformation"
+}

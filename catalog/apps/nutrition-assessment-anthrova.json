@@ -1,0 +1,48 @@
+{
+  "slug": "nutrition-assessment-anthrova",
+  "name": "Nutrition Assessment: Anthrova",
+  "subtitle": "Measuring nutritional status",
+  "categories": [
+    "test-prep",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise dietary assessment, anthropometry, biochemical markers and interpreting nutritional status.",
+  "longDescription": "Nutrition assessment determines a person's nutritional status. Learners study dietary recalls and food records, anthropometry such as BMI and body composition, biochemical and clinical indicators, estimating energy needs and screening tools.\n\nThe Classical view moves through the assessment domains. The Real-World view sets cases, like combining a 24-hour recall, weight history and lab values to identify risk of malnutrition in an older patient.\n\nLearners often over-trust self-reports or misread reference ranges. Adaptive quizzes catch those, link you to review and explain each answer. Educational practice only, not personal advice.",
+  "tags": [
+    "nutrition assessment",
+    "dietary assessment",
+    "anthropometry",
+    "body composition",
+    "bmi",
+    "nutritional status",
+    "malnutrition",
+    "dietetics",
+    "screening",
+    "undergraduate"
+  ],
+  "aliases": [
+    "nutrition assessment",
+    "nutritional assessment",
+    "dietary assessment",
+    "assessment of nutritional status"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nutr-nutrition-assessment.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce8b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nutr-nutrition-assessment.app",
+    "appleId": "6843505637"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nutr-nutrition-assessment.app"
+  },
+  "developer": "EqualInformation"
+}

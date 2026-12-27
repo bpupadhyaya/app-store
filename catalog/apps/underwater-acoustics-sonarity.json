@@ -1,0 +1,47 @@
+{
+  "slug": "underwater-acoustics-sonarity",
+  "name": "Underwater Acoustics: Sonarity",
+  "subtitle": "Underwater Acoustics study",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn sonar equations alongside propagation; adaptive questions in Underwater Acoustics find your weak spots and revisit them.",
+  "longDescription": "Made for graduate-level students, this app covers sonar equations, propagation, arrays and noise.\n\nLessons on sonar equations and propagation are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on arrays turns into something you can learn from.\n\nTwo ways to study propagation: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to detecting objects underwater if that is where you need it.",
+  "tags": [
+    "underwater acoustics",
+    "naval and marine engineering",
+    "sonar equations",
+    "propagation",
+    "arrays",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Underwater Acoustics course",
+    "Naval and Marine Engineering Underwater Acoustics",
+    "Underwater Acoustics for beginners",
+    "Underwater Acoustics revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-grad-underwater-acoustics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#96ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-grad-underwater-acoustics.app",
+    "appleId": "6843568169"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-grad-underwater-acoustics.app"
+  },
+  "developer": "EqualInformation"
+}

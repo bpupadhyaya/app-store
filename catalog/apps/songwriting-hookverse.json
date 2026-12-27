@@ -1,0 +1,46 @@
+{
+  "slug": "songwriting-hookverse",
+  "name": "Songwriting: Hookverse",
+  "subtitle": "Lyrics and melody",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to write songs. Lyrics, melody and more.",
+  "longDescription": "Learn to write songs.\n\nShort tasks build fluency in lyrics and melody; longer scenarios combine hooks with song form.\n\nPick Classical for the syllabus order of Songwriting or Real-World for applied scenarios involving lyrics. Either way, quiz results on melody decide what the app serves next, and explanations show every step.",
+  "tags": [
+    "songwriting",
+    "lyrics",
+    "melody",
+    "hooks",
+    "song form",
+    "undergraduate course",
+    "adaptive learning",
+    "practice quizzes"
+  ],
+  "aliases": [
+    "Songwriting",
+    "Songwriting course",
+    "Songwriting study",
+    "Songwriting lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-mus-songwriting.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#307ace",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-mus-songwriting.app",
+    "appleId": "6843559841"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-mus-songwriting.app"
+  },
+  "developer": "EqualInformation"
+}

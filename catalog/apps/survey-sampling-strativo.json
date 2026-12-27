@@ -1,0 +1,51 @@
+{
+  "slug": "survey-sampling-strativo",
+  "name": "Survey Sampling: Strativo",
+  "subtitle": "Undergraduate: Survey Sampling",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise Survey Sampling at undergraduate level: designing surveys, non-response and more, with Classical and Real-World views.",
+  "longDescription": "Survey Sampling is the focus of Strativo, written at undergraduate level. Expect practice on designing surveys, sampling frames, stratification, weighting, and non-response.\n\nThe Real-World view frames the work around tasks such as drawing a stratified sample. The Classical view keeps to the familiar order of a syllabus.\n\nQuizzes adapt as you go, spending time where you are weakest, and each one ends with explanations that show how an answer is reached.\n\nComing soon, Strativo keeps its core free and offers Plus as an optional monthly subscription.",
+  "tags": [
+    "survey sampling",
+    "survey sampling course",
+    "survey sampling practice",
+    "survey sampling quiz",
+    "statistics and data science",
+    "undergraduate survey sampling",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "designing surveys",
+    "sampling frames",
+    "stratification"
+  ],
+  "aliases": [
+    "Survey Sampling",
+    "Survey Sampling course",
+    "Survey Sampling undergraduate",
+    "undergraduate Survey Sampling",
+    "Survey Sampling study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-sds-survey-sampling.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4d25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-sds-survey-sampling.app",
+    "appleId": "6842827445"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-sds-survey-sampling.app"
+  },
+  "developer": "EqualInformation"
+}

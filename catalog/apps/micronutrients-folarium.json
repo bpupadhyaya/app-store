@@ -1,0 +1,46 @@
+{
+  "slug": "micronutrients-folarium",
+  "name": "Micronutrients: Folarium",
+  "subtitle": "Vitamins and minerals",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Explore functions, sources, deficiencies, absorption, requirements and toxicity of key Micronutrients.",
+  "longDescription": "Micronutrient science covers vitamins and minerals. You study fat- and water-soluble vitamins, iron, zinc, calcium, iodine, absorption and bioavailability, deficiency diseases, requirements, assessment biomarkers, toxicity and fortification.\n\nClassical view goes nutrient by nutrient. Real-World view gives cases, such as deciding the likely deficiency behind fatigue and pale skin.\n\nFunction and source mix-ups are common. Quizzes adapt, and explanations connect biochemistry to symptoms.",
+  "tags": [
+    "micronutrients",
+    "vitamins",
+    "minerals",
+    "deficiency",
+    "nutrition",
+    "iron",
+    "bioavailability",
+    "fortification",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Vitamins and Minerals",
+    "Micronutrient Nutrition",
+    "Trace Nutrients"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nutr-micronutrient-science.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a1ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nutr-micronutrient-science.app",
+    "appleId": "6843505549"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nutr-micronutrient-science.app"
+  },
+  "developer": "EqualInformation"
+}

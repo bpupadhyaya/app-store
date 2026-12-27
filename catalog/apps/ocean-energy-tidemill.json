@@ -1,0 +1,48 @@
+{
+  "slug": "ocean-energy-tidemill",
+  "name": "Ocean Energy: Tidemill",
+  "subtitle": "Ocean Energy · Undergraduate",
+  "categories": [
+    "mechanical-engineering",
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Ocean Energy: work through waves, tides and offshore wind, with every answer explained step by step.",
+  "longDescription": "What do you actually do in Ocean Energy? You work through waves, tides and offshore wind, one short quiz at a time, and see exactly how each correct answer is reached.\n\nClassical view keeps to textbook sequence, so waves and tides come in their usual places. Real-World view starts from a situation, for example one that needs harnessing marine energy, and asks what you would do.\n\nQuizzes in Ocean Energy adapt: a miss on tides sends you to a short refresher before the next set, and later questions return to device design so it is not forgotten.",
+  "tags": [
+    "ocean energy",
+    "naval and marine engineering",
+    "waves",
+    "tides",
+    "offshore wind",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Ocean Energy course",
+    "Naval and Marine Engineering Ocean Energy",
+    "Ocean Energy for beginners",
+    "Ocean Energy revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-marine-renewables.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#54ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-marine-renewables.app",
+    "appleId": "6843568396"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-marine-renewables.app"
+  },
+  "developer": "EqualInformation"
+}

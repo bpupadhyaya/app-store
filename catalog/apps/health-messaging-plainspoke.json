@@ -1,0 +1,46 @@
+{
+  "slug": "health-messaging-plainspoke",
+  "name": "Health Messaging: Plainspoke",
+  "subtitle": "Messages that change health",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Write clear, audience-aware health messages, apply behaviour-change models, communicate risk and counter misinformation in campaigns.",
+  "longDescription": "Health Messaging covers communicating health information. You study audience analysis, plain language, behaviour change models, campaign design, risk communication, media channels, misinformation, and evaluation.\n\nClassical view follows models then practice. Real-World view might ask you to rewrite a leaflet for low literacy.\n\nJargon is a common error, so quizzes test plain wording. Remediation revisits readability, and explanations show edits.",
+  "tags": [
+    "health communication",
+    "public health",
+    "behavior change",
+    "campaigns",
+    "risk communication",
+    "health literacy",
+    "media",
+    "messaging",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Health Communication",
+    "Public Health Communication",
+    "Health Promotion Messaging"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pubh-health-communication.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a7ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pubh-health-communication.app",
+    "appleId": "6843521017"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pubh-health-communication.app"
+  },
+  "developer": "EqualInformation"
+}

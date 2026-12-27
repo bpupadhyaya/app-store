@@ -1,0 +1,52 @@
+{
+  "slug": "stat-computing-bootlyn",
+  "name": "Stat Computing: Bootlyn",
+  "subtitle": "Undergraduate: Stat Computing",
+  "categories": [
+    "statistics-data",
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Bootlyn: study Stat Computing at undergraduate level through tasks such as writing an efficient routine, or in classical syllabus order, with adaptive quizzes.",
+  "longDescription": "What does Bootlyn cover? Statistical Computing: numerical linear algebra, optimisation, simulation, and reproducible code. All of it is Stat Computing at undergraduate level.\n\nLearning happens through two views: Classical for a structured, syllabus-style run, and Real-World for scenarios like writing an efficient routine.\n\nQuiz results steer the lessons. Anything you miss comes back in a different form, and every answer comes with an explanation you can read at your own pace.\n\nWatch for Bootlyn: free to begin, with optional monthly Plus for those who want more.",
+  "tags": [
+    "stat computing",
+    "stat computing course",
+    "stat computing practice",
+    "stat computing quiz",
+    "statistics and data science",
+    "undergraduate stat computing",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "numerical linear algebra",
+    "optimisation",
+    "simulation"
+  ],
+  "aliases": [
+    "Stat Computing",
+    "Stat Computing course",
+    "Stat Computing undergraduate",
+    "undergraduate Stat Computing",
+    "Stat Computing study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-sds-statistical-computing.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#82c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-sds-statistical-computing.app",
+    "appleId": "6842834925"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-sds-statistical-computing.app"
+  },
+  "developer": "EqualInformation"
+}

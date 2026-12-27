@@ -1,0 +1,51 @@
+{
+  "slug": "high-dim-stats-lassovex",
+  "name": "High-Dim Stats: Lassovex",
+  "subtitle": "Graduate: High-Dim Stats",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Practise High-Dim Stats at graduate level: high-dimensional statistics, the curse of dimensionality and more, with Classical and Real-World views.",
+  "longDescription": "High-Dim Stats is the focus of Lassovex, written at graduate level. Expect practice on high-dimensional statistics, sparsity, lasso, random matrices, and the curse of dimensionality.\n\nThe Real-World view frames the work around tasks such as fitting a lasso path. The Classical view keeps to the familiar order of a syllabus.\n\nQuizzes adapt as you go, spending time where you are weakest, and each one ends with explanations that show how an answer is reached.\n\nLassovex is coming soon. The core will be free to use, with an optional monthly Plus subscription adding more.",
+  "tags": [
+    "high-dim stats",
+    "high-dim stats course",
+    "high-dim stats practice",
+    "high-dim stats quiz",
+    "statistics and data science",
+    "graduate high-dim stats",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "high-dimensional statistics",
+    "sparsity",
+    "lasso"
+  ],
+  "aliases": [
+    "High-Dim Stats",
+    "High-Dim Stats course",
+    "High-Dim Stats graduate",
+    "graduate High-Dim Stats",
+    "High-Dim Stats study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-sds-grad-high-dim-statistics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2d25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-sds-grad-high-dim-statistics.app",
+    "appleId": "6842830779"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-sds-grad-high-dim-statistics.app"
+  },
+  "developer": "EqualInformation"
+}

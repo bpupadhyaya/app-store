@@ -1,0 +1,51 @@
+{
+  "slug": "sequential-analysis-stoppel",
+  "name": "Sequential Analysis: Stoppel",
+  "subtitle": "Graduate: Sequential Analysis",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Sequential Analysis at graduate level: sequential tests, stopping rules, bandits, and anytime-valid inference. Adaptive quizzes with full explanations.",
+  "longDescription": "A typical task: stopping an experiment early. That is the sort of problem Stoppel builds Sequential Analysis skills with, at graduate level.\n\nAlongside it, the Classical view gives a textbook-ordered path through sequential tests, stopping rules, bandits, and anytime-valid inference.\n\nAdaptive quizzes return to anytime-valid inference and other weak spots until they are secure, and explanations after every answer show the steps.\n\nStoppel is on its way, free at the core with an optional monthly Plus plan for extra features.",
+  "tags": [
+    "sequential analysis",
+    "sequential analysis course",
+    "sequential analysis practice",
+    "sequential analysis quiz",
+    "statistics and data science",
+    "graduate sequential analysis",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "sequential tests",
+    "stopping rules",
+    "bandits"
+  ],
+  "aliases": [
+    "Sequential Analysis",
+    "Sequential Analysis course",
+    "Sequential Analysis graduate",
+    "graduate Sequential Analysis",
+    "Sequential Analysis study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-sds-grad-sequential-testing.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c54725",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-sds-grad-sequential-testing.app",
+    "appleId": "6842834224"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-sds-grad-sequential-testing.app"
+  },
+  "developer": "EqualInformation"
+}

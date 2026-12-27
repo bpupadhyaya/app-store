@@ -1,0 +1,46 @@
+{
+  "slug": "industrial-pharm-batchwright",
+  "name": "Industrial Pharm: Batchwright",
+  "subtitle": "Making medicines at scale",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study drug manufacturing: unit operations, formulation, quality assurance, GMP, validation and scale-up.",
+  "longDescription": "Industrial pharmacy covers how medicines are made in bulk. Topics include tablet and capsule manufacturing, granulation and compression, sterile production, coating, formulation and excipients, scale-up, process validation, good manufacturing practice, quality control, stability testing, packaging and regulatory filing.\n\nA typical scenario: a tablet batch fails dissolution testing and you investigate granulation, compression force and lubricant levels.\n\nLearners separate formulation from process, though many failures arise from their interaction at scale.",
+  "tags": [
+    "industrial pharmacy",
+    "pharmaceutics",
+    "gmp",
+    "tablet manufacturing",
+    "process validation",
+    "quality assurance",
+    "scale-up",
+    "drug formulation",
+    "graduate"
+  ],
+  "aliases": [
+    "pharmaceutical manufacturing",
+    "industrial pharmaceutics",
+    "pharmaceutical technology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pharm-grad-industrial-pharmacy.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#94ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pharm-grad-industrial-pharmacy.app",
+    "appleId": "6843522826"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pharm-grad-industrial-pharmacy.app"
+  },
+  "developer": "EqualInformation"
+}

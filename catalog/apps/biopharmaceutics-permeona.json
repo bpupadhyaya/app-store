@@ -1,0 +1,47 @@
+{
+  "slug": "biopharmaceutics-permeona",
+  "name": "Biopharmaceutics: Permeona",
+  "subtitle": "How drugs reach the blood",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn dissolution, absorption, first-pass metabolism, bioavailability, formulation effects and bioequivalence of medicines.",
+  "longDescription": "Biopharmaceutics links a drug's form to what happens in the body. Topics include solubility, dissolution rate, permeability, first-pass metabolism, bioavailability, formulation, route of administration and bioequivalence.\n\nClassical view follows a dose from tablet to blood. Real-World view might ask you to explain why a generic tablet produced a lower peak concentration than its brand reference.\n\nInterpreting concentration-time curves and AUC trips many. Adaptive quizzes catch it, link drills, and explain each calculation.",
+  "tags": [
+    "biopharmaceutics",
+    "pharmacokinetics",
+    "bioavailability",
+    "drug absorption",
+    "dissolution",
+    "bioequivalence",
+    "formulation",
+    "pharmacy",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Biopharmaceutics",
+    "Pharmaceutics",
+    "Drug Absorption",
+    "Pharmaceutical Sciences"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pharm-biopharmaceutics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce49",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pharm-biopharmaceutics.app",
+    "appleId": "6843522100"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pharm-biopharmaceutics.app"
+  },
+  "developer": "EqualInformation"
+}

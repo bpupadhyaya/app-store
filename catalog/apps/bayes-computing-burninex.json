@@ -1,0 +1,52 @@
+{
+  "slug": "bayes-computing-burninex",
+  "name": "Bayes Computing: Burninex",
+  "subtitle": "Graduate: Bayes Computing",
+  "categories": [
+    "statistics-data",
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Burninex: study Bayes Computing at graduate level through tasks such as diagnosing a chain, or in classical syllabus order, with adaptive quizzes.",
+  "longDescription": "Bayes Computing at graduate level, from MCMC onward: Burninex gives you lessons, practice and quizzes in one place.\n\nYou can study it two ways. In the Classical view, topics run in syllabus order. In the Real-World view, you meet them in tasks such as diagnosing a chain.\n\nEach quiz answer unlocks a step-by-step explanation, and the next set of questions leans toward whatever you got wrong. The list of topics includes MCMC, Gibbs and Metropolis sampling, diagnostics, and probabilistic programming.\n\nNot yet released: Burninex will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "bayes computing",
+    "bayes computing course",
+    "bayes computing practice",
+    "bayes computing quiz",
+    "statistics and data science",
+    "graduate bayes computing",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "mcmc",
+    "gibbs and metropolis sampling",
+    "diagnostics"
+  ],
+  "aliases": [
+    "Bayes Computing",
+    "Bayes Computing course",
+    "Bayes Computing graduate",
+    "graduate Bayes Computing",
+    "Bayes Computing study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-sds-grad-bayesian-computation.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25a9c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-sds-grad-bayesian-computation.app",
+    "appleId": "6842829859"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-sds-grad-bayesian-computation.app"
+  },
+  "developer": "EqualInformation"
+}

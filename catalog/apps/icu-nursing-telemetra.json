@@ -1,0 +1,46 @@
+{
+  "slug": "icu-nursing-telemetra",
+  "name": "ICU Nursing: Telemetra",
+  "subtitle": "Ventilation and haemodynamics",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the nursing of critically ill patients. Ventilation, haemodynamics and more.",
+  "longDescription": "Learn the nursing of critically ill patients.\n\nEach unit starts from a concrete problem about ventilation, then widens to haemodynamics, sedation and critical care.\n\nClassical view gives a structured path through icu nursing. Real-World view poses realistic problems, weakest topics first, perhaps ventilation before haemodynamics. Quizzes and explanations adjust to what you already know about icu nursing.",
+  "tags": [
+    "icu nursing",
+    "nursing",
+    "ventilation",
+    "haemodynamics",
+    "sedation",
+    "critical care",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "ICU Nursing",
+    "ICU Nursing course",
+    "ICU Nursing study",
+    "ICU Nursing lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nur-critical-care-nursing.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c926d8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nur-critical-care-nursing.app",
+    "appleId": "6843514238"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nur-critical-care-nursing.app"
+  },
+  "developer": "EqualInformation"
+}

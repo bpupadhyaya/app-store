@@ -1,0 +1,47 @@
+{
+  "slug": "pharmacy-math-aliquora",
+  "name": "Pharmacy Math: Aliquora",
+  "subtitle": "Dose and dilution calculations",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise the calculations pharmacists use for doses, concentrations and compounding. Topics include ratio and proportion, metric and household units.",
+  "longDescription": "At undergraduate level: Practise the calculations pharmacists use for doses, concentrations and compounding. Topics include ratio and proportion, metric and household units, dosing by weight, dilutions, percent strength, alligation, IV flow rates and reconstitution.\n\nChoose Classical view and the material builds from units and ratios to dosing, dilution and then infusion maths; choose Real-World view and you get tasks such as this one, where you convert a paediatric dose by body weight and set an infusion rate that delivers it over four hours.\n\nWatch for unit conversion slips, misplacing a decimal, and mixing w/v with w/w when computing percent strength.",
+  "tags": [
+    "pharmaceutical calculations",
+    "pharmacy math",
+    "dosage calculation",
+    "dilution",
+    "alligation",
+    "iv flow rate",
+    "compounding",
+    "pharmacy",
+    "undergraduate"
+  ],
+  "aliases": [
+    "pharmacy calculations",
+    "dose calculations",
+    "pharmaceutical math",
+    "pharmacy dosage math"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pharm-pharmaceutical-calculations.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30c0ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pharm-pharmaceutical-calculations.app",
+    "appleId": "6843523293"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pharm-pharmaceutical-calculations.app"
+  },
+  "developer": "EqualInformation"
+}

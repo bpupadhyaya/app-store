@@ -1,0 +1,47 @@
+{
+  "slug": "autonomous-ships-selfhelm",
+  "name": "Autonomous Ships: Selfhelm",
+  "subtitle": "Autonomous Ships · Graduate",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A study companion for graduate-level students: automation levels, sensors, collision avoidance, and quizzes that adapt to what you know.",
+  "longDescription": "Start with automation levels. Move on to sensors, then regulation. Return to collision avoidance once the basics feel steady. That is the rhythm of Autonomous Ships, a practice app for graduate-level students.\n\nEvery quiz item on automation levels or sensors comes with an explanation, and the app notes which ideas you handle well. If remote operation is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving sensors. Both views use the same adaptive engine, so your progress on regulation counts either way.",
+  "tags": [
+    "autonomous ships",
+    "naval and marine engineering",
+    "automation levels",
+    "sensors",
+    "collision avoidance",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Autonomous Ships course",
+    "Naval and Marine Engineering Autonomous Ships",
+    "Autonomous Ships for beginners",
+    "Autonomous Ships revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-grad-autonomous-ships.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4f30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-grad-autonomous-ships.app",
+    "appleId": "6843574592"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-grad-autonomous-ships.app"
+  },
+  "developer": "EqualInformation"
+}

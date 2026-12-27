@@ -1,0 +1,46 @@
+{
+  "slug": "chronic-disease-epi-longrisk",
+  "name": "Chronic Disease Epi: Longrisk",
+  "subtitle": "Chronic Disease Epidemiology",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise risk factors, cohort studies, prevention, screening and burden of chronic conditions.",
+  "longDescription": "Chronic disease epidemiology studies long-term conditions in populations. Learners cover heart disease, cancer and diabetes, risk factors, cohort and case-control designs, relative risk, odds ratios, screening and prevention strategies.\n\nReal-World view flips this around and hands you applied problems, such as a cohort study table where you compute relative risk and interpret confounding.\n\nAdaptive quizzes notice patterns in your slips, particularly reading an odds ratio as if it were a risk ratio, and route you to short linked remediation before moving on.",
+  "tags": [
+    "epidemiology",
+    "chronic disease",
+    "risk factors",
+    "cohort study",
+    "relative risk",
+    "odds ratio",
+    "screening",
+    "prevention",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Chronic Disease Epidemiology",
+    "Noncommunicable Disease Epidemiology",
+    "Disease Epidemiology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pubh-chronic-disease-epidemiology.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce8830",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pubh-chronic-disease-epidemiology.app",
+    "appleId": "6843520051"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pubh-chronic-disease-epidemiology.app"
+  },
+  "developer": "EqualInformation"
+}

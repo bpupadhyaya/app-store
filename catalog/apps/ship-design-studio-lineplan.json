@@ -1,0 +1,48 @@
+{
+  "slug": "ship-design-studio-lineplan",
+  "name": "Ship Design Studio: Lineplan",
+  "subtitle": "Ship Design Studio study",
+  "categories": [
+    "mechanical-engineering",
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A study companion for undergraduate-level students: concept design, hull and layout trade-offs, requirements, and quizzes that adapt to what you know.",
+  "longDescription": "Start with concept design. Move on to hull and layout trade-offs, then concept design. Return to requirements once the basics feel steady. That is the rhythm of Ship Design Studio, a practice app for undergraduate-level students.\n\nEvery quiz item on concept design or hull and layout trade-offs comes with an explanation, and the app notes which ideas you handle well. If design integration is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving hull and layout trade-offs. Both views use the same adaptive engine, so your progress on concept design counts either way.",
+  "tags": [
+    "ship design studio",
+    "naval and marine engineering",
+    "concept design",
+    "hull and layout",
+    "requirements",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Ship Design Studio course",
+    "Naval and Marine Engineering Ship Design Studio",
+    "Ship Design Studio for beginners",
+    "Ship Design Studio revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-ship-design-studio.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3b30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-ship-design-studio.app",
+    "appleId": "6843576513"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-ship-design-studio.app"
+  },
+  "developer": "EqualInformation"
+}

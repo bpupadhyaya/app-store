@@ -1,0 +1,47 @@
+{
+  "slug": "submarine-control-planeloop",
+  "name": "Submarine Control: Planeloop",
+  "subtitle": "Submarine Control · Graduate",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A study companion for graduate-level students: autopilots, depth keeping, control surfaces, and quizzes that adapt to what you know.",
+  "longDescription": "Start with autopilots. Move on to depth keeping, then autopilots. Return to control surfaces once the basics feel steady. That is the rhythm of Submarine Control, a practice app for graduate-level students.\n\nEvery quiz item on autopilots or depth keeping comes with an explanation, and the app notes which ideas you handle well. If dynamics of underwater motion is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving depth keeping. Both views use the same adaptive engine, so your progress on autopilots counts either way.",
+  "tags": [
+    "submarine control",
+    "naval and marine engineering",
+    "autopilots",
+    "depth keeping",
+    "control surfaces",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Submarine Control course",
+    "Naval and Marine Engineering Submarine Control",
+    "Submarine Control for beginners",
+    "Submarine Control revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-grad-sub-control-maneuvering.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce56",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-grad-sub-control-maneuvering.app",
+    "appleId": "6843575890"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-grad-sub-control-maneuvering.app"
+  },
+  "developer": "EqualInformation"
+}

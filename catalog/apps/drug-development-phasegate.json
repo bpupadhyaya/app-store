@@ -1,0 +1,48 @@
+{
+  "slug": "drug-development-phasegate",
+  "name": "Drug Development: Phasegate",
+  "subtitle": "From lab drug to approval",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Practise trial phases, endpoints, regulation, safety monitoring and study design for new medicines.",
+  "longDescription": "Drug development follows a candidate from discovery to market. Learners study preclinical testing, Phase I to III trial design, endpoints and statistics, pharmacokinetics, dose finding, regulatory submissions, safety reporting, good clinical practice and post-marketing surveillance.\n\nClassical view follows the development pipeline in order. Real-World view sets decisions, such as choosing endpoints and sample size for a Phase II trial in a chronic condition.\n\nRandomisation, blinding, power and adverse event classification are common sticking points; quizzes revisit them and link review. Explanations make each design trade-off explicit so you can defend a choice.",
+  "tags": [
+    "drug development",
+    "clinical trials",
+    "phase i",
+    "phase ii",
+    "phase iii",
+    "regulatory affairs",
+    "pharmacovigilance",
+    "good clinical practice",
+    "endpoints",
+    "graduate"
+  ],
+  "aliases": [
+    "clinical drug development",
+    "pharmaceutical development",
+    "clinical trial design",
+    "medicines development"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pharm-grad-clinical-drug-development.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3052",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pharm-grad-clinical-drug-development.app",
+    "appleId": "6843522485"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pharm-grad-clinical-drug-development.app"
+  },
+  "developer": "EqualInformation"
+}

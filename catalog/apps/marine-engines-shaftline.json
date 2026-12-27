@@ -1,0 +1,47 @@
+{
+  "slug": "marine-engines-shaftline",
+  "name": "Marine Engines: Shaftline",
+  "subtitle": "Marine Engines · Undergraduate",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A study companion for undergraduate-level students: diesel and gas Engines, cooling, fuel systems, and quizzes that adapt to what you know.",
+  "longDescription": "Start with diesel and gas Engines. Move on to cooling, then maintenance. Return to fuel systems once the basics feel steady. That is the rhythm of Marine Engines, a practice app for undergraduate-level students.\n\nEvery quiz item on diesel and gas Engines or cooling comes with an explanation, and the app notes which ideas you handle well. If auxiliaries is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving cooling. Both views use the same adaptive engine, so your progress on maintenance counts either way.",
+  "tags": [
+    "marine engines",
+    "naval and marine engineering",
+    "diesel and gas",
+    "cooling",
+    "fuel systems",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Marine Engines course",
+    "Naval and Marine Engineering Marine Engines",
+    "Marine Engines for beginners",
+    "Marine Engines revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-marine-machinery.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3068ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-marine-machinery.app",
+    "appleId": "6843568110"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-marine-machinery.app"
+  },
+  "developer": "EqualInformation"
+}

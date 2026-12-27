@@ -1,0 +1,48 @@
+{
+  "slug": "subsea-robotics-thrusterly",
+  "name": "Subsea Robotics: Thrusterly",
+  "subtitle": "Subsea Robotics study",
+  "categories": [
+    "artificial-intelligence",
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn ROV and AUV design alongside thrusters; adaptive questions in Subsea Robotics find your weak spots and revisit them.",
+  "longDescription": "Made for undergraduate-level students, this app covers ROV and AUV design, thrusters, sensors and control.\n\nLessons on ROV and AUV design and thrusters are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on sensors turns into something you can learn from.\n\nTwo ways to study thrusters: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to inspecting underwater structures if that is where you need it.",
+  "tags": [
+    "subsea robotics",
+    "naval and marine engineering",
+    "rov and auv",
+    "thrusters",
+    "sensors",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Subsea Robotics course",
+    "Naval and Marine Engineering Subsea Robotics",
+    "Subsea Robotics for beginners",
+    "Subsea Robotics revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-subsea-systems.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#309dce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-subsea-systems.app",
+    "appleId": "6843568528"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-subsea-systems.app"
+  },
+  "developer": "EqualInformation"
+}

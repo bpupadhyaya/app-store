@@ -1,0 +1,47 @@
+{
+  "slug": "secondary-teaching-timetabled",
+  "name": "Secondary Teaching: Timetabled",
+  "subtitle": "Subject teaching",
+  "categories": [
+    "education-teaching",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to teach older pupils. Subject teaching, adolescents and more.",
+  "longDescription": "Learn to teach older pupils.\n\nThe syllabus-style path runs from subject teaching through adolescents to assessment, finishing with classroom routines.\n\nBoth views of secondary teaching are adaptive. Do well on subject teaching and the app moves on; struggle with adolescents and it builds a short remedial path with worked explanations before you continue.",
+  "tags": [
+    "secondary teaching",
+    "secondary",
+    "teaching",
+    "subject teaching",
+    "adolescents",
+    "assessment",
+    "classroom routines",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Secondary Teaching",
+    "Secondary Teaching course",
+    "Secondary Teaching study",
+    "Secondary Teaching lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-teach-secondary-teaching.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d88126",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-teach-secondary-teaching.app",
+    "appleId": "6843780322"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-teach-secondary-teaching.app"
+  },
+  "developer": "EqualInformation"
+}

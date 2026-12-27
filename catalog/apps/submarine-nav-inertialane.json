@@ -1,0 +1,47 @@
+{
+  "slug": "submarine-nav-inertialane",
+  "name": "Submarine Nav: Inertialane",
+  "subtitle": "Submarine Nav · Undergraduate",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise dead reckoning and inertial systems with adaptive quizzes and full explanations in Submarine Nav.",
+  "longDescription": "Submarine Nav is a study app for undergraduate-level students. You practise dead reckoning, inertial systems and sonar, with questions that become harder or easier as the app learns where you are strong and where you slip.\n\nIn the Classical view the material follows a familiar syllabus order, so the syllabus order puts dead reckoning ahead of safe navigation underwater. The Real-World view instead sets problems the way they turn up outside the classroom, such as a task built around inertial systems.\n\nAfter each answer on dead reckoning or inertial systems, a full explanation shows why it works. Weak areas such as dead reckoning are brought back in later quizzes until they stick.",
+  "tags": [
+    "submarine nav",
+    "naval and marine engineering",
+    "dead reckoning",
+    "inertial systems",
+    "sonar",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Submarine Nav course",
+    "Naval and Marine Engineering Submarine Nav",
+    "Submarine Nav for beginners",
+    "Submarine Nav revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-sub-navigation.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a8ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-sub-navigation.app",
+    "appleId": "6843752120"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-sub-navigation.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "formal-demography-lexisalix",
+  "name": "Formal Demography: Lexisalix",
+  "subtitle": "The mathematics of populations",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Model populations with life tables, stable theory, matrix projection and decrement methods.",
+  "longDescription": "Formal demography develops the mathematics behind population change. You work with life tables, stable and stationary populations, intrinsic growth rates, age-structured projection matrices, multiple decrement tables, standardisation and model schedules.\n\nClassical view derives results in order. Real-World view might ask you to project a population under changing fertility and compute when it stops growing.\n\nIntegral notation and the stable-population ideas trouble many. Adaptive quizzes catch it, link derivation refreshers, and explain every step.",
+  "tags": [
+    "demography",
+    "population mathematics",
+    "life tables",
+    "stable population",
+    "matrix projection",
+    "fertility",
+    "mortality",
+    "statistics",
+    "graduate"
+  ],
+  "aliases": [
+    "Formal Demography",
+    "Mathematical Demography",
+    "Demographic Methods",
+    "Population Dynamics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-soc-grad-formal-demography.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#53ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-soc-grad-formal-demography.app",
+    "appleId": "6843544392"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-soc-grad-formal-demography.app"
+  },
+  "developer": "EqualInformation"
+}

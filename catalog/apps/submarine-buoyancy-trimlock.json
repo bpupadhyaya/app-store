@@ -1,0 +1,47 @@
+{
+  "slug": "submarine-buoyancy-trimlock",
+  "name": "Submarine Buoyancy: Trimlock",
+  "subtitle": "Submarine Buoyancy study",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A study companion for undergraduate-level students: ballast, trim tanks, neutral buoyancy, and quizzes that adapt to what you know.",
+  "longDescription": "Start with ballast. Move on to trim tanks, then ballast. Return to neutral buoyancy once the basics feel steady. That is the rhythm of Submarine Buoyancy, a practice app for undergraduate-level students.\n\nEvery quiz item on ballast or trim tanks comes with an explanation, and the app notes which ideas you handle well. If diving and surfacing physics is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving trim tanks. Both views use the same adaptive engine, so your progress on ballast counts either way.",
+  "tags": [
+    "submarine buoyancy",
+    "naval and marine engineering",
+    "ballast",
+    "trim tanks",
+    "neutral buoyancy",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Submarine Buoyancy course",
+    "Naval and Marine Engineering Submarine Buoyancy",
+    "Submarine Buoyancy for beginners",
+    "Submarine Buoyancy revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-sub-buoyancy-trim.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce42",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-sub-buoyancy-trim.app",
+    "appleId": "6843751880"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-sub-buoyancy-trim.app"
+  },
+  "developer": "EqualInformation"
+}

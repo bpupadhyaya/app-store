@@ -1,0 +1,49 @@
+{
+  "slug": "choice-models-utilchoix",
+  "name": "Choice Models: Utilchoix",
+  "subtitle": "Discrete choice, utility",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate-level course on choice Models: discrete choice, utility and demand forecasting, with adaptive quizzes.",
+  "longDescription": "This app teaches choice Models at graduate-level depth. Topics in choice Models include discrete choice, utility and demand forecasting. Estimate a logit.\n\nIn the Classical view choice Models is taught in standard syllabus order; the Real-World view starts from realistic situations involving discrete choice and works back to the ideas. Every answer about utility in choice Models opens a full explanation, and the quiz adapts so repeated mistakes on discrete choice get extra practice.\n\nThis choice Models app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "choice models",
+    "discrete choice",
+    "utility",
+    "demand forecasting",
+    "course",
+    "study",
+    "quiz",
+    "choice models course",
+    "choice models practice",
+    "learn choice models",
+    "study choice models",
+    "choice models quiz"
+  ],
+  "aliases": [
+    "Choice Models",
+    "Choice models",
+    "demand forecasting"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-mkt-grad-choice-modeling.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2095b5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-mkt-grad-choice-modeling.app",
+    "appleId": "6843550188"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-mkt-grad-choice-modeling.app"
+  },
+  "developer": "EqualInformation"
+}

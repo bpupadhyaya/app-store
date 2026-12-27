@@ -1,0 +1,46 @@
+{
+  "slug": "health-management-wardledger",
+  "name": "Health Management: Wardledger",
+  "subtitle": "Running health services",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Manage staffing, budgets, quality, operations, leadership and regulation in clinics and hospitals.",
+  "longDescription": "Health services management covers organising care delivery. You study healthcare systems, financial statements and budgeting, staffing and scheduling, quality improvement, patient flow, regulation, human resources, strategy and leadership.\n\nClassical view moves through the functions of management. Real-World view gives scenarios, such as redesigning clinic scheduling to cut waiting.\n\nBudget arithmetic and policy details cause slips. Quizzes adapt, and explanations show the reasoning.",
+  "tags": [
+    "health services management",
+    "healthcare administration",
+    "hospital management",
+    "quality improvement",
+    "budgeting",
+    "operations",
+    "health policy",
+    "leadership",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Healthcare Management",
+    "Health Administration",
+    "Hospital Administration"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pubh-health-services-management.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3043ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pubh-health-services-management.app",
+    "appleId": "6843521645"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pubh-health-services-management.app"
+  },
+  "developer": "EqualInformation"
+}

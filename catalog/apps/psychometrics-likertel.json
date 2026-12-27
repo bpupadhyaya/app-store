@@ -1,0 +1,46 @@
+{
+  "slug": "psychometrics-likertel",
+  "name": "Psychometrics: Likertel",
+  "subtitle": "Reliability and scale design",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how psychological scales are made. Reliability, scale design and more.",
+  "longDescription": "Learn how psychological scales are made.\n\nTopics include reliability, scale design and factor analysis, with item analysis as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in psychometrics. A slip on reliability returns as targeted practice, and you can read a complete explanation for every psychometrics item in either the Classical or the Real-World view, including scale design. A undergraduate introduction to psychometrics that adapts to what you answer, with step-by-step explanations after every item.",
+  "tags": [
+    "psychometrics",
+    "reliability",
+    "scale design",
+    "factor analysis",
+    "item analysis",
+    "undergraduate course",
+    "adaptive learning",
+    "practice quizzes"
+  ],
+  "aliases": [
+    "Psychometrics",
+    "Psychometrics course",
+    "Psychometrics study",
+    "Psychometrics lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-psy-psychometrics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3ace30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-psy-psychometrics.app",
+    "appleId": "6842827234"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-psy-psychometrics.app"
+  },
+  "developer": "EqualInformation"
+}

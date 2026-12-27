@@ -1,0 +1,49 @@
+{
+  "slug": "battery-packs-cellstack",
+  "name": "Battery Packs: Cellstack",
+  "subtitle": "Cell chemistry",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Battery pack engineering (graduate-level): practise cell chemistry, thermal management and battery management systems with explained answers.",
+  "longDescription": "Work through battery pack engineering, from cell chemistry to battery management systems. Along the way: cell chemistry, thermal management and battery management systems. Size a pack.\n\nTwo ways in to battery pack engineering: a Classical view that follows the subject in its usual order, and a Real-World view built around practical problems in cell chemistry. Every answer about thermal management in battery pack engineering opens a full explanation, and the quiz adapts so repeated mistakes on cell chemistry get extra practice.\n\nThis battery pack engineering app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "battery pack engineering",
+    "battery packs",
+    "cell chemistry",
+    "thermal management",
+    "battery management systems",
+    "course",
+    "study",
+    "quiz",
+    "battery packs course",
+    "battery packs practice",
+    "learn battery packs",
+    "study battery packs"
+  ],
+  "aliases": [
+    "Battery Packs",
+    "Battery pack engineering",
+    "battery management systems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-vehi-grad-battery-systems.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#af2bbb",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-vehi-grad-battery-systems.app",
+    "appleId": "6843572265"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-vehi-grad-battery-systems.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "gaussian-processes-gausmora",
+  "name": "Gaussian Processes: Gausmora",
+  "subtitle": "Graduate: Gaussian Processes",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn Gaussian Processes at graduate level with adaptive quizzes and explained answers: fitting a GP to sparse data.",
+  "longDescription": "Gausmora is a study app on Gaussian Processes, at graduate level. Core themes: Gaussian process regression, kernels, hyperparameters, and uncertainty.\n\nTwo views, one subject. Classical lays Gaussian Processes out in conventional order; Real-World drops you into tasks such as fitting a GP to sparse data.\n\nQuestions adapt to your results, so time goes to the topics that need it, and each answer carries a worked explanation.\n\nWatch for Gausmora: free to begin, with optional monthly Plus for those who want more.",
+  "tags": [
+    "gaussian processes",
+    "gaussian processes course",
+    "gaussian processes practice",
+    "gaussian processes quiz",
+    "statistics and data science",
+    "graduate gaussian processes",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "gaussian process regression",
+    "kernels",
+    "hyperparameters"
+  ],
+  "aliases": [
+    "Gaussian Processes",
+    "Gaussian Processes course",
+    "Gaussian Processes graduate",
+    "graduate Gaussian Processes",
+    "Gaussian Processes study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-sds-grad-gaussian-processes.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c54725",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-sds-grad-gaussian-processes.app",
+    "appleId": "6842834288"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-sds-grad-gaussian-processes.app"
+  },
+  "developer": "EqualInformation"
+}

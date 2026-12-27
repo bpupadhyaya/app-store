@@ -1,0 +1,48 @@
+{
+  "slug": "demography-cohortune",
+  "name": "Demography: Cohortune",
+  "subtitle": "Births, deaths and migration",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise calculating birth, death and migration rates, reading population pyramids and projecting population change.",
+  "longDescription": "Demography is the study of populations. Learners work with birth, death and migration rates, life tables, age-sex structure, fertility measures, the demographic transition, standardisation, population projections and data sources such as censuses.\n\nThe Classical view follows the components of change. The Real-World view sets tasks like using age-specific rates to estimate how an ageing city's school enrolments will shift over the next decade.\n\nLearners often confuse crude and age-specific rates or misread pyramids. Adaptive quizzes find those, link you to review and show each calculation step by step.",
+  "tags": [
+    "demography",
+    "population studies",
+    "fertility",
+    "mortality",
+    "migration",
+    "life tables",
+    "population pyramid",
+    "demographic transition",
+    "census",
+    "undergraduate"
+  ],
+  "aliases": [
+    "demography",
+    "population studies",
+    "social demography",
+    "formal demography"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-soc-demography.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30ca",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-soc-demography.app",
+    "appleId": "6843543446"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-soc-demography.app"
+  },
+  "developer": "EqualInformation"
+}

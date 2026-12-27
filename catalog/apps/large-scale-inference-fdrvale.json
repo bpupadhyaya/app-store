@@ -1,0 +1,51 @@
+{
+  "slug": "large-scale-inference-fdrvale",
+  "name": "Large-Scale Inference: Fdrvale",
+  "subtitle": "Large-Scale Inference",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Fdrvale: study Large-Scale Inference at graduate level through tasks such as controlling FDR in a genomic screen, or in classical syllabus order, with.",
+  "longDescription": "Think of tasks such as controlling FDR in a genomic screen. That is the kind of work Fdrvale uses to make Large-Scale Inference concrete, at graduate level.\n\nBehind it sits a full study path through multiple testing, false discovery rate, empirical Bayes, and big-data inference. Prefer a conventional route? The Classical view follows the usual syllabus sequence instead.\n\nQuizzes arrive often and adapt: weak spots return with new questions, strong areas move on, and explanations show the reasoning behind every answer.\n\nNot yet released: Fdrvale will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "large-scale inference",
+    "large-scale inference course",
+    "large-scale inference practice",
+    "large-scale inference quiz",
+    "statistics and data science",
+    "graduate large-scale inference",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "multiple testing",
+    "false discovery rate",
+    "empirical bayes"
+  ],
+  "aliases": [
+    "Large-Scale Inference",
+    "Large-Scale Inference course",
+    "Large-Scale Inference graduate",
+    "graduate Large-Scale Inference",
+    "Large-Scale Inference study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-sds-grad-large-scale-inference.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c55b25",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-sds-grad-large-scale-inference.app",
+    "appleId": "6842832626"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-sds-grad-large-scale-inference.app"
+  },
+  "developer": "EqualInformation"
+}

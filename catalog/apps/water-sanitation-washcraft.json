@@ -1,0 +1,46 @@
+{
+  "slug": "water-sanitation-washcraft",
+  "name": "Water Sanitation: Washcraft",
+  "subtitle": "Safe water and hygiene",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Plan WASH programmes: water supply, sanitation, handwashing, water quality testing and behaviour change.",
+  "longDescription": "Water, sanitation and hygiene (WASH) protects health at community scale. Learners study water sources and treatment, chlorination, sanitation ladders and latrine options, faecal-oral transmission, handwashing, water quality indicators, household storage, menstrual hygiene and behaviour change programmes.\n\nFor example, a village well tests positive for E. coli and you plan treatment, protection and messaging to the community.\n\nLearners treat infrastructure as the whole answer and overlook behaviour and maintenance.",
+  "tags": [
+    "wash",
+    "water sanitation hygiene",
+    "public health",
+    "water quality",
+    "sanitation",
+    "handwashing",
+    "chlorination",
+    "global health",
+    "undergraduate"
+  ],
+  "aliases": [
+    "water and sanitation",
+    "wash programmes",
+    "environmental health"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pubh-water-sanitation-hygiene.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5f30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pubh-water-sanitation-hygiene.app",
+    "appleId": "6843522156"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pubh-water-sanitation-hygiene.app"
+  },
+  "developer": "EqualInformation"
+}

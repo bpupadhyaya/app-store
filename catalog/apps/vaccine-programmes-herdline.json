@@ -1,0 +1,48 @@
+{
+  "slug": "vaccine-programmes-herdline",
+  "name": "Vaccine Programmes: Herdline",
+  "subtitle": "Immunisation and outbreaks",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Practise herd immunity thresholds, vaccine effectiveness, coverage, surveillance and outbreak response.",
+  "longDescription": "Vaccine Programmes protect populations through immunisation. Learners study vaccine types and immunology, herd immunity thresholds, schedules, coverage and effectiveness, safety surveillance, outbreak investigation, hesitancy, cold chain and programme evaluation.\n\nClassical view builds from immunology to programme design. Real-World view sets tasks like calculating the coverage needed to stop measles spread in a district.\n\nHerd immunity and effectiveness calculations catch many learners out; quizzes drill them and link worked examples. Explanations show the arithmetic and the assumptions behind a coverage target.",
+  "tags": [
+    "vaccines",
+    "immunization",
+    "herd immunity",
+    "vaccine-preventable diseases",
+    "outbreak investigation",
+    "surveillance",
+    "epidemiology",
+    "public health",
+    "vaccine safety",
+    "graduate"
+  ],
+  "aliases": [
+    "immunization programs",
+    "vaccine preventable disease epidemiology",
+    "vaccination public health",
+    "vaccine policy"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pubh-grad-vaccine-preventable-disease.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce49",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pubh-grad-vaccine-preventable-disease.app",
+    "appleId": "6843521054"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pubh-grad-vaccine-preventable-disease.app"
+  },
+  "developer": "EqualInformation"
+}

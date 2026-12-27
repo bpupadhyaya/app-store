@@ -1,0 +1,49 @@
+{
+  "slug": "systems-analysis-blueprinta",
+  "name": "Systems Analysis: Blueprinta",
+  "subtitle": "Requirements gathering",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Systems analysis (undergraduate-level): practise requirements gathering, use cases and data flow diagrams with explained answers.",
+  "longDescription": "Work through Systems analysis, from requirements gathering to data flow diagrams. Along the way: requirements gathering, use cases and data flow diagrams. Draw a data flow.\n\nStudy Systems analysis in its conventional order in the Classical view, or take on realistic tasks around use cases in the Real-World view. Adaptive quizzes track what you have mastered in Systems analysis, then steer the next questions towards your weakest area, such as use cases.\n\nThis Systems analysis app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "systems analysis",
+    "requirements gathering",
+    "use cases",
+    "data flow diagrams",
+    "course",
+    "study",
+    "quiz",
+    "systems analysis course",
+    "systems analysis practice",
+    "learn systems analysis",
+    "study systems analysis",
+    "systems analysis quiz"
+  ],
+  "aliases": [
+    "Systems Analysis",
+    "Systems analysis",
+    "data flow diagrams"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-mis-systems-analysis-design.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b52044",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-mis-systems-analysis-design.app",
+    "appleId": "6843555914"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-mis-systems-analysis-design.app"
+  },
+  "developer": "EqualInformation"
+}

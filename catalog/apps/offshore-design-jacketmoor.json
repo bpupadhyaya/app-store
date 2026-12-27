@@ -1,0 +1,47 @@
+{
+  "slug": "offshore-design-jacketmoor",
+  "name": "Offshore Design: Jacketmoor",
+  "subtitle": "Offshore Design study",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Build skill in platforms, then moorings; short quizzes with detailed explanations steer you to what needs work.",
+  "longDescription": "Struggling with moorings? Curious about platforms? Offshore Design lets undergraduate-level students practise both, along with loads and jackets.\n\nAdaptive quizzes pay attention to your mistakes in platforms, loads and the rest. Miss a question on floating structures at sea and you will see an explanation, a related example and another try later on.\n\nSwitch between Classical, which follows the standard order from platforms onward, and Real-World, which sets tasks around jackets the way they appear in daily life or work.",
+  "tags": [
+    "offshore design",
+    "naval and marine engineering",
+    "platforms",
+    "moorings",
+    "loads",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Offshore Design course",
+    "Naval and Marine Engineering Offshore Design",
+    "Offshore Design for beginners",
+    "Offshore Design revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-offshore-structures.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4e30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-offshore-structures.app",
+    "appleId": "6843568123"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-offshore-structures.app"
+  },
+  "developer": "EqualInformation"
+}

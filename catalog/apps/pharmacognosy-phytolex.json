@@ -1,0 +1,46 @@
+{
+  "slug": "pharmacognosy-phytolex",
+  "name": "Pharmacognosy: Phytolex",
+  "subtitle": "Medicines from nature",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study drugs from plants and other natural sources: compounds, identification and activity.",
+  "longDescription": "Pharmacognosy studies natural medicines. You meet alkaloids, glycosides, terpenoids and phenolics, extraction, identification, quality control, traditional medicines, and safety.\n\nClassical view groups by compound class. Real-World view might ask you to plan how to standardize a herbal extract.\n\nStructure classes blur, so quizzes sort them. Remediation revisits classes, and explanations link structure to action.",
+  "tags": [
+    "pharmacognosy",
+    "natural products",
+    "medicinal plants",
+    "alkaloids",
+    "phytochemistry",
+    "pharmacy",
+    "herbal medicine",
+    "pharmacology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Natural Product Pharmacy",
+    "Phytochemistry",
+    "Medicinal Plant Science"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pharm-pharmacognosy.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3043ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pharm-pharmacognosy.app",
+    "appleId": "6843523561"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pharm-pharmacognosy.app"
+  },
+  "developer": "EqualInformation"
+}

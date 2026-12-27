@@ -1,0 +1,47 @@
+{
+  "slug": "modal-logic-possibilia",
+  "name": "Modal Logic: Possibilia",
+  "subtitle": "Logic of possibility",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study logics of necessity, possibility and related notions. Topics include Kripke frames, accessibility relations, systems K, T, S4 and S5, completeness.",
+  "longDescription": "Study logics of necessity, possibility and related notions. Topics include Kripke frames, accessibility relations, systems K, T, S4 and S5, completeness, tableaux, temporal and epistemic logic.\n\nIn Classical view the study order proceeds from syntax and semantics to proof systems and completeness. In Real-World view you work from practice instead: you test whether a formula is valid in S4 by building a countermodel.\n\nWatch for mixing semantic validity with provability, and forgetting which frame conditions match each axiom.",
+  "tags": [
+    "modal logic",
+    "kripke semantics",
+    "possible worlds",
+    "necessity",
+    "s5",
+    "completeness",
+    "epistemic logic",
+    "philosophy",
+    "graduate"
+  ],
+  "aliases": [
+    "logic of necessity and possibility",
+    "possible worlds logic",
+    "philosophical logic",
+    "kripke models"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-phil-grad-modal-logic.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce5d30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-phil-grad-modal-logic.app",
+    "appleId": "6843769154"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-phil-grad-modal-logic.app"
+  },
+  "developer": "EqualInformation"
+}

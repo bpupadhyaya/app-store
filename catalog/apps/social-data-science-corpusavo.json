@@ -1,0 +1,47 @@
+{
+  "slug": "social-data-science-corpusavo",
+  "name": "Social Data Science: Corpusavo",
+  "subtitle": "Social questions, big data",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Use data, text and networks to study human behaviour at scale, with ethics and inference in mind.",
+  "longDescription": "Computational social science studies society with digital data. You practise data wrangling, text analysis, network measures, sampling bias, causal inference, simulation models, visualisation and research ethics.\n\nClassical view builds methods one at a time. Real-World view might ask you to estimate public opinion from a biased social media sample and correct for it.\n\nCorrelation versus cause and sampling bias confuse learners. Adaptive quizzes detect it, link refreshers, and explain each analysis.",
+  "tags": [
+    "computational social science",
+    "data science",
+    "network analysis",
+    "text analysis",
+    "causal inference",
+    "sociology",
+    "big data",
+    "simulation",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Computational Social Science",
+    "Social Data Science",
+    "Digital Social Research",
+    "Quantitative Social Science"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-soc-computational-social-sci.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ceb4",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-soc-computational-social-sci.app",
+    "appleId": "6843542879"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-soc-computational-social-sci.app"
+  },
+  "developer": "EqualInformation"
+}

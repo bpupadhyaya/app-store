@@ -1,0 +1,46 @@
+{
+  "slug": "mph-biostatistics-ratiohaz",
+  "name": "MPH Biostatistics: Ratiohaz",
+  "subtitle": "Statistics for public health",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Apply confidence intervals, regression, odds ratios and survival methods to health data, and interpret results for public health decisions.",
+  "longDescription": "MPH Biostatistics applies statistics to health. You work with descriptive summaries, confidence intervals, hypothesis tests, logistic and linear regression, survival analysis, rates and risk ratios, and study design.\n\nClassical view follows methods in order. Real-World view might ask you to compare disease rates between two regions.\n\nInterpretation of odds ratios is a stumbling block, so quizzes test it.",
+  "tags": [
+    "biostatistics",
+    "public health",
+    "epidemiology",
+    "regression",
+    "survival analysis",
+    "statistics",
+    "odds ratio",
+    "study design",
+    "graduate"
+  ],
+  "aliases": [
+    "Applied Biostatistics",
+    "Public Health Statistics",
+    "Biostatistics for MPH"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pubh-grad-applied-biostatistics-ph.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#32ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pubh-grad-applied-biostatistics-ph.app",
+    "appleId": "6843520306"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pubh-grad-applied-biostatistics-ph.app"
+  },
+  "developer": "EqualInformation"
+}

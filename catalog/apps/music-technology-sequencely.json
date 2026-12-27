@@ -1,0 +1,47 @@
+{
+  "slug": "music-technology-sequencely",
+  "name": "Music Technology: Sequencely",
+  "subtitle": "MIDI and DAWs",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the tools of modern music production. MIDI, DAWs and more.",
+  "longDescription": "Learn the tools of modern music production.\n\nEach unit starts from a concrete problem about MIDI, then widens to DAWs, signal flow and sampling.\n\nClassical view gives a structured path through music technology. Real-World view poses realistic problems, weakest topics first, perhaps MIDI before DAWs. Quizzes and explanations adjust to what you already know about music technology.",
+  "tags": [
+    "music technology",
+    "music",
+    "technology",
+    "midi",
+    "daws",
+    "signal flow",
+    "sampling",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Music Technology",
+    "Music Technology course",
+    "Music Technology study",
+    "Music Technology lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-mus-music-technology.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#aed826",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-mus-music-technology.app",
+    "appleId": "6843559620"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-mus-music-technology.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "hull-form-linesmith",
+  "name": "Hull Form: Linesmith",
+  "subtitle": "Hull Form · Undergraduate",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise lines plans and coefficients with adaptive quizzes and full explanations in Hull Form.",
+  "longDescription": "Hull Form is a study app for undergraduate-level students. You practise lines plans, coefficients and resistance, with questions that become harder or easier as the app learns where you are strong and where you slip.\n\nIn the Classical view the material follows a familiar syllabus order, so the syllabus order puts lines plans ahead of how shape affects performance. The Real-World view instead sets problems the way they turn up outside the classroom, such as a task built around coefficients.\n\nAfter each answer on lines plans or coefficients, a full explanation shows why it works. Weak areas such as lines plans are brought back in later quizzes until they stick.",
+  "tags": [
+    "hull form",
+    "naval and marine engineering",
+    "lines plans",
+    "coefficients",
+    "resistance",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Hull Form course",
+    "Naval and Marine Engineering Hull Form",
+    "Hull Form for beginners",
+    "Hull Form revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-hull-form-geometry.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#309bce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-hull-form-geometry.app",
+    "appleId": "6843576013"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-hull-form-geometry.app"
+  },
+  "developer": "EqualInformation"
+}

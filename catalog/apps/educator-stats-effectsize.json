@@ -1,0 +1,47 @@
+{
+  "slug": "educator-stats-effectsize",
+  "name": "Educator Stats: Effectsize",
+  "subtitle": "Descriptive data",
+  "categories": [
+    "education-teaching",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn the statistics teachers and researchers use. Descriptive data, reliability and more.",
+  "longDescription": "Learn the statistics teachers and researchers use.\n\nTopics include descriptive data, reliability and score reports, with research reading as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in educator Stats. A slip on descriptive data returns as targeted practice, and you can read a complete explanation for every educator Stats item in either the Classical or the Real-World view, including reliability.",
+  "tags": [
+    "educator stats",
+    "educator",
+    "stats",
+    "descriptive data",
+    "reliability",
+    "score reports",
+    "research reading",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Educator Stats",
+    "Educator Stats course",
+    "Educator Stats study",
+    "Educator Stats lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-teach-grad-education-statistics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce306a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-teach-grad-education-statistics.app",
+    "appleId": "6843779717"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-teach-grad-education-statistics.app"
+  },
+  "developer": "EqualInformation"
+}

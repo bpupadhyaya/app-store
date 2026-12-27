@@ -1,0 +1,46 @@
+{
+  "slug": "clinical-kinetics-troughline",
+  "name": "Clinical Kinetics: Troughline",
+  "subtitle": "Clinical Pharmacokinetics",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise dose calculation, clearance, half-life, dosing intervals and drug monitoring, backed by adaptive quizzes and full explanations.",
+  "longDescription": "Clinical pharmacokinetics applies drug-movement models to dosing decisions. Learners calculate volume of distribution, clearance and half-life, loading and maintenance doses, steady state, renal and hepatic adjustment, and interpret therapeutic levels.\n\nIn the Real-World view the same knowledge is tested on practical cases: a patient case where you adjust an antibiotic dose for impaired kidney function.\n\nExpect to be nudged toward weak areas, especially mixing up half-life with clearance when changing dosing intervals.",
+  "tags": [
+    "pharmacokinetics",
+    "clinical pharmacy",
+    "dosing",
+    "clearance",
+    "half-life",
+    "therapeutic drug monitoring",
+    "steady state",
+    "pharmacology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Clinical PK",
+    "Applied Pharmacokinetics",
+    "Therapeutic Drug Monitoring"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pharm-clinical-pharmacokinetics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#303fce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pharm-clinical-pharmacokinetics.app",
+    "appleId": "6843522170"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pharm-clinical-pharmacokinetics.app"
+  },
+  "developer": "EqualInformation"
+}

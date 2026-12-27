@@ -1,0 +1,47 @@
+{
+  "slug": "ship-handling-berthwise",
+  "name": "Ship Handling: Berthwise",
+  "subtitle": "Ship Handling · Undergraduate",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Build skill in manoeuvring, then tides and currents; short quizzes with detailed explanations steer you to what needs work.",
+  "longDescription": "Struggling with tides and currents? Curious about manoeuvring? Ship Handling lets undergraduate-level students practise both, along with mooring and handling in confined waters.\n\nAdaptive quizzes pay attention to your mistakes in manoeuvring, mooring and the rest. Miss a question on manoeuvring and you will see an explanation, a related example and another try later on.\n\nSwitch between Classical, which follows the standard order from manoeuvring onward, and Real-World, which sets tasks around handling in confined waters the way they appear in daily life or work.",
+  "tags": [
+    "ship handling",
+    "naval and marine engineering",
+    "manoeuvring",
+    "tides and currents",
+    "mooring",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Ship Handling course",
+    "Naval and Marine Engineering Ship Handling",
+    "Ship Handling for beginners",
+    "Ship Handling revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nav-ship-handling.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce97",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nav-ship-handling.app",
+    "appleId": "6843751453"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nav-ship-handling.app"
+  },
+  "developer": "EqualInformation"
+}

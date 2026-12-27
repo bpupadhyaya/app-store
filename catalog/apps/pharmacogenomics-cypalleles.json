@@ -1,0 +1,46 @@
+{
+  "slug": "pharmacogenomics-cypalleles",
+  "name": "Pharmacogenomics: Cypalleles",
+  "subtitle": "Pharmacogenomics",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise gene-drug interactions, metabolizer phenotypes, variants and genotype-guided prescribing.",
+  "longDescription": "Pharmacogenomics explains how genetics shapes drug response. Learners study CYP enzyme variants, poor and ultrarapid metabolizers, transporters, HLA associations, allele nomenclature, testing methods and genotype-guided dosing.\n\nSwitch to Real-World view for practice-style tasks, for example a patient result where you predict how a CYP2C19 variant changes a drug's effect.\n\nQuizzes adapt to what you get wrong, such as assuming genotype alone determines response regardless of other factors, and point you to the exact lesson to revisit; full explanations follow every item.",
+  "tags": [
+    "pharmacogenomics",
+    "pharmacogenetics",
+    "cyp450",
+    "metabolizer phenotype",
+    "precision medicine",
+    "drug response",
+    "genotyping",
+    "pharmacy",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Pharmacogenetics",
+    "Precision Pharmacology",
+    "Genomics of Drug Response"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pharm-pharmacogenomics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30abce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pharm-pharmacogenomics.app",
+    "appleId": "6843523554"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pharm-pharmacogenomics.app"
+  },
+  "developer": "EqualInformation"
+}

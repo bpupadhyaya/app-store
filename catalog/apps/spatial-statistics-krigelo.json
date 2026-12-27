@@ -1,0 +1,51 @@
+{
+  "slug": "spatial-statistics-krigelo",
+  "name": "Spatial Statistics: Krigelo",
+  "subtitle": "Graduate: Spatial Statistics",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Spatial Statistics at graduate level: spatial data, variograms, kriging, point processes, and spatial regression. Adaptive quizzes with full explanations.",
+  "longDescription": "Spatial Statistics is the focus of Krigelo, written at graduate level. Expect practice on spatial data, variograms, kriging, point processes, and spatial regression.\n\nThe Real-World view frames the work around tasks such as mapping a pollution field. The Classical view keeps to the familiar order of a syllabus.\n\nQuizzes adapt as you go, spending time where you are weakest, and each one ends with explanations that show how an answer is reached.\n\nNot yet released: Krigelo will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "spatial statistics",
+    "spatial statistics course",
+    "spatial statistics practice",
+    "spatial statistics quiz",
+    "statistics and data science",
+    "graduate spatial statistics",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "spatial data",
+    "variograms",
+    "kriging"
+  ],
+  "aliases": [
+    "Spatial Statistics",
+    "Spatial Statistics course",
+    "Spatial Statistics graduate",
+    "graduate Spatial Statistics",
+    "Spatial Statistics study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-sds-grad-spatial-statistics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25a9c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-sds-grad-spatial-statistics.app",
+    "appleId": "6842831317"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-sds-grad-spatial-statistics.app"
+  },
+  "developer": "EqualInformation"
+}

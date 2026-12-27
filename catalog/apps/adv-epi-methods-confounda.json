@@ -1,0 +1,47 @@
+{
+  "slug": "adv-epi-methods-confounda",
+  "name": "Adv Epi Methods: Confounda",
+  "subtitle": "Designing and Judging Studies",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Practise confounding control, bias, effect modification and regression in advanced epidemiology.",
+  "longDescription": "Advanced epidemiologic Methods deepens how studies of disease are designed and analysed. Graduate learners work with cohort and case-control designs, confounding and bias, effect modification, causal diagrams, stratified and regression analysis, matching, sensitivity analysis and measurement error.\n\nPick Classical to proceed unit by unit, design and measures, then bias and confounding, then multivariable analysis. Pick Real-World to meet applied situations, for instance you draw a causal diagram for an exposure-outcome question and pick the covariates to adjust for.\n\nExpect to wrestle with adjusting for mediators or colliders, mixing confounding with effect modification, and interpreting odds ratios as risks in common outcomes. Adaptive practice adjusts to your pattern of mistakes, linked remediation fills the gap, and a written explanation after each question shows why the answer holds.",
+  "tags": [
+    "epidemiology",
+    "epidemiologic methods",
+    "confounding",
+    "bias",
+    "cohort study",
+    "case-control",
+    "causal inference",
+    "biostatistics",
+    "public health",
+    "graduate"
+  ],
+  "aliases": [
+    "Advanced Epidemiology",
+    "Epidemiologic Methods",
+    "Epidemiological Study Design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-pubh-grad-epidemiologic-methods.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#95ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-pubh-grad-epidemiologic-methods.app",
+    "appleId": "6843520397"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-pubh-grad-epidemiologic-methods.app"
+  },
+  "developer": "EqualInformation"
+}

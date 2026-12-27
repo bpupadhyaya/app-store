@@ -1,0 +1,48 @@
+{
+  "slug": "music-computing-chromagrid",
+  "name": "Music Computing: Chromagrid",
+  "subtitle": "Programming for music",
+  "categories": [
+    "arts-design",
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to make music with code. Programming for music, algorithmic composition and more.",
+  "longDescription": "Learn to make music with code.\n\nEach unit starts from a concrete problem about programming for music, then widens to algorithmic composition, audio analysis and interactive systems.\n\nClassical view gives a structured path through music Computing. Real-World view poses realistic problems, weakest topics first, perhaps programming for music before algorithmic composition. Quizzes and explanations adjust to what you already know about music Computing.",
+  "tags": [
+    "music computing",
+    "music",
+    "computing",
+    "programming for music",
+    "algorithmic composition",
+    "audio analysis",
+    "interactive systems",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Music Computing",
+    "Music Computing course",
+    "Music Computing study",
+    "Music Computing lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-mus-grad-music-computing.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#26d851",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-mus-grad-music-computing.app",
+    "appleId": "6843559305"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-mus-grad-music-computing.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "data-engineering-pipeora",
+  "name": "Data Engineering: Pipeora",
+  "subtitle": "Graduate: Data Engineering",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Pipeora: study Data Engineering at graduate level through tasks such as designing a warehouse schema, or in classical syllabus order, with adaptive quizzes.",
+  "longDescription": "A typical task: designing a warehouse schema. That is the sort of problem Pipeora builds Data Engineering skills with, at graduate level.\n\nAlongside it, the Classical view gives a textbook-ordered path through data pipelines, warehousing, schemas, orchestration, and quality checks.\n\nAdaptive quizzes return to quality checks and other weak spots until they are secure, and explanations after every answer show the steps.\n\nWatch for Pipeora: free to begin, with optional monthly Plus for those who want more.",
+  "tags": [
+    "data engineering",
+    "data engineering course",
+    "data engineering practice",
+    "data engineering quiz",
+    "statistics and data science",
+    "graduate data engineering",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "data pipelines",
+    "warehousing",
+    "schemas"
+  ],
+  "aliases": [
+    "Data Engineering",
+    "Data Engineering course",
+    "Data Engineering graduate",
+    "graduate Data Engineering",
+    "Data Engineering study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-sds-grad-data-engineering.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c5258f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-sds-grad-data-engineering.app",
+    "appleId": "6842833825"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-sds-grad-data-engineering.app"
+  },
+  "developer": "EqualInformation"
+}
