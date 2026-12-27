@@ -1,0 +1,47 @@
+{
+  "slug": "urban-transit-planning-nirora",
+  "name": "Urban Transit Planning: Nirora",
+  "subtitle": "Moving people through cities",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Plan transit, streets and land use: demand forecasting, service design, equity and funding.",
+  "longDescription": "Urban transportation Planning shapes how people travel. You work with trip generation, mode choice, travel demand models, bus and rail service design, headways, congestion, land use links, equity and funding.\n\nClassical view follows the four-step modelling process. Real-World view might ask you to redesign a bus route to cut wait times for a neighbourhood.\n\nMixing headway and frequency is common. Adaptive quizzes catch it, link drills, and explain each answer.",
+  "tags": [
+    "transportation planning",
+    "urban planning",
+    "public transit",
+    "travel demand",
+    "land use",
+    "civil engineering",
+    "mobility",
+    "cities",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Urban Transportation Planning",
+    "Transit Planning",
+    "Transport Planning",
+    "Urban Mobility"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nirora.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#42ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nirora.app",
+    "appleId": "6846541166"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nirora.app"
+  },
+  "developer": "EqualInformation"
+}

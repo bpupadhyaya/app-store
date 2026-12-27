@@ -1,0 +1,47 @@
+{
+  "slug": "positional-astronomy-zenithor",
+  "name": "Positional Astronomy: Zenithor",
+  "subtitle": "Positional Astronomy study",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Build skill in coordinate systems, then time scales; short quizzes with detailed explanations steer you to what needs work.",
+  "longDescription": "Struggling with time scales? Curious about coordinate systems? Positional Astronomy lets undergraduate-level students practise both, along with precession and rising and setting calculations.\n\nAdaptive quizzes pay attention to your mistakes in coordinate systems, precession and the rest. Miss a question on coordinate systems and you will see an explanation, a related example and another try later on.\n\nSwitch between Classical, which follows the standard order from coordinate systems onward, and Real-World, which sets tasks around rising and setting calculations the way they appear in daily life or work.",
+  "tags": [
+    "positional astronomy",
+    "astronomy and astrophysics",
+    "coordinate systems",
+    "time scales",
+    "precession",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Positional Astronomy course",
+    "Astronomy and Astrophysics Positional Astronomy",
+    "Positional Astronomy for beginners",
+    "Positional Astronomy revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ast-positional-astronomy.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce47",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ast-positional-astronomy.app",
+    "appleId": "6842851807"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ast-positional-astronomy.app"
+  },
+  "developer": "EqualInformation"
+}

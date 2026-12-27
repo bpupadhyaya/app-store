@@ -1,0 +1,47 @@
+{
+  "slug": "space-reliability-redunda",
+  "name": "Space Reliability: Redunda",
+  "subtitle": "Failure modes and redundancy",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how space systems stay reliable. Failure modes, redundancy and more.",
+  "longDescription": "Study how space systems stay reliable.\n\nTopics include failure modes, redundancy and lifetime testing, with radiation as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in space reliability. A slip on failure modes returns as targeted practice, and you can read a complete explanation for every space reliability item in either the Classical or the Real-World view, including redundancy.",
+  "tags": [
+    "space reliability",
+    "space",
+    "reliability",
+    "failure modes",
+    "redundancy",
+    "lifetime testing",
+    "radiation",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Space Reliability",
+    "Space Reliability course",
+    "Space Reliability study",
+    "Space Reliability lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-avia-grad-space-systems-reliability.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a1ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-avia-grad-space-systems-reliability.app",
+    "appleId": "6843756971"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-avia-grad-space-systems-reliability.app"
+  },
+  "developer": "EqualInformation"
+}

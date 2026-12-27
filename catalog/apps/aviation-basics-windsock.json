@@ -1,0 +1,48 @@
+{
+  "slug": "aviation-basics-windsock",
+  "name": "Aviation Basics: Windsock",
+  "subtitle": "Aviation Basics study",
+  "categories": [
+    "aerospace-engineering",
+    "transport-logistics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Aviation Basics: work through aircraft types, airspace and pilot roles, with every answer explained step by step.",
+  "longDescription": "What do you actually do in Aviation Basics? You work through aircraft types, airspace and pilot roles, one short quiz at a time, and see exactly how each correct answer is reached.\n\nClassical view keeps to textbook sequence, so aircraft types and airspace come in their usual places. Real-World view starts from a situation, for example one that needs regulations, and asks what you would do.\n\nQuizzes in Aviation Basics adapt: a miss on airspace sends you to a short refresher before the next set, and later questions return to airports and operations so it is not forgotten.",
+  "tags": [
+    "aviation basics",
+    "aviation and maritime studies",
+    "aircraft types",
+    "airspace",
+    "pilot roles",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Aviation Basics course",
+    "Aviation and Maritime Studies Aviation Basics",
+    "Aviation Basics for beginners",
+    "Aviation Basics revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-avia-aviation-intro.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9b30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-avia-aviation-intro.app",
+    "appleId": "6843756101"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-avia-aviation-intro.app"
+  },
+  "developer": "EqualInformation"
+}

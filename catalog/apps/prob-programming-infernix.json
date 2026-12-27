@@ -1,0 +1,47 @@
+{
+  "slug": "prob-programming-infernix",
+  "name": "Prob Programming: Infernix",
+  "subtitle": "Generative models",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study programs that describe uncertainty. Generative models, inference and more.",
+  "longDescription": "Study programs that describe uncertainty.\n\nThe syllabus-style path runs from generative models through inference to probabilistic languages, finishing with Bayesian updates.\n\nBoth views of prob Programming are adaptive. Do well on generative models and the app moves on; struggle with inference and it builds a short remedial path with worked explanations before you continue.",
+  "tags": [
+    "prob programming",
+    "prob",
+    "programming",
+    "generative models",
+    "inference",
+    "probabilistic languages",
+    "bayesian updates",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Prob Programming",
+    "Prob Programming course",
+    "Prob Programming study",
+    "Prob Programming lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ai-grad-probabilistic-programming.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d826bd",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ai-grad-probabilistic-programming.app",
+    "appleId": "6842782594"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ai-grad-probabilistic-programming.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "psychology-of-language-vuden",
+  "name": "Psychology of Language: Vuden",
+  "subtitle": "Psychology of Language",
+  "categories": [
+    "psychology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise speech perception, word recognition, sentence processing and language acquisition.",
+  "longDescription": "Psycholinguistics studies how people understand, produce and learn language. Learners explore phonemes and speech perception, word recognition, syntax parsing, ambiguity, bilingualism, language acquisition stages and disorders such as aphasia.\n\nIn the Real-World view the same knowledge is tested on practical cases: a transcript of a toddler's speech that you analyse for overgeneralisation errors.\n\nPractice adjusts to you: questions get harder as you succeed and loop back when you miss, which helps with blurring innate-versus-learned debates into a single claim.",
+  "tags": [
+    "psycholinguistics",
+    "language acquisition",
+    "speech perception",
+    "sentence processing",
+    "bilingualism",
+    "aphasia",
+    "syntax",
+    "word recognition",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Psycholinguistics",
+    "Language and Mind",
+    "Language Processing"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vuden.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30cec0",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vuden.app",
+    "appleId": "6846563705"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vuden.app"
+  },
+  "developer": "EqualInformation"
+}

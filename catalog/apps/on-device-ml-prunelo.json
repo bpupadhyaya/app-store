@@ -1,0 +1,46 @@
+{
+  "slug": "on-device-ml-prunelo",
+  "name": "On-Device ML: Prunelo",
+  "subtitle": "Compression and quantisation",
+  "categories": [
+    "law-policy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how to run models on phones and sensors. Compression, quantisation and more.",
+  "longDescription": "Study how to run models on phones and sensors.\n\nWork through compression, quantisation, efficient inference and edge hardware, checking yourself with quizzes after every block.\n\nLearn on-device ml in Classical order, or tackle it through Real-World problems that put compression and quantisation to work. Frequent quizzes tune the next on-device ml lesson to you, and explanations accompany every answer.",
+  "tags": [
+    "on-device ml",
+    "on-device",
+    "compression",
+    "quantisation",
+    "efficient inference",
+    "edge hardware",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "On-Device ML",
+    "On-Device ML course",
+    "On-Device ML study",
+    "On-Device ML lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ai-grad-on-device-ml.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7bce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ai-grad-on-device-ml.app",
+    "appleId": "6842782160"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ai-grad-on-device-ml.app"
+  },
+  "developer": "EqualInformation"
+}

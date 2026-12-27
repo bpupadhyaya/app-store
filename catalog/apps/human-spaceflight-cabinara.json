@@ -1,0 +1,47 @@
+{
+  "slug": "human-spaceflight-cabinara",
+  "name": "Human Spaceflight: Cabinara",
+  "subtitle": "Life support and microgravity",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study how people live and work in space. Life support, microgravity and more.",
+  "longDescription": "Study how people live and work in space.\n\nEach unit starts from a concrete problem about life support, then widens to microgravity, crew health and mission design.\n\nClassical view gives a structured path through human Spaceflight. Real-World view poses realistic problems, weakest topics first, perhaps life support before microgravity. Quizzes and explanations adjust to what you already know about human Spaceflight. This is a undergraduate subject app for human Spaceflight: lessons, practice and quizzes with full explanations, in the Classical and Real-World views.",
+  "tags": [
+    "human spaceflight",
+    "human",
+    "spaceflight",
+    "life support",
+    "microgravity",
+    "crew health",
+    "mission design",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Human Spaceflight",
+    "Human Spaceflight course",
+    "Human Spaceflight study",
+    "Human Spaceflight lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-avia-human-spaceflight-systems.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2671d8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-avia-human-spaceflight-systems.app",
+    "appleId": "6843757161"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-avia-human-spaceflight-systems.app"
+  },
+  "developer": "EqualInformation"
+}

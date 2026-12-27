@@ -1,0 +1,49 @@
+{
+  "slug": "time-domain-astro-cadencia",
+  "name": "Time-Domain Astro: Cadencia",
+  "subtitle": "Time-Domain Astro study",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A study companion for undergraduate-level students: variable stars, supernovae, transients, and quizzes that adapt to what you know.",
+  "longDescription": "Start with variable stars. Move on to supernovae, then alerts. Return to transients once the basics feel steady. That is the rhythm of Time-Domain Astro, a practice app for undergraduate-level students.\n\nEvery quiz item on variable stars or supernovae comes with an explanation, and the app notes which ideas you handle well. If light-curve analysis is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving supernovae. Both views use the same adaptive engine, so your progress on alerts counts either way.",
+  "tags": [
+    "time-domain astro",
+    "astronomy and astrophysics",
+    "time-domain astronomy",
+    "variable stars",
+    "supernovae",
+    "transients",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Time-Domain Astronomy",
+    "Time-Domain astronomy course",
+    "Astronomy and Astrophysics Time-Domain Astro",
+    "Time-Domain astronomy for beginners",
+    "Time-Domain astronomy revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ast-time-domain-astronomy.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce307c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ast-time-domain-astronomy.app",
+    "appleId": "6842854176"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ast-time-domain-astronomy.app"
+  },
+  "developer": "EqualInformation"
+}

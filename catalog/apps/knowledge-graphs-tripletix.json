@@ -1,0 +1,47 @@
+{
+  "slug": "knowledge-graphs-tripletix",
+  "name": "Knowledge Graphs: Tripletix",
+  "subtitle": "Ontologies and triples",
+  "categories": [
+    "law-policy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study structured knowledge for machines. Ontologies, triples and more.",
+  "longDescription": "Study structured knowledge for machines.\n\nEach unit starts from a concrete problem about ontologies, then widens to triples, querying and reasoning.\n\nClassical view gives a structured path through knowledge Graphs. Real-World view poses realistic problems, weakest topics first, perhaps ontologies before triples. Quizzes and explanations adjust to what you already know about knowledge Graphs.",
+  "tags": [
+    "knowledge graphs",
+    "knowledge",
+    "graphs",
+    "ontologies",
+    "triples",
+    "querying",
+    "reasoning",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Knowledge Graphs",
+    "Knowledge Graphs course",
+    "Knowledge Graphs study",
+    "Knowledge Graphs lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ai-knowledge-graphs.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#64d826",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ai-knowledge-graphs.app",
+    "appleId": "6842781586"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ai-knowledge-graphs.app"
+  },
+  "developer": "EqualInformation"
+}

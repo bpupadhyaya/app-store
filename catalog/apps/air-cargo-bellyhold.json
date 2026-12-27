@@ -1,0 +1,48 @@
+{
+  "slug": "air-cargo-bellyhold",
+  "name": "Air Cargo: Bellyhold",
+  "subtitle": "Air Cargo · Undergraduate",
+  "categories": [
+    "aerospace-engineering",
+    "transport-logistics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn freight networks alongside handling; adaptive questions in Air Cargo find your weak spots and revisit them.",
+  "longDescription": "Made for undergraduate-level students, this app covers freight networks, handling, dangerous goods and customs.\n\nLessons on freight networks and handling are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on dangerous goods turns into something you can learn from.\n\nTwo ways to study handling: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to cargo capacity planning if that is where you need it.",
+  "tags": [
+    "air cargo",
+    "aviation and maritime studies",
+    "freight networks",
+    "handling",
+    "dangerous goods",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Air Cargo course",
+    "Aviation and Maritime Studies Air Cargo",
+    "Air Cargo for beginners",
+    "Air Cargo revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-avia-air-cargo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5cce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-avia-air-cargo.app",
+    "appleId": "6843755599"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-avia-air-cargo.app"
+  },
+  "developer": "EqualInformation"
+}

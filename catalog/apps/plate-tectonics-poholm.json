@@ -1,0 +1,46 @@
+{
+  "slug": "plate-tectonics-poholm",
+  "name": "Plate Tectonics: Poholm",
+  "subtitle": "Moving plates, shaping Earth",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Understand continental drift, boundaries, earthquakes, volcanoes and mountain building from evidence.",
+  "longDescription": "Plate Tectonics explains the large-scale motion of Earth’s lithosphere. You study evidence for drift, seafloor spreading, the three boundary types, subduction, earthquakes and seismic waves, volcanism, hotspots, mountain building, and mantle convection.\n\nClassical view follows the historical case for the theory and then each boundary type. Real-World view might give a map of earthquake depths and ask you to infer where a plate is descending and which hazards a coastal city faces.\n\nLearners confuse boundary types and motions, so quizzes use diagrams and cross-sections. Adaptive remediation revisits the weak boundary, and explanations explain each feature from the forces involved.",
+  "tags": [
+    "plate tectonics",
+    "geology",
+    "earthquakes",
+    "volcanoes",
+    "subduction",
+    "seafloor spreading",
+    "lithosphere",
+    "earth science",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Tectonics",
+    "Geodynamics",
+    "Earth Structure"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-poholm.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3c30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.poholm.app",
+    "appleId": "6846561828"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.poholm.app"
+  },
+  "developer": "EqualInformation"
+}

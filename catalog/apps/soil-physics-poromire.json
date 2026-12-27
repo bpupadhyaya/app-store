@@ -1,0 +1,48 @@
+{
+  "slug": "soil-physics-poromire",
+  "name": "Soil Physics: Poromire",
+  "subtitle": "Texture and structure",
+  "categories": [
+    "agriculture-food",
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study soil as a physical system. Texture, structure and more.",
+  "longDescription": "Study soil as a physical system.\n\nPractice sets move through texture, structure, water movement and aeration, each ending with a worked explanation of why the right answer is right and where the wrong ones go astray.\n\nSwitch between the Classical view, which follows a textbook order through soil physics, and the Real-World view, which frames texture as tasks you would meet in practice. Adaptive quizzes notice what you miss in structure and steer you back to it.",
+  "tags": [
+    "soil physics",
+    "soil",
+    "physics",
+    "texture",
+    "structure",
+    "water movement",
+    "aeration",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Soil Physics",
+    "Soil Physics course",
+    "Soil Physics study",
+    "Soil Physics lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-agr-soil-physics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d86c26",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-agr-soil-physics.app",
+    "appleId": "6842782216"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-agr-soil-physics.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "flight-principles-liftdrag",
+  "name": "Flight Principles: Liftdrag",
+  "subtitle": "Flight Principles study",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A study companion for undergraduate-level students: lift, drag, stability, and quizzes that adapt to what you know.",
+  "longDescription": "Start with lift. Move on to drag, then controls. Return to stability once the basics feel steady. That is the rhythm of Flight Principles, a practice app for undergraduate-level students.\n\nEvery quiz item on lift or drag comes with an explanation, and the app notes which ideas you handle well. If performance is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving drag. Both views use the same adaptive engine, so your progress on controls counts either way.",
+  "tags": [
+    "flight principles",
+    "aviation and maritime studies",
+    "lift",
+    "drag",
+    "stability",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Flight Principles course",
+    "Aviation and Maritime Studies Flight Principles",
+    "Flight Principles for beginners",
+    "Flight Principles revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-avia-flight-theory.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9ece30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-avia-flight-theory.app",
+    "appleId": "6843756230"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-avia-flight-theory.app"
+  },
+  "developer": "EqualInformation"
+}

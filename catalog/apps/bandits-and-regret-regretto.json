@@ -1,0 +1,47 @@
+{
+  "slug": "bandits-and-regret-regretto",
+  "name": "Bandits and Regret: Regretto",
+  "subtitle": "Exploration and UCB",
+  "categories": [
+    "law-policy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study the explore-exploit trade-off. Exploration, UCB and more.",
+  "longDescription": "Study the explore-exploit trade-off.\n\nYou will meet exploration, UCB, Thompson sampling and regret bounds as short lessons followed by checks, so gaps show up before they grow.\n\nTwo views, one subject: Classical for ordered study of Bandits and regret, Real-World for applied problems on exploration. Quizzes adapt to your results on UCB, and each explanation opens in full so you can follow the reasoning.",
+  "tags": [
+    "bandits and regret",
+    "bandits",
+    "regret",
+    "exploration",
+    "ucb",
+    "thompson sampling",
+    "regret bounds",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Bandits and Regret",
+    "Bandits and Regret course",
+    "Bandits and Regret study",
+    "Bandits and Regret lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ai-grad-bandits-online-learning.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d826",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ai-grad-bandits-online-learning.app",
+    "appleId": "6842828280"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ai-grad-bandits-online-learning.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "radiative-transfer-opacitel",
+  "name": "Radiative Transfer: Opacitel",
+  "subtitle": "Radiative Transfer · Graduate",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Build skill in opacity, then source functions; short quizzes with detailed explanations steer you to what needs work.",
+  "longDescription": "Struggling with source functions? Curious about opacity? Radiative Transfer lets graduate-level students practise both, along with line formation and stellar atmospheres.\n\nAdaptive quizzes pay attention to your mistakes in opacity, line formation and the rest. Miss a question on opacity and you will see an explanation, a related example and another try later on.\n\nSwitch between Classical, which follows the standard order from opacity onward, and Real-World, which sets tasks around stellar atmospheres the way they appear in daily life or work.",
+  "tags": [
+    "radiative transfer",
+    "astronomy and astrophysics",
+    "opacity",
+    "source functions",
+    "line formation",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Radiative Transfer course",
+    "Astronomy and Astrophysics Radiative Transfer",
+    "Radiative Transfer for beginners",
+    "Radiative Transfer revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ast-grad-radiative-transfer.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3034ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ast-grad-radiative-transfer.app",
+    "appleId": "6842851823"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ast-grad-radiative-transfer.app"
+  },
+  "developer": "EqualInformation"
+}

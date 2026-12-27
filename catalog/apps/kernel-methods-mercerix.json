@@ -1,0 +1,47 @@
+{
+  "slug": "kernel-methods-mercerix",
+  "name": "Kernel Methods: Mercerix",
+  "subtitle": "Support vectors",
+  "categories": [
+    "law-policy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study learning with kernels. Support vectors, reproducing kernels and more.",
+  "longDescription": "Study learning with kernels.\n\nShort tasks build fluency in support vectors and reproducing kernels; longer scenarios combine Gaussian processes with regularisation.\n\nPick Classical for the syllabus order of kernel Methods or Real-World for applied scenarios involving support vectors. Either way, quiz results on reproducing kernels decide what the app serves next, and explanations show every step.",
+  "tags": [
+    "kernel methods",
+    "kernel",
+    "methods",
+    "support vectors",
+    "reproducing kernels",
+    "gaussian processes",
+    "regularisation",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Kernel Methods",
+    "Kernel Methods course",
+    "Kernel Methods study",
+    "Kernel Methods lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ai-grad-kernel-methods.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ceb8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ai-grad-kernel-methods.app",
+    "appleId": "6842782332"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ai-grad-kernel-methods.app"
+  },
+  "developer": "EqualInformation"
+}

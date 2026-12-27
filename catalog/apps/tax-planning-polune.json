@@ -1,0 +1,47 @@
+{
+  "slug": "tax-planning-polune",
+  "name": "Tax Planning: Polune",
+  "subtitle": "Planning your taxes",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Understand income, deductions, credits, capital gains, entity choice and timing in tax Planning.",
+  "longDescription": "Tax Planning studies how choices change tax outcomes within the law. Topics include taxable income, deductions versus credits, marginal and effective rates, capital gains, retirement accounts, depreciation, entity choice and timing strategies.\n\nClassical view follows the tax base and rules in order. Real-World view might ask you to compare two ways of structuring a small business purchase over several years.\n\nMarginal versus average rate confusion is classic. Adaptive quizzes detect it, link calculation drills, and explain each figure.",
+  "tags": [
+    "tax planning",
+    "taxation",
+    "accounting",
+    "personal finance",
+    "deductions",
+    "capital gains",
+    "business tax",
+    "finance",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Tax Planning",
+    "Taxation",
+    "Tax Strategy",
+    "Income Tax Planning"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-polune.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ceac",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.polune.app",
+    "appleId": "6846546717"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.polune.app"
+  },
+  "developer": "EqualInformation"
+}

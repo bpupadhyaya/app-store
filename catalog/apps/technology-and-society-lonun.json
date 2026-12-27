@@ -1,0 +1,48 @@
+{
+  "slug": "technology-and-society-lonun",
+  "name": "Technology and Society: Lonun",
+  "subtitle": "How tools change communities",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise tracing how technologies reshape work, privacy, politics and everyday life, and who gains or loses.",
+  "longDescription": "Technology and society looks at innovation as a social process. Learners work through technological determinism versus social shaping, automation and labour, privacy and surveillance, platform power, innovation diffusion, risk and regulation, and the digital divide.\n\nThe Classical view builds the major frameworks in order. The Real-World view gives practical questions, such as how to assess a city's plan to deploy facial recognition by identifying stakeholders, harms and safeguards.\n\nA common stumbling block is seeing technology as either purely good or purely harmful. Adaptive quizzes challenge that, link you back to the needed concept and explain each answer in detail.",
+  "tags": [
+    "technology and society",
+    "science and technology studies",
+    "automation",
+    "privacy",
+    "surveillance",
+    "digital divide",
+    "innovation",
+    "technological determinism",
+    "social impact",
+    "undergraduate"
+  ],
+  "aliases": [
+    "technology and society",
+    "sts",
+    "technology studies",
+    "social impact of technology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lonun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4b30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lonun.app",
+    "appleId": "6846566148"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lonun.app"
+  },
+  "developer": "EqualInformation"
+}

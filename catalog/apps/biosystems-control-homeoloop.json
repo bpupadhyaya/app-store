@@ -1,0 +1,47 @@
+{
+  "slug": "biosystems-control-homeoloop",
+  "name": "Biosystems Control: Homeoloop",
+  "subtitle": "Feedback loops and homeostasis",
+  "categories": [
+    "biomedical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study the body as a control system. Feedback loops, homeostasis and more.",
+  "longDescription": "Study the body as a control system.\n\nYou will meet feedback loops, homeostasis, pharmacokinetics and modelling as short lessons followed by checks, so gaps show up before they grow.\n\nTwo views, one subject: Classical for ordered study of Biosystems control, Real-World for applied problems on feedback loops. Quizzes adapt to your results on homeostasis, and each explanation opens in full so you can follow the reasoning.",
+  "tags": [
+    "biosystems control",
+    "biosystems",
+    "control",
+    "feedback loops",
+    "homeostasis",
+    "pharmacokinetics",
+    "modelling",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Biosystems Control",
+    "Biosystems Control course",
+    "Biosystems Control study",
+    "Biosystems Control lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bme-physiological-control.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#52d826",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bme-physiological-control.app",
+    "appleId": "6843534065"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bme-physiological-control.app"
+  },
+  "developer": "EqualInformation"
+}

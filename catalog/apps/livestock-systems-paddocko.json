@@ -1,0 +1,47 @@
+{
+  "slug": "livestock-systems-paddocko",
+  "name": "Livestock Systems: Paddocko",
+  "subtitle": "Grazing and housing",
+  "categories": [
+    "agriculture-food",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study how livestock are managed. Grazing, housing and more.",
+  "longDescription": "Study how livestock are managed.\n\nEach unit starts from a concrete problem about grazing, then widens to housing, welfare and herd health.\n\nClassical view gives a structured path through livestock Systems. Real-World view poses realistic problems, weakest topics first, perhaps grazing before housing. Quizzes and explanations adjust to what you already know about livestock Systems.",
+  "tags": [
+    "livestock systems",
+    "livestock",
+    "systems",
+    "grazing",
+    "housing",
+    "welfare",
+    "herd health",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Livestock Systems",
+    "Livestock Systems course",
+    "Livestock Systems study",
+    "Livestock Systems lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-agr-livestock-production.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#26b0d8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-agr-livestock-production.app",
+    "appleId": "6842832348"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-agr-livestock-production.app"
+  },
+  "developer": "EqualInformation"
+}

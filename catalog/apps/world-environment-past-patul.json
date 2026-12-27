@@ -1,0 +1,46 @@
+{
+  "slug": "world-environment-past-patul",
+  "name": "World Environment Past: Patul",
+  "subtitle": "Global Environmental History",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise human-nature relations, resources, empire, climate and environmental change over time.",
+  "longDescription": "Environmental history studies how people and nature have shaped each other. Learners trace agriculture, deforestation, empire and resource extraction, disease, industrialisation, conservation movements, climate change and global commodity flows.\n\nClassical view keeps things in textbook order with clear unit boundaries; Real-World view turns the same ideas into working tasks, among them a case study of a river or forest where you trace how human use changed over centuries.\n\nA common snag is treating nature as a static backdrop instead of an actor in history.",
+  "tags": [
+    "environmental history",
+    "climate history",
+    "resources",
+    "agriculture",
+    "conservation",
+    "industrialization",
+    "imperialism",
+    "global history",
+    "undergraduate"
+  ],
+  "aliases": [
+    "World Environmental History",
+    "Ecology and History",
+    "History of the Environment"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-patul.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce83",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.patul.app",
+    "appleId": "6846554464"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.patul.app"
+  },
+  "developer": "EqualInformation"
+}

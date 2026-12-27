@@ -1,0 +1,48 @@
+{
+  "slug": "cost-estimating-billofworks",
+  "name": "Cost Estimating: Billofworks",
+  "subtitle": "Pricing construction work",
+  "categories": [
+    "civil-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise quantity take-off, unit costs, overhead and bid pricing for construction projects.",
+  "longDescription": "Cost Estimating predicts what construction will cost. Learners cover quantity take-off, labour, material and equipment pricing, productivity, overhead and profit, contingency, conceptual versus detailed estimates and bid preparation.\n\nThe Classical view follows the estimate from rough to detailed. The Real-World view sets bids, such as pricing a concrete slab from drawings, adding waste and labour and testing the sensitivity to price changes.\n\nLearners often skip items in take-off or misapply markups. Adaptive quizzes find those, link you to review and show every calculation step.",
+  "tags": [
+    "cost estimating",
+    "quantity takeoff",
+    "construction management",
+    "bidding",
+    "unit costs",
+    "productivity",
+    "contingency",
+    "project cost",
+    "construction",
+    "undergraduate"
+  ],
+  "aliases": [
+    "cost estimating",
+    "construction estimating",
+    "quantity surveying",
+    "estimating and bidding"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bldg-estimating.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce90",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bldg-estimating.app",
+    "appleId": "6843570202"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bldg-estimating.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "transport-engineering-pugoxo",
+  "name": "Transport Engineering: Pugoxo",
+  "subtitle": "Moving people and goods",
+  "categories": [
+    "transport-logistics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Plan and analyse roads, traffic and public transport. Topics include traffic flow, level of service, signal timing, geometric design, trip generation.",
+  "longDescription": "At undergraduate level: Plan and analyse roads, traffic and public transport. Topics include traffic flow, level of service, signal timing, geometric design, trip generation, mode choice and transit planning.\n\nClassical view moves from traffic fundamentals to design and then planning models. Real-World view poses applied problems: for example, you time a signalised junction to cut queue length at peak hour.\n\nTypical stumbling blocks here are mixing flow, density and speed, and treating average delay as the only measure of service; when one shows up, the app routes you to targeted review and explains each answer step by step.",
+  "tags": [
+    "transportation engineering",
+    "traffic flow",
+    "highway design",
+    "transit",
+    "signal timing",
+    "level of service",
+    "civil engineering",
+    "planning",
+    "undergraduate"
+  ],
+  "aliases": [
+    "traffic engineering",
+    "highway engineering",
+    "transport planning",
+    "transportation systems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pugoxo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce5730",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pugoxo.app",
+    "appleId": "6846550168"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pugoxo.app"
+  },
+  "developer": "EqualInformation"
+}

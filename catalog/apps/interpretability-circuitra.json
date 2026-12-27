@@ -1,0 +1,46 @@
+{
+  "slug": "interpretability-circuitra",
+  "name": "Interpretability: Circuitra",
+  "subtitle": "Feature attribution",
+  "categories": [
+    "law-policy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how to understand what models do. Feature attribution, probing and more.",
+  "longDescription": "Study how to understand what models do.\n\nEach unit starts from a concrete problem about feature attribution, then widens to probing, circuits and faithfulness.\n\nClassical view gives a structured path through interpretability. Real-World view poses realistic problems, weakest topics first, perhaps feature attribution before probing. Quizzes and explanations adjust to what you already know about interpretability.",
+  "tags": [
+    "interpretability",
+    "feature attribution",
+    "probing",
+    "circuits",
+    "faithfulness",
+    "graduate course",
+    "adaptive learning",
+    "practice quizzes"
+  ],
+  "aliases": [
+    "Interpretability",
+    "Interpretability course",
+    "Interpretability study",
+    "Interpretability lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ai-grad-interpretability.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d82638",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ai-grad-interpretability.app",
+    "appleId": "6842782303"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ai-grad-interpretability.app"
+  },
+  "developer": "EqualInformation"
+}

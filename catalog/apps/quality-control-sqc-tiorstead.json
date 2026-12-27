@@ -1,0 +1,47 @@
+{
+  "slug": "quality-control-sqc-tiorstead",
+  "name": "Quality Control SQC: Tiorstead",
+  "subtitle": "Keeping processes in control",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Use statistics to monitor and improve quality in production. Topics include control charts, process capability, acceptance sampling, sources of variation.",
+  "longDescription": "Use statistics to monitor and improve quality in production. Topics include control charts, process capability, acceptance sampling, sources of variation, Six Sigma, tolerances, Pareto charts and design of experiments.\n\nIn Classical view the study order builds from statistics basics through charting to capability and sampling. In Real-World view you work from practice instead: you read an X-bar chart from a filling line and decide whether the process drifted.\n\nWatch for reacting to normal variation as a fault, and mixing control limits with specification limits.",
+  "tags": [
+    "statistical quality control",
+    "control charts",
+    "process capability",
+    "six sigma",
+    "acceptance sampling",
+    "quality",
+    "statistics",
+    "manufacturing",
+    "undergraduate"
+  ],
+  "aliases": [
+    "SQC",
+    "statistical process control",
+    "quality engineering",
+    "SPC"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tiorstead.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8630ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tiorstead.app",
+    "appleId": "6846552618"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tiorstead.app"
+  },
+  "developer": "EqualInformation"
+}

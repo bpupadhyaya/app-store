@@ -1,0 +1,47 @@
+{
+  "slug": "pulsars-spindowne",
+  "name": "Pulsars: Spindowne",
+  "subtitle": "Pulsars · Graduate",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A study companion for graduate-level students: neutron stars, spin-down, pulse timing, and quizzes that adapt to what you know.",
+  "longDescription": "Start with neutron stars. Move on to spin-down, then neutron stars. Return to pulse timing once the basics feel steady. That is the rhythm of Pulsars, a practice app for graduate-level students.\n\nEvery quiz item on neutron stars or spin-down comes with an explanation, and the app notes which ideas you handle well. If magnetospheres is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving spin-down. Both views use the same adaptive engine, so your progress on neutron stars counts either way.",
+  "tags": [
+    "pulsars",
+    "astronomy and astrophysics",
+    "neutron stars",
+    "spin-down",
+    "pulse timing",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Pulsars course",
+    "Astronomy and Astrophysics Pulsars",
+    "Pulsars for beginners",
+    "Pulsars revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ast-grad-neutron-stars-pulsars.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3091",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ast-grad-neutron-stars-pulsars.app",
+    "appleId": "6842853024"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ast-grad-neutron-stars-pulsars.app"
+  },
+  "developer": "EqualInformation"
+}

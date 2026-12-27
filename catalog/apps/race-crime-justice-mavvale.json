@@ -1,0 +1,47 @@
+{
+  "slug": "race-crime-justice-mavvale",
+  "name": "Race Crime Justice: Mavvale",
+  "subtitle": "Race, crime and justice",
+  "categories": [
+    "law-policy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Examine how race interacts with policing, sentencing, incarceration and criminal law. Learners work through racial disparities in arrests and sentencing.",
+  "longDescription": "Examine how race interacts with policing, sentencing, incarceration and criminal law. Learners work through racial disparities in arrests and sentencing, the history of policing, mass incarceration, implicit bias, stop-and-search data, bail and plea bargaining.\n\nChoose Classical view and the material follows a historical-to-contemporary path, from criminal law foundations to disparity research and reform proposals; choose Real-World view and you get tasks such as this one, where you read arrest and sentencing tables for a city and decide whether the gaps point to differences in offending or in enforcement.\n\nTypical stumbling blocks here are reading raw rate differences as proof of intent, and forgetting the denominator when comparing groups; when one shows up, the app routes you to targeted review and explains each answer step by step.",
+  "tags": [
+    "race and crime",
+    "criminal justice",
+    "racial disparities",
+    "policing",
+    "mass incarceration",
+    "sentencing",
+    "criminology",
+    "sociology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "race crime and justice",
+    "racial justice",
+    "criminology and race",
+    "race and the law"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mavvale.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce31",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mavvale.app",
+    "appleId": "6846570970"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mavvale.app"
+  },
+  "developer": "EqualInformation"
+}

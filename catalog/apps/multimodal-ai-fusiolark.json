@@ -1,0 +1,46 @@
+{
+  "slug": "multimodal-ai-fusiolark",
+  "name": "Multimodal AI: Fusiolark",
+  "subtitle": "Vision-language models",
+  "categories": [
+    "artificial-intelligence",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study models that combine text, images and audio. Vision-language models, alignment and more.",
+  "longDescription": "Study models that combine text, images and audio.\n\nEach unit starts from a concrete problem about vision-language models, then widens to alignment, generation and benchmarks.\n\nClassical view gives a structured path through multimodal ai. Real-World view poses realistic problems, weakest topics first, perhaps vision-language models before alignment. Quizzes and explanations adjust to what you already know about multimodal ai.",
+  "tags": [
+    "multimodal ai",
+    "multimodal",
+    "vision-language models",
+    "alignment",
+    "generation",
+    "benchmarks",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Multimodal AI",
+    "Multimodal AI course",
+    "Multimodal AI study",
+    "Multimodal AI lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ai-grad-multimodal-ai.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d85026",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ai-grad-multimodal-ai.app",
+    "appleId": "6842781461"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ai-grad-multimodal-ai.app"
+  },
+  "developer": "EqualInformation"
+}

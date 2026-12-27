@@ -1,0 +1,46 @@
+{
+  "slug": "professional-nursing-mesfen",
+  "name": "Professional Nursing: Mesfen",
+  "subtitle": "Core nursing practice",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise patient assessment, care planning, safety, communication and ethics for entry-level nursing.",
+  "longDescription": "Professional Nursing introduces the foundations of nursing practice. Topics include the nursing process, vital signs and assessment, infection control, patient safety, communication, documentation, medication principles, ethics and legal duties, and cultural care.\n\nClassical view follows a fundamentals sequence from role and process to skills. Real-World view might present a patient on a ward with changing observations and ask what to check and report first.\n\nPrioritisation is a typical stumbling block, so quizzes ask which action comes first. Remediation revisits the assessment steps, and explanations give the reasoning behind each decision. This is study support, not clinical advice.",
+  "tags": [
+    "nursing",
+    "fundamentals of nursing",
+    "patient care",
+    "vital signs",
+    "nursing process",
+    "patient safety",
+    "infection control",
+    "healthcare",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Nursing Fundamentals",
+    "Foundations of Nursing",
+    "Nursing Practice"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mesfen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6630ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mesfen.app",
+    "appleId": "6846560360"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mesfen.app"
+  },
+  "developer": "EqualInformation"
+}

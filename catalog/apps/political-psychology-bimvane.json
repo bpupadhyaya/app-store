@@ -1,0 +1,48 @@
+{
+  "slug": "political-psychology-bimvane",
+  "name": "Political Psychology: Bimvane",
+  "subtitle": "Minds, voters and leaders",
+  "categories": [
+    "psychology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise explaining voting, ideology, group conflict and leadership using findings from psychology and political science.",
+  "longDescription": "Political psychology applies psychological science to politics. Topics include attitude formation, ideology, partisanship, motivated reasoning, social identity and prejudice, personality and leadership, persuasion and propaganda, and decision-making under threat.\n\nThe Classical view takes the theories in order, with their classic experiments. The Real-World view sets practical problems, like diagnosing why a corrective fact sheet fails to move a committed partisan and what messaging might work better.\n\nLearners often confuse correlation with causation in survey work or overgeneralise from one study. Adaptive quizzes spot these habits, direct you to review and give full explanations of the research logic.",
+  "tags": [
+    "political psychology",
+    "political behavior",
+    "motivated reasoning",
+    "partisanship",
+    "social identity",
+    "prejudice",
+    "persuasion",
+    "leadership",
+    "voting behavior",
+    "undergraduate"
+  ],
+  "aliases": [
+    "political psychology",
+    "psychology of politics",
+    "political behavior",
+    "political cognition"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bimvane.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30a5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bimvane.app",
+    "appleId": "6846565823"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bimvane.app"
+  },
+  "developer": "EqualInformation"
+}

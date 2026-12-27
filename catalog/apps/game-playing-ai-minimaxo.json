@@ -1,0 +1,47 @@
+{
+  "slug": "game-playing-ai-minimaxo",
+  "name": "Game Playing AI: Minimaxo",
+  "subtitle": "Minimax and Monte Carlo search",
+  "categories": [
+    "artificial-intelligence",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study how programs play games. Minimax, Monte Carlo search and more.",
+  "longDescription": "Study how programs play games.\n\nThe syllabus-style path runs from minimax through Monte Carlo search to self-play, finishing with heuristics.\n\nBoth views of game Playing ai are adaptive. Do well on minimax and the app moves on; struggle with Monte Carlo search and it builds a short remedial path with worked explanations before you continue.",
+  "tags": [
+    "game playing ai",
+    "game",
+    "playing",
+    "minimax",
+    "monte carlo search",
+    "self-play",
+    "heuristics",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Game Playing AI",
+    "Game Playing AI course",
+    "Game Playing AI study",
+    "Game Playing AI lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ai-game-playing-ai.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d82681",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ai-game-playing-ai.app",
+    "appleId": "6842781670"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ai-game-playing-ai.app"
+  },
+  "developer": "EqualInformation"
+}

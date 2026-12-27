@@ -1,0 +1,48 @@
+{
+  "slug": "water-resources-eng-stetquill",
+  "name": "Water Resources Eng: Stetquill",
+  "subtitle": "Rivers, pipes and reservoirs",
+  "categories": [
+    "civil-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise hydrology, open-channel flow, pipe networks and reservoir sizing for water supply and flood control.",
+  "longDescription": "Water Resources engineering manages how water is collected, moved and stored. Learners study the water cycle, rainfall-runoff analysis, flood frequency, open-channel and pipe flow, pumps, reservoirs, groundwater, irrigation and sustainability issues.\n\nThe Classical view builds from hydrology to hydraulics to systems. The Real-World view poses design tasks, such as sizing a stormwater culvert for a given storm and checking that downstream capacity will not be exceeded.\n\nCommon mistakes include inconsistent units and misusing flow equations outside their range. Adaptive quizzes find these slips, link you to review and explain each calculation line by line.",
+  "tags": [
+    "water resources engineering",
+    "hydrology",
+    "hydraulics",
+    "open channel flow",
+    "pipe networks",
+    "flood frequency",
+    "reservoirs",
+    "groundwater",
+    "civil engineering",
+    "undergraduate"
+  ],
+  "aliases": [
+    "water resources engineering",
+    "hydrology and hydraulics",
+    "water resource management",
+    "hydraulic engineering"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-stetquill.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#90ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.stetquill.app",
+    "appleId": "6846552114"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.stetquill.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "structural-mechanics-loadvane",
+  "name": "Structural Mechanics: Loadvane",
+  "subtitle": "Structural Mechanics",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise internal forces, beam bending, shear, deflection and stability of structures, backed by adaptive quizzes and full explanations.",
+  "longDescription": "Structural mechanics predicts how loads move through a structure. Learners draw shear and moment diagrams, compute bending and shear stress, find deflections, analyse trusses and frames, and study buckling and indeterminate members.\n\nIn the Real-World view the same knowledge is tested on practical cases: a design check on a footbridge beam that must carry a crowd without excess deflection.\n\nA common snag is sign errors in shear and moment diagrams.",
+  "tags": [
+    "structural mechanics",
+    "statics",
+    "beam bending",
+    "shear moment diagrams",
+    "truss analysis",
+    "deflection",
+    "buckling",
+    "civil engineering",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Structural Analysis",
+    "Mechanics of Structures",
+    "Statics and Structures"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-loadvane.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30ba",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.loadvane.app",
+    "appleId": "6846552067"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.loadvane.app"
+  },
+  "developer": "EqualInformation"
+}

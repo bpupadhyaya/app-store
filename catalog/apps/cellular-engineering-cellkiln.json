@@ -1,0 +1,47 @@
+{
+  "slug": "cellular-engineering-cellkiln",
+  "name": "Cellular Engineering: Cellkiln",
+  "subtitle": "Cell culture and gene circuits",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study engineering at the scale of cells. Cell culture, gene circuits and more.",
+  "longDescription": "Study engineering at the scale of cells.\n\nPractice sets move through cell culture, gene circuits, signalling and mechanics, each ending with a worked explanation of why the right answer is right and where the wrong ones go astray.\n\nSwitch between the Classical view, which follows a textbook order through cellular engineering, and the Real-World view, which frames cell culture as tasks you would meet in practice. Adaptive quizzes notice what you miss in gene circuits and steer you back to it. This is a undergraduate subject app for cellular engineering: lessons, practice and quizzes with full explanations, in the Classical and Real-World views.",
+  "tags": [
+    "cellular engineering",
+    "cellular",
+    "engineering",
+    "cell culture",
+    "gene circuits",
+    "signalling",
+    "mechanics",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Cellular Engineering",
+    "Cellular Engineering course",
+    "Cellular Engineering study",
+    "Cellular Engineering lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bme-cellular-engineering.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#26c9d8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bme-cellular-engineering.app",
+    "appleId": "6843533228"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bme-cellular-engineering.app"
+  },
+  "developer": "EqualInformation"
+}

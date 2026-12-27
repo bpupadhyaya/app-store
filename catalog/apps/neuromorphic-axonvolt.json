@@ -1,0 +1,46 @@
+{
+  "slug": "neuromorphic-axonvolt",
+  "name": "Neuromorphic: Axonvolt",
+  "subtitle": "Spiking neurons",
+  "categories": [
+    "law-policy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study brain-inspired computing hardware. Spiking neurons, event sensors and more.",
+  "longDescription": "Study brain-inspired computing hardware.\n\nPractice sets move through spiking neurons, event sensors, low-power chips and learning rules, each ending with a worked explanation of why the right answer is right and where the wrong ones go astray.\n\nSwitch between the Classical view, which follows a textbook order through Neuromorphic, and the Real-World view, which frames spiking neurons as tasks you would meet in practice. Adaptive quizzes notice what you miss in event sensors and steer you back to it.",
+  "tags": [
+    "neuromorphic",
+    "spiking neurons",
+    "event sensors",
+    "low-power chips",
+    "learning rules",
+    "graduate course",
+    "adaptive learning",
+    "practice quizzes"
+  ],
+  "aliases": [
+    "Neuromorphic",
+    "Neuromorphic course",
+    "Neuromorphic study",
+    "Neuromorphic lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ai-grad-neuromorphic-computing.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#26d8a9",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ai-grad-neuromorphic-computing.app",
+    "appleId": "6842830019"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ai-grad-neuromorphic-computing.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "urban-ecology-jaimhelm",
+  "name": "Urban Ecology: Jaimhelm",
+  "subtitle": "Nature in the city",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study urban habitats, green space, heat islands, biodiversity, pollution and design for wildlife.",
+  "longDescription": "Urban ecology studies living systems in cities. Topics include urban habitats, heat islands, impervious surfaces, green infrastructure, urban biodiversity, invasive species, pollution effects, stormwater, wildlife corridors and social-ecological systems.\n\nClassical view moves from concepts to ecosystems. Real-World view gives planning problems, such as choosing street trees to reduce heat in a district.\n\nScale and cause are frequently muddled. Quizzes adapt to those gaps, and explanations tie data to conclusions.",
+  "tags": [
+    "urban ecology",
+    "urban ecosystems",
+    "green infrastructure",
+    "heat island",
+    "biodiversity",
+    "environmental science",
+    "city planning",
+    "ecology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "City Ecology",
+    "Urban Environmental Science",
+    "Ecology of Cities"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-jaimhelm.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce306f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.jaimhelm.app",
+    "appleId": "6846541187"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.jaimhelm.app"
+  },
+  "developer": "EqualInformation"
+}

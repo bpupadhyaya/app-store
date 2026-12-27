@@ -1,0 +1,47 @@
+{
+  "slug": "galaxies-spiraloom",
+  "name": "Galaxies: Spiraloom",
+  "subtitle": "Galaxies · Undergraduate",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn galaxy types alongside rotation curves; adaptive questions in Galaxies find your weak spots and revisit them.",
+  "longDescription": "Made for undergraduate-level students, this app covers galaxy types, rotation curves, active nuclei and groups and clusters.\n\nLessons on galaxy types and rotation curves are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on active nuclei turns into something you can learn from.\n\nTwo ways to study rotation curves: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to galaxy types if that is where you need it.",
+  "tags": [
+    "galaxies",
+    "astronomy and astrophysics",
+    "galaxy types",
+    "rotation curves",
+    "active nuclei",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Galaxies course",
+    "Astronomy and Astrophysics Galaxies",
+    "Galaxies for beginners",
+    "Galaxies revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ast-galaxies.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30b1",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ast-galaxies.app",
+    "appleId": "6842855574"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ast-galaxies.app"
+  },
+  "developer": "EqualInformation"
+}

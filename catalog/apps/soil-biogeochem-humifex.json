@@ -1,0 +1,48 @@
+{
+  "slug": "soil-biogeochem-humifex",
+  "name": "Soil Biogeochem: Humifex",
+  "subtitle": "Nutrient cycles and redox",
+  "categories": [
+    "agriculture-food",
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how soil cycles elements. Nutrient cycles, redox and more.",
+  "longDescription": "Study how soil cycles elements.\n\nTopics include nutrient cycles, redox and carbon, with microbes as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in soil Biogeochem. A slip on nutrient cycles returns as targeted practice, and you can read a complete explanation for every soil Biogeochem item in either the Classical or the Real-World view, including redox. A graduate introduction to soil Biogeochem that adapts to what you answer, with step-by-step explanations after every item.",
+  "tags": [
+    "soil biogeochem",
+    "soil",
+    "biogeochem",
+    "nutrient cycles",
+    "redox",
+    "carbon",
+    "microbes",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Soil Biogeochem",
+    "Soil Biogeochem course",
+    "Soil Biogeochem study",
+    "Soil Biogeochem lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-agr-grad-soil-biogeochemistry.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce303b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-agr-grad-soil-biogeochemistry.app",
+    "appleId": "6842827295"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-agr-grad-soil-biogeochemistry.app"
+  },
+  "developer": "EqualInformation"
+}

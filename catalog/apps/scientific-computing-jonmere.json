@@ -1,0 +1,46 @@
+{
+  "slug": "scientific-computing-jonmere",
+  "name": "Scientific Computing: Jonmere",
+  "subtitle": "Numerical methods",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise floating-point error, solving linear systems, interpolation, ODE solvers and simulating real models.",
+  "longDescription": "Scientific Computing turns mathematical models into reliable programs. Learners meet floating-point arithmetic and rounding error, root finding, linear systems and LU factorisation, interpolation and fitting, numerical integration, ODE solvers, Monte Carlo methods and vectorised array programming.\n\nFor example, you simulate a cooling object with two step sizes and judge which result is trustworthy, based on stability and error.\n\nLearners trust the output of a loop without checking conditioning, step size or the error that builds up.",
+  "tags": [
+    "scientific computing",
+    "numerical methods",
+    "floating point",
+    "linear algebra",
+    "ode solvers",
+    "monte carlo",
+    "simulation",
+    "python",
+    "undergraduate"
+  ],
+  "aliases": [
+    "computational science",
+    "numerical analysis",
+    "numerical computing"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-jonmere.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce4d",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.jonmere.app",
+    "appleId": "6846559833"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.jonmere.app"
+  },
+  "developer": "EqualInformation"
+}

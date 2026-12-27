@@ -1,0 +1,49 @@
+{
+  "slug": "astro-fluids-and-mhd-alfvenyx",
+  "name": "Astro Fluids and MHD: Alfvenyx",
+  "subtitle": "Astro Fluids and MHD study",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn ideal and magnetic fluid equations alongside waves; adaptive questions in Astro Fluids and MHD find your weak spots and revisit them.",
+  "longDescription": "Made for graduate-level students, this app covers ideal and magnetic fluid equations, waves, instabilities and astrophysical flows.\n\nLessons on ideal and magnetic fluid equations and waves are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on instabilities turns into something you can learn from.\n\nTwo ways to study waves: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to ideal and magnetic fluid equations if that is where you need it.",
+  "tags": [
+    "astro fluids and mhd",
+    "astronomy and astrophysics",
+    "astronomy fluids and mhd",
+    "ideal and magnetic",
+    "waves",
+    "instabilities",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Astronomy Fluids And Mhd",
+    "Astronomy Fluids and MHD course",
+    "Astronomy and Astrophysics Astro Fluids and MHD",
+    "Astronomy Fluids and MHD for beginners",
+    "Astronomy Fluids and MHD revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ast-grad-astro-fluids-mhd.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30abce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ast-grad-astro-fluids-mhd.app",
+    "appleId": "6842854609"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ast-grad-astro-fluids-mhd.app"
+  },
+  "developer": "EqualInformation"
+}

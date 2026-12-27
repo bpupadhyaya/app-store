@@ -1,0 +1,46 @@
+{
+  "slug": "bee-science-hivewise",
+  "name": "Bee Science: Hivewise",
+  "subtitle": "Colony life and hives",
+  "categories": [
+    "agriculture-food",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study bees and beekeeping. Colony life, hives and more.",
+  "longDescription": "Study bees and beekeeping.\n\nEach unit starts from a concrete problem about colony life, then widens to hives, diseases and honey.\n\nClassical view gives a structured path through bee science. Real-World view poses realistic problems, weakest topics first, perhaps colony life before hives. Quizzes and explanations adjust to what you already know about bee science. This is a undergraduate subject app for bee science: lessons, practice and quizzes with full explanations, in the Classical and Real-World views.",
+  "tags": [
+    "bee science",
+    "science",
+    "colony life",
+    "hives",
+    "diseases",
+    "honey",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Bee Science",
+    "Bee Science course",
+    "Bee Science study",
+    "Bee Science lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-agx-apiculture.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9126d8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-agx-apiculture.app",
+    "appleId": "6843767089"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-agx-apiculture.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "astrostatistics-priorsky",
+  "name": "Astrostatistics: Priorsky",
+  "subtitle": "Astrostatistics study",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Astrostatistics: work through probability, Bayesian inference and fitting models, with every answer explained step by step.",
+  "longDescription": "What do you actually do in Astrostatistics? You work through probability, Bayesian inference and fitting models, one short quiz at a time, and see exactly how each correct answer is reached.\n\nClassical view keeps to textbook sequence, so probability and Bayesian inference come in their usual places. Real-World view starts from a situation, for example one that needs uncertainty in astronomy, and asks what you would do.\n\nQuizzes in Astrostatistics adapt: a miss on Bayesian inference sends you to a short refresher before the next set, and later questions return to probability so it is not forgotten.",
+  "tags": [
+    "astrostatistics",
+    "astronomy and astrophysics",
+    "probability",
+    "bayesian inference",
+    "fitting models",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Astrostatistics course",
+    "Astronomy and Astrophysics Astrostatistics",
+    "Astrostatistics for beginners",
+    "Astrostatistics revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ast-astrostatistics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#62ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ast-astrostatistics.app",
+    "appleId": "6842854434"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ast-astrostatistics.app"
+  },
+  "developer": "EqualInformation"
+}

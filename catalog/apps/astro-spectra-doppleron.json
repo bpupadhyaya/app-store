@@ -1,0 +1,49 @@
+{
+  "slug": "astro-spectra-doppleron",
+  "name": "Astro Spectra: Doppleron",
+  "subtitle": "Astro Spectra · Undergraduate",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Astro Spectra: work through spectral lines, Doppler shifts and classification, with every answer explained step by step.",
+  "longDescription": "What do you actually do in Astro Spectra? You work through spectral lines, Doppler shifts and classification, one short quiz at a time, and see exactly how each correct answer is reached.\n\nClassical view keeps to textbook sequence, so spectral lines and Doppler shifts come in their usual places. Real-World view starts from a situation, for example one that needs composition from light, and asks what you would do.\n\nQuizzes in Astro Spectra adapt: a miss on Doppler shifts sends you to a short refresher before the next set, and later questions return to spectral lines so it is not forgotten.",
+  "tags": [
+    "astro spectra",
+    "astronomy and astrophysics",
+    "astronomy spectra",
+    "spectral lines",
+    "doppler shifts",
+    "classification",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Astronomy Spectra",
+    "Astronomy Spectra course",
+    "Astronomy and Astrophysics Astro Spectra",
+    "Astronomy Spectra for beginners",
+    "Astronomy Spectra revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ast-astronomical-spectroscopy.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ca30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ast-astronomical-spectroscopy.app",
+    "appleId": "6842853082"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ast-astronomical-spectroscopy.app"
+  },
+  "developer": "EqualInformation"
+}

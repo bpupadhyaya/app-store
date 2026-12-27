@@ -1,0 +1,46 @@
+{
+  "slug": "building-contracts-variorum",
+  "name": "Building Contracts: Variorum",
+  "subtitle": "Contracts on site",
+  "categories": [
+    "civil-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Compare delivery methods and contract types, then work through bidding, change orders, payment, delay claims and risk allocation.",
+  "longDescription": "Building Contracts covers agreements in construction. You study delivery methods, bidding, contract documents, change orders, claims, payment, delay, and risk allocation.\n\nClassical view follows the project lifecycle. Real-World view might ask you to price a change order.\n\nMixing contract types is common, so quizzes compare them. Remediation revisits it, and explanations compute. Educational, not legal advice.",
+  "tags": [
+    "construction management",
+    "contracts",
+    "bidding",
+    "change orders",
+    "claims",
+    "risk",
+    "delivery methods",
+    "building",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Construction Contracts",
+    "Construction Law Basics",
+    "Contract Administration"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bldg-construction-contracts.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce82",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bldg-construction-contracts.app",
+    "appleId": "6843570112"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bldg-construction-contracts.app"
+  },
+  "developer": "EqualInformation"
+}

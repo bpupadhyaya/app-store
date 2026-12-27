@@ -1,0 +1,46 @@
+{
+  "slug": "immunoengineering-immunocraft",
+  "name": "Immunoengineering: Immunocraft",
+  "subtitle": "Immune cells and biomaterials",
+  "categories": [
+    "biomedical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study engineering the immune system. Immune cells, biomaterials and more.",
+  "longDescription": "Study engineering the immune system.\n\nTopics include immune cells, biomaterials and vaccines, with cell therapies as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in Immunoengineering. A slip on immune cells returns as targeted practice, and you can read a complete explanation for every Immunoengineering item in either the Classical or the Real-World view, including biomaterials.",
+  "tags": [
+    "immunoengineering",
+    "immune cells",
+    "biomaterials",
+    "vaccines",
+    "cell therapies",
+    "graduate course",
+    "adaptive learning",
+    "practice quizzes"
+  ],
+  "aliases": [
+    "Immunoengineering",
+    "Immunoengineering course",
+    "Immunoengineering study",
+    "Immunoengineering lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bme-grad-immunoengineering.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#306bce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bme-grad-immunoengineering.app",
+    "appleId": "6843533626"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bme-grad-immunoengineering.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "temporary-works-propwork",
+  "name": "Temporary Works: Propwork",
+  "subtitle": "Supports While Building",
+  "categories": [
+    "civil-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise scaffolding, formwork, shoring and excavation support design and load checks. Quizzes explain every answer.",
+  "longDescription": "Temporary works are the structures that support construction until the permanent works can carry themselves. Learners cover scaffolding, formwork and falsework, shoring and propping, excavation support, load paths, wind and construction loads, design checks and safe sequencing.\n\nPick Classical to proceed unit by unit, loads and principles, then systems like formwork and scaffolds, then design checks and management. Pick Real-World to meet applied situations, for instance you check a slab formwork design for concrete pressure and member bending.\n\nTypical stumbling blocks here include forgetting construction-stage loads, weak load paths into the ground, and removing supports in the wrong order.",
+  "tags": [
+    "temporary works",
+    "construction",
+    "formwork",
+    "scaffolding",
+    "shoring",
+    "falsework",
+    "structural engineering",
+    "construction safety",
+    "civil engineering",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Construction Temporary Works",
+    "Formwork and Falsework",
+    "Construction Support Systems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bldg-temporary-works.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#78ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bldg-temporary-works.app",
+    "appleId": "6843570476"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bldg-temporary-works.app"
+  },
+  "developer": "EqualInformation"
+}

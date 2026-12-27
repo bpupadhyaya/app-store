@@ -1,0 +1,46 @@
+{
+  "slug": "population-and-society-fune",
+  "name": "Population and Society: Fune",
+  "subtitle": "Demography and social change",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise reading population pyramids, fertility and mortality rates, migration flows and the demographic transition.",
+  "longDescription": "Population and society links the size and structure of populations to economic and social life. Topics include birth, death and migration rates, age-sex pyramids, the demographic transition, life expectancy, urbanisation, population ageing, dependency ratios and the policy debates around growth and decline.\n\nA typical scenario: you are given birth and death rates for two countries and asked which stage of the transition each is in and what that means for pension costs.\n\nRates, ratios and totals get mixed up, and learners often read a pyramid's shape without checking which axis is which.",
+  "tags": [
+    "demography",
+    "population studies",
+    "demographic transition",
+    "fertility",
+    "mortality",
+    "migration",
+    "population pyramid",
+    "ageing",
+    "undergraduate"
+  ],
+  "aliases": [
+    "population studies",
+    "social demography",
+    "human population"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fune.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30ad",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fune.app",
+    "appleId": "6846567812"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fune.app"
+  },
+  "developer": "EqualInformation"
+}

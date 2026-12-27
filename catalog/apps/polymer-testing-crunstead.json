@@ -1,0 +1,46 @@
+{
+  "slug": "polymer-testing-crunstead",
+  "name": "Polymer Testing: Crunstead",
+  "subtitle": "Polymer Characterization",
+  "categories": [
+    "chemical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise molecular weight, thermal analysis, mechanical tests and spectroscopy for plastics and polymers.",
+  "longDescription": "Polymer characterization measures what a material is made of and how it behaves. Learners meet molecular weight distribution, DSC and TGA, tensile and impact tests, rheology, spectroscopy and microscopy, and linking structure to properties.\n\nReal-World view poses problems from practice, like a quality check on a plastic part where you pick a test to explain why it cracked.\n\nWhere learners tend to stall is confusing number-average with weight-average molecular weight.",
+  "tags": [
+    "polymer science",
+    "characterization",
+    "molecular weight",
+    "dsc",
+    "tga",
+    "tensile testing",
+    "rheology",
+    "materials science",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Polymer Analysis",
+    "Plastics Testing",
+    "Polymer Materials Testing"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-crunstead.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30b4",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.crunstead.app",
+    "appleId": "6846552683"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.crunstead.app"
+  },
+  "developer": "EqualInformation"
+}

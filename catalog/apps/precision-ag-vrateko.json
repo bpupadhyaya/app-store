@@ -1,0 +1,46 @@
+{
+  "slug": "precision-ag-vrateko",
+  "name": "Precision Ag: Vrateko",
+  "subtitle": "GPS guidance and sensors",
+  "categories": [
+    "agriculture-food",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study technology-guided farming. GPS guidance, sensors and more.",
+  "longDescription": "Study technology-guided farming.\n\nEach unit starts from a concrete problem about GPS guidance, then widens to sensors, variable rates and yield maps.\n\nClassical view gives a structured path through precision ag. Real-World view poses realistic problems, weakest topics first, perhaps GPS guidance before sensors. Quizzes and explanations adjust to what you already know about precision ag. This is a undergraduate subject app for precision ag: lessons, practice and quizzes with full explanations, in the Classical and Real-World views.",
+  "tags": [
+    "precision ag",
+    "precision",
+    "gps guidance",
+    "sensors",
+    "variable rates",
+    "yield maps",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Precision Ag",
+    "Precision Ag course",
+    "Precision Ag study",
+    "Precision Ag lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-agr-precision-agriculture.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2674d8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-agr-precision-agriculture.app",
+    "appleId": "6842781903"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-agr-precision-agriculture.app"
+  },
+  "developer": "EqualInformation"
+}

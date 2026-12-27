@@ -1,0 +1,46 @@
+{
+  "slug": "statics-giosstead",
+  "name": "Statics: Giosstead",
+  "subtitle": "Forces and equilibrium",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Solve equilibrium of particles and rigid bodies, trusses, frames, friction and centroids with free-body diagrams.",
+  "longDescription": "Statics analyses structures and bodies at rest. Learners practise free-body diagrams, resolving forces into components, moments and couples, equilibrium of rigid bodies, trusses by joints and sections, frames, friction, distributed loads, centroids and moments of inertia.\n\nA typical scenario: you find support reactions and member forces for a simple roof truss under snow load.\n\nA missing or mis-drawn free-body diagram underlies most wrong answers, along with sign errors in moments.",
+  "tags": [
+    "statics",
+    "free body diagram",
+    "equilibrium",
+    "trusses",
+    "moments",
+    "friction",
+    "centroid",
+    "engineering mechanics",
+    "undergraduate"
+  ],
+  "aliases": [
+    "engineering statics",
+    "mechanics statics",
+    "structural mechanics basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-giosstead.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3032ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.giosstead.app",
+    "appleId": "6846549446"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.giosstead.app"
+  },
+  "developer": "EqualInformation"
+}

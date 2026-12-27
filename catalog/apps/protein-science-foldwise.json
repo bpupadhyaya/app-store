@@ -1,0 +1,50 @@
+{
+  "slug": "protein-science-foldwise",
+  "name": "Protein Science: Foldwise",
+  "subtitle": "Structure, folding",
+  "categories": [
+    "nursing-allied-health",
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A undergraduate-level course on protein science: structure, folding and enzyme kinetics, with adaptive quizzes.",
+  "longDescription": "This app teaches protein science at undergraduate-level depth. Topics in protein science include structure, folding and enzyme kinetics. Fit a kinetics curve.\n\nStudy protein science in its conventional order in the Classical view, or take on realistic tasks around folding in the Real-World view. Every answer about folding in protein science opens a full explanation, and the quiz adapts so repeated mistakes on structure get extra practice.\n\nThis protein science app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "protein science",
+    "structure",
+    "folding",
+    "enzyme kinetics",
+    "course",
+    "study",
+    "quiz",
+    "protein science course",
+    "protein science practice",
+    "learn protein science",
+    "study protein science",
+    "protein science quiz"
+  ],
+  "aliases": [
+    "Protein Science",
+    "Protein science",
+    "enzyme kinetics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bms-protein-science.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25d2b8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bms-protein-science.app",
+    "appleId": "6843762112"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bms-protein-science.app"
+  },
+  "developer": "EqualInformation"
+}

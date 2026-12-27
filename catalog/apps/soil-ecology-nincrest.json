@@ -1,0 +1,47 @@
+{
+  "slug": "soil-ecology-nincrest",
+  "name": "Soil Ecology: Nincrest",
+  "subtitle": "The Living Ground",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise soil food webs, decomposition, nutrient cycling and the roles of soil organisms. Quizzes explain every answer.",
+  "longDescription": "Soil ecology studies organisms living in soil and their processes. Learners meet soil structure and horizons, microbial communities, fungi and mycorrhizae, fauna, decomposition, nutrient mineralisation, carbon storage and land-management effects.\n\nPick Classical to proceed unit by unit, soil basics, then organisms, then processes and management. Pick Real-World to meet applied situations, for instance you compare decomposition rates in tilled and no-till plots and explain why they differ.\n\nExpect to wrestle with mixing up mineralisation and immobilisation, overlooking microbial biomass, and ignoring soil moisture and temperature.",
+  "tags": [
+    "soil ecology",
+    "soil biology",
+    "decomposition",
+    "mycorrhiza",
+    "nutrient cycling",
+    "microbes",
+    "agriculture",
+    "ecology",
+    "soil carbon",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Soil Biology",
+    "Soil Ecosystems",
+    "Ecology of Soils"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nincrest.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30a7",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nincrest.app",
+    "appleId": "6846541420"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nincrest.app"
+  },
+  "developer": "EqualInformation"
+}

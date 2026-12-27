@@ -1,0 +1,48 @@
+{
+  "slug": "maritime-studies-seaboard",
+  "name": "Maritime Studies: Seaboard",
+  "subtitle": "Maritime Studies study",
+  "categories": [
+    "aerospace-engineering",
+    "transport-logistics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise ships and ports and seafarers with adaptive quizzes and full explanations in Maritime Studies.",
+  "longDescription": "Maritime Studies is a study app for undergraduate-level students. You practise ships and ports, seafarers and shipping law, with questions that become harder or easier as the app learns where you are strong and where you slip.\n\nIn the Classical view the material follows a familiar syllabus order, so the syllabus order puts ships and ports ahead of the world maritime industry. The Real-World view instead sets problems the way they turn up outside the classroom, such as a task built around seafarers.\n\nAfter each answer on ships and ports or seafarers, a full explanation shows why it works. Weak areas such as ships and ports are brought back in later quizzes until they stick.",
+  "tags": [
+    "maritime studies",
+    "aviation and maritime studies",
+    "ships and ports",
+    "seafarers",
+    "shipping law",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Maritime Studies course",
+    "Aviation and Maritime Studies Maritime Studies",
+    "Maritime Studies for beginners",
+    "Maritime Studies revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-avia-maritime-intro.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce6d",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-avia-maritime-intro.app",
+    "appleId": "6843757417"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-avia-maritime-intro.app"
+  },
+  "developer": "EqualInformation"
+}

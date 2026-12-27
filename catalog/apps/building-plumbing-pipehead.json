@@ -1,0 +1,48 @@
+{
+  "slug": "building-plumbing-pipehead",
+  "name": "Building Plumbing: Pipehead",
+  "subtitle": "Pipes, fixtures and drainage",
+  "categories": [
+    "civil-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise sizing supply and drain pipes, venting and fixtures for safe, code-minded building plumbing.",
+  "longDescription": "Building plumbing covers water supply and waste removal in buildings. Topics include fixture units, pipe sizing, water pressure and flow, hot water systems, drainage and venting, traps, backflow prevention and stormwater.\n\nThe Classical view works from supply to drainage. The Real-World view sets design tasks, like sizing a drain stack for a multi-storey apartment block and checking that traps will not siphon.\n\nLearners often mix up fixture units with flow rates or forget venting. Adaptive quizzes catch those, link you to review and show each sizing step.",
+  "tags": [
+    "plumbing",
+    "building services",
+    "pipe sizing",
+    "drainage",
+    "venting",
+    "water supply",
+    "backflow",
+    "hot water",
+    "mechanical systems",
+    "undergraduate"
+  ],
+  "aliases": [
+    "building plumbing",
+    "plumbing design",
+    "plumbing systems",
+    "building services plumbing"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bldg-building-plumbing.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#68ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bldg-building-plumbing.app",
+    "appleId": "6843569921"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bldg-building-plumbing.app"
+  },
+  "developer": "EqualInformation"
+}

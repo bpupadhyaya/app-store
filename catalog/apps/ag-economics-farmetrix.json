@@ -1,0 +1,46 @@
+{
+  "slug": "ag-economics-farmetrix",
+  "name": "Ag Economics: Farmetrix",
+  "subtitle": "Farm budgets",
+  "categories": [
+    "economics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study the economics of agriculture. Farm budgets, supply and demand and more.",
+  "longDescription": "Study the economics of agriculture.\n\nTopics include farm budgets, supply and demand and price risk, with policy as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in ag economics. A slip on farm budgets returns as targeted practice, and you can read a complete explanation for every ag economics item in either the Classical or the Real-World view, including supply and demand.",
+  "tags": [
+    "ag economics",
+    "economics",
+    "farm budgets",
+    "supply and demand",
+    "price risk",
+    "policy",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Ag Economics",
+    "Ag Economics course",
+    "Ag Economics study",
+    "Ag Economics lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-agr-agricultural-economics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#97ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-agr-agricultural-economics.app",
+    "appleId": "6842781596"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-agr-agricultural-economics.app"
+  },
+  "developer": "EqualInformation"
+}

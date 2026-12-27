@@ -1,0 +1,46 @@
+{
+  "slug": "solid-mechanics-zaslune",
+  "name": "Solid Mechanics: Zaslune",
+  "subtitle": "Mechanics of Solids",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise stress, strain, torsion, bending, combined loads and failure of deformable bodies.",
+  "longDescription": "Solid mechanics describes how materials deform and fail under load. Learners study stress and strain, Hooke's law, axial and torsional loading, beam bending, combined stresses, Mohr's circle, failure criteria and thermal effects.\n\nTwo ways in: Classical lays topics out in the order a lecture sequence would, while Real-World drops you into situations like a shaft design where you size a diameter to carry torque without yielding.\n\nExpect to be nudged toward weak areas, especially mixing up stress and strain, or normal and shear components.",
+  "tags": [
+    "solid mechanics",
+    "mechanics of materials",
+    "stress",
+    "strain",
+    "torsion",
+    "mohr's circle",
+    "failure criteria",
+    "beams",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Mechanics of Materials",
+    "Strength of Materials",
+    "Deformable Body Mechanics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zaslune.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4b30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zaslune.app",
+    "appleId": "6846550303"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zaslune.app"
+  },
+  "developer": "EqualInformation"
+}

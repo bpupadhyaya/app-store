@@ -1,0 +1,46 @@
+{
+  "slug": "the-future-of-energy-rinvane",
+  "name": "The Future of Energy: Rinvane",
+  "subtitle": "Where our power comes from",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Compare energy sources, storage, grids, efficiency and climate trade-offs with quantitative practice.",
+  "longDescription": "The Future of Energy surveys how the world makes and uses power. Topics include fossil fuels, nuclear, solar, wind and hydro, energy storage, grid balance, efficiency, carbon emissions, energy units and conversion, and the economics and policy of the energy transition.\n\nClassical view runs from energy basics to individual sources to systems. In Real-World view you might size a rooftop solar and battery system for a household, estimating daily use, panel output, and how many cloudy days the battery should cover.\n\nUnit slips between kilowatts and kilowatt-hours cause many wrong answers, so quizzes drill them repeatedly. Remediation links to worked conversions, and explanations show each arithmetic step with units tracked.",
+  "tags": [
+    "energy",
+    "renewable energy",
+    "solar",
+    "wind",
+    "nuclear",
+    "energy storage",
+    "power grid",
+    "climate",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Energy Systems",
+    "Sustainable Energy",
+    "Energy Transition"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rinvane.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ceb6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rinvane.app",
+    "appleId": "6846563754"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rinvane.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "ism-dynamics-jeansyl",
+  "name": "ISM Dynamics: Jeansyl",
+  "subtitle": "ISM Dynamics · Graduate",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A study companion for graduate-level students: interstellar gas phases, turbulence, shocks, and quizzes that adapt to what you know.",
+  "longDescription": "Start with interstellar gas phases. Move on to turbulence, then interstellar gas phases. Return to shocks once the basics feel steady. That is the rhythm of ISM Dynamics, a practice app for graduate-level students.\n\nEvery quiz item on interstellar gas phases or turbulence comes with an explanation, and the app notes which ideas you handle well. If magnetic fields is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving turbulence. Both views use the same adaptive engine, so your progress on interstellar gas phases counts either way.",
+  "tags": [
+    "ism dynamics",
+    "astronomy and astrophysics",
+    "interstellar gas phases",
+    "turbulence",
+    "shocks",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "ISM Dynamics course",
+    "Astronomy and Astrophysics ISM Dynamics",
+    "ISM Dynamics for beginners",
+    "ISM Dynamics revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ast-grad-ism-star-formation.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#83ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ast-grad-ism-star-formation.app",
+    "appleId": "6842855168"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ast-grad-ism-star-formation.app"
+  },
+  "developer": "EqualInformation"
+}

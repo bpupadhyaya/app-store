@@ -1,0 +1,47 @@
+{
+  "slug": "screen-printing-ruwick",
+  "name": "Screen Printing: Ruwick",
+  "subtitle": "Printing through a stencil",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise stencil methods, mesh and emulsion, ink choice, registration and colour separation in screen printing.",
+  "longDescription": "Screen printing transfers ink through a mesh. Learners meet stencil methods, mesh counts, emulsion and exposure, ink types, registration, colour separation, squeegee technique and troubleshooting.\n\nClassical view follows the printing workflow in order, from artwork to clean-up. Real-World view gives tasks like planning a three-colour run with correct registration.\n\nProblems such as ghosting, bleeding and poor registration have specific causes, and quizzes ask you to diagnose them, linking a lesson when you guess wrong. Explanations give the likely fault and the fix.",
+  "tags": [
+    "screen printing",
+    "printmaking",
+    "stencil",
+    "registration",
+    "colour separation",
+    "ink",
+    "emulsion",
+    "mesh",
+    "art",
+    "undergraduate"
+  ],
+  "aliases": [
+    "silkscreen",
+    "serigraphy",
+    "screenprint"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ruwick.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ab30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ruwick.app",
+    "appleId": "6846542774"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ruwick.app"
+  },
+  "developer": "EqualInformation"
+}

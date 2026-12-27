@@ -1,0 +1,47 @@
+{
+  "slug": "structural-steel-design-momil",
+  "name": "Structural Steel Design: Momil",
+  "subtitle": "Steel structures",
+  "categories": [
+    "materials-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Design beams, columns, connections and frames in structural steel with limit-state thinking.",
+  "longDescription": "Structural steel design sizes steel members to carry load safely. You practise tension members, compression and buckling, flexural beams, shear, bolted and welded connections, load combinations and serviceability.\n\nClassical view works member by member. Real-World view might ask you to select a floor beam section for a span and verify deflection and strength.\n\nBuckling modes and unit slips cause trouble. Adaptive quizzes catch these, link worked examples, and explain each calculation.",
+  "tags": [
+    "structural engineering",
+    "steel design",
+    "civil engineering",
+    "beams",
+    "columns",
+    "connections",
+    "buckling",
+    "load combinations",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Structural Steel Design",
+    "Steel Structures",
+    "Steel Design",
+    "Steel Construction"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-momil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#305ace",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.momil.app",
+    "appleId": "6846550976"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.momil.app"
+  },
+  "developer": "EqualInformation"
+}

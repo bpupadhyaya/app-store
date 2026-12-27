@@ -1,0 +1,49 @@
+{
+  "slug": "astro-simulation-smoothpart",
+  "name": "Astro Simulation: Smoothpart",
+  "subtitle": "Astro Simulation · Graduate",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Astro Simulation: work through N-body methods, hydrodynamic codes and numerical modelling of cosmic systems, with every answer explained step by step.",
+  "longDescription": "What do you actually do in Astro Simulation? You work through N-body methods, hydrodynamic codes and numerical modelling of cosmic systems, one short quiz at a time, and see exactly how each correct answer is reached.\n\nClassical view keeps to textbook sequence, so N-body methods and hydrodynamic codes come in their usual places. Real-World view starts from a situation, for example one that needs N-body methods, and asks what you would do.\n\nQuizzes in Astro Simulation adapt: a miss on hydrodynamic codes sends you to a short refresher before the next set, and later questions return to hydrodynamic codes so it is not forgotten.",
+  "tags": [
+    "astro simulation",
+    "astronomy and astrophysics",
+    "astronomy simulation",
+    "n-body methods",
+    "hydrodynamic codes",
+    "numerical modelling of",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Astronomy Simulation",
+    "Astronomy Simulation course",
+    "Astronomy and Astrophysics Astro Simulation",
+    "Astronomy Simulation for beginners",
+    "Astronomy Simulation revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ast-grad-astro-simulation-methods.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30cea9",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ast-grad-astro-simulation-methods.app",
+    "appleId": "6842855296"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ast-grad-astro-simulation-methods.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "process-control-slinquill",
+  "name": "Process Control: Slinquill",
+  "subtitle": "Dynamics of process plants",
+  "categories": [
+    "chemical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise transfer functions, Laplace transforms, feedback loops, PID tuning and stability for process systems.",
+  "longDescription": "Process control studies how plants are kept stable. Learners meet dynamic models, Laplace transforms, transfer functions, first and second order responses, feedback, PID controllers, tuning, stability and frequency response.\n\nClassical view builds models and mathematics in order, from first-order response to frequency analysis. Real-World view poses tasks like tuning a loop that holds a reactor temperature without oscillation.\n\nLaplace transform slips and sign errors in feedback loops are common; quizzes target them and link review. Explanations show the full derivation so you see why a controller setting works.",
+  "tags": [
+    "process control",
+    "pid",
+    "transfer function",
+    "laplace transform",
+    "feedback control",
+    "stability",
+    "chemical engineering",
+    "dynamics",
+    "tuning",
+    "undergraduate"
+  ],
+  "aliases": [
+    "process dynamics and control",
+    "control systems process",
+    "chemical process control"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-slinquill.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce304c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.slinquill.app",
+    "appleId": "6846549562"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.slinquill.app"
+  },
+  "developer": "EqualInformation"
+}

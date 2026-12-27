@@ -1,0 +1,46 @@
+{
+  "slug": "wildlife-habitat-mgmt-gapen",
+  "name": "Wildlife Habitat Mgmt: Gapen",
+  "subtitle": "Habitat and conservation",
+  "categories": [
+    "economics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Manage wildlife populations: habitat assessment, population estimates, harvest, and conservation tradeoffs.",
+  "longDescription": "Wildlife habitat management keeps animal populations healthy through the land they use. Learners study habitat requirements, carrying capacity, population estimation by mark-recapture and transects, predator-prey dynamics, prescribed burning, habitat edge effects, harvest regulation and human-wildlife conflict.\n\nA typical scenario: you estimate a deer population from a mark-recapture sample and set a sustainable harvest.\n\nLearners confuse carrying capacity with a fixed number, and overlook sampling bias in population counts.",
+  "tags": [
+    "wildlife management",
+    "habitat management",
+    "carrying capacity",
+    "mark-recapture",
+    "conservation biology",
+    "population dynamics",
+    "game management",
+    "ecology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "wildlife biology",
+    "wildlife conservation",
+    "habitat conservation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gapen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce99",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gapen.app",
+    "appleId": "6846541430"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gapen.app"
+  },
+  "developer": "EqualInformation"
+}

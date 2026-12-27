@@ -1,0 +1,49 @@
+{
+  "slug": "biosystem-sensors-fieldprobe",
+  "name": "Biosystem Sensors: Fieldprobe",
+  "subtitle": "Transducers",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A undergraduate-level course on biosystems sensing and instrumentation: transducers, signal conditioning and measurement error, with adaptive quizzes.",
+  "longDescription": "This app teaches biosystems sensing and instrumentation at undergraduate-level depth. Topics in biosystems sensing and instrumentation include transducers, signal conditioning and measurement error. Calibrate a sensor.\n\nSwitch between the Classical view, which follows biosystems sensing and instrumentation in its usual topic order, and the Real-World view, which poses the same ideas as practical problems. Quizzes adjust to your level in biosystems sensing and instrumentation, and each explanation walks through the reasoning rather than just the result.\n\nThis biosystems sensing and instrumentation app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "biosystems sensing and instrumentation",
+    "biosystem sensors",
+    "transducers",
+    "signal conditioning",
+    "measurement error",
+    "course",
+    "study",
+    "quiz",
+    "biosystem sensors course",
+    "biosystem sensors practice",
+    "learn biosystem sensors",
+    "study biosystem sensors"
+  ],
+  "aliases": [
+    "Biosystem Sensors",
+    "Biosystems sensing and instrumentation",
+    "measurement error"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-agbe-bio-instrumentation.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#db1c91",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-agbe-bio-instrumentation.app",
+    "appleId": "6843569319"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-agbe-bio-instrumentation.app"
+  },
+  "developer": "EqualInformation"
+}

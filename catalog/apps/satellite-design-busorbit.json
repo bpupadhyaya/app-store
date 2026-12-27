@@ -1,0 +1,47 @@
+{
+  "slug": "satellite-design-busorbit",
+  "name": "Satellite Design: Busorbit",
+  "subtitle": "Subsystems and power",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how a satellite is designed. Subsystems, power and more.",
+  "longDescription": "Learn how a satellite is designed.\n\nTopics include subsystems, power and payload, with lifetimes as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in satellite design. A slip on subsystems returns as targeted practice, and you can read a complete explanation for every satellite design item in either the Classical or the Real-World view, including power. A undergraduate introduction to satellite design that adapts to what you answer, with step-by-step explanations after every item.",
+  "tags": [
+    "satellite design",
+    "satellite",
+    "design",
+    "subsystems",
+    "power",
+    "payload",
+    "lifetimes",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Satellite Design",
+    "Satellite Design course",
+    "Satellite Design study",
+    "Satellite Design lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-avia-satellite-design.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5fce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-avia-satellite-design.app",
+    "appleId": "6843757493"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-avia-satellite-design.app"
+  },
+  "developer": "EqualInformation"
+}

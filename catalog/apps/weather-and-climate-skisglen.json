@@ -1,0 +1,48 @@
+{
+  "slug": "weather-and-climate-skisglen",
+  "name": "Weather and Climate: Skisglen",
+  "subtitle": "Atmosphere, weather, climate",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise reading weather maps and explaining pressure, fronts, storms, radiation balance and climate change.",
+  "longDescription": "This subject introduces how the atmosphere works. Learners study air pressure and wind, humidity and clouds, fronts and cyclones, thunderstorms, the greenhouse effect, the global energy balance, ocean-atmosphere cycles and climate change evidence.\n\nClassical view proceeds through atmospheric physics in order, from structure of the air to large-scale circulation. Real-World view gives forecasting-style problems, such as reading a surface map to say when a cold front will bring rain.\n\nAdaptive quizzes expose confusions like humidity versus dew point or weather versus climate, and link review. Explanations show the physical reasoning step by step so formulas make sense.",
+  "tags": [
+    "weather",
+    "climate",
+    "meteorology",
+    "atmosphere",
+    "pressure",
+    "fronts",
+    "greenhouse effect",
+    "clouds",
+    "climate change",
+    "undergraduate"
+  ],
+  "aliases": [
+    "atmospheric science",
+    "introductory meteorology",
+    "climate science",
+    "weather and climate"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-skisglen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30cea5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.skisglen.app",
+    "appleId": "6846562992"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.skisglen.app"
+  },
+  "developer": "EqualInformation"
+}

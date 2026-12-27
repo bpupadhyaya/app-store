@@ -1,0 +1,47 @@
+{
+  "slug": "small-bodies-chondrix",
+  "name": "Small Bodies: Chondrix",
+  "subtitle": "Small Bodies · Undergraduate",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A study companion for undergraduate-level students: asteroids, comets, Kuiper belt, and quizzes that adapt to what you know.",
+  "longDescription": "Start with asteroids. Move on to comets, then impact hazards. Return to Kuiper belt once the basics feel steady. That is the rhythm of Small Bodies, a practice app for undergraduate-level students.\n\nEvery quiz item on asteroids or comets comes with an explanation, and the app notes which ideas you handle well. If meteorites is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving comets. Both views use the same adaptive engine, so your progress on impact hazards counts either way.",
+  "tags": [
+    "small bodies",
+    "astronomy and astrophysics",
+    "asteroids",
+    "comets",
+    "kuiper belt",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Small Bodies course",
+    "Astronomy and Astrophysics Small Bodies",
+    "Small Bodies for beginners",
+    "Small Bodies revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ast-small-bodies.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#308ace",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ast-small-bodies.app",
+    "appleId": "6842852031"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ast-small-bodies.app"
+  },
+  "developer": "EqualInformation"
+}

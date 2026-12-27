@@ -1,0 +1,51 @@
+{
+  "slug": "actuarial-math-annuitor",
+  "name": "Actuarial Math: Annuitor",
+  "subtitle": "Actuarial Math practice",
+  "categories": [
+    "mathematics",
+    "finance-accounting",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study actuarial math: interest and annuities, mortality models and reserves.",
+  "longDescription": "Study actuarial math: interest and annuities, mortality models and reserves. You price a simple insurance from a mortality table.\n\nThe material spans interest and annuities; mortality models; and insurance reserves. Each Actuarial Math topic is offered both as a structured Classical lesson and as a Real-World scenario.\n\nShort adaptive quizzes find what you have not yet mastered in Actuarial Math and steer you to the next lesson, and every answer comes with a full explanation. Actuarial Math is pitched at the undergraduate level.",
+  "tags": [
+    "actuarial math",
+    "mathematics",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "interest and annuities",
+    "mortality models",
+    "insurance reserves",
+    "actuarial math quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Actuarial Math",
+    "Actuarial Math course",
+    "Actuarial Math study app",
+    "Mathematics Actuarial Math"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-math-actuarial-mathematics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2cbe55",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-math-actuarial-mathematics.app",
+    "appleId": "6842758658"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-math-actuarial-mathematics.app"
+  },
+  "developer": "EqualInformation"
+}

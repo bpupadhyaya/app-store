@@ -1,0 +1,46 @@
+{
+  "slug": "evacuation-design-exitwise",
+  "name": "Evacuation Design: Exitwise",
+  "subtitle": "Getting people out safely",
+  "categories": [
+    "civil-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Calculate egress width, travel distance, exit capacity, evacuation time and code requirements.",
+  "longDescription": "Evacuation design plans safe building exits. You work with occupant load, exit width and capacity, travel distance, stairs and refuge areas, door hardware, human behaviour in fires, evacuation modelling and egress code provisions.\n\nClassical view moves from principles to calculations. Real-World view gives layouts, such as checking whether a theatre's exits meet capacity.\n\nCalculation and rule errors occur. Quizzes adapt, and explanations show numbers.",
+  "tags": [
+    "egress design",
+    "evacuation",
+    "fire protection engineering",
+    "occupant load",
+    "exit capacity",
+    "building codes",
+    "life safety",
+    "architecture",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Means of Egress",
+    "Life Safety Design",
+    "Building Evacuation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bldg-egress-design.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9fce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bldg-egress-design.app",
+    "appleId": "6843570227"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bldg-egress-design.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "air-navigation-headwind",
+  "name": "Air Navigation: Headwind",
+  "subtitle": "Charts and VOR and GPS",
+  "categories": [
+    "transport-logistics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to find your way in the air. Charts, VOR and GPS and more.",
+  "longDescription": "Learn to find your way in the air.\n\nTopics include charts, VOR and GPS and flight planning, with airways as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in air navigation. A slip on charts returns as targeted practice, and you can read a complete explanation for every air navigation item in either the Classical or the Real-World view, including VOR and GPS.",
+  "tags": [
+    "air navigation",
+    "navigation",
+    "charts",
+    "vor and gps",
+    "flight planning",
+    "airways",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Air Navigation",
+    "Air Navigation course",
+    "Air Navigation study",
+    "Air Navigation lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-avia-air-navigation-basics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#94ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-avia-air-navigation-basics.app",
+    "appleId": "6843755494"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-avia-air-navigation-basics.app"
+  },
+  "developer": "EqualInformation"
+}

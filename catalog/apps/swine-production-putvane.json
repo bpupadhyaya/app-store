@@ -1,0 +1,46 @@
+{
+  "slug": "swine-production-putvane",
+  "name": "Swine Production: Putvane",
+  "subtitle": "Pigs, feed and herd health",
+  "categories": [
+    "economics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study pig breeding, nutrition, housing, health, welfare and the economics of pork production.",
+  "longDescription": "Swine production covers raising pigs for meat. Learners study breeds and genetics, reproduction and farrowing, growth stages, feed formulation and feed conversion ratio, housing and ventilation, disease prevention, biosecurity, manure management, animal welfare and production economics.\n\nFor example, you compare two feed rations on cost per kilogram of gain and decide which gives the better margin.\n\nFeed conversion and growth rate figures get mixed up, and learners overlook how housing affects disease.",
+  "tags": [
+    "swine production",
+    "pig farming",
+    "animal science",
+    "livestock",
+    "feed conversion",
+    "biosecurity",
+    "animal husbandry",
+    "agriculture",
+    "undergraduate"
+  ],
+  "aliases": [
+    "pig production",
+    "pork production",
+    "swine husbandry"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-putvane.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8ece30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.putvane.app",
+    "appleId": "6846542070"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.putvane.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "separation-processes-gresholm",
+  "name": "Separation Processes: Gresholm",
+  "subtitle": "Distillation and membranes",
+  "categories": [
+    "chemical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Design and analyse separations: distillation, absorption, extraction and membrane Processes.",
+  "longDescription": "Separation Processes are the unit operations that purify chemical mixtures. Learners work with vapour-liquid equilibrium, flash and binary distillation, McCabe-Thiele diagrams, absorption and stripping, liquid-liquid extraction, adsorption, membrane separation and the staging and mass-transfer calculations behind each.\n\nA typical scenario: you size a distillation column by stepping stages on an equilibrium diagram to reach a target purity.\n\nMaterial balances and equilibrium relations get mixed up, and stage counts go wrong at the feed point.",
+  "tags": [
+    "separation processes",
+    "distillation",
+    "absorption",
+    "extraction",
+    "mass transfer",
+    "chemical engineering",
+    "mccabe-thiele",
+    "membranes",
+    "undergraduate"
+  ],
+  "aliases": [
+    "unit operations",
+    "mass transfer operations",
+    "chemical separations"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gresholm.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c130ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gresholm.app",
+    "appleId": "6846550792"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gresholm.app"
+  },
+  "developer": "EqualInformation"
+}

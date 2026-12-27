@@ -1,0 +1,47 @@
+{
+  "slug": "satellite-links-downlinq",
+  "name": "Satellite Links: Downlinq",
+  "subtitle": "Link budgets and antennas",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study how satellites talk to the ground. Link budgets, antennas and more.",
+  "longDescription": "Study how satellites talk to the ground.\n\nThe syllabus-style path runs from link budgets through antennas to modulation, finishing with ground stations.\n\nBoth views of satellite links are adaptive. Do well on link budgets and the app moves on; struggle with antennas and it builds a short remedial path with worked explanations before you continue.",
+  "tags": [
+    "satellite links",
+    "satellite",
+    "links",
+    "link budgets",
+    "antennas",
+    "modulation",
+    "ground stations",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Satellite Links",
+    "Satellite Links course",
+    "Satellite Links study",
+    "Satellite Links lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-avia-satellite-communications.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#80d826",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-avia-satellite-communications.app",
+    "appleId": "6843757407"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-avia-satellite-communications.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "trial-advocacy-steadlark",
+  "name": "Trial Advocacy: Steadlark",
+  "subtitle": "Courtroom skills and strategy",
+  "categories": [
+    "law-policy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise opening statements, examination of witnesses, objections, evidence rules and closing arguments.",
+  "longDescription": "Trial advocacy teaches the practical skills of presenting a case before a fact-finder. Topics include case theory, opening statements, direct and cross examination, leading versus non-leading questions, hearsay and other objections, introducing exhibits, impeachment and closing argument.\n\nA typical scenario: a witness gives an answer that is hearsay and you decide whether to object, on what ground and how to rephrase the question.\n\nLearners mix up the rules for direct versus cross examination and object on the wrong ground.",
+  "tags": [
+    "trial advocacy",
+    "courtroom skills",
+    "evidence",
+    "cross examination",
+    "objections",
+    "hearsay",
+    "legal skills",
+    "mock trial",
+    "undergraduate"
+  ],
+  "aliases": [
+    "litigation skills",
+    "trial practice",
+    "courtroom advocacy"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-steadlark.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#72ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.steadlark.app",
+    "appleId": "6846559740"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.steadlark.app"
+  },
+  "developer": "EqualInformation"
+}

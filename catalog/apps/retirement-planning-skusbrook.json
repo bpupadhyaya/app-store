@@ -1,0 +1,46 @@
+{
+  "slug": "retirement-planning-skusbrook",
+  "name": "Retirement Planning: Skusbrook",
+  "subtitle": "Savings, income and longevity",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Plan for retirement: savings rates, compounding, accounts, annuities, withdrawal rates and risk.",
+  "longDescription": "Retirement Planning is the personal finance of funding later life. Learners work with compound growth, savings targets, employer plans and individual accounts, tax treatment, asset allocation by age, sequence-of-returns risk, safe withdrawal rates, annuities, social security timing, inflation and healthcare costs.\n\nFor example, you project a portfolio for a 35-year-old saver and test whether a given savings rate meets a target income.\n\nLearners underestimate inflation and sequence risk, and assume average returns apply every year.",
+  "tags": [
+    "retirement planning",
+    "personal finance",
+    "compound interest",
+    "annuities",
+    "withdrawal rate",
+    "asset allocation",
+    "pension",
+    "financial planning",
+    "undergraduate"
+  ],
+  "aliases": [
+    "personal retirement finance",
+    "pension planning",
+    "financial planning for retirement"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-skusbrook.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30b7",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.skusbrook.app",
+    "appleId": "6846546313"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.skusbrook.app"
+  },
+  "developer": "EqualInformation"
+}

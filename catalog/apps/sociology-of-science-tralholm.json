@@ -1,0 +1,47 @@
+{
+  "slug": "sociology-of-science-tralholm",
+  "name": "Sociology of Science: Tralholm",
+  "subtitle": "How science works as a society",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Explore how scientific communities, funding, peer review and controversy shape what counts as knowledge.",
+  "longDescription": "At undergraduate level: Explore how scientific communities, funding, peer review and controversy shape what counts as knowledge. Topics include norms of science, peer review, paradigms, replication, social construction of facts, laboratory studies, expertise and public trust in science.\n\nIn Classical view the study order proceeds from classic theories of scientific institutions to constructivist case studies and science policy. In Real-World view you work from practice instead: you examine a disputed research finding and trace how review, funding and publicity shaped its acceptance.\n\nAdaptive quizzes notice where you slip, such as treating social explanations as claims that science is fake, and confusing a paradigm shift with a simple change of opinion, and link straight to short remediation before moving on.",
+  "tags": [
+    "sociology of science",
+    "science studies",
+    "peer review",
+    "paradigms",
+    "scientific community",
+    "replication crisis",
+    "expertise",
+    "knowledge sociology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "science and technology studies",
+    "STS",
+    "social studies of science",
+    "sociology of knowledge"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tralholm.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3091ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tralholm.app",
+    "appleId": "6846571535"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tralholm.app"
+  },
+  "developer": "EqualInformation"
+}

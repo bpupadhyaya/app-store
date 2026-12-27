@@ -1,0 +1,47 @@
+{
+  "slug": "vertebrate-paleontology-kolao",
+  "name": "Vertebrate Paleontology: Kolao",
+  "subtitle": "Backboned animals through time",
+  "categories": [
+    "earth-environment",
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Trace fish, amphibians, reptiles, dinosaurs, birds and mammals through anatomy, evolutionary transitions and fossil evidence.",
+  "longDescription": "Vertebrate paleontology reconstructs the history of backboned animals from fossils. You study skeletal anatomy, jaw and limb evolution, the move onto land, dinosaur diversity, the origin of birds, early mammals, phylogenetics and cladograms, fossil preservation and excavation methods.\n\nClassical view moves from fish through tetrapods to major groups in order. Real-World view presents lab and field tasks, such as placing a newly found jaw fragment on a family tree using its tooth and joint features.\n\nAdaptive quizzes catch mistakes like reading a cladogram as a ladder or confusing homology with analogy. Remediation revisits the tree-reading skill, and explanations justify each placement.",
+  "tags": [
+    "vertebrate paleontology",
+    "paleontology",
+    "fossils",
+    "dinosaurs",
+    "evolution",
+    "cladistics",
+    "comparative anatomy",
+    "tetrapods",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Vertebrate Fossils",
+    "Paleontology of Vertebrates",
+    "Fossil Vertebrates"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kolao.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3053",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kolao.app",
+    "appleId": "6846561949"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kolao.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "science-tech-society-wailglen",
+  "name": "Science Tech Society: Wailglen",
+  "subtitle": "Technology shaping society",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Examine how science and technology interact with politics, ethics, culture, risk and public decisions.",
+  "longDescription": "Science, technology and society studies how innovations and social context shape each other. Topics include the social construction of technology, expertise and public trust, risk and regulation, ethics of emerging technologies, gender and inequality, innovation policy and environmental controversies.\n\nClassical view moves through concepts and case traditions in order. Real-World view poses civic questions, such as weighing public input on rules for facial recognition.\n\nA tendency toward technological determinism is the classic pitfall. Quizzes spot it, remediation revisits the framework in question, and explanations apply that framework to a concrete case.",
+  "tags": [
+    "science technology society",
+    "sts",
+    "technology ethics",
+    "risk",
+    "innovation",
+    "policy",
+    "expertise",
+    "social construction",
+    "undergraduate"
+  ],
+  "aliases": [
+    "STS",
+    "Technology and Society",
+    "Science and Society"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-wailglen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3085ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.wailglen.app",
+    "appleId": "6846549300"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.wailglen.app"
+  },
+  "developer": "EqualInformation"
+}

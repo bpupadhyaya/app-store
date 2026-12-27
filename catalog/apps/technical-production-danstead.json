@@ -1,0 +1,46 @@
+{
+  "slug": "technical-production-danstead",
+  "name": "Technical Production: Danstead",
+  "subtitle": "Backstage of live shows",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Plan lighting, sound, rigging, stage management, scheduling and safety for theatre productions.",
+  "longDescription": "Technical production covers the practical side of staging a show. You learn stage layouts, lighting design and plots, audio reinforcement, rigging and load limits, scenic construction, cueing and calling a show, scheduling, budgets and safety practice.\n\nClassical view goes department by department. Real-World view gives a production-week problem, such as resolving a clash between scene changes and lighting cues.\n\nLoad calculations and cue logic are where mistakes cost most. Adaptive questions rehearse them, and explanations lay out the reasoning like a stage manager's checklist.",
+  "tags": [
+    "technical production",
+    "stagecraft",
+    "theatre",
+    "lighting design",
+    "sound design",
+    "stage management",
+    "rigging",
+    "production",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Technical Theatre",
+    "Stage Production",
+    "Theatre Technology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-danstead.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce5d",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.danstead.app",
+    "appleId": "6846544037"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.danstead.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "sprinkler-design-delugeon",
+  "name": "Sprinkler Design: Delugeon",
+  "subtitle": "Water that stops fires",
+  "categories": [
+    "civil-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Design sprinkler layouts, hydraulics, density, hazard classes, coverage and water supplies.",
+  "longDescription": "Sprinkler design covers automatic fire suppression. Topics include sprinkler types, hazard classification, design density and area, spacing and coverage, hydraulic calculations, pipe sizing, pumps and water supply.\n\nClassical view moves from components to calculations. Real-World view gives design problems, such as calculating pressure demand for a warehouse bay.\n\nHydraulic and spacing errors occur. Quizzes adapt, and explanations show steps.",
+  "tags": [
+    "sprinkler design",
+    "fire suppression",
+    "hydraulic calculation",
+    "fire protection",
+    "water supply",
+    "hazard classification",
+    "building safety",
+    "engineering",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Fire Suppression Systems",
+    "Automatic Sprinklers",
+    "Fire Sprinkler Engineering"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bldg-fire-suppression.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#308cce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bldg-fire-suppression.app",
+    "appleId": "6843570268"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bldg-fire-suppression.app"
+  },
+  "developer": "EqualInformation"
+}

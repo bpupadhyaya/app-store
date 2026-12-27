@@ -1,0 +1,48 @@
+{
+  "slug": "population-ecology-glumspire",
+  "name": "Population Ecology: Glumspire",
+  "subtitle": "How populations change",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise modelling growth, competition, predation and life tables to explain changes in population size.",
+  "longDescription": "Population ecology explains why species numbers change. Learners work with exponential and logistic growth, life tables and survivorship, age structure, density dependence, competition, predator-prey cycles, metapopulations and conservation applications.\n\nThe Classical view builds the models in order. The Real-World view sets problems like estimating how harvest limits affect a fish stock using a growth model and carrying capacity.\n\nLearners often confuse per-capita rates with totals or misread life-table columns. Adaptive quizzes find these, link you to review and show each calculation step by step.",
+  "tags": [
+    "population ecology",
+    "logistic growth",
+    "life tables",
+    "carrying capacity",
+    "predator prey",
+    "metapopulations",
+    "density dependence",
+    "ecology",
+    "conservation",
+    "undergraduate"
+  ],
+  "aliases": [
+    "population ecology",
+    "ecology of populations",
+    "population dynamics",
+    "quantitative ecology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-glumspire.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce7f30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.glumspire.app",
+    "appleId": "6846545660"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.glumspire.app"
+  },
+  "developer": "EqualInformation"
+}

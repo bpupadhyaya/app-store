@@ -1,0 +1,46 @@
+{
+  "slug": "primate-evolution-criovale",
+  "name": "Primate Evolution: Criovale",
+  "subtitle": "Primates, fossils and ancestry",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Work through primate classification, hominin fossils, cladograms and the selective pressures behind primate adaptations.",
+  "longDescription": "Primate evolution traces how monkeys, apes and humans diverged from shared ancestors. Topics include primate taxonomy, dental and skeletal traits, bipedalism, brain-size trends, molecular clocks, reading cladograms, social behaviour and the fossil record of early hominins.\n\nA typical scenario: you compare a skull's cranial capacity and tooth shape against a short list of fossils and decide which lineage it most likely belongs to.\n\nTree-reading is the usual snag: learners treat cladograms as ladders of progress and mix up shared ancestry with direct descent.",
+  "tags": [
+    "primate evolution",
+    "primatology",
+    "hominin",
+    "paleoanthropology",
+    "cladogram",
+    "fossils",
+    "bipedalism",
+    "phylogeny",
+    "undergraduate"
+  ],
+  "aliases": [
+    "physical anthropology",
+    "human evolution",
+    "primatology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-criovale.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#306dce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.criovale.app",
+    "appleId": "6846570919"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.criovale.app"
+  },
+  "developer": "EqualInformation"
+}

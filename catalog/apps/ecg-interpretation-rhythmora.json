@@ -1,0 +1,50 @@
+{
+  "slug": "ecg-interpretation-rhythmora",
+  "name": "ECG Interpretation: Rhythmora",
+  "subtitle": "Learn ECG Interpretation",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to read an ECG: rate, intervals, rhythm strips and the common arrhythmias.",
+  "longDescription": "Learn to read an ECG: rate, intervals, rhythm strips and the common arrhythmias. You measure a PR interval on a strip and name the rhythm.\n\nRhythm strips comes first, followed by rate and intervals and common arrhythmias. Classical ECG Interpretation lessons keep a textbook order; Real-World cases reuse the ideas in realistic settings.\n\nQuizzes adjust to your answers, so time goes to the gaps in ecg interpretation rather than what you already know; each result is explained in detail. ECG Interpretation is pitched at the undergraduate level.",
+  "tags": [
+    "ecg interpretation",
+    "allied health",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "rhythm strips",
+    "rate and intervals",
+    "common arrhythmias",
+    "ecg interpretation quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "ECG Interpretation",
+    "ECG Interpretation course",
+    "ECG Interpretation study app",
+    "Allied Health ECG Interpretation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ahp-cardiac-rhythm-interpretation.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a72cbe",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ahp-cardiac-rhythm-interpretation.app",
+    "appleId": "6843529544"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ahp-cardiac-rhythm-interpretation.app"
+  },
+  "developer": "EqualInformation"
+}

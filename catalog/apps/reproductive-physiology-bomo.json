@@ -1,0 +1,46 @@
+{
+  "slug": "reproductive-physiology-bomo",
+  "name": "Reproductive Physiology: Bomo",
+  "subtitle": "Reproductive Physiology",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise hormonal cycles, gametogenesis, fertilisation, pregnancy and lactation physiology.",
+  "longDescription": "Reproductive physiology explains how the reproductive system works and is regulated. Learners study the hypothalamic-pituitary-gonadal axis, gametogenesis, menstrual and ovarian cycles, fertilisation, implantation, pregnancy, parturition and lactation.\n\nSwitch to Real-World view for practice-style tasks, for example a hormone chart where you identify the cycle phase and predict ovulation timing.\n\nWhere learners tend to stall is confusing which hormone drives which phase of the cycle.",
+  "tags": [
+    "reproductive physiology",
+    "endocrinology",
+    "menstrual cycle",
+    "gametogenesis",
+    "pregnancy",
+    "hormones",
+    "physiology",
+    "anatomy",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Reproductive Biology",
+    "Physiology of Reproduction",
+    "Endocrine Reproduction"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bomo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#be30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bomo.app",
+    "appleId": "6846542303"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bomo.app"
+  },
+  "developer": "EqualInformation"
+}

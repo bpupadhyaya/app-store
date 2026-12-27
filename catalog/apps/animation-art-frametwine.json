@@ -1,0 +1,51 @@
+{
+  "slug": "animation-art-frametwine",
+  "name": "Animation Art: Frametwine",
+  "subtitle": "Undergraduate: Animation Art",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Frametwine: study Animation Art at undergraduate level through tasks such as planning a bouncing-ball sequence, or in classical syllabus order, with adaptive.",
+  "longDescription": "Frametwine is a study app on Animation Art, at undergraduate level. Core themes: principles of animation: timing, spacing, squash and stretch, and storytelling in motion.\n\nTwo views, one subject. Classical lays Animation Art out in conventional order; Real-World drops you into tasks such as planning a bouncing-ball sequence.\n\nQuestions adapt to your results, so time goes to the topics that need it, and each answer carries a worked explanation.\n\nNot yet released: Frametwine will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "animation art",
+    "animation art course",
+    "animation art practice",
+    "animation art quiz",
+    "art and design",
+    "undergraduate animation art",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "timing",
+    "spacing",
+    "squash and stretch"
+  ],
+  "aliases": [
+    "Animation Art",
+    "Animation Art course",
+    "Animation Art undergraduate",
+    "undergraduate Animation Art",
+    "Animation Art study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-art-animation.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c52a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-art-animation.app",
+    "appleId": "6843557375"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-art-animation.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "body-fluid-analysis-fluidlens",
+  "name": "Body Fluid Analysis: Fluidlens",
+  "subtitle": "Urinalysis",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A undergraduate-level course on body fluid analysis: urinalysis, cerebrospinal fluid and microscopy, with adaptive quizzes.",
+  "longDescription": "This app teaches body fluid analysis at undergraduate-level depth. Topics in body fluid analysis include urinalysis, cerebrospinal fluid and microscopy. Interpret a CSF panel.\n\nTwo ways in to body fluid analysis: a Classical view that follows the subject in its usual order, and a Real-World view built around practical problems in urinalysis. Quizzes adjust to your level in body fluid analysis, and each explanation walks through the reasoning rather than just the result.\n\nThis body fluid analysis app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "body fluid analysis",
+    "urinalysis",
+    "cerebrospinal fluid",
+    "microscopy",
+    "course",
+    "study",
+    "quiz",
+    "body fluid analysis course",
+    "body fluid analysis practice",
+    "learn body fluid analysis",
+    "study body fluid analysis",
+    "body fluid analysis quiz"
+  ],
+  "aliases": [
+    "Body Fluid Analysis",
+    "Body fluid analysis",
+    "microscopy"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bms-urinalysis-fluids.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5d28ad",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bms-urinalysis-fluids.app",
+    "appleId": "6843762119"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bms-urinalysis-fluids.app"
+  },
+  "developer": "EqualInformation"
+}

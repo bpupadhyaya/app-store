@@ -1,0 +1,47 @@
+{
+  "slug": "reaction-engineering-kodford",
+  "name": "Reaction Engineering: Kodford",
+  "subtitle": "Reactors and Rate Laws",
+  "categories": [
+    "chemical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise rate laws, reactor sizing, conversion, residence time and non-ideal flow. Quizzes explain every answer.",
+  "longDescription": "Chemical reaction engineering designs reactors from kinetics. Learners cover rate laws and stoichiometry, batch, CSTR and plug flow reactors, conversion and selectivity, temperature effects, residence time distribution, catalysis and reactor sizing.\n\nPick Classical to proceed unit by unit, kinetics and mole balances, then ideal reactors, then non-ideal and catalytic systems. Pick Real-World to meet applied situations, for instance you size a plug flow reactor to reach ninety percent conversion at given feed and temperature.\n\nTypical stumbling blocks here include setting up mole balances with wrong volume terms, mixing conversion and yield, and forgetting activation-energy temperature effects.",
+  "tags": [
+    "reaction engineering",
+    "chemical engineering",
+    "reactor design",
+    "kinetics",
+    "cstr",
+    "plug flow",
+    "conversion",
+    "catalysis",
+    "residence time",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Chemical Reaction Engineering",
+    "Reactor Design",
+    "Chemical Reactor Analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kodford.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30b3",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kodford.app",
+    "appleId": "6846550423"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kodford.app"
+  },
+  "developer": "EqualInformation"
+}

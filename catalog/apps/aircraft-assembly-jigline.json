@@ -1,0 +1,47 @@
+{
+  "slug": "aircraft-assembly-jigline",
+  "name": "Aircraft Assembly: Jigline",
+  "subtitle": "Fuselage assembly",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how aircraft are put together. Fuselage assembly, fastening and more.",
+  "longDescription": "Learn how aircraft are put together.\n\nEach unit starts from a concrete problem about fuselage assembly, then widens to fastening, jigs and quality checks.\n\nClassical view gives a structured path through aircraft assembly. Real-World view poses realistic problems, weakest topics first, perhaps fuselage assembly before fastening. Quizzes and explanations adjust to what you already know about aircraft assembly. This is a undergraduate subject app for aircraft assembly: lessons, practice and quizzes with full explanations, in the Classical and Real-World views.",
+  "tags": [
+    "aircraft assembly",
+    "aircraft",
+    "assembly",
+    "fuselage assembly",
+    "fastening",
+    "jigs",
+    "quality checks",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Aircraft Assembly",
+    "Aircraft Assembly course",
+    "Aircraft Assembly study",
+    "Aircraft Assembly lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-avia-aircraft-assembly-tooling.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#26d88c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-avia-aircraft-assembly-tooling.app",
+    "appleId": "6843755554"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-avia-aircraft-assembly-tooling.app"
+  },
+  "developer": "EqualInformation"
+}

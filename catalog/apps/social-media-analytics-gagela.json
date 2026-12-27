@@ -1,0 +1,47 @@
+{
+  "slug": "social-media-analytics-gagela",
+  "name": "Social Media Analytics: Gagela",
+  "subtitle": "Reading social data",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise engagement metrics, funnels, network analysis, sentiment analysis and A/B tests on social platform data.",
+  "longDescription": "Social media analytics turns online activity into insight. Learners meet engagement metrics, reach and funnels, network analysis, sentiment analysis, topic modelling, A/B testing, dashboards and ethics.\n\nClassical view moves through methods in order, from basic metrics to text and network techniques. Real-World view gives tasks like judging which posts drove sign-ups for a campaign.\n\nReach versus impressions and over-claiming from small samples are the usual errors; quizzes target them and link review. Explanations show how to read the numbers soberly.",
+  "tags": [
+    "social media analytics",
+    "engagement metrics",
+    "sentiment analysis",
+    "network analysis",
+    "data analysis",
+    "digital marketing",
+    "ab testing",
+    "dashboards",
+    "big data",
+    "undergraduate"
+  ],
+  "aliases": [
+    "social analytics",
+    "social media data",
+    "digital analytics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gagela.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a1ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gagela.app",
+    "appleId": "6846548129"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gagela.app"
+  },
+  "developer": "EqualInformation"
+}

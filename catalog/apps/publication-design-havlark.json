@@ -1,0 +1,46 @@
+{
+  "slug": "publication-design-havlark",
+  "name": "Publication Design: Havlark",
+  "subtitle": "Publication Design",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise typography, layout, grids, colour, hierarchy and print and digital publishing workflow.",
+  "longDescription": "Publication design shapes how readers move through a printed or digital page. Learners study typography, grids and layout, hierarchy, colour, image handling, editorial design, pagination, print production and accessible reading.\n\nIn the Real-World view the same knowledge is tested on practical cases: a magazine spread where you rework a cluttered layout into a clear hierarchy.\n\nQuizzes adapt to what you get wrong, such as choosing a typeface for style alone and ignoring legibility, and point you to the exact lesson to revisit; full explanations follow every item.",
+  "tags": [
+    "publication design",
+    "typography",
+    "layout",
+    "graphic design",
+    "grids",
+    "editorial design",
+    "print production",
+    "visual hierarchy",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Editorial Design",
+    "Layout and Typography",
+    "Print and Digital Publishing"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-havlark.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ad30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.havlark.app",
+    "appleId": "6846542717"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.havlark.app"
+  },
+  "developer": "EqualInformation"
+}

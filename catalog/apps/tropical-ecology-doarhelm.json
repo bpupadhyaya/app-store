@@ -1,0 +1,47 @@
+{
+  "slug": "tropical-ecology-doarhelm",
+  "name": "Tropical Ecology: Doarhelm",
+  "subtitle": "Life in the Tropics",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise explaining rainforest diversity, species interactions, disturbance and conservation in tropical systems.",
+  "longDescription": "Tropical ecology examines ecosystems in the warm, wet latitudes. Learners meet diversity gradients, rainforest structure, nutrient cycling, species interactions and mutualisms, disturbance and succession, deforestation and fragmentation, and conservation strategies.\n\nPick Classical to proceed unit by unit, tropical climate and biomes, then community and nutrient processes, then threats and conservation. Pick Real-World to meet applied situations, for instance you read plot data from logged and intact forest and explain why species richness and structure differ.\n\nTypical stumbling blocks here include confusing species richness with diversity, assuming tropical soils are fertile, and treating fragmentation effects as simple area loss.",
+  "tags": [
+    "tropical ecology",
+    "rainforest",
+    "biodiversity",
+    "conservation",
+    "ecology",
+    "deforestation",
+    "nutrient cycling",
+    "mutualism",
+    "ecosystems",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Tropical Biology",
+    "Rainforest Ecology",
+    "Tropical Conservation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-doarhelm.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#59ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.doarhelm.app",
+    "appleId": "6846545670"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.doarhelm.app"
+  },
+  "developer": "EqualInformation"
+}

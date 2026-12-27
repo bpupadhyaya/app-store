@@ -1,0 +1,48 @@
+{
+  "slug": "volcanology-laitquill",
+  "name": "Volcanology: Laitquill",
+  "subtitle": "Eruptions, magma and hazards",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise linking magma chemistry, eruption styles and monitoring data to volcanic hazards and risk.",
+  "longDescription": "Volcanology explores how and why volcanoes erupt. Topics include magma generation and composition, viscosity and gas content, effusive versus explosive eruptions, volcano types, pyroclastic flows, lahars, monitoring methods and hazard mapping.\n\nThe Classical view moves from magma to eruption to landform in textbook order. The Real-World view gives scenarios like reading rising seismicity and gas emissions at a stratovolcano to decide whether to raise an alert level.\n\nLearners often mix up viscosity effects or confuse hazard with risk. Adaptive quizzes find those gaps, link you to the right refresher and explain each answer so cause and consequence stay clear.",
+  "tags": [
+    "volcanology",
+    "volcanoes",
+    "magma",
+    "pyroclastic flows",
+    "eruption styles",
+    "volcanic hazards",
+    "lahars",
+    "geology",
+    "earth science",
+    "undergraduate"
+  ],
+  "aliases": [
+    "volcanology",
+    "volcanic processes",
+    "physical volcanology",
+    "volcano science"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-laitquill.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30c8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.laitquill.app",
+    "appleId": "6846561782"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.laitquill.app"
+  },
+  "developer": "EqualInformation"
+}

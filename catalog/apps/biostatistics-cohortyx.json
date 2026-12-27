@@ -1,0 +1,50 @@
+{
+  "slug": "biostatistics-cohortyx",
+  "name": "Biostatistics: Cohortyx",
+  "subtitle": "Biostatistics",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study biostatistics: study design, hypothesis tests and regression in health data.",
+  "longDescription": "Study biostatistics: study design, hypothesis tests and regression in health data. You choose a test and read a confidence interval.\n\nStudy design comes first, followed by hypothesis tests and regression in health data. Classical Biostatistics lessons keep a textbook order; Real-World cases reuse the ideas in realistic settings.\n\nYour quiz results drive the order of Biostatistics material: weak spots come back sooner, strong ones are spaced out, and every answer is explained. Biostatistics is pitched at the undergraduate level.",
+  "tags": [
+    "biostatistics",
+    "biology",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "study design",
+    "hypothesis tests",
+    "regression in health data",
+    "biostatistics quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Biostatistics",
+    "Biostatistics course",
+    "Biostatistics study app",
+    "Biology Biostatistics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bio-biostatistics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#742cbe",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bio-biostatistics.app",
+    "appleId": "6842758638"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bio-biostatistics.app"
+  },
+  "developer": "EqualInformation"
+}

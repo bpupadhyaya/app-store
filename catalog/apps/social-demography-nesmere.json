@@ -1,0 +1,47 @@
+{
+  "slug": "social-demography-nesmere",
+  "name": "Social Demography: Nesmere",
+  "subtitle": "Populations and their change",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Work through fertility, mortality, migration, age structure and population projection with real demographic measures.",
+  "longDescription": "Social demography studies how populations grow, age, move and differ by class, race and place. You practise crude and age-specific rates, life tables, total fertility, the demographic transition, age pyramids, migration flows and standardisation.\n\nClassical view follows measurement first, then theory, then policy topics. Real-World view puts you in a planning office, for instance estimating how many school places a growing district needs in ten years from birth rates and in-migration.\n\nRate-versus-ratio mix-ups and direct versus indirect standardisation trip many learners. Adaptive quizzes catch these patterns, link you to worked refreshers, and explain each calculation step by step.",
+  "tags": [
+    "demography",
+    "population studies",
+    "fertility",
+    "mortality",
+    "migration",
+    "life table",
+    "age structure",
+    "demographic transition",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Social Demography",
+    "Population Studies",
+    "Demographic Analysis",
+    "Population Science"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nesmere.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#64ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nesmere.app",
+    "appleId": "6846571503"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nesmere.app"
+  },
+  "developer": "EqualInformation"
+}

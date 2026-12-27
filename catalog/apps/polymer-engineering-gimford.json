@@ -1,0 +1,46 @@
+{
+  "slug": "polymer-engineering-gimford",
+  "name": "Polymer Engineering: Gimford",
+  "subtitle": "Plastics and processing",
+  "categories": [
+    "chemical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Link polymer structure to properties, processing methods, mechanical behaviour and design with plastics.",
+  "longDescription": "Polymer engineering connects molecular structure with material performance. Learners study chain length and molecular weight, thermoplastics versus thermosets, glass transition and crystallinity, viscoelasticity, extrusion and injection moulding, composites, degradation and recycling and selection of polymers for products.\n\nA typical scenario: a moulded part warps after cooling and you use crystallinity and cooling rate to explain and fix the defect.\n\nLearners mix up glass transition with melting and forget that polymers behave differently with time and temperature.",
+  "tags": [
+    "polymer engineering",
+    "plastics",
+    "thermoplastics",
+    "viscoelasticity",
+    "injection moulding",
+    "polymer chemistry",
+    "composites",
+    "materials science",
+    "undergraduate"
+  ],
+  "aliases": [
+    "polymer science and engineering",
+    "plastics engineering",
+    "macromolecular engineering"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gimford.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#88ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gimford.app",
+    "appleId": "6846551472"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gimford.app"
+  },
+  "developer": "EqualInformation"
+}

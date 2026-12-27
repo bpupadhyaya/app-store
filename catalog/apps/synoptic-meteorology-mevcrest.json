@@ -1,0 +1,46 @@
+{
+  "slug": "synoptic-meteorology-mevcrest",
+  "name": "Synoptic Meteorology: Mevcrest",
+  "subtitle": "Synoptic Weather Analysis",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise reading weather maps, fronts, jet streams, pressure systems and forecast reasoning.",
+  "longDescription": "Synoptic meteorology interprets large-scale weather patterns used in forecasting. Learners analyse surface and upper-air charts, fronts, cyclones and anticyclones, jet streams, thermal wind, geostrophic balance, vorticity and forecast model output.\n\nReal-World view poses problems from practice, like a forecast discussion that explains why a trough is likely to bring heavy rain to a coastal city.\n\nExpect to be nudged toward weak areas, especially confusing the geostrophic wind with the real wind near friction layers.",
+  "tags": [
+    "meteorology",
+    "synoptic",
+    "weather maps",
+    "fronts",
+    "jet stream",
+    "cyclones",
+    "geostrophic wind",
+    "forecasting",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Synoptic Meteorology",
+    "Weather Analysis",
+    "Atmospheric Dynamics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mevcrest.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#54ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mevcrest.app",
+    "appleId": "6846561351"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mevcrest.app"
+  },
+  "developer": "EqualInformation"
+}

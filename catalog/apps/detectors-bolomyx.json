@@ -1,0 +1,47 @@
+{
+  "slug": "detectors-bolomyx",
+  "name": "Detectors: Bolomyx",
+  "subtitle": "Detectors · Graduate",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Build skill in CCDs, then noise; short quizzes with detailed explanations steer you to what needs work.",
+  "longDescription": "Struggling with noise? Curious about CCDs? Detectors lets graduate-level students practise both, along with calibration and photon counting.\n\nAdaptive quizzes pay attention to your mistakes in CCDs, calibration and the rest. Miss a question on instrument performance and you will see an explanation, a related example and another try later on.\n\nSwitch between Classical, which follows the standard order from CCDs onward, and Real-World, which sets tasks around photon counting the way they appear in daily life or work.",
+  "tags": [
+    "detectors",
+    "astronomy and astrophysics",
+    "ccds",
+    "noise",
+    "calibration",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Detectors course",
+    "Astronomy and Astrophysics Detectors",
+    "Detectors for beginners",
+    "Detectors revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ast-grad-astronomical-detectors-instrumentation.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce303b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ast-grad-astronomical-detectors-instrumentation.app",
+    "appleId": "6842854200"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ast-grad-astronomical-detectors-instrumentation.app"
+  },
+  "developer": "EqualInformation"
+}

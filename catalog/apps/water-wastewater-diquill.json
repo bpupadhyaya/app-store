@@ -1,0 +1,47 @@
+{
+  "slug": "water-wastewater-diquill",
+  "name": "Water Wastewater: Diquill",
+  "subtitle": "Clean water engineering",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise drinking water and Wastewater treatment: coagulation, filtration, disinfection, activated sludge and clarifier sizing.",
+  "longDescription": "This subject covers how water is made safe and waste is treated. Learners study water quality parameters, coagulation and filtration, disinfection, activated sludge, sedimentation, nutrient removal, sludge handling and regulatory standards.\n\nClassical view follows the treatment sequence from intake to discharge. Real-World view gives design problems such as sizing a clarifier for a given flow and settling velocity, or choosing a disinfection dose.\n\nWrong design equations and unit slips cost the most; quizzes target both and link review. Explanations carry each calculation through with units so every number can be traced.",
+  "tags": [
+    "water treatment",
+    "wastewater treatment",
+    "environmental engineering",
+    "activated sludge",
+    "disinfection",
+    "filtration",
+    "water quality",
+    "process design",
+    "sanitation",
+    "undergraduate"
+  ],
+  "aliases": [
+    "environmental engineering water",
+    "sanitary engineering",
+    "water and sewage treatment"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-diquill.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#307dce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.diquill.app",
+    "appleId": "6846552024"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.diquill.app"
+  },
+  "developer": "EqualInformation"
+}

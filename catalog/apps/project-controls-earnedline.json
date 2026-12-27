@@ -1,0 +1,46 @@
+{
+  "slug": "project-controls-earnedline",
+  "name": "Project Controls: Earnedline",
+  "subtitle": "Project Controls",
+  "categories": [
+    "civil-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Practise scheduling, earned value, cost control, risk and forecasting for construction projects.",
+  "longDescription": "Project Controls tracks cost and schedule to keep projects on course. Learners build critical-path schedules, apply earned value measures such as CPI and SPI, handle change orders, forecast cost at completion and manage risk and progress reporting.\n\nIn the Real-World view the same knowledge is tested on practical cases: a monthly report where you compute earned value and forecast the final cost of a building project.\n\nPractice adjusts to you: questions get harder as you succeed and loop back when you miss, which helps with reading percent complete as a reliable cost indicator without checking value earned.",
+  "tags": [
+    "project controls",
+    "earned value",
+    "critical path",
+    "scheduling",
+    "cost control",
+    "forecasting",
+    "construction management",
+    "risk management",
+    "graduate"
+  ],
+  "aliases": [
+    "Construction Project Controls",
+    "Earned Value Management",
+    "Cost and Schedule Control"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bldg-grad-project-controls.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce86",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bldg-grad-project-controls.app",
+    "appleId": "6843570359"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bldg-grad-project-controls.app"
+  },
+  "developer": "EqualInformation"
+}

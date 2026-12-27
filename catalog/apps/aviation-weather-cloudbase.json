@@ -1,0 +1,48 @@
+{
+  "slug": "aviation-weather-cloudbase",
+  "name": "Aviation Weather: Cloudbase",
+  "subtitle": "Aviation Weather study",
+  "categories": [
+    "aerospace-engineering",
+    "transport-logistics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Build skill in clouds, then fronts; short quizzes with detailed explanations steer you to what needs work.",
+  "longDescription": "Struggling with fronts? Curious about clouds? Aviation Weather lets undergraduate-level students practise both, along with icing and visibility.\n\nAdaptive quizzes pay attention to your mistakes in clouds, icing and the rest. Miss a question on reading METARs and forecasts for flight and you will see an explanation, a related example and another try later on.\n\nSwitch between Classical, which follows the standard order from clouds onward, and Real-World, which sets tasks around visibility the way they appear in daily life or work.",
+  "tags": [
+    "aviation weather",
+    "aviation and maritime studies",
+    "clouds",
+    "fronts",
+    "icing",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Aviation Weather course",
+    "Aviation and Maritime Studies Aviation Weather",
+    "Aviation Weather for beginners",
+    "Aviation Weather revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-avia-aviation-weather.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#304fce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-avia-aviation-weather.app",
+    "appleId": "6843756115"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-avia-aviation-weather.app"
+  },
+  "developer": "EqualInformation"
+}

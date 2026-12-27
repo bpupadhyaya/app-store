@@ -1,0 +1,47 @@
+{
+  "slug": "markov-decisions-bellgrove",
+  "name": "Markov Decisions: Bellgrove",
+  "subtitle": "States and policies",
+  "categories": [
+    "law-policy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study sequential Decisions. States, policies and more.",
+  "longDescription": "Study sequential Decisions.\n\nWork through states, policies, value iteration and partial observability, checking yourself with quizzes after every block.\n\nLearn Markov Decisions in Classical order, or tackle it through Real-World problems that put states and policies to work. Frequent quizzes tune the next Markov Decisions lesson to you, and explanations accompany every answer.",
+  "tags": [
+    "markov decisions",
+    "markov",
+    "decisions",
+    "states",
+    "policies",
+    "value iteration",
+    "partial observability",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Markov Decisions",
+    "Markov Decisions course",
+    "Markov Decisions study",
+    "Markov Decisions lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ai-markov-decisions.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#53ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ai-markov-decisions.app",
+    "appleId": "6842781389"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ai-markov-decisions.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "constraint-solving-sattrel",
+  "name": "Constraint Solving: Sattrel",
+  "subtitle": "Constraint propagation and SAT",
+  "categories": [
+    "law-policy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to solve problems by constraints. Constraint propagation, SAT and more.",
+  "longDescription": "Learn to solve problems by constraints.\n\nExpect questions on constraint propagation and SAT early, then harder mixed problems that pull in scheduling and search.\n\nIn Classical view constraint Solving follows a standard teaching sequence; in Real-World view the same skills appear as practical jobs, starting where you are weakest, such as constraint propagation. Every answer on SAT comes with a full explanation.",
+  "tags": [
+    "constraint solving",
+    "constraint",
+    "solving",
+    "constraint propagation",
+    "sat",
+    "scheduling",
+    "search",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Constraint Solving",
+    "Constraint Solving course",
+    "Constraint Solving study",
+    "Constraint Solving lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ai-constraint-solving.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce6930",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ai-constraint-solving.app",
+    "appleId": "6842781170"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ai-constraint-solving.app"
+  },
+  "developer": "EqualInformation"
+}

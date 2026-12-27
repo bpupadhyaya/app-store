@@ -1,0 +1,47 @@
+{
+  "slug": "galactic-archeo-stellarch",
+  "name": "Galactic Archeo: Stellarch",
+  "subtitle": "Galactic Archeo · Graduate",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A study companion for graduate-level students: stellar populations, chemical tagging, assembly history of the Milky Way, and quizzes that adapt to what you",
+  "longDescription": "Start with stellar populations. Move on to chemical tagging, then chemical tagging. Return to assembly history of the Milky Way once the basics feel steady. That is the rhythm of Galactic Archeo, a practice app for graduate-level students.\n\nEvery quiz item on stellar populations or chemical tagging comes with an explanation, and the app notes which ideas you handle well. If stellar populations is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving chemical tagging. Both views use the same adaptive engine, so your progress on chemical tagging counts either way.",
+  "tags": [
+    "galactic archeo",
+    "astronomy and astrophysics",
+    "stellar populations",
+    "chemical tagging",
+    "assembly history of",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Galactic Archeo course",
+    "Astronomy and Astrophysics Galactic Archeo",
+    "Galactic Archeo for beginners",
+    "Galactic Archeo revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ast-grad-astrometry-galactic-archaeology.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#97ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ast-grad-astrometry-galactic-archaeology.app",
+    "appleId": "6842854786"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ast-grad-astrometry-galactic-archaeology.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "solar-physics-helionex",
+  "name": "Solar Physics: Helionex",
+  "subtitle": "Solar Physics · Undergraduate",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Build skill in the Sun's interior, then convection; short quizzes with detailed explanations steer you to what needs work.",
+  "longDescription": "Struggling with convection? Curious about the Sun's interior? Solar Physics lets undergraduate-level students practise both, along with sunspots and magnetic cycles.\n\nAdaptive quizzes pay attention to your mistakes in the Sun's interior, sunspots and the rest. Miss a question on the corona and you will see an explanation, a related example and another try later on.\n\nSwitch between Classical, which follows the standard order from the Sun's interior onward, and Real-World, which sets tasks around magnetic cycles the way they appear in daily life or work.",
+  "tags": [
+    "solar physics",
+    "astronomy and astrophysics",
+    "the sun's interior",
+    "convection",
+    "sunspots",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Solar Physics course",
+    "Astronomy and Astrophysics Solar Physics",
+    "Solar Physics for beginners",
+    "Solar Physics revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ast-solar-physics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3930",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ast-solar-physics.app",
+    "appleId": "6842854977"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ast-solar-physics.app"
+  },
+  "developer": "EqualInformation"
+}

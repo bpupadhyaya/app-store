@@ -1,0 +1,47 @@
+{
+  "slug": "observ-cosmology-candelora",
+  "name": "Observ Cosmology: Candelora",
+  "subtitle": "Observ Cosmology study",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn distance ladders alongside redshift surveys; adaptive questions in Observ Cosmology find your weak spots and revisit them.",
+  "longDescription": "Made for undergraduate-level students, this app covers distance ladders, redshift surveys, baryon oscillations and measuring the expansion.\n\nLessons on distance ladders and redshift surveys are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on baryon oscillations turns into something you can learn from.\n\nTwo ways to study redshift surveys: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to distance ladders if that is where you need it.",
+  "tags": [
+    "observ cosmology",
+    "astronomy and astrophysics",
+    "distance ladders",
+    "redshift surveys",
+    "baryon oscillations",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Observ Cosmology course",
+    "Astronomy and Astrophysics Observ Cosmology",
+    "Observ Cosmology for beginners",
+    "Observ Cosmology revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ast-observational-cosmology.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce309d",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ast-observational-cosmology.app",
+    "appleId": "6842853109"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ast-observational-cosmology.app"
+  },
+  "developer": "EqualInformation"
+}

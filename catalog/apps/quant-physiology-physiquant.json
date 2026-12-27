@@ -1,0 +1,47 @@
+{
+  "slug": "quant-physiology-physiquant",
+  "name": "Quant Physiology: Physiquant",
+  "subtitle": "Cardiac output and respiration",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study the body's physiology quantitatively. Cardiac output, respiration and more.",
+  "longDescription": "Study the body's physiology quantitatively.\n\nPractice sets move through cardiac output, respiration, kidney function and transport models, each ending with a worked explanation of why the right answer is right and where the wrong ones go astray.\n\nSwitch between the Classical view, which follows a textbook order through quant physiology, and the Real-World view, which frames cardiac output as tasks you would meet in practice. Adaptive quizzes notice what you miss in respiration and steer you back to it.",
+  "tags": [
+    "quant physiology",
+    "quant",
+    "physiology",
+    "cardiac output",
+    "respiration",
+    "kidney function",
+    "transport models",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Quant Physiology",
+    "Quant Physiology course",
+    "Quant Physiology study",
+    "Quant Physiology lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bme-quantitative-physiology.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#26d8ac",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bme-quantitative-physiology.app",
+    "appleId": "6843534181"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bme-quantitative-physiology.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "biomedical-intro-vivigear",
+  "name": "Biomedical Intro: Vivigear",
+  "subtitle": "Biomechanics",
+  "categories": [
+    "biomedical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Get an overview of Biomedical engineering. Biomechanics, bioelectricity and more.",
+  "longDescription": "Get an overview of Biomedical engineering.\n\nThe syllabus-style path runs from biomechanics through bioelectricity to imaging, finishing with ethics.\n\nBoth views of Biomedical Intro are adaptive. Do well on biomechanics and the app moves on; struggle with bioelectricity and it builds a short remedial path with worked explanations before you continue.",
+  "tags": [
+    "biomedical intro",
+    "biomedical",
+    "intro",
+    "biomechanics",
+    "bioelectricity",
+    "imaging",
+    "ethics",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Biomedical Intro",
+    "Biomedical Intro course",
+    "Biomedical Intro study",
+    "Biomedical Intro lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bme-foundations.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7f26d8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bme-foundations.app",
+    "appleId": "6843533317"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bme-foundations.app"
+  },
+  "developer": "EqualInformation"
+}

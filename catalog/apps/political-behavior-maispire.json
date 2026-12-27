@@ -1,0 +1,47 @@
+{
+  "slug": "political-behavior-maispire",
+  "name": "Political Behavior: Maispire",
+  "subtitle": "Why citizens act politically",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise reading survey data on voting, partisanship, participation and public opinion across democracies.",
+  "longDescription": "Political behaviour asks why people vote, protest or stay home. Topics include turnout, party identification, ideology, public opinion, voter choice models, political participation, social movements, electoral systems and how institutions shape what citizens do.\n\nClassical view works through theories and findings chapter by chapter. Real-World view offers tasks like interpreting a poll table to explain a swing between two elections and spotting sampling pitfalls.\n\nAdaptive quizzes flag confusions between correlation and cause or between attitude and behaviour, and send you to remediation. Full explanations show how to read tables and state a defensible empirical claim.",
+  "tags": [
+    "political behavior",
+    "voting",
+    "public opinion",
+    "political participation",
+    "party identification",
+    "elections",
+    "comparative politics",
+    "survey data",
+    "political science",
+    "undergraduate"
+  ],
+  "aliases": [
+    "comparative political behaviour",
+    "electoral behavior",
+    "political participation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-maispire.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a830ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.maispire.app",
+    "appleId": "6846567212"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.maispire.app"
+  },
+  "developer": "EqualInformation"
+}

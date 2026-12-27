@@ -1,0 +1,47 @@
+{
+  "slug": "public-art-plazart",
+  "name": "Public Art: Plazart",
+  "subtitle": "Public Art · Graduate",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Commissions, site and community and more: Public Art adapts its questions to you and explains every answer.",
+  "longDescription": "This app gives graduate-level students a focused place to study commissions, site and community and permanence.\n\nQuestions are matched to your level and adjusted after each answer on commissions. Detailed explanations walk through the reasoning behind every result, including the trickier points on public engagement.\n\nUse Classical when you want the syllabus in order, with commissions early on. Use Real-World when you would rather meet commissions inside practical problems.",
+  "tags": [
+    "public art",
+    "art and design",
+    "commissions",
+    "site and community",
+    "permanence",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Public Art course",
+    "Art and Design Public Art",
+    "Public Art for beginners",
+    "Public Art revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-agrad-grad-architecture-art-sites.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce6830",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-agrad-grad-architecture-art-sites.app",
+    "appleId": "6843777255"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-agrad-grad-architecture-art-sites.app"
+  },
+  "developer": "EqualInformation"
+}

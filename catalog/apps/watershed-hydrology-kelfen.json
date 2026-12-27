@@ -1,0 +1,47 @@
+{
+  "slug": "watershed-hydrology-kelfen",
+  "name": "Watershed Hydrology: Kelfen",
+  "subtitle": "Water across the landscape",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise the water balance, rainfall-runoff, infiltration, hydrographs and flood frequency for river catchments.",
+  "longDescription": "Watershed hydrology studies water movement in catchments. Learners meet the water balance, precipitation, infiltration, runoff, hydrographs, evapotranspiration, groundwater and flood frequency.\n\nClassical view follows the water cycle in order. Real-World view gives tasks like estimating peak flow from a storm for a small catchment.\n\nUnit conversions and the choice of runoff method are where most marks are lost; quizzes target both. Explanations show every step of a hydrograph or peak-flow estimate, with the assumptions stated.",
+  "tags": [
+    "watershed hydrology",
+    "hydrograph",
+    "runoff",
+    "infiltration",
+    "evapotranspiration",
+    "streamflow",
+    "flood frequency",
+    "water balance",
+    "groundwater",
+    "undergraduate"
+  ],
+  "aliases": [
+    "catchment hydrology",
+    "hydrology",
+    "surface water hydrology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kelfen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9630ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kelfen.app",
+    "appleId": "6846542310"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kelfen.app"
+  },
+  "developer": "EqualInformation"
+}

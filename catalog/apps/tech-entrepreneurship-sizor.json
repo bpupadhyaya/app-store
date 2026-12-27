@@ -1,0 +1,48 @@
+{
+  "slug": "tech-entrepreneurship-sizor",
+  "name": "Tech Entrepreneurship: Sizor",
+  "subtitle": "Building technology ventures",
+  "categories": [
+    "engineering-practice",
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise customer discovery, market sizing, business models, unit economics, funding and growth for technology start-ups.",
+  "longDescription": "Technology entrepreneurship covers turning an idea into a company. Topics include customer discovery, market sizing, business models, minimum viable products, unit economics, funding and equity, team building, intellectual property and growth.\n\nClassical view follows the venture life cycle in order, from idea validation to scaling. Real-World view gives tasks like deciding whether a subscription app's churn and customer acquisition cost justify more investment.\n\nAdaptive quizzes catch errors in unit economics, dilution and valuation concepts, and link you to review. Explanations show the calculation and the business judgement behind it.",
+  "tags": [
+    "technology entrepreneurship",
+    "startups",
+    "business models",
+    "venture capital",
+    "product market fit",
+    "unit economics",
+    "innovation",
+    "marketing",
+    "business",
+    "undergraduate"
+  ],
+  "aliases": [
+    "startup entrepreneurship",
+    "tech ventures",
+    "entrepreneurship and innovation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sizor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b630ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sizor.app",
+    "appleId": "6846552372"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sizor.app"
+  },
+  "developer": "EqualInformation"
+}

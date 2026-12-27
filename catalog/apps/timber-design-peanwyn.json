@@ -1,0 +1,46 @@
+{
+  "slug": "timber-design-peanwyn",
+  "name": "Timber Design: Peanwyn",
+  "subtitle": "Designing with wood",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Check timber beams, columns and nailed or bolted connections for bending, shear, buckling, load duration and moisture effects.",
+  "longDescription": "Timber Design covers structural wood engineering. You work with wood properties and grades, load duration, beam bending and shear, column buckling, connections with nails and bolts, trusses, and moisture effects.\n\nClassical view follows member by member. Real-World view might ask you to choose a joist size for a floor with a given span and load.\n\nStress checks and adjustment factors trip learners, so quizzes drill them. Remediation shows factor logic, and explanations step through every check.",
+  "tags": [
+    "timber design",
+    "wood structures",
+    "structural engineering",
+    "beams",
+    "columns",
+    "connections",
+    "civil engineering",
+    "building",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Wood Design",
+    "Design of Wood Structures",
+    "Timber Engineering"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-peanwyn.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce5130",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.peanwyn.app",
+    "appleId": "6846551683"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.peanwyn.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "adaptive-optics-wavefrunt",
+  "name": "Adaptive Optics: Wavefrunt",
+  "subtitle": "Adaptive Optics · Graduate",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Wavefront sensing, deformable mirrors and more: Adaptive Optics adapts its questions to you and explains every answer.",
+  "longDescription": "This app gives graduate-level students a focused place to study wavefront sensing, deformable mirrors and atmospheric turbulence correction.\n\nQuestions are matched to your level and adjusted after each answer on wavefront sensing. Detailed explanations walk through the reasoning behind every result, including the trickier points on wavefront sensing.\n\nUse Classical when you want the syllabus in order, with wavefront sensing early on. Use Real-World when you would rather meet deformable mirrors inside practical problems.",
+  "tags": [
+    "adaptive optics",
+    "astronomy and astrophysics",
+    "wavefront sensing",
+    "deformable mirrors",
+    "atmospheric turbulence correction",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Adaptive Optics course",
+    "Astronomy and Astrophysics Adaptive Optics",
+    "Adaptive Optics for beginners",
+    "Adaptive Optics revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ast-grad-optical-interferometry-ao.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce53",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ast-grad-optical-interferometry-ao.app",
+    "appleId": "6842854042"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ast-grad-optical-interferometry-ao.app"
+  },
+  "developer": "EqualInformation"
+}

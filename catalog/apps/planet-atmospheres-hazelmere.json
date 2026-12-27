@@ -1,0 +1,48 @@
+{
+  "slug": "planet-atmospheres-hazelmere",
+  "name": "Planet Atmospheres: Hazelmere",
+  "subtitle": "Planet Atmospheres study",
+  "categories": [
+    "astronomy",
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Build skill in atmospheric structure, then composition; short quizzes with detailed explanations steer you to what needs work.",
+  "longDescription": "Struggling with composition? Curious about atmospheric structure? Planet Atmospheres lets undergraduate-level students practise both, along with circulation and climate on other worlds.\n\nAdaptive quizzes pay attention to your mistakes in atmospheric structure, circulation and the rest. Miss a question on atmospheric structure and you will see an explanation, a related example and another try later on.\n\nSwitch between Classical, which follows the standard order from atmospheric structure onward, and Real-World, which sets tasks around climate on other worlds the way they appear in daily life or work.",
+  "tags": [
+    "planet atmospheres",
+    "astronomy and astrophysics",
+    "atmospheric structure",
+    "composition",
+    "circulation",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Planet Atmospheres course",
+    "Astronomy and Astrophysics Planet Atmospheres",
+    "Planet Atmospheres for beginners",
+    "Planet Atmospheres revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ast-planetary-atmospheres.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce32",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ast-planetary-atmospheres.app",
+    "appleId": "6842851445"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ast-planetary-atmospheres.app"
+  },
+  "developer": "EqualInformation"
+}

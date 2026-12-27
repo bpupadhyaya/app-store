@@ -1,0 +1,48 @@
+{
+  "slug": "fire-dynamics-flashpoint",
+  "name": "Fire Dynamics: Flashpoint",
+  "subtitle": "How fires start and spread",
+  "categories": [
+    "civil-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise combustion, heat release rate, fire plumes, flashover and compartment fire calculations.",
+  "longDescription": "Fire dynamics is the science of fire behaviour. Learners meet combustion chemistry, heat release rate, ignition, flame spread, fire plumes, compartment fires, flashover, smoke movement and heat transfer modes.\n\nClassical view builds from heat transfer to compartment fires. Real-World view gives tasks like estimating time to flashover in a room.\n\nUnit errors and the wrong heat transfer equation are typical; quizzes catch them and link a review. Explanations show derivations so each result can be checked against physical sense.",
+  "tags": [
+    "fire dynamics",
+    "combustion",
+    "heat release rate",
+    "flashover",
+    "fire plume",
+    "smoke",
+    "heat transfer",
+    "fire protection engineering",
+    "compartment fire",
+    "undergraduate"
+  ],
+  "aliases": [
+    "fire science",
+    "fire behavior",
+    "fire protection engineering basics",
+    "combustion and fire"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bldg-fire-dynamics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#81ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bldg-fire-dynamics.app",
+    "appleId": "6843570285"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bldg-fire-dynamics.app"
+  },
+  "developer": "EqualInformation"
+}

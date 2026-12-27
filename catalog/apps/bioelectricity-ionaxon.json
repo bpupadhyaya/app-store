@@ -1,0 +1,46 @@
+{
+  "slug": "bioelectricity-ionaxon",
+  "name": "Bioelectricity: Ionaxon",
+  "subtitle": "Membrane potentials and ECG",
+  "categories": [
+    "biomedical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the electrical signals of the body. Membrane potentials, ECG and more.",
+  "longDescription": "Learn the electrical signals of the body.\n\nExpect questions on membrane potentials and ECG early, then harder mixed problems that pull in nerve signals and stimulation.\n\nIn Classical view Bioelectricity follows a standard teaching sequence; in Real-World view the same skills appear as practical jobs, starting where you are weakest, such as membrane potentials. Every answer on ECG comes with a full explanation. A undergraduate introduction to Bioelectricity that adapts to what you answer, with step-by-step explanations after every item.",
+  "tags": [
+    "bioelectricity",
+    "membrane potentials",
+    "ecg",
+    "nerve signals",
+    "stimulation",
+    "undergraduate course",
+    "adaptive learning",
+    "practice quizzes"
+  ],
+  "aliases": [
+    "Bioelectricity",
+    "Bioelectricity course",
+    "Bioelectricity study",
+    "Bioelectricity lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bme-bioelectricity.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a030ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bme-bioelectricity.app",
+    "appleId": "6843532955"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bme-bioelectricity.app"
+  },
+  "developer": "EqualInformation"
+}

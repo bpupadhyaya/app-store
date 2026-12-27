@@ -1,0 +1,48 @@
+{
+  "slug": "strength-of-materials-vokura",
+  "name": "Strength of Materials: Vokura",
+  "subtitle": "Stress, strain and safe design",
+  "categories": [
+    "materials-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise computing stress, strain, deflection and safety factors for bars, shafts and beams.",
+  "longDescription": "Strength of Materials predicts how structural members respond to load. Topics include axial stress and strain, shear, torsion of shafts, bending of beams, shear and moment diagrams, deflection, combined loading, column buckling and factors of safety.\n\nThe Classical view builds each loading case in textbook order. The Real-World view sets design checks, such as sizing a steel beam to carry a given floor load without exceeding allowable stress or sagging excessively.\n\nStudents commonly slip on sign conventions, unit conversions and choosing the right section property. Adaptive quizzes catch those errors, link you to refreshers and show every calculation step by step.",
+  "tags": [
+    "strength of materials",
+    "mechanics of materials",
+    "stress and strain",
+    "beam bending",
+    "torsion",
+    "buckling",
+    "shear force",
+    "deflection",
+    "structural engineering",
+    "undergraduate"
+  ],
+  "aliases": [
+    "strength of materials",
+    "mechanics of materials",
+    "mechanics of solids",
+    "solid mechanics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vokura.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#73ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vokura.app",
+    "appleId": "6846552334"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vokura.app"
+  },
+  "developer": "EqualInformation"
+}

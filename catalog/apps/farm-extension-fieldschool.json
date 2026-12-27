@@ -1,0 +1,47 @@
+{
+  "slug": "farm-extension-fieldschool",
+  "name": "Farm Extension: Fieldschool",
+  "subtitle": "Outreach and demonstrations",
+  "categories": [
+    "agriculture-food",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how farm knowledge is shared. Outreach, demonstrations and more.",
+  "longDescription": "Learn how farm knowledge is shared.\n\nExpect questions on outreach and demonstrations early, then harder mixed problems that pull in adult learning and policy.\n\nIn Classical view farm extension follows a standard teaching sequence; in Real-World view the same skills appear as practical jobs, starting where you are weakest, such as outreach. Every answer on demonstrations comes with a full explanation. A undergraduate introduction to farm extension that adapts to what you answer, with step-by-step explanations after every item.",
+  "tags": [
+    "farm extension",
+    "farm",
+    "extension",
+    "outreach",
+    "demonstrations",
+    "adult learning",
+    "policy",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Farm Extension",
+    "Farm Extension course",
+    "Farm Extension study",
+    "Farm Extension lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-agx-agri-extension.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#305bce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-agx-agri-extension.app",
+    "appleId": "6843766770"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-agx-agri-extension.app"
+  },
+  "developer": "EqualInformation"
+}

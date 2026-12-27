@@ -1,0 +1,49 @@
+{
+  "slug": "astro-learning-starlearn",
+  "name": "Astro Learning: Starlearn",
+  "subtitle": "Astro Learning · Graduate",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn machine learning on telescope data alongside classification; adaptive questions in Astro Learning find your weak spots and revisit them.",
+  "longDescription": "Made for graduate-level students, this app covers machine learning on telescope data, classification, anomaly detection and machine learning on telescope data.\n\nLessons on machine learning on telescope data and classification are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on anomaly detection turns into something you can learn from.\n\nTwo ways to study classification: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to classification if that is where you need it.",
+  "tags": [
+    "astro learning",
+    "astronomy and astrophysics",
+    "astronomy learning",
+    "machine learning on",
+    "classification",
+    "anomaly detection",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Astronomy Learning",
+    "Astronomy Learning course",
+    "Astronomy and Astrophysics Astro Learning",
+    "Astronomy Learning for beginners",
+    "Astronomy Learning revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ast-grad-astro-machine-learning.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ast-grad-astro-machine-learning.app",
+    "appleId": "6842855055"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ast-grad-astro-machine-learning.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "farm-robotics-rowbotic",
+  "name": "Farm Robotics: Rowbotic",
+  "subtitle": "Navigation",
+  "categories": [
+    "artificial-intelligence",
+    "agriculture-food",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate-level course on agricultural Robotics: navigation, vision-based sensing and autonomous operations, with adaptive quizzes.",
+  "longDescription": "This app teaches agricultural Robotics at graduate-level depth. Topics in agricultural Robotics include navigation, vision-based sensing and autonomous operations. Plan a path.\n\nStudy agricultural Robotics in its conventional order in the Classical view, or take on realistic tasks around vision-based sensing in the Real-World view. Quizzes adjust to your level in agricultural Robotics, and each explanation walks through the reasoning rather than just the result.\n\nThis agricultural Robotics app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "agricultural robotics",
+    "farm robotics",
+    "navigation",
+    "vision-based sensing",
+    "autonomous operations",
+    "course",
+    "study",
+    "quiz",
+    "farm robotics course",
+    "farm robotics practice",
+    "learn farm robotics",
+    "study farm robotics"
+  ],
+  "aliases": [
+    "Farm Robotics",
+    "Agricultural robotics",
+    "autonomous operations"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-agbe-grad-precision-systems.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7a25d2",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-agbe-grad-precision-systems.app",
+    "appleId": "6843569885"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-agbe-grad-precision-systems.app"
+  },
+  "developer": "EqualInformation"
+}

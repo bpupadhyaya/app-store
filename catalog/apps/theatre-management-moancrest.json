@@ -1,0 +1,47 @@
+{
+  "slug": "theatre-management-moancrest",
+  "name": "Theatre Management: Moancrest",
+  "subtitle": "Running a performing venue",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise season planning, budgets, box office, fundraising, contracts and audience development for performing venues.",
+  "longDescription": "Theatre management covers the business of live performance. Learners meet season planning, budgets, box office, fundraising, marketing, contracts, production management and audience development.\n\nClassical view follows managerial roles in order, from artistic planning to finance. Real-World view gives tasks like building a season budget with realistic ticket income.\n\nBudget lines and contract terms are the usual trouble spots; quizzes revisit them and link a worked example. Explanations show the arithmetic of a season budget and the reasoning behind each decision.",
+  "tags": [
+    "theatre management",
+    "arts administration",
+    "box office",
+    "fundraising",
+    "season planning",
+    "production management",
+    "marketing",
+    "budgeting",
+    "performing arts",
+    "undergraduate"
+  ],
+  "aliases": [
+    "arts management",
+    "performing arts administration",
+    "theater management"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-moancrest.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4030ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.moancrest.app",
+    "appleId": "6846544097"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.moancrest.app"
+  },
+  "developer": "EqualInformation"
+}

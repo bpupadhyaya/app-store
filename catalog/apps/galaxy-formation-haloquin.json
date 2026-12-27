@@ -1,0 +1,47 @@
+{
+  "slug": "galaxy-formation-haloquin",
+  "name": "Galaxy Formation: Haloquin",
+  "subtitle": "Galaxy Formation · Graduate",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Practise dark matter halos and mergers with adaptive quizzes and full explanations in Galaxy Formation.",
+  "longDescription": "Galaxy Formation is a study app for graduate-level students. You practise dark matter halos, mergers and feedback, with questions that become harder or easier as the app learns where you are strong and where you slip.\n\nIn the Classical view the material follows a familiar syllabus order, so the syllabus order puts dark matter halos ahead of simulated and observed galaxies. The Real-World view instead sets problems the way they turn up outside the classroom, such as a task built around mergers.\n\nAfter each answer on dark matter halos or mergers, a full explanation shows why it works. Weak areas such as dark matter halos are brought back in later quizzes until they stick.",
+  "tags": [
+    "galaxy formation",
+    "astronomy and astrophysics",
+    "dark matter halos",
+    "mergers",
+    "feedback",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Galaxy Formation course",
+    "Astronomy and Astrophysics Galaxy Formation",
+    "Galaxy Formation for beginners",
+    "Galaxy Formation revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ast-grad-galaxy-formation.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#97ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ast-grad-galaxy-formation.app",
+    "appleId": "6842855415"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ast-grad-galaxy-formation.app"
+  },
+  "developer": "EqualInformation"
+}

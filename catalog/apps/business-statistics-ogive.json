@@ -1,0 +1,47 @@
+{
+  "slug": "business-statistics-ogive",
+  "name": "Business Statistics: Ogive",
+  "subtitle": "Business Statistics study",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Build skill in distributions, then sampling; short quizzes with detailed explanations steer you to what needs work.",
+  "longDescription": "Struggling with sampling in Business Statistics? Curious about distributions? Business Statistics lets undergraduate-level students practise both, along with forecasting and quality control.\n\nAdaptive quizzes pay attention to your mistakes in distributions, forecasting and the rest. Miss a question on confidence in business and you will see an explanation, a related example and another try later on.\n\nSwitch between Classical, which follows the standard order from distributions onward, and Real-World, which sets tasks around quality control the way they appear in daily life or work.",
+  "tags": [
+    "business statistics",
+    "business",
+    "distributions",
+    "sampling",
+    "forecasting",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Business Statistics course",
+    "Business Business Statistics",
+    "Business Statistics for beginners",
+    "Business Statistics revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bizc-business-statistics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce69",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bizc-business-statistics.app",
+    "appleId": "6843758272"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bizc-business-statistics.app"
+  },
+  "developer": "EqualInformation"
+}

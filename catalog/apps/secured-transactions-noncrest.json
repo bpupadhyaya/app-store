@@ -1,0 +1,47 @@
+{
+  "slug": "secured-transactions-noncrest",
+  "name": "Secured Transactions: Noncrest",
+  "subtitle": "Lending backed by collateral",
+  "categories": [
+    "law-policy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise how security interests are created, perfected, prioritised and enforced in commercial lending.",
+  "longDescription": "Secured Transactions is the law of lending against collateral. Learners cover attachment of a security interest, perfection by filing or possession, collateral classes, priority rules, purchase-money interests, buyers of collateral, default and enforcement.\n\nClassical view follows the statutory structure in order. Real-World view uses scenarios, such as ranking two lenders who both claim a borrower's inventory.\n\nAttachment versus perfection and the order of priority are the usual traps; quizzes target them and link review. Explanations walk each fact pattern through the rules to a ranked result.",
+  "tags": [
+    "secured transactions",
+    "security interest",
+    "collateral",
+    "perfection",
+    "priority",
+    "uniform commercial code",
+    "commercial law",
+    "lending",
+    "default",
+    "undergraduate"
+  ],
+  "aliases": [
+    "commercial law secured credit",
+    "secured lending law",
+    "secured credit"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-noncrest.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b630ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.noncrest.app",
+    "appleId": "6846559704"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.noncrest.app"
+  },
+  "developer": "EqualInformation"
+}

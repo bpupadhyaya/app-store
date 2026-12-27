@@ -1,0 +1,47 @@
+{
+  "slug": "wearable-health-dermisense",
+  "name": "Wearable Health: Dermisense",
+  "subtitle": "Sensors and data",
+  "categories": [
+    "biomedical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study the engineering of wearable devices. Sensors, data and more.",
+  "longDescription": "Study the engineering of wearable devices.\n\nEach unit starts from a concrete problem about sensors, then widens to data, power and privacy.\n\nClassical view gives a structured path through wearable health. Real-World view poses realistic problems, weakest topics first, perhaps sensors before data. Quizzes and explanations adjust to what you already know about wearable health.",
+  "tags": [
+    "wearable health",
+    "wearable",
+    "health",
+    "sensors",
+    "data",
+    "power",
+    "privacy",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Wearable Health",
+    "Wearable Health course",
+    "Wearable Health study",
+    "Wearable Health lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bme-grad-wearable-devices.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d826ac",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bme-grad-wearable-devices.app",
+    "appleId": "6843534161"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bme-grad-wearable-devices.app"
+  },
+  "developer": "EqualInformation"
+}

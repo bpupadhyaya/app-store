@@ -1,0 +1,48 @@
+{
+  "slug": "tax-policy-quoalmere",
+  "name": "Tax Policy: Quoalmere",
+  "subtitle": "Taxes, incentives and fairness",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise analysing tax design, incidence, efficiency and equity using simple economic models.",
+  "longDescription": "Tax policy applies economics to how governments raise revenue. Learners study tax incidence, deadweight loss, income, consumption and corporate taxes, progressivity, optimal taxation ideas, tax evasion, and the trade-off between efficiency and equity.\n\nThe Classical view builds the models in textbook order. The Real-World view poses cases like estimating who ultimately pays a new excise tax on a good with inelastic demand and how consumers and sellers split the burden.\n\nLearners often confuse who is legally taxed with who bears the burden. Adaptive quizzes catch that, link you to refreshers on elasticity and explain each answer with graphs described step by step.",
+  "tags": [
+    "tax policy",
+    "public finance",
+    "tax incidence",
+    "deadweight loss",
+    "progressive taxation",
+    "elasticity",
+    "fiscal policy",
+    "public economics",
+    "income tax",
+    "undergraduate"
+  ],
+  "aliases": [
+    "tax policy",
+    "public finance",
+    "economics of taxation",
+    "public economics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-quoalmere.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#304cce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.quoalmere.app",
+    "appleId": "6846559710"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.quoalmere.app"
+  },
+  "developer": "EqualInformation"
+}

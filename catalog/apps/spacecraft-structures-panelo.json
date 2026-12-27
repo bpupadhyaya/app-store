@@ -1,0 +1,47 @@
+{
+  "slug": "spacecraft-structures-panelo",
+  "name": "Spacecraft Structures: Panelo",
+  "subtitle": "Loads and stiffness",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study the Structures that survive launch. Loads, stiffness and more.",
+  "longDescription": "Study the Structures that survive launch.\n\nEach unit starts from a concrete problem about loads, then widens to stiffness, vibration and materials.\n\nClassical view gives a structured path through Spacecraft Structures. Real-World view poses realistic problems, weakest topics first, perhaps loads before stiffness. Quizzes and explanations adjust to what you already know about Spacecraft Structures.",
+  "tags": [
+    "spacecraft structures",
+    "spacecraft",
+    "structures",
+    "loads",
+    "stiffness",
+    "vibration",
+    "materials",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Spacecraft Structures",
+    "Spacecraft Structures course",
+    "Spacecraft Structures study",
+    "Spacecraft Structures lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-avia-spacecraft-structures.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#26add8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-avia-spacecraft-structures.app",
+    "appleId": "6843757902"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-avia-spacecraft-structures.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "evolutionary-comp-mutagrel",
+  "name": "Evolutionary Comp: Mutagrel",
+  "subtitle": "Genetic algorithms",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study optimisation inspired by evolution. Genetic algorithms, swarm methods and more.",
+  "longDescription": "Study optimisation inspired by evolution.\n\nTopics include genetic algorithms, swarm methods and fitness landscapes, with design as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in evolutionary Comp. A slip on genetic algorithms returns as targeted practice, and you can read a complete explanation for every evolutionary Comp item in either the Classical or the Real-World view, including swarm methods.",
+  "tags": [
+    "evolutionary comp",
+    "evolutionary",
+    "comp",
+    "genetic algorithms",
+    "swarm methods",
+    "fitness landscapes",
+    "design",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Evolutionary Comp",
+    "Evolutionary Comp course",
+    "Evolutionary Comp study",
+    "Evolutionary Comp lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ai-evolutionary-computation.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9130ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ai-evolutionary-computation.app",
+    "appleId": "6842781817"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ai-evolutionary-computation.app"
+  },
+  "developer": "EqualInformation"
+}

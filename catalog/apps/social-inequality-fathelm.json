@@ -1,0 +1,46 @@
+{
+  "slug": "social-inequality-fathelm",
+  "name": "Social Inequality: Fathelm",
+  "subtitle": "Class, mobility and inequality",
+  "categories": [
+    "psychology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise reading Gini curves, comparing income and wealth gaps, and explaining how class, race and gender shape life chances.",
+  "longDescription": "Social inequality studies how resources, status and opportunity are unevenly distributed. Learners meet class and caste systems, income versus wealth, the Gini coefficient and Lorenz curves, intergenerational mobility, cumulative disadvantage, intersectionality and the debate between structural and individual explanations.\n\nFor example, you are handed a table of household income by decile and asked whether a policy such as a child tax credit narrows or widens the gap.\n\nLearners often confuse income with wealth or treat correlation between class and outcomes as proof of cause.",
+  "tags": [
+    "social inequality",
+    "stratification",
+    "class",
+    "mobility",
+    "gini coefficient",
+    "poverty",
+    "intersectionality",
+    "sociology",
+    "undergraduate"
+  ],
+  "aliases": [
+    "social stratification",
+    "economic inequality",
+    "sociology of inequality"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fathelm.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8130ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fathelm.app",
+    "appleId": "6846571321"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fathelm.app"
+  },
+  "developer": "EqualInformation"
+}

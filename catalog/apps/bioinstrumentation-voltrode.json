@@ -1,0 +1,46 @@
+{
+  "slug": "bioinstrumentation-voltrode",
+  "name": "Bioinstrumentation: Voltrode",
+  "subtitle": "Amplifiers and sensors",
+  "categories": [
+    "biomedical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to build instruments for the body. Amplifiers, sensors and more.",
+  "longDescription": "Learn to build instruments for the body.\n\nExpect questions on amplifiers and sensors early, then harder mixed problems that pull in noise and safety.\n\nIn Classical view Bioinstrumentation follows a standard teaching sequence; in Real-World view the same skills appear as practical jobs, starting where you are weakest, such as amplifiers. Every answer on sensors comes with a full explanation.",
+  "tags": [
+    "bioinstrumentation",
+    "amplifiers",
+    "sensors",
+    "noise",
+    "safety",
+    "undergraduate course",
+    "adaptive learning",
+    "practice quizzes"
+  ],
+  "aliases": [
+    "Bioinstrumentation",
+    "Bioinstrumentation course",
+    "Bioinstrumentation study",
+    "Bioinstrumentation lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bme-bioinstrumentation.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3092",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bme-bioinstrumentation.app",
+    "appleId": "6843533025"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bme-bioinstrumentation.app"
+  },
+  "developer": "EqualInformation"
+}

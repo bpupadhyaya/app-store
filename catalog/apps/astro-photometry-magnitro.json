@@ -1,0 +1,49 @@
+{
+  "slug": "astro-photometry-magnitro",
+  "name": "Astro Photometry: Magnitro",
+  "subtitle": "Astro Photometry study",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Build skill in magnitudes, then extinction; short quizzes with detailed explanations steer you to what needs work.",
+  "longDescription": "Struggling with extinction? Curious about magnitudes? Astro Photometry lets undergraduate-level students practise both, along with calibration and aperture photometry.\n\nAdaptive quizzes pay attention to your mistakes in magnitudes, calibration and the rest. Miss a question on colour indices and you will see an explanation, a related example and another try later on.\n\nSwitch between Classical, which follows the standard order from magnitudes onward, and Real-World, which sets tasks around aperture photometry the way they appear in daily life or work.",
+  "tags": [
+    "astro photometry",
+    "astronomy and astrophysics",
+    "astronomy photometry",
+    "magnitudes",
+    "extinction",
+    "calibration",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Astronomy Photometry",
+    "Astronomy Photometry course",
+    "Astronomy and Astrophysics Astro Photometry",
+    "Astronomy Photometry for beginners",
+    "Astronomy Photometry revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ast-astronomical-data-analysis.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4030ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ast-astronomical-data-analysis.app",
+    "appleId": "6842853453"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ast-astronomical-data-analysis.app"
+  },
+  "developer": "EqualInformation"
+}

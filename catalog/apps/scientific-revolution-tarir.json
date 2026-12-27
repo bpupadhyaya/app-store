@@ -1,0 +1,47 @@
+{
+  "slug": "scientific-revolution-tarir",
+  "name": "Scientific Revolution: Tarir",
+  "subtitle": "When modern science began",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study the sixteenth and seventeenth century shift in how nature was understood. Topics include Copernican astronomy, Galileo and motion.",
+  "longDescription": "At undergraduate level: Study the sixteenth and seventeenth century shift in how nature was understood. Topics include Copernican astronomy, Galileo and motion, the experimental method, mechanical philosophy, anatomy, instruments and scientific societies.\n\nClassical view moves from the older cosmos through the new astronomy and physics to institutions. Real-World view poses applied problems: for example, you read two accounts of a telescope observation and weigh why people disagreed about what it showed.\n\nTypical stumbling blocks here are reading the period as a clean victory over ignorance, and projecting modern categories back onto older thinkers; when one shows up, the app routes you to targeted review and explains each answer step by step.",
+  "tags": [
+    "scientific revolution",
+    "history of science",
+    "copernicus",
+    "galileo",
+    "experimental method",
+    "astronomy",
+    "early modern history",
+    "natural philosophy",
+    "undergraduate"
+  ],
+  "aliases": [
+    "history of early modern science",
+    "the Scientific Revolution",
+    "early modern science",
+    "rise of modern science"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tarir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce6130",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tarir.app",
+    "appleId": "6846554894"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tarir.app"
+  },
+  "developer": "EqualInformation"
+}

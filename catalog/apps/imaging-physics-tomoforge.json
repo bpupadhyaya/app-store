@@ -1,0 +1,47 @@
+{
+  "slug": "imaging-physics-tomoforge",
+  "name": "Imaging Physics: Tomoforge",
+  "subtitle": "X-rays and CT",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the physics behind medical images. X-rays, CT and more.",
+  "longDescription": "Learn the physics behind medical images.\n\nPractice sets move through X-rays, CT, ultrasound and image quality, each ending with a worked explanation of why the right answer is right and where the wrong ones go astray.\n\nSwitch between the Classical view, which follows a textbook order through Imaging physics, and the Real-World view, which frames X-rays as tasks you would meet in practice. Adaptive quizzes notice what you miss in CT and steer you back to it. This is a undergraduate subject app for Imaging physics: lessons, practice and quizzes with full explanations, in the Classical and Real-World views.",
+  "tags": [
+    "imaging physics",
+    "imaging",
+    "physics",
+    "x-rays",
+    "ct",
+    "ultrasound",
+    "image quality",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Imaging Physics",
+    "Imaging Physics course",
+    "Imaging Physics study",
+    "Imaging Physics lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bme-imaging-physics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#26d835",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bme-imaging-physics.app",
+    "appleId": "6843534123"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bme-imaging-physics.app"
+  },
+  "developer": "EqualInformation"
+}

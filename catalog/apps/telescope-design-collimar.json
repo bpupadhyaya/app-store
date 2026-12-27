@@ -1,0 +1,47 @@
+{
+  "slug": "telescope-design-collimar",
+  "name": "Telescope Design: Collimar",
+  "subtitle": "Telescope Design study",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn optics alongside mirrors and lenses; adaptive questions in Telescope Design find your weak spots and revisit them.",
+  "longDescription": "Made for undergraduate-level students, this app covers optics, mirrors and lenses, mounts and detectors.\n\nLessons on optics and mirrors and lenses are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on mounts turns into something you can learn from.\n\nTwo ways to study mirrors and lenses: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to designing observing instruments if that is where you need it.",
+  "tags": [
+    "telescope design",
+    "astronomy and astrophysics",
+    "optics",
+    "mirrors and lenses",
+    "mounts",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Telescope Design course",
+    "Astronomy and Astrophysics Telescope Design",
+    "Telescope Design for beginners",
+    "Telescope Design revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ast-astronomical-instruments.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a4ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ast-astronomical-instruments.app",
+    "appleId": "6842852827"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ast-astronomical-instruments.app"
+  },
+  "developer": "EqualInformation"
+}

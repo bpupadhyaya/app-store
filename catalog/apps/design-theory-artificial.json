@@ -1,0 +1,47 @@
+{
+  "slug": "design-theory-artificial",
+  "name": "Design Theory: Artificial",
+  "subtitle": "Design Theory · Graduate",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A study companion for graduate-level students: theories of design, history, ethics, and quizzes that adapt to what you know.",
+  "longDescription": "Start with theories of design. Move on to history, then theories of design. Return to ethics once the basics feel steady. That is the rhythm of Design Theory, a practice app for graduate-level students.\n\nEvery quiz item on theories of design or history comes with an explanation, and the app notes which ideas you handle well. If design thinking and critique is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving history. Both views use the same adaptive engine, so your progress on theories of design counts either way.",
+  "tags": [
+    "design theory",
+    "art and design",
+    "theories of design",
+    "history",
+    "ethics",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Design Theory course",
+    "Art and Design Design Theory",
+    "Design Theory for beginners",
+    "Design Theory revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-agrad-grad-design-theory.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3083",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-agrad-grad-design-theory.app",
+    "appleId": "6843777472"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-agrad-grad-design-theory.app"
+  },
+  "developer": "EqualInformation"
+}

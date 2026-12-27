@@ -1,0 +1,47 @@
+{
+  "slug": "federated-learning-siloveil",
+  "name": "Federated Learning: Siloveil",
+  "subtitle": "Client-server training",
+  "categories": [
+    "education-teaching",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study training models without pooling data. Client-server training, privacy and more.",
+  "longDescription": "Study training models without pooling data.\n\nTopics include client-server training, privacy and aggregation, with heterogeneity as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in Federated learning. A slip on client-server training returns as targeted practice, and you can read a complete explanation for every Federated learning item in either the Classical or the Real-World view, including privacy.",
+  "tags": [
+    "federated learning",
+    "federated",
+    "learning",
+    "client-server training",
+    "privacy",
+    "aggregation",
+    "heterogeneity",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Federated Learning",
+    "Federated Learning course",
+    "Federated Learning study",
+    "Federated Learning lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ai-grad-federated-learning.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#306ece",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ai-grad-federated-learning.app",
+    "appleId": "6842828920"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ai-grad-federated-learning.app"
+  },
+  "developer": "EqualInformation"
+}

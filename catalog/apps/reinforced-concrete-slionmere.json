@@ -1,0 +1,46 @@
+{
+  "slug": "reinforced-concrete-slionmere",
+  "name": "Reinforced Concrete: Slionmere",
+  "subtitle": "Beams, slabs and columns",
+  "categories": [
+    "civil-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Design Reinforced concrete beams, slabs and columns using strength, serviceability and detailing.",
+  "longDescription": "Reinforced Concrete Design covers structures made of concrete and steel bars. You work with material behaviour, flexure, shear, axial loads in columns, development length, serviceability and deflection, and detailing.\n\nClassical view moves member by member. Real-World view might ask you to size and reinforce a beam for a given span.\n\nSteel areas and depth calculations produce errors, so quizzes drill equilibrium and strain. Remediation revisits assumptions, and explanations show every step.",
+  "tags": [
+    "reinforced concrete",
+    "structural engineering",
+    "civil engineering",
+    "beams",
+    "columns",
+    "shear",
+    "flexure",
+    "design",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Concrete Design",
+    "Concrete Structures",
+    "RC Design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-slionmere.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce6e30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.slionmere.app",
+    "appleId": "6846550805"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.slionmere.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "biosensors-sensoryte",
+  "name": "Biosensors: Sensoryte",
+  "subtitle": "Transducers and electrodes",
+  "categories": [
+    "biomedical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how biological signals are sensed. Transducers, electrodes and more.",
+  "longDescription": "Learn how biological signals are sensed.\n\nShort tasks build fluency in transducers and electrodes; longer scenarios combine signal conditioning with glucose sensing.\n\nPick Classical for the syllabus order of Biosensors or Real-World for applied scenarios involving transducers. Either way, quiz results on electrodes decide what the app serves next, and explanations show every step.",
+  "tags": [
+    "biosensors",
+    "transducers",
+    "electrodes",
+    "signal conditioning",
+    "glucose sensing",
+    "undergraduate course",
+    "adaptive learning",
+    "practice quizzes"
+  ],
+  "aliases": [
+    "Biosensors",
+    "Biosensors course",
+    "Biosensors study",
+    "Biosensors lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bme-biosensors.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#78ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bme-biosensors.app",
+    "appleId": "6843532892"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bme-biosensors.app"
+  },
+  "developer": "EqualInformation"
+}

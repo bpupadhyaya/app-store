@@ -1,0 +1,46 @@
+{
+  "slug": "software-security-frudcrest",
+  "name": "Software Security: Frudcrest",
+  "subtitle": "Secure code and defences",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Find and fix software vulnerabilities: memory errors, injection, authentication and secure design.",
+  "longDescription": "Software security teaches how programs are attacked and defended. Learners study buffer overflows, injection attacks, cross-site scripting, authentication and session handling, access control, cryptography use, threat modelling, secure coding, fuzzing and dependency and supply-chain risk.\n\nA typical scenario: you read a login handler's source and spot the SQL injection, then rewrite it with a parameterised query.\n\nLearners fix symptoms and miss the underlying trust boundary, for example validating input on the client only.",
+  "tags": [
+    "software security",
+    "secure coding",
+    "vulnerabilities",
+    "buffer overflow",
+    "sql injection",
+    "xss",
+    "threat modelling",
+    "cybersecurity",
+    "undergraduate"
+  ],
+  "aliases": [
+    "application security",
+    "secure software development",
+    "cybersecurity engineering"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-frudcrest.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3068ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.frudcrest.app",
+    "appleId": "6846548223"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.frudcrest.app"
+  },
+  "developer": "EqualInformation"
+}

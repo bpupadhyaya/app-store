@@ -1,0 +1,46 @@
+{
+  "slug": "water-chemistry-vionlark",
+  "name": "Water Chemistry: Vionlark",
+  "subtitle": "Water Chemistry",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise acid-base, alkalinity, solubility, redox and speciation in natural and treated waters.",
+  "longDescription": "Water chemistry applies equilibrium thinking to natural and engineered waters. Learners work with pH and alkalinity, carbonate systems, solubility and complexation, redox, hardness, dissolved oxygen and contaminant behaviour.\n\nClassical view keeps things in textbook order with clear unit boundaries; Real-World view turns the same ideas into working tasks, among them a lake sample where you use alkalinity and pH to predict buffering against acid input.\n\nPractice adjusts to you: questions get harder as you succeed and loop back when you miss, which helps with mistaking alkalinity for pH when predicting a response to added acid.",
+  "tags": [
+    "water chemistry",
+    "aquatic chemistry",
+    "alkalinity",
+    "ph",
+    "carbonate system",
+    "solubility",
+    "redox",
+    "water quality",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Aquatic Chemistry",
+    "Environmental Water Chemistry",
+    "Chemistry of Natural Waters"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vionlark.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9930ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vionlark.app",
+    "appleId": "6846552359"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vionlark.app"
+  },
+  "developer": "EqualInformation"
+}

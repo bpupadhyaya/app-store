@@ -1,0 +1,47 @@
+{
+  "slug": "structural-fire-eng-charline",
+  "name": "Structural Fire Eng: Charline",
+  "subtitle": "Structures in fire",
+  "categories": [
+    "civil-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Model fire exposure, heat transfer and structural response to design fire-resistant buildings.",
+  "longDescription": "Structural fire engineering predicts how buildings behave in fire. You study fire dynamics, design fires, heat transfer to members, material property loss, thermal expansion, fire resistance ratings and performance-based design.\n\nClassical view moves from fire to heat to structure. Real-World view might ask you to estimate whether a steel beam reaches critical temperature under a given fire.\n\nMixing gas and member temperatures is common. Adaptive quizzes detect it, link refreshers, and explain each calculation.",
+  "tags": [
+    "structural fire engineering",
+    "fire protection",
+    "fire dynamics",
+    "heat transfer",
+    "structural engineering",
+    "steel",
+    "concrete",
+    "performance-based design",
+    "graduate"
+  ],
+  "aliases": [
+    "Structural Fire Engineering",
+    "Fire Safety Engineering",
+    "Structural Fire Protection",
+    "Fire Resistance Design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bldg-grad-structural-fire.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce4a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bldg-grad-structural-fire.app",
+    "appleId": "6843570333"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bldg-grad-structural-fire.app"
+  },
+  "developer": "EqualInformation"
+}

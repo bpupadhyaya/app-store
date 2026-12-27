@@ -1,0 +1,49 @@
+{
+  "slug": "lab-quality-accredalab",
+  "name": "Lab Quality: Accredalab",
+  "subtitle": "Quality control charts",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Adaptive undergraduate-level study of laboratory quality management, covering quality control charts, accreditation and documentation.",
+  "longDescription": "A focused undergraduate-level study of laboratory quality management: quality control charts, accreditation and documentation. Read a Levey-Jennings chart.\n\nTwo ways in to laboratory quality management: a Classical view that follows the subject in its usual order, and a Real-World view built around practical problems in quality control charts. Adaptive quizzes track what you have mastered in laboratory quality management, then steer the next questions towards your weakest area, such as accreditation.\n\nThis laboratory quality management app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "laboratory quality management",
+    "lab quality",
+    "quality control charts",
+    "accreditation",
+    "documentation",
+    "course",
+    "study",
+    "quiz",
+    "lab quality course",
+    "lab quality practice",
+    "learn lab quality",
+    "study lab quality"
+  ],
+  "aliases": [
+    "Lab Quality",
+    "Laboratory quality management",
+    "documentation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bms-lab-management.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3fc92f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bms-lab-management.app",
+    "appleId": "6843761883"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bms-lab-management.app"
+  },
+  "developer": "EqualInformation"
+}

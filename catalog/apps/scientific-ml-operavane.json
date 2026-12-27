@@ -1,0 +1,46 @@
+{
+  "slug": "scientific-ml-operavane",
+  "name": "Scientific ML: Operavane",
+  "subtitle": "Physics-informed networks",
+  "categories": [
+    "law-policy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study machine learning for science and engineering. Physics-informed networks, surrogates and more.",
+  "longDescription": "Study machine learning for science and engineering.\n\nThe syllabus-style path runs from physics-informed networks through surrogates to operator learning, finishing with uncertainty.\n\nBoth views of scientific ml are adaptive. Do well on physics-informed networks and the app moves on; struggle with surrogates and it builds a short remedial path with worked explanations before you continue.",
+  "tags": [
+    "scientific ml",
+    "scientific",
+    "physics-informed networks",
+    "surrogates",
+    "operator learning",
+    "uncertainty",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Scientific ML",
+    "Scientific ML course",
+    "Scientific ML study",
+    "Scientific ML lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ai-grad-scientific-ml.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7c26d8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ai-grad-scientific-ml.app",
+    "appleId": "6842781802"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ai-grad-scientific-ml.app"
+  },
+  "developer": "EqualInformation"
+}

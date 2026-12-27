@@ -1,0 +1,47 @@
+{
+  "slug": "continual-learning-rehearsel",
+  "name": "Continual Learning: Rehearsel",
+  "subtitle": "Forgetting and replay",
+  "categories": [
+    "education-teaching",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study learning that does not forget. Forgetting, replay and more.",
+  "longDescription": "Study learning that does not forget.\n\nExpect questions on forgetting and replay early, then harder mixed problems that pull in regularisation and task streams.\n\nIn Classical view continual learning follows a standard teaching sequence; in Real-World view the same skills appear as practical jobs, starting where you are weakest, such as forgetting. Every answer on replay comes with a full explanation. A graduate introduction to continual learning that adapts to what you answer, with step-by-step explanations after every item.",
+  "tags": [
+    "continual learning",
+    "continual",
+    "learning",
+    "forgetting",
+    "replay",
+    "regularisation",
+    "task streams",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Continual Learning",
+    "Continual Learning course",
+    "Continual Learning study",
+    "Continual Learning lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ai-grad-continual-learning.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3060",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ai-grad-continual-learning.app",
+    "appleId": "6842828098"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ai-grad-continual-learning.app"
+  },
+  "developer": "EqualInformation"
+}

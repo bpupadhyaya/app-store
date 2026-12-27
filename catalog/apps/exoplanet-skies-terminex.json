@@ -1,0 +1,47 @@
+{
+  "slug": "exoplanet-skies-terminex",
+  "name": "Exoplanet Skies: Terminex",
+  "subtitle": "Exoplanet Skies · Graduate",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Transit and radial-velocity methods, planetary spectra and more: Exoplanet Skies adapts its questions to you and explains every answer.",
+  "longDescription": "This app gives graduate-level students a focused place to study transit and radial-velocity methods, planetary spectra and habitability signals.\n\nQuestions are matched to your level and adjusted after each answer on transit and radial-velocity methods. Detailed explanations walk through the reasoning behind every result, including the trickier points on transit and radial-velocity methods.\n\nUse Classical when you want the syllabus in order, with transit and radial-velocity methods early on. Use Real-World when you would rather meet planetary spectra inside practical problems.",
+  "tags": [
+    "exoplanet skies",
+    "astronomy and astrophysics",
+    "transit and radial-velocity",
+    "planetary spectra",
+    "habitability signals",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Exoplanet Skies course",
+    "Astronomy and Astrophysics Exoplanet Skies",
+    "Exoplanet Skies for beginners",
+    "Exoplanet Skies revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ast-grad-exoplanet-atmospheres.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce5a30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ast-grad-exoplanet-atmospheres.app",
+    "appleId": "6842851399"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ast-grad-exoplanet-atmospheres.app"
+  },
+  "developer": "EqualInformation"
+}

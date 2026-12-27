@@ -1,0 +1,48 @@
+{
+  "slug": "adv-fire-safety-tenable",
+  "name": "Adv Fire Safety: Tenable",
+  "subtitle": "Engineering fire-safe design",
+  "categories": [
+    "civil-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Practise performance-based design, fire models, egress and structural fire safety analysis.",
+  "longDescription": "Advanced fire safety applies engineering to building design. Learners meet performance-based design, design fires, zone and field models, smoke control, egress modelling, detection and suppression, structural fire resistance and risk analysis.\n\nClassical view builds the analysis methods in order. Real-World view gives tasks like checking evacuation time for an atrium.\n\nChoosing a design fire and justifying assumptions is where analyses go astray; quizzes probe this and link a lesson. Explanations show how each assumption changes the result.",
+  "tags": [
+    "fire safety engineering",
+    "performance-based design",
+    "fire modeling",
+    "smoke control",
+    "egress",
+    "fire suppression",
+    "structural fire",
+    "risk analysis",
+    "building design",
+    "graduate"
+  ],
+  "aliases": [
+    "performance-based fire design",
+    "advanced fire protection",
+    "fire safety engineering",
+    "building fire safety"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bldg-grad-performance-fire.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3090",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bldg-grad-performance-fire.app",
+    "appleId": "6843570097"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bldg-grad-performance-fire.app"
+  },
+  "developer": "EqualInformation"
+}

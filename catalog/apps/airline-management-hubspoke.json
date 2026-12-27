@@ -1,0 +1,48 @@
+{
+  "slug": "airline-management-hubspoke",
+  "name": "Airline Management: Hubspoke",
+  "subtitle": "Airline Management study",
+  "categories": [
+    "aerospace-engineering",
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A study companion for undergraduate-level students: route planning, fleets, revenue, and quizzes that adapt to what you know.",
+  "longDescription": "Start with route planning. Move on to fleets, then scheduling and crew. Return to revenue once the basics feel steady. That is the rhythm of Airline Management, a practice app for undergraduate-level students.\n\nEvery quiz item on route planning or fleets comes with an explanation, and the app notes which ideas you handle well. If alliances is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving fleets. Both views use the same adaptive engine, so your progress on scheduling and crew counts either way.",
+  "tags": [
+    "airline management",
+    "aviation and maritime studies",
+    "route planning",
+    "fleets",
+    "revenue",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Airline Management course",
+    "Aviation and Maritime Studies Airline Management",
+    "Airline Management for beginners",
+    "Airline Management revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-avia-airline-management.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30a4ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-avia-airline-management.app",
+    "appleId": "6843756009"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-avia-airline-management.app"
+  },
+  "developer": "EqualInformation"
+}

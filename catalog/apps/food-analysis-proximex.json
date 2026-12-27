@@ -1,0 +1,47 @@
+{
+  "slug": "food-analysis-proximex",
+  "name": "Food Analysis: Proximex",
+  "subtitle": "Proximate analysis",
+  "categories": [
+    "agriculture-food",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how food is analysed. Proximate analysis, chromatography and more.",
+  "longDescription": "Learn how food is analysed.\n\nThe syllabus-style path runs from proximate analysis through chromatography to sampling, finishing with quality control.\n\nBoth views of food analysis are adaptive. Do well on proximate analysis and the app moves on; struggle with chromatography and it builds a short remedial path with worked explanations before you continue.",
+  "tags": [
+    "food analysis",
+    "food",
+    "analysis",
+    "proximate analysis",
+    "chromatography",
+    "sampling",
+    "quality control",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Food Analysis",
+    "Food Analysis course",
+    "Food Analysis study",
+    "Food Analysis lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-agr-food-analysis.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#39d826",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-agr-food-analysis.app",
+    "appleId": "6842781886"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-agr-food-analysis.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "4d-construction-clashless",
+  "name": "4D Construction: Clashless",
+  "subtitle": "Model, schedule, clash-check",
+  "categories": [
+    "civil-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Link 3D building models to schedules and quantities, detect clashes, sequence work and plan site logistics in a virtual build.",
+  "longDescription": "4D Construction links models with time. You study BIM, clash detection, schedule linking, quantity take-off, sequencing, and site logistics.\n\nClassical view follows modelling then scheduling. Real-World view might ask you to resolve a duct and beam clash.\n\nSequence logic errors are common, so quizzes test dependencies. Remediation revisits it, and explanations step through.",
+  "tags": [
+    "bim",
+    "4d construction",
+    "construction scheduling",
+    "clash detection",
+    "virtual design",
+    "quantity takeoff",
+    "building",
+    "engineering",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Virtual Design and Construction",
+    "BIM",
+    "Construction Simulation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bldg-virtual-construction.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8430ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bldg-virtual-construction.app",
+    "appleId": "6843570459"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bldg-virtual-construction.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "internal-audit-auditrove",
+  "name": "Internal Audit: Auditrove",
+  "subtitle": "Internal Audit quizzes",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn internal audit: risk assessment, audit planning and control testing.",
+  "longDescription": "Learn internal audit: risk assessment, audit planning and control testing. You plan an engagement.\n\nRisk assessment comes first, followed by audit planning and control testing. Classical Internal Audit lessons keep a textbook order; Real-World cases reuse the ideas in realistic settings.\n\nThe adaptive engine tracks which internal audit ideas are secure, repeats the shaky ones and explains each answer thoroughly. Internal Audit is pitched at the undergraduate level. This Internal Audit app is an independent study aid and is not affiliated with any licensing or accrediting body.",
+  "tags": [
+    "internal audit",
+    "accounting",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "risk assessment",
+    "audit planning",
+    "control testing",
+    "internal audit quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Internal Audit",
+    "Internal Audit course",
+    "Internal Audit study app",
+    "Accounting Internal Audit"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-acc-internal-audit-governance.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#be472c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-acc-internal-audit-governance.app",
+    "appleId": "6843091581"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-acc-internal-audit-governance.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "mba-economics-boardnomics",
+  "name": "MBA Economics: Boardnomics",
+  "subtitle": "MBA Economics · Graduate",
+  "categories": [
+    "economics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn marginal analysis alongside competition; adaptive questions in MBA Economics find your weak spots and revisit them.",
+  "longDescription": "Made for graduate-level students, this app covers marginal analysis, competition, game theory for managers and macro environment.\n\nLessons on marginal analysis and competition are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on game theory for managers turns into something you can learn from.\n\nTwo ways to study competition: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to marginal analysis if that is where you need it.",
+  "tags": [
+    "mba economics",
+    "business",
+    "marginal analysis",
+    "competition",
+    "game theory for",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "MBA Economics course",
+    "Business MBA Economics",
+    "MBA Economics for beginners",
+    "MBA Economics revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bizc-grad-economics-for-managers.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce307b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bizc-grad-economics-for-managers.app",
+    "appleId": "6843758274"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bizc-grad-economics-for-managers.app"
+  },
+  "developer": "EqualInformation"
+}

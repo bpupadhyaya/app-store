@@ -1,0 +1,47 @@
+{
+  "slug": "rotorcraft-dynamics-bladeflap",
+  "name": "Rotorcraft Dynamics: Bladeflap",
+  "subtitle": "Blade flapping and inflow",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study the motion and loads of rotors. Blade flapping, inflow and more.",
+  "longDescription": "Study the motion and loads of rotors.\n\nEach unit starts from a concrete problem about blade flapping, then widens to inflow, stability and vibration.\n\nClassical view gives a structured path through rotorcraft dynamics. Real-World view poses realistic problems, weakest topics first, perhaps blade flapping before inflow. Quizzes and explanations adjust to what you already know about rotorcraft dynamics.",
+  "tags": [
+    "rotorcraft dynamics",
+    "rotorcraft",
+    "dynamics",
+    "blade flapping",
+    "inflow",
+    "stability",
+    "vibration",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Rotorcraft Dynamics",
+    "Rotorcraft Dynamics course",
+    "Rotorcraft Dynamics study",
+    "Rotorcraft Dynamics lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-avia-grad-rotorcraft-dynamics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#26d8c8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-avia-grad-rotorcraft-dynamics.app",
+    "appleId": "6843756677"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-avia-grad-rotorcraft-dynamics.app"
+  },
+  "developer": "EqualInformation"
+}

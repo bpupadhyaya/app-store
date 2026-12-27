@@ -1,0 +1,46 @@
+{
+  "slug": "dl-theory-landscapra",
+  "name": "DL Theory: Landscapra",
+  "subtitle": "Generalisation",
+  "categories": [
+    "law-policy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study why deep networks work. Generalisation, optimisation and more.",
+  "longDescription": "Study why deep networks work.\n\nTopics include generalisation, optimisation and overparameterisation, with representations as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in dl theory. A slip on generalisation returns as targeted practice, and you can read a complete explanation for every dl theory item in either the Classical or the Real-World view, including optimisation.",
+  "tags": [
+    "dl theory",
+    "theory",
+    "generalisation",
+    "optimisation",
+    "overparameterisation",
+    "representations",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "DL Theory",
+    "DL Theory course",
+    "DL Theory study",
+    "DL Theory lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ai-grad-deep-learning-theory.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5c30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ai-grad-deep-learning-theory.app",
+    "appleId": "6842827619"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ai-grad-deep-learning-theory.app"
+  },
+  "developer": "EqualInformation"
+}

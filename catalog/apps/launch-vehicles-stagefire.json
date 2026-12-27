@@ -1,0 +1,47 @@
+{
+  "slug": "launch-vehicles-stagefire",
+  "name": "Launch Vehicles: Stagefire",
+  "subtitle": "Stages and propellants",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how rockets reach orbit. Stages, propellants and more.",
+  "longDescription": "Learn how rockets reach orbit.\n\nShort tasks build fluency in stages and propellants; longer scenarios combine staging with payload fairing.\n\nPick Classical for the syllabus order of launch Vehicles or Real-World for applied scenarios involving stages. Either way, quiz results on propellants decide what the app serves next, and explanations show every step.",
+  "tags": [
+    "launch vehicles",
+    "launch",
+    "vehicles",
+    "stages",
+    "propellants",
+    "staging",
+    "payload fairing",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Launch Vehicles",
+    "Launch Vehicles course",
+    "Launch Vehicles study",
+    "Launch Vehicles lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-avia-launch-vehicle-design.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3044",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-avia-launch-vehicle-design.app",
+    "appleId": "6843757101"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-avia-launch-vehicle-design.app"
+  },
+  "developer": "EqualInformation"
+}

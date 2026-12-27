@@ -1,0 +1,46 @@
+{
+  "slug": "rotorcraft-swashplane",
+  "name": "Rotorcraft: Swashplane",
+  "subtitle": "Helicopter lift",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study helicopters and other rotary-wing aircraft. Helicopter lift, rotor blades and more.",
+  "longDescription": "Study helicopters and other rotary-wing aircraft.\n\nShort tasks build fluency in helicopter lift and rotor blades; longer scenarios combine controls with autorotation.\n\nPick Classical for the syllabus order of rotorcraft or Real-World for applied scenarios involving helicopter lift. Either way, quiz results on rotor blades decide what the app serves next, and explanations show every step.",
+  "tags": [
+    "rotorcraft",
+    "helicopter lift",
+    "rotor blades",
+    "controls",
+    "autorotation",
+    "undergraduate course",
+    "adaptive learning",
+    "practice quizzes"
+  ],
+  "aliases": [
+    "Rotorcraft",
+    "Rotorcraft course",
+    "Rotorcraft study",
+    "Rotorcraft lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-avia-rotorcraft-fundamentals.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b930ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-avia-rotorcraft-fundamentals.app",
+    "appleId": "6843757512"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-avia-rotorcraft-fundamentals.app"
+  },
+  "developer": "EqualInformation"
+}

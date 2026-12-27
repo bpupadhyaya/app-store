@@ -1,0 +1,48 @@
+{
+  "slug": "trigonometry-leamdell",
+  "name": "Trigonometry: Leamdell",
+  "subtitle": "Angles, triangles and waves",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise right-triangle ratios, unit circle values, identities, equations and graphs of sine and cosine.",
+  "longDescription": "Trigonometry links angles to lengths and periodic motion. You work with sine, cosine and tangent, radians, the unit circle, the laws of sines and cosines, identities, inverse functions, equations and wave graphs.\n\nClassical view runs from right triangles to identities and graphs in order. Real-World view might give a surveying task, such as finding a tower's height from two angle readings at different distances.\n\nDegrees versus radians and choosing the right identity are frequent traps. Adaptive quizzes notice them, link short drills, and explain each step of every solution.",
+  "tags": [
+    "trigonometry",
+    "sine",
+    "cosine",
+    "unit circle",
+    "radians",
+    "trigonometric identities",
+    "law of sines",
+    "law of cosines",
+    "precalculus",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Trigonometry",
+    "Trig",
+    "Precalculus Trigonometry",
+    "Plane Trigonometry"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-leamdell.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce4930",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.leamdell.app",
+    "appleId": "6846560102"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.leamdell.app"
+  },
+  "developer": "EqualInformation"
+}

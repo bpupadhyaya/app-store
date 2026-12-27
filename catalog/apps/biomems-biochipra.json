@@ -1,0 +1,46 @@
+{
+  "slug": "biomems-biochipra",
+  "name": "BioMEMS: Biochipra",
+  "subtitle": "Microfabrication",
+  "categories": [
+    "biomedical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study tiny devices for biology. Microfabrication, microfluidics and more.",
+  "longDescription": "Study tiny devices for biology.\n\nShort tasks build fluency in microfabrication and microfluidics; longer scenarios combine sensors with actuators.\n\nPick Classical for the syllabus order of biomems or Real-World for applied scenarios involving microfabrication. Either way, quiz results on microfluidics decide what the app serves next, and explanations show every step. A graduate introduction to biomems that adapts to what you answer, with step-by-step explanations after every item.",
+  "tags": [
+    "biomems",
+    "microfabrication",
+    "microfluidics",
+    "sensors",
+    "actuators",
+    "graduate course",
+    "adaptive learning",
+    "practice quizzes"
+  ],
+  "aliases": [
+    "BioMEMS",
+    "BioMEMS course",
+    "BioMEMS study",
+    "BioMEMS lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bme-grad-biomems.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce51",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bme-grad-biomems.app",
+    "appleId": "6843533335"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bme-grad-biomems.app"
+  },
+  "developer": "EqualInformation"
+}

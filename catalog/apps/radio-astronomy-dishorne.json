@@ -1,0 +1,47 @@
+{
+  "slug": "radio-astronomy-dishorne",
+  "name": "Radio Astronomy: Dishorne",
+  "subtitle": "Radio Astronomy study",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn radio telescopes alongside emission mechanisms; adaptive questions in Radio Astronomy find your weak spots and revisit them.",
+  "longDescription": "Made for undergraduate-level students, this app covers radio telescopes, emission mechanisms, pulsars and masers.\n\nLessons on radio telescopes and emission mechanisms are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on pulsars turns into something you can learn from.\n\nTwo ways to study emission mechanisms: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to hydrogen line if that is where you need it.",
+  "tags": [
+    "radio astronomy",
+    "astronomy and astrophysics",
+    "radio telescopes",
+    "emission mechanisms",
+    "pulsars",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Radio Astronomy course",
+    "Astronomy and Astrophysics Radio Astronomy",
+    "Radio Astronomy for beginners",
+    "Radio Astronomy revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ast-radio-astronomy.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#41ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ast-radio-astronomy.app",
+    "appleId": "6842852350"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ast-radio-astronomy.app"
+  },
+  "developer": "EqualInformation"
+}

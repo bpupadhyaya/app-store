@@ -1,0 +1,47 @@
+{
+  "slug": "building-electrics-panelboard",
+  "name": "Building Electrics: Panelboard",
+  "subtitle": "Power inside buildings",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how electricity is distributed, protected and used in buildings. Topics include loads, panels, circuit breakers, wire sizing, grounding, lighting.",
+  "longDescription": "Learn how electricity is distributed, protected and used in buildings. Topics include loads, panels, circuit breakers, wire sizing, grounding, lighting, conduits, voltage drop and electrical codes.\n\nClassical view takes electrical basics first, then distribution and protection. Real-World view poses applied problems: for example, you size a feeder for a small office from its list of loads and check voltage drop.\n\nAdaptive quizzes notice where you slip, such as mixing continuous and noncontinuous loads, and forgetting derating when sizing wire, and link straight to short remediation before moving on.",
+  "tags": [
+    "building electrical",
+    "electrical systems",
+    "circuit breakers",
+    "wire sizing",
+    "grounding",
+    "lighting",
+    "load calculation",
+    "construction",
+    "undergraduate"
+  ],
+  "aliases": [
+    "electrical systems in buildings",
+    "building electrical systems",
+    "building services electrical",
+    "electrical design for buildings"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bldg-building-electrical.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3065",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bldg-building-electrical.app",
+    "appleId": "6843569939"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bldg-building-electrical.app"
+  },
+  "developer": "EqualInformation"
+}

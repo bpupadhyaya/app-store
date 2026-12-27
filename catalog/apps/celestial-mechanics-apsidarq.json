@@ -1,0 +1,47 @@
+{
+  "slug": "celestial-mechanics-apsidarq",
+  "name": "Celestial Mechanics: Apsidarq",
+  "subtitle": "Celestial Mechanics study",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A study companion for undergraduate-level students: Kepler's laws, orbits, perturbations, and quizzes that adapt to what you know.",
+  "longDescription": "Start with Kepler's laws. Move on to orbits, then resonances. Return to perturbations once the basics feel steady. That is the rhythm of Celestial Mechanics, a practice app for undergraduate-level students.\n\nEvery quiz item on Kepler's laws or orbits comes with an explanation, and the app notes which ideas you handle well. If three-body problems is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving orbits. Both views use the same adaptive engine, so your progress on resonances counts either way.",
+  "tags": [
+    "celestial mechanics",
+    "astronomy and astrophysics",
+    "kepler's laws",
+    "orbits",
+    "perturbations",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Celestial Mechanics course",
+    "Astronomy and Astrophysics Celestial Mechanics",
+    "Celestial Mechanics for beginners",
+    "Celestial Mechanics revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ast-celestial-mechanics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3076ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ast-celestial-mechanics.app",
+    "appleId": "6842852119"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ast-celestial-mechanics.app"
+  },
+  "developer": "EqualInformation"
+}

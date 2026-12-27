@@ -1,0 +1,47 @@
+{
+  "slug": "symbolic-logic-pirford",
+  "name": "Symbolic Logic: Pirford",
+  "subtitle": "Formal logic with symbols",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise formal logic: translating arguments into symbols, truth tables, natural deduction proofs and quantifiers.",
+  "longDescription": "Symbolic logic expresses reasoning exactly. Learners work with propositional connectives, truth tables, validity, natural deduction, quantifiers, predicate logic, translation from English, and ideas such as soundness and completeness.\n\nClassical view builds the systems in order, from propositional connectives to predicate logic with quantifiers. Real-World view presents arguments from a contract clause or a software specification for you to formalise and test.\n\nAdaptive quizzes catch translation errors, such as misreading conditionals, and misapplied inference rules, then link review. Explanations show each proof line with its justification.",
+  "tags": [
+    "symbolic logic",
+    "propositional logic",
+    "predicate logic",
+    "truth tables",
+    "natural deduction",
+    "validity",
+    "proofs",
+    "quantifiers",
+    "philosophy",
+    "undergraduate"
+  ],
+  "aliases": [
+    "formal logic",
+    "mathematical logic intro",
+    "logic and proofs"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pirford.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4fce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pirford.app",
+    "appleId": "6846552870"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pirford.app"
+  },
+  "developer": "EqualInformation"
+}

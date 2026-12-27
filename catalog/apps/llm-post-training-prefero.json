@@ -1,0 +1,46 @@
+{
+  "slug": "llm-post-training-prefero",
+  "name": "LLM Post-Training: Prefero",
+  "subtitle": "Supervised tuning",
+  "categories": [
+    "law-policy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how language models are tuned after pretraining. Supervised tuning, preference learning and more.",
+  "longDescription": "Study how language models are tuned after pretraining.\n\nShort tasks build fluency in supervised tuning and preference learning; longer scenarios combine reward models with safety.\n\nPick Classical for the syllabus order of llm post-training or Real-World for applied scenarios involving supervised tuning. Either way, quiz results on preference learning decide what the app serves next, and explanations show every step.",
+  "tags": [
+    "llm post-training",
+    "post-training",
+    "supervised tuning",
+    "preference learning",
+    "reward models",
+    "safety",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "LLM Post-Training",
+    "LLM Post-Training course",
+    "LLM Post-Training study",
+    "LLM Post-Training lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ai-grad-llm-post-training.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce83",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ai-grad-llm-post-training.app",
+    "appleId": "6842781166"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ai-grad-llm-post-training.app"
+  },
+  "developer": "EqualInformation"
+}

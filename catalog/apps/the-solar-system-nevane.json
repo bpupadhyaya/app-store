@@ -1,0 +1,46 @@
+{
+  "slug": "the-solar-system-nevane",
+  "name": "The Solar System: Nevane",
+  "subtitle": "Solar System Science",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise orbits, planetary interiors, atmospheres, moons, small bodies and formation of the Sun's family.",
+  "longDescription": "The solar system course surveys the Sun, planets, moons and small bodies as one physical system. Learners study Kepler's laws, planetary formation, interiors and atmospheres, impact cratering, asteroids, comets and the search for habitable worlds.\n\nTwo ways in: Classical lays topics out in the order a lecture sequence would, while Real-World drops you into situations like a mission-planning task choosing which moon to visit given its surface and orbital data.\n\nAdaptive quizzes notice patterns in your slips, particularly memorising planet facts without connecting them to orbital mechanics and formation, and route you to short linked remediation before moving on.",
+  "tags": [
+    "solar system",
+    "planets",
+    "orbits",
+    "kepler's laws",
+    "moons",
+    "asteroids",
+    "comets",
+    "planetary science",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Planetary Science",
+    "Astronomy of the Solar System",
+    "Introduction to Planetary Astronomy"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nevane.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3bce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nevane.app",
+    "appleId": "6846561637"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nevane.app"
+  },
+  "developer": "EqualInformation"
+}

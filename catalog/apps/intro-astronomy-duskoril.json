@@ -1,0 +1,49 @@
+{
+  "slug": "intro-astronomy-duskoril",
+  "name": "Intro Astronomy: Duskoril",
+  "subtitle": "Intro Astronomy study",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Stars, planets and more: Intro Astronomy adapts its questions to you and explains every answer.",
+  "longDescription": "This app gives undergraduate-level students a focused place to study stars, planets and galaxies.\n\nQuestions are matched to your level and adjusted after each answer on stars. Detailed explanations walk through the reasoning behind every result, including the trickier points on light.\n\nUse Classical when you want the syllabus in order, with stars early on. Use Real-World when you would rather meet telescopes inside practical problems.",
+  "tags": [
+    "intro astronomy",
+    "astronomy and astrophysics",
+    "introduction to astronomy",
+    "stars",
+    "planets",
+    "galaxies",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Introduction To Astronomy",
+    "Introduction to Astronomy course",
+    "Astronomy and Astrophysics Intro Astronomy",
+    "Introduction to Astronomy for beginners",
+    "Introduction to Astronomy revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ast-intro-astronomy.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7530ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ast-intro-astronomy.app",
+    "appleId": "6842851428"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ast-intro-astronomy.app"
+  },
+  "developer": "EqualInformation"
+}

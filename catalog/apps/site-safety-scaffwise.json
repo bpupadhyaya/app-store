@@ -1,0 +1,47 @@
+{
+  "slug": "site-safety-scaffwise",
+  "name": "Site Safety: Scaffwise",
+  "subtitle": "Keeping a jobsite safe",
+  "categories": [
+    "civil-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Control hazards on building sites: scaffolds, lifting, excavations, electricity and emergency plans.",
+  "longDescription": "Site safety applies hazard control on active construction sites. You cover site inspections, scaffolding, cranes and lifting, excavation support, electrical safety, falls, fire prevention, signage and emergency planning.\n\nClassical view follows hazard types. Real-World view might ask you to walk a described site and rank hazards by severity.\n\nLearners forget the order of controls.",
+  "tags": [
+    "site safety",
+    "construction safety",
+    "hazard control",
+    "scaffolding",
+    "fall protection",
+    "building construction",
+    "risk assessment",
+    "fire safety",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Site Safety",
+    "Construction Site Safety",
+    "Jobsite Safety",
+    "Building Site Safety"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bldg-site-safety.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30ba",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bldg-site-safety.app",
+    "appleId": "6843570312"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bldg-site-safety.app"
+  },
+  "developer": "EqualInformation"
+}

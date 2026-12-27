@@ -1,0 +1,46 @@
+{
+  "slug": "self-supervised-ml-pretexa",
+  "name": "Self-Supervised ML: Pretexa",
+  "subtitle": "Contrastive learning",
+  "categories": [
+    "law-policy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study learning without labels. Contrastive learning, masked models and more.",
+  "longDescription": "Study learning without labels.\n\nEach unit starts from a concrete problem about contrastive learning, then widens to masked models, representations and transfer.\n\nClassical view gives a structured path through self-supervised ml. Real-World view poses realistic problems, weakest topics first, perhaps contrastive learning before masked models. Quizzes and explanations adjust to what you already know about self-supervised ml. This is a graduate subject app for self-supervised ml: lessons, practice and quizzes with full explanations, in the Classical and Real-World views.",
+  "tags": [
+    "self-supervised ml",
+    "self-supervised",
+    "contrastive learning",
+    "masked models",
+    "representations",
+    "transfer",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Self-Supervised ML",
+    "Self-Supervised ML course",
+    "Self-Supervised ML study",
+    "Self-Supervised ML lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ai-grad-self-supervised-learning.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d88b26",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ai-grad-self-supervised-learning.app",
+    "appleId": "6842827955"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ai-grad-self-supervised-learning.app"
+  },
+  "developer": "EqualInformation"
+}

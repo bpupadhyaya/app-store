@@ -1,0 +1,47 @@
+{
+  "slug": "grav-lensing-causticon",
+  "name": "Grav Lensing: Causticon",
+  "subtitle": "Grav Lensing · Graduate",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn deflection of light alongside Einstein rings; adaptive questions in Grav Lensing find your weak spots and revisit them.",
+  "longDescription": "Made for graduate-level students, this app covers deflection of light, Einstein rings, dark matter mapping and microlensing.\n\nLessons on deflection of light and Einstein rings are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on dark matter mapping turns into something you can learn from.\n\nTwo ways to study Einstein rings: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to deflection of light if that is where you need it.",
+  "tags": [
+    "grav lensing",
+    "astronomy and astrophysics",
+    "deflection of light",
+    "einstein rings",
+    "dark matter mapping",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Grav Lensing course",
+    "Astronomy and Astrophysics Grav Lensing",
+    "Grav Lensing for beginners",
+    "Grav Lensing revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ast-grad-gravitational-lensing.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30bfce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ast-grad-gravitational-lensing.app",
+    "appleId": "6842853114"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ast-grad-gravitational-lensing.app"
+  },
+  "developer": "EqualInformation"
+}

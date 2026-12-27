@@ -1,0 +1,49 @@
+{
+  "slug": "archaeometry-isotrara",
+  "name": "Archaeometry: Isotrara",
+  "subtitle": "Radiocarbon dating",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A undergraduate-level course on Archaeometry: radiocarbon dating, materials analysis and provenance, with adaptive quizzes.",
+  "longDescription": "This app teaches Archaeometry at undergraduate-level depth. Topics in Archaeometry include radiocarbon dating, materials analysis and provenance. Calibrate a date.\n\nStudy Archaeometry in its conventional order in the Classical view, or take on realistic tasks around materials analysis in the Real-World view. Quizzes adjust to your level in Archaeometry, and each explanation walks through the reasoning rather than just the result.\n\nThis Archaeometry app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "archaeometry",
+    "radiocarbon dating",
+    "materials analysis",
+    "provenance",
+    "course",
+    "study",
+    "quiz",
+    "archaeometry course",
+    "archaeometry practice",
+    "learn archaeometry",
+    "study archaeometry",
+    "archaeometry quiz"
+  ],
+  "aliases": [
+    "Archaeometry",
+    "materials analysis",
+    "provenance"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ant-archaeological-science.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#bb6c2b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ant-archaeological-science.app",
+    "appleId": "6843534710"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ant-archaeological-science.app"
+  },
+  "developer": "EqualInformation"
+}

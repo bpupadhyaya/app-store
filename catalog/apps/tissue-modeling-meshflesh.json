@@ -1,0 +1,47 @@
+{
+  "slug": "tissue-modeling-meshflesh",
+  "name": "Tissue Modeling: Meshflesh",
+  "subtitle": "Continuum models",
+  "categories": [
+    "biomedical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to model living tissue. Continuum models, remodelling and more.",
+  "longDescription": "Learn to model living tissue.\n\nExpect questions on continuum models and remodelling early, then harder mixed problems that pull in finite elements and calibration.\n\nIn Classical view tissue modeling follows a standard teaching sequence; in Real-World view the same skills appear as practical jobs, starting where you are weakest, such as continuum models. Every answer on remodelling comes with a full explanation.",
+  "tags": [
+    "tissue modeling",
+    "tissue",
+    "modeling",
+    "continuum models",
+    "remodelling",
+    "finite elements",
+    "calibration",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Tissue Modeling",
+    "Tissue Modeling course",
+    "Tissue Modeling study",
+    "Tissue Modeling lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bme-grad-tissue-modeling.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30c7",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bme-grad-tissue-modeling.app",
+    "appleId": "6843533990"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bme-grad-tissue-modeling.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "radiative-astro-lumivast",
+  "name": "Radiative Astro: Lumivast",
+  "subtitle": "Radiative Astro study",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Emission and absorption, blackbody radiation and more: Radiative Astro adapts its questions to you and explains every answer.",
+  "longDescription": "This app gives undergraduate-level students a focused place to study emission and absorption, blackbody radiation and synchrotron.\n\nQuestions are matched to your level and adjusted after each answer on emission and absorption. Detailed explanations walk through the reasoning behind every result, including the trickier points on Compton scattering.\n\nUse Classical when you want the syllabus in order, with emission and absorption early on. Use Real-World when you would rather meet emission and absorption inside practical problems.",
+  "tags": [
+    "radiative astro",
+    "astronomy and astrophysics",
+    "radiative astronomy",
+    "emission and absorption",
+    "blackbody radiation",
+    "synchrotron",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Radiative Astronomy",
+    "Radiative astronomy course",
+    "Astronomy and Astrophysics Radiative Astro",
+    "Radiative astronomy for beginners",
+    "Radiative astronomy revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ast-radiative-processes-astro.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce6e30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ast-radiative-processes-astro.app",
+    "appleId": "6842853352"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ast-radiative-processes-astro.app"
+  },
+  "developer": "EqualInformation"
+}

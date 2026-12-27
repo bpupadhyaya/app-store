@@ -1,0 +1,47 @@
+{
+  "slug": "zooarchaeology-gleadvane",
+  "name": "Zooarchaeology: Gleadvane",
+  "subtitle": "Animal bones and the past",
+  "categories": [
+    "social-sciences",
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Identify bones, estimate age and sex, read butchery marks, interpret domestication and diet, and quantify faunal assemblages.",
+  "longDescription": "Zooarchaeology studies animal remains from archaeological sites to reconstruct human life. You practise skeletal element identification, taxonomic assignment, ageing from tooth wear and bone fusion, butchery and cut marks, taphonomy, domestication signals, seasonality, and counting methods like NISP and MNI.\n\nClassical view builds from anatomy and recovery methods to interpretation, in textbook order. Real-World view gives site problems, such as deciding from a mixed bone assemblage whether a settlement kept herds or hunted wild game.\n\nQuizzes target frequent traps such as confusing fragmentation with abundance or ignoring preservation bias. Remediation returns you to the method behind the error, and explanations show how each count or measurement is justified.",
+  "tags": [
+    "zooarchaeology",
+    "faunal analysis",
+    "archaeology",
+    "animal bones",
+    "taphonomy",
+    "domestication",
+    "osteology",
+    "mni nisp",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Archaeozoology",
+    "Faunal Archaeology",
+    "Animal Bone Analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gleadvane.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce4a30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gleadvane.app",
+    "appleId": "6846568259"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gleadvane.app"
+  },
+  "developer": "EqualInformation"
+}
