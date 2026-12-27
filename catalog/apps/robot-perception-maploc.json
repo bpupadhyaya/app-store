@@ -1,0 +1,67 @@
+{
+  "slug": "robot-perception-maploc",
+  "name": "Robot Perception: Maploc",
+  "subtitle": "Robot Perception, SLAM, maps",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "localization",
+    "mapping",
+    "self-driving",
+    "lidar",
+    "computer-vision",
+    "kalman-filter",
+    "odometry",
+    "point-cloud",
+    "autonomy"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Graduate robot perception with adaptive quizzes, build-first jobs and five interactive 3D labs, from camera geometry to SLAM and bird's-eye-view fusion.",
+  "longDescription": "Robot Perception: Maploc is an adaptive graduate course in how robots and self-driving vehicles see, localize and map their world.\n\nTwo ways to study the same course, with one shared record of what you know:\n- Classical: 29 topics in 7 units, in syllabus order. Typeset lessons, key equations, worked examples, adaptive quizzes you size yourself (5, 10, 20 or all), and a full explanation after every answer, including why each wrong option is wrong.\n- Real-World: 31 jobs written the way a robotics team would hand them over, each with a brief, a deliverable and a build checklist. The queue puts the jobs where you are weakest first, on purpose, so each job strengthens you.\n\nFive interactive 3D labs, each with its model and sources: pinhole camera and lens distortion, scan matching (ICP), EKF-SLAM uncertainty ellipsoids with a live consistency chart, pose-graph loop closure, and a log-odds occupancy grid painted by a GPU shader.\n\nWhat you cover: camera geometry and calibration, features and multi-view geometry, PnP and RANSAC, Bayesian estimation and Kalman filtering, nonlinear least squares, point-cloud registration, factor graphs, visual-inertial fusion, occupancy mapping, uncertainty, EKF-SLAM, 3-D detection from lidar, bird's-eye-view perception and sensor fusion.\n\nBuilt to teach: a mastery estimate per topic, spaced review of what you missed, the next topic suggested with a reason, a course map with prerequisites, and every source opens inside the app. Text size runs from 50% to 300%, in portrait and landscape.\n\nFree: topics 1 to 15, the jobs that use them, and two labs. The free part is supported by short study-break ads after a finished quiz round, also for subscribers; the paid part carries none. Maploc Plus Classical Monthly (3.99 USD) unlocks topics 16 to 29 and three advanced labs; Maploc Plus Real-World Monthly (4.99 USD) unlocks the jobs behind them. Without a plan you can open the paid part for one calendar month by choosing to watch 8 rewarded videos. Each plan renews monthly and you can cancel any time in your store account settings.\n\nEducational use only. Not a safety case, certification or professional engineering advice.",
+  "whatsNew": "First release.",
+  "price": "Free",
+  "monetization": "Free with ads, optional monthly ad-free",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ai-grad-robot-perception.html",
+  "supportUrl": "https://equalinformation.com/app-support-course-ai-grad-robot-perception.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "version": "1.0.0",
+  "icon": "assets/apps/robot-perception-maploc/icon-512.webp",
+  "hero": "assets/apps/robot-perception-maploc/hero.webp",
+  "screenshots": [
+    {
+      "src": "assets/apps/robot-perception-maploc/shot-1.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/robot-perception-maploc/shot-2.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/robot-perception-maploc/shot-3.webp",
+      "device": "phone",
+      "caption": ""
+    },
+    {
+      "src": "assets/apps/robot-perception-maploc/shot-4.webp",
+      "device": "phone",
+      "caption": ""
+    }
+  ],
+  "ios": {
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/robot-perception-maploc/id6842781350",
+    "bundleId": "com.equalinformation.course-ai-grad-robot-perception.app",
+    "appleId": "6842781350"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.course-ai-grad-robot-perception.app"
+  },
+  "related": []
+}
