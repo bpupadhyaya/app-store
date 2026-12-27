@@ -1,0 +1,45 @@
+{
+  "slug": "health-care-innovation-prism",
+  "name": "Health Care Innovation: Prism",
+  "subtitle": "Innovating health systems",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study innovation in health care systems, with graduate-level adaptive quizzes on adoption, evidence and incentives.",
+  "longDescription": "Health systems adopt new practices slowly and unevenly. You examine incentives, evidence and how new models spread.\n\nTwo views, one subject: Classical lays out adoption, incentives and evidence like a good course, while Real-World frames them as problems from practice. You act as a hospital strategist deciding whether to pilot a new care model.\n\nEvery quiz item, from adoption to evidence, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Health Care Innovation is pitched at graduate level.",
+  "tags": [
+    "health care innovation",
+    "health systems",
+    "healthcare delivery",
+    "incentives",
+    "adoption",
+    "policy",
+    "graduate seminar",
+    "innovation"
+  ],
+  "aliases": [
+    "seminar on healthcare systems innovation",
+    "healthcare system change",
+    "health innovation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bagebom.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d628ac",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bagebom.app",
+    "appleId": "6852550482"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bagebom.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "logic-ii-prism",
+  "name": "Logic II: Prism",
+  "subtitle": "Logic beyond the basics",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Go deeper into logic with completeness, compactness, incompleteness and what formal systems can and cannot prove.",
+  "longDescription": "Go deeper into logic with completeness, compactness, incompleteness and what formal systems can and cannot prove. Work on models in Logic II is pitched at the undergraduate level.\n\nYou will practise completeness theorem early, and return to compactness, Godel incompleteness and models as your skills grow.\n\nQuizzes and checkpoints respond to what you know, so time goes to the parts of mathematical logic that need it, such as compactness. Every answer is explained, and you can flip between Classical and Real-World views while working on completeness theorem.",
+  "tags": [
+    "mathematical logic",
+    "completeness",
+    "compactness",
+    "godel",
+    "incompleteness",
+    "model theory",
+    "proof theory",
+    "logic",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Metalogic",
+    "Logic II",
+    "Advanced Logic"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sepigex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9330ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sepigex.app",
+    "appleId": "6852512408"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sepigex.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "nonlinear-econometrics-prism",
+  "name": "Nonlinear Econometrics: Prism",
+  "subtitle": "Beyond straight-line models",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study estimation methods for nonlinear and discrete-choice models, including maximum likelihood and simulation-based approaches.",
+  "longDescription": "Study estimation methods for nonlinear and discrete-choice models, including maximum likelihood and simulation-based approaches. The path runs through maximum likelihood, discrete choice, limited dependent variables, simulation estimation and specification tests.\n\nClassical view mirrors a standard syllabus, taking maximum likelihood before specification tests, and each quiz you finish includes a step-by-step explanation of the answers. The Real-World view turns the same ideas into practical problems, such as when you fit a model of whether a person takes a job and read its coefficients.\n\nAdaptive quizzes on nonlinear econometrics watch your progress and recommend what to revisit and what to try next. The content is aimed at graduate level study of nonlinear econometrics, from maximum likelihood onward.",
+  "tags": [
+    "maximum likelihood",
+    "discrete choice",
+    "limited dependent variables",
+    "simulation estimation",
+    "specification tests",
+    "nonlinear econometrics",
+    "logit and probit",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "nonlinear econometrics",
+    "discrete choice",
+    "maximum likelihood",
+    "logit and probit"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bebinur.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4ac525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bebinur.app",
+    "appleId": "6852351219"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bebinur.app"
+  },
+  "developer": "EqualInformation"
+}

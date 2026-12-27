@@ -1,0 +1,46 @@
+{
+  "slug": "intro-to-architecture-prism",
+  "name": "Intro to Architecture: Prism",
+  "subtitle": "Architecture and environment",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Intro to Architecture: buildings and context, climate and structure, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "If you want to really understand buildings and context, Intro to Architecture lets you practise it rather than just read about it. Along the way you meet materials and design basics.\n\nPrefer theory first in Intro to Architecture? The Classical view builds up from buildings and context. Prefer problems first in Intro to Architecture? The Real-World view poses realistic tasks involving climate and materials and lets the theory follow.\n\nAfter each quiz the app adjusts what you see: more work on structure if that area is shaky, a move forward if it is solid. In Intro to Architecture, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "architecture",
+    "environmental design",
+    "building design",
+    "climate",
+    "design basics",
+    "intro to architecture",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Architecture Basics",
+    "Intro to Environmental Design",
+    "Architecture and Environment"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lepelan.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c55e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lepelan.app",
+    "appleId": "6852315502"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lepelan.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "game-design-methods-prism",
+  "name": "Game Design Methods: Prism",
+  "subtitle": "How to design games",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the process of designing games, from prototypes to playtests, with adaptive quizzes and exercises.",
+  "longDescription": "Game design is iterative: you prototype quickly, test with players and revise. You learn core loops, balance, feedback and how to analyze what players actually do.\n\nWork through prototyping, playtesting and balance the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. As a designer you adjust a rule after a playtest shows that one strategy always wins.\n\nQuizzes adapt as you answer: miss a question on playtesting and you get a clear explanation and more practice there before moving on from prototyping. Game Design Methods is pitched at undergraduate level.",
+  "tags": [
+    "game design",
+    "prototyping",
+    "playtesting",
+    "core loop",
+    "balance",
+    "board games",
+    "video games",
+    "design"
+  ],
+  "aliases": [
+    "designing games",
+    "game design process",
+    "game design basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nafafon.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#284fd6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nafafon.app",
+    "appleId": "6852542882"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nafafon.app"
+  },
+  "developer": "EqualInformation"
+}

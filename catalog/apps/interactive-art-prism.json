@@ -1,0 +1,45 @@
+{
+  "slug": "interactive-art-prism",
+  "name": "Interactive Art: Prism",
+  "subtitle": "Multimedia production",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study interactive art and multimedia production, with graduate-level adaptive quizzes on tools, concepts and audiences.",
+  "longDescription": "Interactive works respond to viewers through sensors, software and screens. You examine concepts, technical building blocks and how audience behavior shapes the piece.\n\nClassical view: a syllabus-style path through sensors, software and audience. Real-World view: software and sensors as tasks you might face in practice. As an artist you plan how an installation reacts as visitors approach.\n\nEvery quiz item, from sensors to audience, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Interactive Art is pitched at graduate level.",
+  "tags": [
+    "interactive art",
+    "multimedia",
+    "installation",
+    "creative coding",
+    "sensors",
+    "media art",
+    "design",
+    "graduate media"
+  ],
+  "aliases": [
+    "multimedia production",
+    "interactive installations",
+    "media art"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sebasax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9d28d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sebasax.app",
+    "appleId": "6852557187"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sebasax.app"
+  },
+  "developer": "EqualInformation"
+}

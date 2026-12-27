@@ -1,0 +1,47 @@
+{
+  "slug": "microscopic-transport-prism",
+  "name": "Microscopic Transport: Prism",
+  "subtitle": "Particles on the move",
+  "categories": [
+    "transport-logistics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Model how neutrons and other particles migrate through matter with the Boltzmann equation and approximate solutions.",
+  "longDescription": "Model how neutrons and other particles migrate through matter with the Boltzmann equation and approximate solutions. Work on Monte Carlo in Microscopic Transport is pitched at the graduate level.\n\nTypical stops on the path: Boltzmann equation, diffusion approximation, collision probabilities and Monte Carlo.\n\nQuizzes and checkpoints respond to what you know, so time goes to the parts of transport theory that need it, such as diffusion approximation. Every answer is explained, and you can flip between Classical and Real-World views while working on Boltzmann equation.",
+  "tags": [
+    "transport theory",
+    "neutron transport",
+    "boltzmann equation",
+    "monte carlo",
+    "diffusion",
+    "nuclear engineering",
+    "radiation",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Neutron Transport",
+    "Particle Transport",
+    "Radiation Transport"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tosusur.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30c2",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tosusur.app",
+    "appleId": "6852509319"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tosusur.app"
+  },
+  "developer": "EqualInformation"
+}

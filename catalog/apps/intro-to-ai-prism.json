@@ -1,0 +1,45 @@
+{
+  "slug": "intro-to-ai-prism",
+  "name": "Intro to AI: Prism",
+  "subtitle": "A first look at AI",
+  "categories": [
+    "artificial-intelligence",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Get a first look at artificial intelligence, with adaptive quizzes on search, learning and responsible use.",
+  "longDescription": "AI is a set of ideas for making machines act intelligently. You study search, simple machine learning, language and vision models and the questions of fairness and safety.\n\nWork through search, learning from data and responsible use the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. As a beginner you trace how a classifier learns from labeled examples and where it can go wrong.\n\nThe app watches how you do on search, learning from data and responsible use and adjusts the next questions, always explaining the answer in full. AI Foundations is pitched at undergraduate level.",
+  "tags": [
+    "artificial intelligence",
+    "machine learning",
+    "neural networks",
+    "ai basics",
+    "search algorithms",
+    "computer science",
+    "ai ethics",
+    "technology"
+  ],
+  "aliases": [
+    "ai 101",
+    "intro to ai",
+    "artificial intelligence basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vafezam.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#84d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vafezam.app",
+    "appleId": "6852563174"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vafezam.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "noncommutative-algebra-prism",
+  "name": "Noncommutative Algebra: Prism",
+  "subtitle": "Algebra without commutativity",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study rings where order of multiplication matters: matrix rings, division algebras, quivers and their modules.",
+  "longDescription": "Study rings where order of multiplication matters: matrix rings, division algebras, quivers and their modules. Work on Brauer groups in Noncommutative Algebra is pitched at the graduate level.\n\nAlong the way you will meet division algebras, semisimple rings, quivers and Brauer groups.\n\nTwo ways to study noncommutative algebra: a Classical sequence that mirrors how the subject is usually taught, and a Real-World sequence built around applied problems. Quizzes adapt to your answers, and detailed explanations show the reasoning behind semisimple rings and the rest.",
+  "tags": [
+    "noncommutative algebra",
+    "ring theory",
+    "division algebras",
+    "quivers",
+    "semisimple",
+    "modules",
+    "representation theory",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Noncommutative Rings",
+    "Associative Algebras",
+    "Ring Theory II"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fetuku.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6ece30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fetuku.app",
+    "appleId": "6852383274"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fetuku.app"
+  },
+  "developer": "EqualInformation"
+}

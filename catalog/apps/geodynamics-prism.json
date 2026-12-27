@@ -1,0 +1,50 @@
+{
+  "slug": "geodynamics-prism",
+  "name": "Geodynamics: Prism",
+  "subtitle": "Convection and plate bending",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate course on the physics of Earth's slow motions: mantle flow, plate bending, heat transfer and deformation.",
+  "longDescription": "A graduate course on the physics of Earth's slow motions: mantle flow, plate bending, heat transfer and deformation. Expect to spend time on heat conduction, mantle viscosity, lithosphere flexure, plate dynamics and scaling.\n\nTake the Classical view to follow the field in its usual teaching order, from heat conduction through mantle viscosity, with explanations after each quiz answer. In the Real-World view you apply the ideas to tasks that look like real work: estimate how long a hot plate takes to cool and thicken.\n\nStudy of geodynamics here is personalised: the app reads your quiz answers and chooses follow-up material to match. The content is aimed at graduate level study of geodynamics, from heat conduction onward.",
+  "tags": [
+    "heat conduction",
+    "mantle viscosity",
+    "lithosphere flexure",
+    "plate dynamics",
+    "scaling",
+    "geodynamics",
+    "plate tectonics",
+    "mantle dynamics",
+    "earth physics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "geodynamics",
+    "plate tectonics",
+    "mantle dynamics",
+    "earth physics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-muriler.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c56525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.muriler.app",
+    "appleId": "6852347729"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.muriler.app"
+  },
+  "developer": "EqualInformation"
+}

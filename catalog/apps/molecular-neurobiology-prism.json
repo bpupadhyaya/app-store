@@ -1,0 +1,50 @@
+{
+  "slug": "molecular-neurobiology-prism",
+  "name": "Molecular Neurobiology: Prism",
+  "subtitle": "Genes, proteins and the neuron",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how ion channels, receptors and signaling molecules create the electrical and chemical life of nerve cells.",
+  "longDescription": "Learn how ion channels, receptors and signaling molecules create the electrical and chemical life of nerve cells. The path runs through ion channels, neurotransmitter receptors, second messengers, neuronal development genes and neurodegeneration.\n\nClassical view mirrors a standard syllabus, taking ion channels before neurodegeneration, and each quiz you finish includes a step-by-step explanation of the answers. The Real-World view turns the same ideas into practical problems, such as when you explain how a single channel mutation could change a neuron's firing.\n\nAdaptive quizzes on molecular Neurobiology watch your progress and recommend what to revisit and what to try next. Written for undergraduate level work in molecular Neurobiology, starting with ion channels.",
+  "tags": [
+    "ion channels",
+    "neurotransmitter receptors",
+    "second messengers",
+    "neuronal development genes",
+    "neurodegeneration",
+    "molecular neurobiology",
+    "molecular neuroscience",
+    "neurobiology",
+    "neurotransmitters",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "molecular neuroscience",
+    "ion channels",
+    "neurobiology",
+    "neurotransmitters"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-doresar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c53b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.doresar.app",
+    "appleId": "6852332460"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.doresar.app"
+  },
+  "developer": "EqualInformation"
+}

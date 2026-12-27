@@ -1,0 +1,45 @@
+{
+  "slug": "intro-to-probability-prism",
+  "name": "Intro to Probability: Prism",
+  "subtitle": "From basics to key ideas",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn probability from counting to distributions, with adaptive practice and fully explained answers.",
+  "longDescription": "Probability measures uncertainty. You work with sample spaces, conditional probability, Bayes' rule, random variables and common distributions.\n\nClassical view: a syllabus-style path through conditional probability, Bayes rule and distributions. Real-World view: Bayes rule and conditional probability as tasks you might face in practice. As an analyst you update the probability of a rare disease after a positive test result.\n\nThe app watches how you do on conditional probability, Bayes rule and distributions and adjusts the next questions, always explaining the answer in full. Probability is pitched at undergraduate level.",
+  "tags": [
+    "probability",
+    "conditional probability",
+    "bayes theorem",
+    "random variables",
+    "distributions",
+    "expectation",
+    "statistics",
+    "mathematics"
+  ],
+  "aliases": [
+    "introduction to probability",
+    "probability theory",
+    "intro probability"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-luretun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d628b6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.luretun.app",
+    "appleId": "6852562717"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.luretun.app"
+  },
+  "developer": "EqualInformation"
+}

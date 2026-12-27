@@ -1,0 +1,46 @@
+{
+  "slug": "human-factors-eng-prism",
+  "name": "Human Factors Eng: Prism",
+  "subtitle": "People in the cockpit loop",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "shortDescription": "Examine how people perceive, decide and err when operating complex machines, and how interfaces can make them safer.",
+  "longDescription": "Examine how people perceive, decide and err when operating complex machines, and how interfaces can make them safer. This app suits learners at both levels: newcomers can build up steadily toward error taxonomies in Human Factors Eng, while advanced learners can jump ahead.\n\nTopics include workload, situation awareness, display design and error taxonomies.\n\nExpect plenty of short, adaptive questions on workload and situation awareness, each explained in detail afterwards. The Classical view gives you the traditional order for human Factors; the Real-World view gives you problems in the form they appear in practice.",
+  "tags": [
+    "human factors",
+    "ergonomics",
+    "human-machine interface",
+    "cognition",
+    "aviation safety",
+    "usability",
+    "workload",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Human-Machine Systems",
+    "Ergonomics",
+    "Human Performance"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rakinar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce37",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rakinar.app",
+    "appleId": "6852367076"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rakinar.app"
+  },
+  "developer": "EqualInformation"
+}

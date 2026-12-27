@@ -1,0 +1,50 @@
+{
+  "slug": "gis-workshop-prism",
+  "name": "GIS Workshop: Prism",
+  "subtitle": "Hands-on mapping and data",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Build practical skills in geographic information systems: loading data, making maps, running overlays and sharing results.",
+  "longDescription": "Build practical skills in geographic information systems: loading data, making maps, running overlays and sharing results. Along the way the material covers map layers, projections, queries, overlay analysis and map design.\n\nThe Classical view is the ordered route, so map layers is where you begin and map design is where you end up, with explained quiz answers throughout. With the Real-World view you learn by doing, for instance when you combine parcel and flood data to list properties at risk.\n\nAs you answer questions on gis workshop, the app notes where you slip and shapes your next steps around those weak spots. Written for graduate level work in gis workshop, starting with map layers.",
+  "tags": [
+    "map layers",
+    "projections",
+    "queries",
+    "overlay analysis",
+    "map design",
+    "gis workshop",
+    "gis",
+    "geographic information systems",
+    "mapping",
+    "spatial data",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "gis",
+    "geographic information systems",
+    "mapping",
+    "spatial data"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lokazox.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c5af",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lokazox.app",
+    "appleId": "6852343248"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lokazox.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "intro-political-economy-prism",
+  "name": "Intro Political Economy: Prism",
+  "subtitle": "Introductory graduate course",
+  "categories": [
+    "economics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how economic and political forces shape one another, using formal models of voting, lobbying and institutions.",
+  "longDescription": "Learn how economic and political forces shape one another, using formal models of voting, lobbying and institutions. Expect to spend time on voting models, interest groups, institutions, policy choice and commitment problems.\n\nTake the Classical view to follow the field in its usual teaching order, from voting models through interest groups, with explanations after each quiz answer. In the Real-World view you apply the ideas to tasks that look like real work: predict which policy a median voter would pick.\n\nStudy of political economy here is personalised: the app reads your quiz answers and chooses follow-up material to match. Suited to graduate level study of political economy, with explanations that start from first principles in voting models.",
+  "tags": [
+    "voting models",
+    "interest groups",
+    "institutions",
+    "policy choice",
+    "commitment problems",
+    "political economy",
+    "public choice",
+    "voting theory",
+    "economic policy",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "political economy",
+    "public choice",
+    "voting theory",
+    "economic policy"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ponuzi.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25bcc5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ponuzi.app",
+    "appleId": "6852352853"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ponuzi.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "geometry-and-qft-prism",
+  "name": "Geometry and QFT: Prism",
+  "subtitle": "Geometry meets quantum fields",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "Approach quantum field theory through geometry and topology, linking symmetry, gauge theory and the maths of particles.",
+  "longDescription": "Approach quantum field theory through geometry and topology, linking symmetry, gauge theory and the maths of particles. Written for learners at both levels, the path through topological invariants in Geometry and QFT starts gently and goes as far as you want to take it.\n\nAlong the way you will meet gauge theory, path integrals, symmetry and topological invariants.\n\nLearn mathematical physics in the Classical view for clear structure, or in the Real-World view when you want to see how gauge theory gets used outside the classroom. Frequent adaptive quizzes on path integrals and topological invariants, with full explanations, keep you moving forward.",
+  "tags": [
+    "quantum field theory",
+    "mathematical physics",
+    "gauge theory",
+    "geometry",
+    "topology",
+    "path integral",
+    "symmetry",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Geometry of QFT",
+    "Mathematical QFT",
+    "Topological Field Theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vupeter.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce303a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vupeter.app",
+    "appleId": "6852380959"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vupeter.app"
+  },
+  "developer": "EqualInformation"
+}

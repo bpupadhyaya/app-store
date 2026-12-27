@@ -1,0 +1,45 @@
+{
+  "slug": "mobile-tech-design-prism",
+  "name": "Mobile Tech Design: Prism",
+  "subtitle": "Designing for phones",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study designing mobile technologies and media, with graduate-level adaptive quizzes on interaction, sensing and constraints.",
+  "longDescription": "Mobile devices bring sensors, small screens and constant use. You examine design constraints and how to prototype and evaluate mobile experiences.\n\nClassical view: a syllabus-style path through small screens, sensors and prototyping. Real-World view: sensors and small screens as tasks you might face in practice. As a designer you adapt a desktop feature so it works well with one thumb on a small screen.\n\nThe app watches how you do on small screens, sensors and prototyping and adjusts the next questions, always explaining the answer in full. Mobile Technology Design is pitched at graduate level.",
+  "tags": [
+    "mobile design",
+    "mobile technology",
+    "interaction design",
+    "prototyping",
+    "sensors",
+    "user experience",
+    "apps",
+    "graduate media"
+  ],
+  "aliases": [
+    "special topics in mobile media",
+    "mobile interaction design",
+    "designing mobile apps"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pivukul.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#44d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pivukul.app",
+    "appleId": "6852557352"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pivukul.app"
+  },
+  "developer": "EqualInformation"
+}

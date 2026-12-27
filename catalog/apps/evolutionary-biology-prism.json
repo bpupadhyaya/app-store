@@ -1,0 +1,46 @@
+{
+  "slug": "evolutionary-biology-prism",
+  "name": "Evolutionary Biology: Prism",
+  "subtitle": "Computing evolution",
+  "categories": [
+    "computer-science",
+    "biology",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Evolutionary Biology: phylogenies, population genetics and sequence evolution, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "If you want to really understand phylogenies, Evolutionary Biology lets you practise it rather than just read about it. Along the way you meet selection and simulation.\n\nThe Classical view follows the usual textbook order, so phylogenies comes before sequence evolution. The Real-World view turns the same material into practical problems in which population genetics must be applied, not just recited.\n\nFrequent checks in Evolutionary Biology keep you honest. If you need another pass at phylogenies, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "evolutionary biology",
+    "phylogenetics",
+    "population genetics",
+    "sequence evolution",
+    "simulation",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Computational Evolutionary Biology",
+    "Computational Evolution",
+    "Evolution Algorithms Biology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bisufe.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8b25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bisufe.app",
+    "appleId": "6852327199"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bisufe.app"
+  },
+  "developer": "EqualInformation"
+}

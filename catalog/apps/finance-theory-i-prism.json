@@ -1,0 +1,49 @@
+{
+  "slug": "finance-theory-i-prism",
+  "name": "Finance Theory I: Prism",
+  "subtitle": "Part one: valuation and risk",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Build the foundations of finance: time value of money, valuation, risk and return, and how markets price assets.",
+  "longDescription": "Build the foundations of finance: time value of money, valuation, risk and return, and how markets price assets. Expect to spend time on present value, bond valuation, risk and return, portfolio theory and CAPM.\n\nTake the Classical view to follow the field in its usual teaching order, from present value through bond valuation, with explanations after each quiz answer. In the Real-World view you apply the ideas to tasks that look like real work: value a stream of future payments and show how the rate changes the answer.\n\nStudy of finance theory here is personalised: the app reads your quiz answers and chooses follow-up material to match. Suited to graduate level study of finance theory, with explanations that start from first principles in present value.",
+  "tags": [
+    "present value",
+    "bond valuation",
+    "risk and return",
+    "portfolio theory",
+    "capm",
+    "finance theory",
+    "corporate finance",
+    "valuation",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "finance theory",
+    "corporate finance",
+    "valuation",
+    "portfolio theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vidonux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52c25",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vidonux.app",
+    "appleId": "6852358428"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vidonux.app"
+  },
+  "developer": "EqualInformation"
+}

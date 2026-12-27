@@ -1,0 +1,45 @@
+{
+  "slug": "hip-hop-prism",
+  "name": "Hip Hop: Prism",
+  "subtitle": "Culture, music and history",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Explore the history, music and culture of hip hop, with adaptive quizzes on its elements and impact.",
+  "longDescription": "Hip hop grew from city neighborhoods into a global culture of rap, DJing, dance and visual art. You study its elements, its technology and its social context.\n\nIn the Classical view you take rap, DJing and sampling and breaking in a clear textbook order. The Real-World view recasts rap and breaking as practical problems. As a cultural historian you trace how a technique like sampling spread and changed over time.\n\nEvery quiz item, from rap to breaking, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Hip Hop Studies is pitched at undergraduate level.",
+  "tags": [
+    "hip hop",
+    "rap",
+    "dj",
+    "sampling",
+    "breakdance",
+    "graffiti",
+    "music history",
+    "popular culture"
+  ],
+  "aliases": [
+    "hip hop culture",
+    "hip hop history",
+    "rap studies"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dobeban.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#50d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dobeban.app",
+    "appleId": "6852540508"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dobeban.app"
+  },
+  "developer": "EqualInformation"
+}

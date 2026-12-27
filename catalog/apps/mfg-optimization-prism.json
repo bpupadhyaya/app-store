@@ -1,0 +1,50 @@
+{
+  "slug": "mfg-optimization-prism",
+  "name": "Mfg Optimization: Prism",
+  "subtitle": "Production systems",
+  "categories": [
+    "mathematics",
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Apply optimization to the design and running of production systems, from scheduling and inventory to capacity planning.",
+  "longDescription": "Apply optimization to the design and running of production systems, from scheduling and inventory to capacity planning. Along the way the material covers scheduling, inventory models, capacity planning, queueing and simulation.\n\nThe Classical view is the ordered route, so scheduling is where you begin and simulation is where you end up, with explained quiz answers throughout. With the Real-World view you learn by doing, for instance when you decide how to schedule jobs on machines to finish the orders on time.\n\nAs you answer questions on manufacturing optimization, the app notes where you slip and shapes your next steps around those weak spots. The content is aimed at graduate level study of manufacturing optimization, from scheduling onward.",
+  "tags": [
+    "scheduling",
+    "inventory models",
+    "capacity planning",
+    "queueing",
+    "simulation",
+    "manufacturing optimization",
+    "production planning",
+    "operations research",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "manufacturing optimization",
+    "production planning",
+    "operations research",
+    "scheduling"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vafama.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#73c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vafama.app",
+    "appleId": "6852353817"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vafama.app"
+  },
+  "developer": "EqualInformation"
+}

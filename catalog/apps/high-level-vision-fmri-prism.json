@@ -1,0 +1,51 @@
+{
+  "slug": "high-level-vision-fmri-prism",
+  "name": "High-Level Vision fMRI: Prism",
+  "subtitle": "Imaging the visual brain",
+  "categories": [
+    "neuroscience",
+    "artificial-intelligence",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study high-level visual areas and the imaging methods used to map them, from category selectivity to the limits of what scans show.",
+  "longDescription": "Study high-level visual areas and the imaging methods used to map them, from category selectivity to the limits of what scans show. The sequence takes in category-selective regions, fMRI design, decoding methods, visual attention and statistical thresholds.\n\nClassical view lays the material out the way a textbook would, with category-selective regions first and statistical thresholds later, and it checks your understanding with quizzes that explain each answer in detail. Prefer practice first? The Real-World view gives you jobs to do, such as how to interpret a brain map and decide which claims it supports.\n\nQuizzes along the way measure what you know about high-level vision, then the app points you to the next topics and extra practice where you are weakest. Written for undergraduate level work in high-level vision, starting with category-selective regions.",
+  "tags": [
+    "category-selective regions",
+    "fmri design",
+    "decoding methods",
+    "visual attention",
+    "statistical thresholds",
+    "high-level vision",
+    "fmri",
+    "visual cortex",
+    "neuroimaging methods",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "high-level vision",
+    "fmri",
+    "visual cortex",
+    "neuroimaging methods"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tinuva.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7d25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tinuva.app",
+    "appleId": "6852334557"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tinuva.app"
+  },
+  "developer": "EqualInformation"
+}

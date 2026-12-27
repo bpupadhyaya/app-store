@@ -1,0 +1,46 @@
+{
+  "slug": "nonequilibrium-physics-prism",
+  "name": "Nonequilibrium Physics: Prism",
+  "subtitle": "Statistical physics in motion",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Nonequilibrium Physics: master equations, Brownian motion and fluctuation theorems, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Learn nonequilibrium physics by doing. In Nonequilibrium Physics you move from master equations to Brownian motion, then take on fluctuation theorems, linear response and Langevin dynamics.\n\nThe Classical view follows the usual textbook order, so master equations comes before fluctuation theorems. The Real-World view turns the same material into practical problems in which Brownian motion must be applied, not just recited.\n\nShort adaptive quizzes notice where you are unsure, perhaps on Brownian motion, and steer you to the right material next. Every answer in Nonequilibrium Physics comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "statistical mechanics",
+    "nonequilibrium",
+    "brownian motion",
+    "langevin",
+    "fluctuation",
+    "nonequilibrium physics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Non-Equilibrium Statistical Mechanics",
+    "Stochastic Thermodynamics",
+    "Irreversible Processes"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zedubel.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25a4c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zedubel.app",
+    "appleId": "6852319086"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zedubel.app"
+  },
+  "developer": "EqualInformation"
+}

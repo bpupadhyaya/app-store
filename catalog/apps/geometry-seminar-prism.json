@@ -1,0 +1,47 @@
+{
+  "slug": "geometry-seminar-prism",
+  "name": "Geometry Seminar: Prism",
+  "subtitle": "Frontiers of geometry",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Sample active areas of modern geometry through rotating topics in curvature, minimal surfaces and geometric analysis.",
+  "longDescription": "Sample active areas of modern geometry through rotating topics in curvature, minimal surfaces and geometric analysis. Content sits at the graduate level, with prerequisites for geometric analysis in Geometry Seminar are revisited when you need them.\n\nExpect to spend time on minimal surfaces and Ricci flow, then move on to symplectic geometry and geometric analysis.\n\nQuizzes and checkpoints respond to what you know, so time goes to the parts of geometry topics that need it, such as Ricci flow. Every answer is explained, and you can flip between Classical and Real-World views while working on minimal surfaces.",
+  "tags": [
+    "geometry",
+    "geometric analysis",
+    "minimal surfaces",
+    "ricci flow",
+    "symplectic geometry",
+    "research topics",
+    "seminar",
+    "geometry topics",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Geometry Seminar",
+    "Topics in Geometry",
+    "Geometric Analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rososu.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3074",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rososu.app",
+    "appleId": "6852384777"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rososu.app"
+  },
+  "developer": "EqualInformation"
+}

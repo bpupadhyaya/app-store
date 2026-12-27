@@ -1,0 +1,46 @@
+{
+  "slug": "microscale-engineering-prism",
+  "name": "Microscale Engineering: Prism",
+  "subtitle": "Small-scale devices",
+  "categories": [
+    "mechanical-engineering",
+    "engineering-practice",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Explore projects in Microscale engineering, with graduate-level adaptive quizzes on fabrication, fluids and sensing.",
+  "longDescription": "Microscale devices exploit physics that changes at small sizes. You study microfabrication, microfluidics and sensors and how to plan a device project.\n\nIn the Classical view you take microfabrication, microfluidics and sensors in a clear textbook order. The Real-World view recasts microfabrication and sensors as practical problems. As a device engineer you choose a fabrication process for a tiny channel and check its tolerances.\n\nQuizzes adapt as you answer: miss a question on microfluidics and you get a clear explanation and more practice there before moving on from microfabrication. Microscale Engineering is pitched at graduate level.",
+  "tags": [
+    "microscale engineering",
+    "mems",
+    "microfluidics",
+    "microfabrication",
+    "sensors",
+    "nanotechnology",
+    "device engineering",
+    "graduate engineering"
+  ],
+  "aliases": [
+    "projects in microscale engineering",
+    "micro devices",
+    "mems engineering"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tedekil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28b2d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tedekil.app",
+    "appleId": "6852553969"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tedekil.app"
+  },
+  "developer": "EqualInformation"
+}

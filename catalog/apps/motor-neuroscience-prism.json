@@ -1,0 +1,50 @@
+{
+  "slug": "motor-neuroscience-prism",
+  "name": "Motor Neuroscience: Prism",
+  "subtitle": "Controlling movement",
+  "categories": [
+    "neuroscience",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how the brain and spinal cord turn intentions into smooth actions, and what goes wrong in movement disorders.",
+  "longDescription": "Learn how the brain and spinal cord turn intentions into smooth actions, and what goes wrong in movement disorders. The sequence takes in spinal reflexes, motor cortex, cerebellar coordination, basal ganglia and motor learning.\n\nClassical view lays the material out the way a textbook would, with spinal reflexes first and motor learning later, and it checks your understanding with quizzes that explain each answer in detail. Prefer practice first? The Real-World view gives you jobs to do, such as how to predict what happens to reaching when a key motor structure is damaged.\n\nQuizzes along the way measure what you know about motor Neuroscience, then the app points you to the next topics and extra practice where you are weakest. The content is aimed at undergraduate level study of motor Neuroscience, from spinal reflexes onward.",
+  "tags": [
+    "spinal reflexes",
+    "motor cortex",
+    "cerebellar coordination",
+    "basal ganglia",
+    "motor learning",
+    "motor neuroscience",
+    "motor control",
+    "motor systems",
+    "movement neuroscience",
+    "cerebellum",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "motor control",
+    "motor systems",
+    "movement neuroscience",
+    "cerebellum"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nibotom.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52594",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nibotom.app",
+    "appleId": "6852332110"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nibotom.app"
+  },
+  "developer": "EqualInformation"
+}

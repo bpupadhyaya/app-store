@@ -1,0 +1,45 @@
+{
+  "slug": "hearing-and-speech-prism",
+  "name": "Hearing and Speech: Prism",
+  "subtitle": "Neural mechanisms",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how the brain processes hearing and speech, with graduate-level adaptive quizzes on pathways and perception.",
+  "longDescription": "Hearing and speech rely on pathways from the ear to the cortex. You study brainstem processing, auditory cortex and how language sounds are decoded.\n\nIn the Classical view you take brainstem, auditory cortex and speech perception in a clear textbook order. The Real-World view recasts brainstem and speech perception as practical problems. You act as a neuroscientist explaining why background noise makes speech harder to understand.\n\nShort adaptive quizzes on brainstem and auditory cortex give a full explanation after every answer, then point you to what to study next. Hearing and Speech Brain is pitched at graduate level.",
+  "tags": [
+    "hearing",
+    "speech perception",
+    "auditory cortex",
+    "brainstem",
+    "neuroscience",
+    "language",
+    "perception",
+    "graduate neuroscience"
+  ],
+  "aliases": [
+    "brain mechanisms for hearing and speech",
+    "auditory neuroscience",
+    "speech and hearing"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tipedol.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#86d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tipedol.app",
+    "appleId": "6852554874"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tipedol.app"
+  },
+  "developer": "EqualInformation"
+}

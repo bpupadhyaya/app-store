@@ -1,0 +1,50 @@
+{
+  "slug": "marine-organic-geochem-prism",
+  "name": "Marine Organic Geochem: Prism",
+  "subtitle": "Carbon compounds in the sea",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how organic matter is produced, transformed and preserved in the ocean and what that means for the carbon cycle.",
+  "longDescription": "Learn how organic matter is produced, transformed and preserved in the ocean and what that means for the carbon cycle. Typical topics are dissolved organic carbon, lipid biomarkers, particle export, sediment preservation and analytical techniques.\n\nChoose the Classical view if you like a conventional sequence; dissolved organic carbon and lipid biomarkers are early stops, and every quiz item is followed by a worked explanation. Real-World problems in this view are set up as realistic tasks; one example is to decide which molecular marker would show a source of terrestrial organic matter.\n\nYour results shape what comes next: weaker areas of marine organic geochemistry return with new questions and explanations until they firm up. Written for graduate level work in marine organic geochemistry, starting with dissolved organic carbon.",
+  "tags": [
+    "dissolved organic carbon",
+    "lipid biomarkers",
+    "particle export",
+    "sediment preservation",
+    "analytical techniques",
+    "marine organic geochemistry",
+    "ocean carbon",
+    "biomarkers",
+    "organic carbon cycle",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "marine organic geochemistry",
+    "ocean carbon",
+    "biomarkers",
+    "organic carbon cycle"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-koropel.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#78c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.koropel.app",
+    "appleId": "6852348452"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.koropel.app"
+  },
+  "developer": "EqualInformation"
+}

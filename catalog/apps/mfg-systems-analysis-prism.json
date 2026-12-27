@@ -1,0 +1,45 @@
+{
+  "slug": "mfg-systems-analysis-prism",
+  "name": "Mfg Systems Analysis: Prism",
+  "subtitle": "Analysing factory performance",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Manufacturing Systems: queueing, bottlenecks and buffers, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Learn manufacturing Systems by doing. In Mfg Systems Analysis you move from queueing to bottlenecks, then take on buffers, inventory and reliability.\n\nClassical keeps things in clear teaching order, with queueing early and inventory later. Real-World reframes the same content as jobs and problems, so you meet buffers as it would arise on the ground.\n\nAfter each quiz the app adjusts what you see: more work on buffers if that area is shaky, a move forward if it is solid. In Mfg Systems Analysis, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "manufacturing systems",
+    "queueing",
+    "throughput",
+    "inventory",
+    "lean",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Manufacturing Systems Analysis",
+    "Factory Modeling",
+    "Production Systems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mirepu.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52557",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mirepu.app",
+    "appleId": "6852312632"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mirepu.app"
+  },
+  "developer": "EqualInformation"
+}

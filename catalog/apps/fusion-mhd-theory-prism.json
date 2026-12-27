@@ -1,0 +1,47 @@
+{
+  "slug": "fusion-mhd-theory-prism",
+  "name": "Fusion MHD Theory: Prism",
+  "subtitle": "Plasma stability in fusion",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Use MHD theory to understand equilibrium and stability of confined plasmas, from pinches to tokamaks.",
+  "longDescription": "Use MHD theory to understand equilibrium and stability of confined plasmas, from pinches to tokamaks. Content sits at the graduate level, with prerequisites for tearing modes in Fusion MHD Theory are revisited when you need them.\n\nThe syllabus of ideas runs through equilibria, kink modes, ballooning modes and tearing modes.\n\nLearn magnetohydrodynamics in the Classical view for clear structure, or in the Real-World view when you want to see how equilibria gets used outside the classroom. Frequent adaptive quizzes on kink modes and tearing modes, with full explanations, keep you moving forward.",
+  "tags": [
+    "mhd",
+    "magnetohydrodynamics",
+    "plasma stability",
+    "tokamak",
+    "fusion theory",
+    "equilibrium",
+    "instabilities",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Fusion MHD",
+    "Plasma Stability",
+    "MHD Theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-robetim.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7130ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.robetim.app",
+    "appleId": "6852509765"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.robetim.app"
+  },
+  "developer": "EqualInformation"
+}

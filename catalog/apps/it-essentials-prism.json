@@ -1,0 +1,50 @@
+{
+  "slug": "it-essentials-prism",
+  "name": "IT Essentials: Prism",
+  "subtitle": "Technology for managers",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Get the Essentials of how information technology works in business: infrastructure, software, data and security.",
+  "longDescription": "Get the Essentials of how information technology works in business: infrastructure, software, data and security. Subjects covered include infrastructure, databases, networks, software projects and security basics.\n\nIn the Classical view you move unit by unit in the traditional order, starting from infrastructure, reaching databases, and finishing with security basics; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to ask the right questions before approving a major software purchase.\n\nThe app adapts to you: short quizzes find the gaps in information technology Essentials and steer you to the material and problems that fill them. Written for graduate level work in information technology Essentials, starting with infrastructure.",
+  "tags": [
+    "infrastructure",
+    "databases",
+    "networks",
+    "software projects",
+    "security basics",
+    "information technology essentials",
+    "information technology",
+    "it for managers",
+    "business technology",
+    "information systems",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "information technology",
+    "it for managers",
+    "business technology",
+    "information systems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-duzugal.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b125c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.duzugal.app",
+    "appleId": "6852359773"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.duzugal.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "governance-innovation-prism",
+  "name": "Governance Innovation: Prism",
+  "subtitle": "Improving how governments work",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "shortDescription": "Study innovations in governance, with adaptive quizzes on participation, technology and evaluation at both levels.",
+  "longDescription": "Governments experiment with new ways to decide and deliver services. You examine participatory budgeting, digital services and how reforms are evaluated.\n\nTwo views, one subject: Classical lays out participation, digital services and evaluation like a good course, while Real-World frames them as problems from practice. As a reform advisor you design a pilot and define how success will be measured.\n\nShort adaptive quizzes on participation and digital services give a full explanation after every answer, then point you to what to study next. Governance Innovation is suited to learners at both undergraduate and graduate levels.",
+  "tags": [
+    "governance",
+    "public administration",
+    "civic innovation",
+    "participation",
+    "public policy",
+    "e-government",
+    "reform",
+    "political science"
+  ],
+  "aliases": [
+    "governance lab",
+    "government innovation",
+    "public sector innovation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sidobur.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c928d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sidobur.app",
+    "appleId": "6852560093"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sidobur.app"
+  },
+  "developer": "EqualInformation"
+}

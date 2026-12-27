@@ -1,0 +1,50 @@
+{
+  "slug": "global-health-lab-prism",
+  "name": "Global Health Lab: Prism",
+  "subtitle": "Applied global health work",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A practice-oriented course in which learners analyze a health problem in a low-resource setting and recommend actions.",
+  "longDescription": "A practice-oriented course in which learners analyze a health problem in a low-resource setting and recommend actions. The sequence takes in problem analysis, data and evidence, stakeholders, program design and implementation.\n\nClassical view lays the material out the way a textbook would, with problem analysis first and implementation later, and it checks your understanding with quizzes that explain each answer in detail. Prefer practice first? The Real-World view gives you jobs to do, such as how to propose a program for a clinic that lacks staff, supplies and reliable data.\n\nQuizzes along the way measure what you know about global health laboratory, then the app points you to the next topics and extra practice where you are weakest. Written for graduate level work in global health laboratory, starting with problem analysis.",
+  "tags": [
+    "problem analysis",
+    "data and evidence",
+    "stakeholders",
+    "program design",
+    "implementation",
+    "global health laboratory",
+    "global health",
+    "health programs",
+    "health systems",
+    "public health",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "global health",
+    "health programs",
+    "health systems",
+    "public health"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vevuva.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2568c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vevuva.app",
+    "appleId": "6852365437"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vevuva.app"
+  },
+  "developer": "EqualInformation"
+}

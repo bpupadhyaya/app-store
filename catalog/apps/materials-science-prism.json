@@ -1,0 +1,45 @@
+{
+  "slug": "materials-science-prism",
+  "name": "Materials Science: Prism",
+  "subtitle": "The science of materials",
+  "categories": [
+    "materials-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Materials Science: bonding, crystal structure and defects, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "If you want to really understand bonding, Materials Science lets you practise it rather than just read about it. Along the way you meet phase diagrams and properties.\n\nChoose your path through Materials Science. Classical lays the topics out in syllabus order, from bonding to phase diagrams; Real-World presents them as situations you might meet in practice, such as a decision involving crystal structure.\n\nShort adaptive quizzes notice where you are unsure, perhaps on crystal structure, and steer you to the right material next. Every answer in Materials Science comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "materials science",
+    "crystal structure",
+    "defects",
+    "bonding",
+    "phase diagrams",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Intro Materials Science",
+    "Fundamentals of Materials",
+    "Materials Science and Engineering"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-difudex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c55d25",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.difudex.app",
+    "appleId": "6852313350"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.difudex.app"
+  },
+  "developer": "EqualInformation"
+}

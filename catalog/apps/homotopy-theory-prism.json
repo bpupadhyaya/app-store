@@ -1,0 +1,47 @@
+{
+  "slug": "homotopy-theory-prism",
+  "name": "Homotopy Theory: Prism",
+  "subtitle": "Mapping spheres and spaces",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study Homotopy groups, fibrations and stable phenomena, and the notoriously deep patterns in the Homotopy of spheres.",
+  "longDescription": "Study Homotopy groups, fibrations and stable phenomena, and the notoriously deep patterns in the Homotopy of spheres. It is designed for the graduate level, and it quietly fills gaps in earlier material needed for Postnikov towers in Homotopy Theory.\n\nTypical stops on the path: Homotopy groups, fibrations, spectra and Postnikov towers.\n\nExpect plenty of short, adaptive questions on Homotopy groups and fibrations, each explained in detail afterwards. The Classical view gives you the traditional order for Homotopy theory; the Real-World view gives you problems in the form they appear in practice.",
+  "tags": [
+    "homotopy theory",
+    "homotopy groups",
+    "fibrations",
+    "spectra",
+    "stable homotopy",
+    "spheres",
+    "algebraic topology",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Stable Homotopy",
+    "Homotopy Groups",
+    "Higher Homotopy"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fezuze.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ab30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fezuze.app",
+    "appleId": "6852384555"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fezuze.app"
+  },
+  "developer": "EqualInformation"
+}

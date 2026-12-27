@@ -1,0 +1,45 @@
+{
+  "slug": "history-of-ict-prism",
+  "name": "History of ICT: Prism",
+  "subtitle": "Communication technologies",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study histories of information and communication technologies, with graduate-level adaptive quizzes on media, archives and networks.",
+  "longDescription": "Information has long been recorded, stored and sent through devices and institutions. You study writing, archives, telegraph, computing and the internet.\n\nWork through archives, telegraph and networks the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. As a historian you ask how a filing system shaped what an organization could know.\n\nShort adaptive quizzes on archives and telegraph give a full explanation after every answer, then point you to what to study next. History of Information is pitched at graduate level.",
+  "tags": [
+    "history of information",
+    "communication technology",
+    "archives",
+    "media history",
+    "computing",
+    "internet",
+    "information science",
+    "graduate seminar"
+  ],
+  "aliases": [
+    "histories of ict",
+    "history of communication",
+    "information history"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gibilon.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#91d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gibilon.app",
+    "appleId": "6852566751"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gibilon.app"
+  },
+  "developer": "EqualInformation"
+}

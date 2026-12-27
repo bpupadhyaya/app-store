@@ -1,0 +1,46 @@
+{
+  "slug": "knowledge-based-systems-prism",
+  "name": "Knowledge-Based Systems: Prism",
+  "subtitle": "Building expert systems",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Knowledge-Based Systems: rule-based reasoning, knowledge acquisition and ontologies, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Knowledge-Based Systems is a hands-on way to study knowledge-based Systems at graduate level. You work through rule-based reasoning, knowledge acquisition and ontologies, then build on that with explanation and deployment.\n\nThe Classical view follows the usual textbook order, so rule-based reasoning comes before ontologies. The Real-World view turns the same material into practical problems in which knowledge acquisition must be applied, not just recited.\n\nShort adaptive quizzes notice where you are unsure, perhaps on knowledge acquisition, and steer you to the right material next. Every answer in Knowledge-Based Systems comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "expert systems",
+    "knowledge engineering",
+    "ontologies",
+    "rule-based",
+    "reasoning",
+    "knowledge-based systems",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Knowledge Based Applications",
+    "Expert Systems",
+    "Knowledge Systems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tirima.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52e25",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tirima.app",
+    "appleId": "6852326909"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tirima.app"
+  },
+  "developer": "EqualInformation"
+}

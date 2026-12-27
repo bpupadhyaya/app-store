@@ -1,0 +1,46 @@
+{
+  "slug": "integral-equations-prism",
+  "name": "Integral Equations: Prism",
+  "subtitle": "Unknowns under an integral",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "Solve Equations where the unknown sits under an integral, using Fredholm theory, kernels and iterative methods.",
+  "longDescription": "Solve Equations where the unknown sits under an integral, using Fredholm theory, kernels and iterative methods. This app suits learners at both levels: newcomers can build up steadily toward eigenfunction expansions in Integral Equations, while advanced learners can jump ahead.\n\nTopics include Fredholm Equations, kernels, Neumann series and eigenfunction expansions.\n\nQuizzes and checkpoints respond to what you know, so time goes to the parts of integral Equations that need it, such as kernels. Every answer is explained, and you can flip between Classical and Real-World views while working on Fredholm Equations.",
+  "tags": [
+    "integral equations",
+    "fredholm",
+    "kernel",
+    "volterra",
+    "operator theory",
+    "applied mathematics",
+    "analysis",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Fredholm Theory",
+    "Volterra Equations",
+    "Kernel Methods in Analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lemafi.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8fce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lemafi.app",
+    "appleId": "6852381248"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lemafi.app"
+  },
+  "developer": "EqualInformation"
+}

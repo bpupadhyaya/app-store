@@ -1,0 +1,46 @@
+{
+  "slug": "fluid-dynamics-prism",
+  "name": "Fluid Dynamics: Prism",
+  "subtitle": "Fluids in motion",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Fluid Dynamics: continuity, Navier-Stokes and pipe and channel flow, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "If you want to really understand continuity, Fluid Dynamics lets you practise it rather than just read about it. Along the way you meet boundary layers and dimensional analysis.\n\nChoose your path through Fluid Dynamics. Classical lays the topics out in syllabus order, from continuity to boundary layers; Real-World presents them as situations you might meet in practice, such as a decision involving Navier-Stokes.\n\nQuestions get easier or harder depending on how you do on pipe and channel flow, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "fluid mechanics",
+    "navier-stokes",
+    "boundary layer",
+    "pipe flow",
+    "dimensional analysis",
+    "fluid dynamics",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Fluid Mechanics",
+    "Intro Fluid Dynamics",
+    "Fluid Flow"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dipisel.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#258ec5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dipisel.app",
+    "appleId": "6852308353"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dipisel.app"
+  },
+  "developer": "EqualInformation"
+}

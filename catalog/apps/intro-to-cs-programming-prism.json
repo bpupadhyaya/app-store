@@ -1,0 +1,46 @@
+{
+  "slug": "intro-to-cs-programming-prism",
+  "name": "Intro to CS Programming: Prism",
+  "subtitle": "First steps in programming",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Intro Computer Science: variables and loops, functions and recursion, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Intro to CS Programming follows the ideas that matter most in Intro computer science at undergraduate level: variables and loops, functions and recursion, and later simple algorithms and debugging.\n\nChoose your path through Intro to CS Programming. Classical lays the topics out in syllabus order, from variables and loops to simple algorithms; Real-World presents them as situations you might meet in practice, such as a decision involving functions.\n\nQuick quizzes and tests in Intro to CS Programming tune the path for you. When you stumble on simple algorithms, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "computer science",
+    "python",
+    "programming",
+    "algorithms",
+    "recursion",
+    "intro computer science",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Intro to CS",
+    "CS Programming",
+    "Introductory Programming"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tarabox.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c58f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tarabox.app",
+    "appleId": "6852319579"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tarabox.app"
+  },
+  "developer": "EqualInformation"
+}

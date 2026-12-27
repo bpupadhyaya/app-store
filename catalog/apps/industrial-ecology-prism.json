@@ -1,0 +1,44 @@
+{
+  "slug": "industrial-ecology-prism",
+  "name": "Industrial Ecology: Prism",
+  "subtitle": "Systems view of industry",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "shortDescription": "Study industry as a system of material and energy flows, with adaptive quizzes at both levels.",
+  "longDescription": "Industrial ecology treats factories and cities like ecosystems. You learn life-cycle thinking, material flows and how to reduce waste and impact.\n\nIn the Classical view you take life cycle, material flows and waste reduction in a clear textbook order. The Real-World view recasts life cycle and waste reduction as practical problems. You act as an analyst tracing a product from raw material to disposal and finding the biggest impact.\n\nShort adaptive quizzes on life cycle and material flows give a full explanation after every answer, then point you to what to study next. Industrial Ecology is suited to learners at both undergraduate and graduate levels.",
+  "tags": [
+    "industrial ecology",
+    "life cycle assessment",
+    "material flows",
+    "sustainability",
+    "circular economy",
+    "environmental systems",
+    "engineering",
+    "waste"
+  ],
+  "aliases": [
+    "systems perspectives on industrial ecology",
+    "lca",
+    "sustainable industry"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tulago.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2e28d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tulago.app",
+    "appleId": "6852549392"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tulago.app"
+  },
+  "developer": "EqualInformation"
+}

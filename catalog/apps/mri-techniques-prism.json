@@ -1,0 +1,46 @@
+{
+  "slug": "mri-techniques-prism",
+  "name": "MRI Techniques: Prism",
+  "subtitle": "Magnetic resonance imaging",
+  "categories": [
+    "neuroscience",
+    "artificial-intelligence",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study the physics and methods behind magnetic resonance imaging, with graduate-level adaptive quizzes.",
+  "longDescription": "MRI uses magnetic fields and radio waves to image tissue. You study spin, relaxation, pulse sequences and contrast mechanisms.\n\nIn the Classical view you take spin and relaxation, pulse sequences and contrast in a clear textbook order. The Real-World view recasts spin and relaxation and contrast as practical problems. As an MRI physicist you pick sequence parameters to highlight a particular tissue.\n\nThe app watches how you do on spin and relaxation, pulse sequences and contrast and adjusts the next questions, always explaining the answer in full. MRI Techniques is pitched at graduate level.",
+  "tags": [
+    "mri",
+    "magnetic resonance",
+    "medical imaging",
+    "pulse sequences",
+    "relaxation",
+    "nmr",
+    "biomedical physics",
+    "graduate engineering"
+  ],
+  "aliases": [
+    "magnetic resonance analytic methods",
+    "mri physics",
+    "mri basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-roruri.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2878d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.roruri.app",
+    "appleId": "6852554370"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.roruri.app"
+  },
+  "developer": "EqualInformation"
+}

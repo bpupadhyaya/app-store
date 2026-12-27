@@ -1,0 +1,46 @@
+{
+  "slug": "intro-to-nmr-prism",
+  "name": "Intro to NMR: Prism",
+  "subtitle": "Seeing molecules by resonance",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "shortDescription": "Understand nuclear magnetic resonance: spins, pulses, relaxation and how spectra reveal molecular structure and images.",
+  "longDescription": "Understand nuclear magnetic resonance: spins, pulses, relaxation and how spectra reveal molecular structure and images. This app suits learners at both levels: newcomers can build up steadily toward pulse sequences in Intro to NMR, while advanced learners can jump ahead.\n\nTopics include spin precession, chemical shift, relaxation and pulse sequences.\n\nEach quiz question on spin precession is followed by a worked explanation, and the app notices which ideas in nmr spectroscopy are still shaky so it can serve more of exactly those. Choose Classical for a steady syllabus order or Real-World for practical scenarios involving chemical shift.",
+  "tags": [
+    "nmr",
+    "nuclear magnetic resonance",
+    "spectroscopy",
+    "mri",
+    "spin",
+    "chemical shift",
+    "relaxation",
+    "analytical chemistry",
+    "nmr spectroscopy",
+    "undergraduate and graduate"
+  ],
+  "aliases": [
+    "Nuclear Magnetic Resonance",
+    "NMR Basics",
+    "Magnetic Resonance"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-laramax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce4a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.laramax.app",
+    "appleId": "6852510379"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.laramax.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "healthcare-finance-prism",
+  "name": "Healthcare Finance: Prism",
+  "subtitle": "Money in health care",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how health care is financed, with graduate-level adaptive quizzes on costs, payment models and incentives.",
+  "longDescription": "Health care finance connects payers, providers and patients. You study cost structure, reimbursement, insurance and how incentives shape behavior.\n\nTwo views, one subject: Classical lays out reimbursement, insurance and incentives like a good course, while Real-World frames them as problems from practice. As a finance analyst you compare two payment models for a hospital and predict their effects.\n\nThe app watches how you do on reimbursement, insurance and incentives and adjusts the next questions, always explaining the answer in full. Healthcare Finance is pitched at graduate level.",
+  "tags": [
+    "healthcare finance",
+    "health economics",
+    "insurance",
+    "reimbursement",
+    "hospital finance",
+    "costs",
+    "incentives",
+    "graduate business"
+  ],
+  "aliases": [
+    "health care finance",
+    "finance for health care",
+    "health care economics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pupapul.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#52d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pupapul.app",
+    "appleId": "6852559884"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pupapul.app"
+  },
+  "developer": "EqualInformation"
+}

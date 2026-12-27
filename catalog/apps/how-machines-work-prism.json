@@ -1,0 +1,46 @@
+{
+  "slug": "how-machines-work-prism",
+  "name": "How Machines Work: Prism",
+  "subtitle": "Everyday machines explained",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "How Machines Work: levers and gears, engines and pumps, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "How Machines Work is a hands-on way to study how Machines work at undergraduate level. You work through levers and gears, engines and pumps, then build on that with sensors and taking things apart.\n\nClassical keeps things in clear teaching order, with levers and gears early and sensors later. Real-World reframes the same content as jobs and problems, so you meet pumps as it would arise on the ground.\n\nAfter each quiz the app adjusts what you see: more work on pumps if that area is shaky, a move forward if it is solid. In How Machines Work, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "machine elements",
+    "gears",
+    "engines",
+    "pumps",
+    "mechanisms",
+    "how machines work",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Mechanisms and Machines",
+    "Machine Basics",
+    "How Things Work"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mezudox.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52574",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mezudox.app",
+    "appleId": "6852307566"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mezudox.app"
+  },
+  "developer": "EqualInformation"
+}

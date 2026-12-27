@@ -1,0 +1,50 @@
+{
+  "slug": "extrasolar-planets-prism",
+  "name": "Extrasolar Planets: Prism",
+  "subtitle": "Worlds around other stars",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study how Planets beyond our solar system are found and characterized, and what they tell us about planet formation and habitability.",
+  "longDescription": "Study how Planets beyond our solar system are found and characterized, and what they tell us about planet formation and habitability. Subjects covered include transit method, radial velocity, direct imaging, planet atmospheres and habitable zones.\n\nIn the Classical view you move unit by unit in the traditional order, starting from transit method, reaching radial velocity, and finishing with habitable zones; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to estimate a planet's size from the dip in a star's brightness.\n\nThe app adapts to you: short quizzes find the gaps in extrasolar Planets and steer you to the material and problems that fill them. Suited to undergraduate level study of extrasolar Planets, with explanations that start from first principles in transit method.",
+  "tags": [
+    "transit method",
+    "radial velocity",
+    "direct imaging",
+    "planet atmospheres",
+    "habitable zones",
+    "extrasolar planets",
+    "exoplanets",
+    "planet detection",
+    "habitability",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "exoplanets",
+    "extrasolar planets",
+    "planet detection",
+    "habitability"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gagalin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52592",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gagalin.app",
+    "appleId": "6852347480"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gagalin.app"
+  },
+  "developer": "EqualInformation"
+}

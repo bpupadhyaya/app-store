@@ -1,0 +1,47 @@
+{
+  "slug": "media-and-education-prism",
+  "name": "Media and Education: Prism",
+  "subtitle": "How media teaches us",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study how books, television, games and the internet educate and mislead, and how to read media critically.",
+  "longDescription": "Study how books, television, games and the internet educate and mislead, and how to read media critically. Work on critical reading in Media and Education is pitched at the undergraduate level.\n\nTypical stops on the path: media literacy, educational media, propaganda and critical reading.\n\nPractice is adaptive: get media literacy right and the app moves on, miss it and you get a clearer explanation and a fresh related question. You can study media and education in Classical order or take on Real-World problems whenever you prefer.",
+  "tags": [
+    "media studies",
+    "media literacy",
+    "education",
+    "critical thinking",
+    "communication",
+    "technology",
+    "culture",
+    "media and education",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Media Literacy",
+    "Educational Media",
+    "Media and Learning"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mativen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7430ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mativen.app",
+    "appleId": "6852519108"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mativen.app"
+  },
+  "developer": "EqualInformation"
+}

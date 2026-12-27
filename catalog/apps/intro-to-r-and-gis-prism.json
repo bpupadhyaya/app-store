@@ -1,0 +1,44 @@
+{
+  "slug": "intro-to-r-and-gis-prism",
+  "name": "Intro to R and GIS: Prism",
+  "subtitle": "Maps and statistics",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "shortDescription": "Learn the basics of R and geographic information systems, with adaptive quizzes on data, maps and analysis.",
+  "longDescription": "R is a language for data analysis, and GIS lets you work with maps. You learn to read data, make plots, handle spatial layers and build simple maps.\n\nIn the Classical view you take data frames, plots and spatial layers in a clear textbook order. The Real-World view recasts data frames and spatial layers as practical problems. You act as an analyst mapping where a service is needed most and showing it clearly.\n\nEvery quiz item, from data frames to spatial layers, comes with a step-by-step explanation, and your results decide which topic appears next. Here, R and GIS is suited to learners at both undergraduate and graduate levels.",
+  "tags": [
+    "r programming",
+    "gis",
+    "geographic information systems",
+    "data analysis",
+    "maps",
+    "spatial data",
+    "statistics",
+    "visualization"
+  ],
+  "aliases": [
+    "introduction to r and gis",
+    "r for spatial data",
+    "gis with r"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-merepux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5bd628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.merepux.app",
+    "appleId": "6852556130"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.merepux.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "historic-structures-prism",
+  "name": "Historic Structures: Prism",
+  "subtitle": "Analysing old buildings",
+  "categories": [
+    "computer-science",
+    "civil-engineering",
+    "education"
+  ],
+  "shortDescription": "Historic Structures: masonry vaults, timber frames and cracks and settlement, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "Historic Structures follows the ideas that matter most in historic Structures for learners at both undergraduate and graduate levels: masonry vaults, timber frames and cracks and settlement, and later assessment and intervention.\n\nClassical keeps things in clear teaching order, with masonry vaults early and assessment later. Real-World reframes the same content as jobs and problems, so you meet cracks and settlement as it would arise on the ground.\n\nAdaptive quizzes follow your progress through timber frames and assessment, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "historic structures",
+    "masonry",
+    "preservation",
+    "structural analysis",
+    "conservation",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Analysis of Historic Structures",
+    "Masonry Structures",
+    "Heritage Structures"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mumamor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b625c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mumamor.app",
+    "appleId": "6852317327"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mumamor.app"
+  },
+  "developer": "EqualInformation"
+}

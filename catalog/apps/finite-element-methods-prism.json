@@ -1,0 +1,45 @@
+{
+  "slug": "finite-element-methods-prism",
+  "name": "Finite Element Methods: Prism",
+  "subtitle": "Computational mechanics",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn finite element procedures for engineering analysis, with graduate-level adaptive quizzes on formulation and convergence.",
+  "longDescription": "Finite element Methods turn continuous problems into solvable systems. You study weak forms, shape functions, assembly, boundary conditions and error.\n\nClassical view: a syllabus-style path through weak form, shape functions and convergence. Real-World view: shape functions and weak form as tasks you might face in practice. As an analyst you refine a mesh near a hole and check that the stress result converges.\n\nThe app watches how you do on weak form, shape functions and convergence and adjusts the next questions, always explaining the answer in full. Finite Element Methods is pitched at graduate level.",
+  "tags": [
+    "finite element method",
+    "fem",
+    "computational mechanics",
+    "structural analysis",
+    "mesh",
+    "numerical methods",
+    "simulation",
+    "graduate engineering"
+  ],
+  "aliases": [
+    "finite element procedures",
+    "fea",
+    "finite elements for engineers"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pazefon.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2843d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pazefon.app",
+    "appleId": "6852561020"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pazefon.app"
+  },
+  "developer": "EqualInformation"
+}

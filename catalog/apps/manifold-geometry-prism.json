@@ -1,0 +1,47 @@
+{
+  "slug": "manifold-geometry-prism",
+  "name": "Manifold Geometry: Prism",
+  "subtitle": "Smooth manifolds up close",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Work with smooth manifolds: tangent bundles, vector fields, differential forms and the tools for doing calculus on curved spaces.",
+  "longDescription": "Work with smooth manifolds: tangent bundles, vector fields, differential forms and the tools for doing calculus on curved spaces. It is designed for the graduate level, and it quietly fills gaps in earlier material needed for Lie derivatives in Manifold Geometry.\n\nAlong the way you will meet tangent bundles, vector fields, differential forms and Lie derivatives.\n\nTwo ways to study manifold theory: a Classical sequence that mirrors how the subject is usually taught, and a Real-World sequence built around applied problems. Quizzes adapt to your answers, and detailed explanations show the reasoning behind vector fields and the rest.",
+  "tags": [
+    "manifolds",
+    "smooth manifolds",
+    "tangent bundle",
+    "differential forms",
+    "vector fields",
+    "differential topology",
+    "geometry",
+    "manifold theory",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Differentiable Manifolds",
+    "Differential Topology",
+    "Smooth Manifolds"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lusaman.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce6330",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lusaman.app",
+    "appleId": "6852384660"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lusaman.app"
+  },
+  "developer": "EqualInformation"
+}

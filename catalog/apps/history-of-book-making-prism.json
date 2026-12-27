@@ -1,0 +1,45 @@
+{
+  "slug": "history-of-book-making-prism",
+  "name": "History of Book Making: Prism",
+  "subtitle": "From manuscript to press",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Follow the making of books from hand-copied pages to modern printing, with adaptive quizzes and clear explanations.",
+  "longDescription": "Books have been copied by scribes, set in type and printed on huge presses. You study paper, ink, binding and how these craft choices shaped who could read what.\n\nWork through manuscripts, movable type and binding the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. You act as a rare-books conservator identifying how and when a volume was made from its physical clues.\n\nEvery quiz item, from manuscripts to binding, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Book History is pitched at undergraduate level.",
+  "tags": [
+    "history of the book",
+    "printing",
+    "manuscripts",
+    "bookbinding",
+    "typography",
+    "renaissance printing",
+    "publishing",
+    "material culture"
+  ],
+  "aliases": [
+    "book making history",
+    "printing history",
+    "bibliography"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kabedox.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d62870",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kabedox.app",
+    "appleId": "6852529515"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kabedox.app"
+  },
+  "developer": "EqualInformation"
+}

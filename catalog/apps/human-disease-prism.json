@@ -1,0 +1,45 @@
+{
+  "slug": "human-disease-prism",
+  "name": "Human Disease: Prism",
+  "subtitle": "Mechanisms of human disease",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Human Disease: infection, cancer and immune disorders, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "If you want to really understand infection, Human Disease lets you practise it rather than just read about it. Along the way you meet genetic disease and therapy.\n\nChoose your path through Human Disease. Classical lays the topics out in syllabus order, from infection to genetic disease; Real-World presents them as situations you might meet in practice, such as a decision involving cancer.\n\nAdaptive quizzes follow your progress through cancer and genetic disease, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "human disease",
+    "pathology",
+    "cancer biology",
+    "immunology",
+    "infectious disease",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Principles of Human Disease",
+    "Pathophysiology",
+    "Disease Biology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pezibix.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b425c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pezibix.app",
+    "appleId": "6852329216"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pezibix.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "mech-eng-thesis-prism",
+  "name": "Mech Eng Thesis: Prism",
+  "subtitle": "Planning an engineering thesis",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Mechanical Engineering Thesis: choosing a question, literature search and experiment design, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "This app explores choosing a question and what comes after it: experiment design, technical writing and presenting results. It is written for undergraduate level study of mechanical engineering thesis.\n\nPrefer theory first in Mech Eng Thesis? The Classical view builds up from choosing a question. Prefer problems first in Mech Eng Thesis? The Real-World view poses realistic tasks involving literature search and technical writing and lets the theory follow.\n\nShort adaptive quizzes notice where you are unsure, perhaps on literature search, and steer you to the right material next. Every answer in Mech Eng Thesis comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "thesis",
+    "research methods",
+    "technical writing",
+    "mechanical engineering",
+    "project",
+    "mechanical engineering thesis",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Senior Thesis",
+    "Engineering Thesis",
+    "Research Project Skills"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-puredux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25a2c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.puredux.app",
+    "appleId": "6852307528"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.puredux.app"
+  },
+  "developer": "EqualInformation"
+}

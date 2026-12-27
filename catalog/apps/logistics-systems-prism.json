@@ -1,0 +1,44 @@
+{
+  "slug": "logistics-systems-prism",
+  "name": "Logistics Systems: Prism",
+  "subtitle": "Moving goods efficiently",
+  "categories": [
+    "transport-logistics",
+    "education"
+  ],
+  "shortDescription": "Learn how goods move through supply Systems, with adaptive quizzes on transport, inventory and network design.",
+  "longDescription": "Logistics connects suppliers, warehouses and customers. You study transport modes, inventory policies and network design for speed and cost.\n\nTwo views, one subject: Classical lays out transportation, inventory and network design like a good course, while Real-World frames them as problems from practice. You act as a logistics planner choosing where to place a warehouse to serve most customers quickly.\n\nShort adaptive quizzes on transportation and inventory give a full explanation after every answer, then point you to what to study next. Logistics Systems is suited to learners at both undergraduate and graduate levels.",
+  "tags": [
+    "logistics",
+    "supply chain",
+    "transportation",
+    "inventory",
+    "warehouse",
+    "network design",
+    "operations",
+    "optimization"
+  ],
+  "aliases": [
+    "logistics and distribution",
+    "logistics systems design",
+    "freight and logistics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sotizox.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c628d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sotizox.app",
+    "appleId": "6852549742"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sotizox.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "mechanical-design-prism",
+  "name": "Mechanical Design: Prism",
+  "subtitle": "Machine elements in practice",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Mechanical Design: shafts and bearings, gears and fasteners, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Mechanical Design is a hands-on way to study mechanical design at graduate level. You work through shafts and bearings, gears and fasteners, then build on that with fatigue and design for failure.\n\nPrefer theory first in Mechanical Design? The Classical view builds up from shafts and bearings. Prefer problems first in Mechanical Design? The Real-World view poses realistic tasks involving gears and fatigue and lets the theory follow.\n\nAdaptive quizzes follow your progress through gears and fatigue, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "machine design",
+    "gears",
+    "bearings",
+    "fasteners",
+    "fatigue",
+    "mechanical design",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Machine Element Design",
+    "Elements of Mechanical Design",
+    "Mechanical Elements"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-keverar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8dc525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.keverar.app",
+    "appleId": "6852312349"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.keverar.app"
+  },
+  "developer": "EqualInformation"
+}

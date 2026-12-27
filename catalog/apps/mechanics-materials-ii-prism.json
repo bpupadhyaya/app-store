@@ -1,0 +1,46 @@
+{
+  "slug": "mechanics-materials-ii-prism",
+  "name": "Mechanics Materials II: Prism",
+  "subtitle": "Beyond basic beams",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Mechanics of Materials II: beam deflection, buckling and energy methods, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "If you want to really understand beam deflection, Mechanics Materials II lets you practise it rather than just read about it. Along the way you meet plasticity and fatigue basics.\n\nClassical keeps things in clear teaching order, with beam deflection early and plasticity later. Real-World reframes the same content as jobs and problems, so you meet energy methods as it would arise on the ground.\n\nAdaptive quizzes follow your progress through buckling and plasticity, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "buckling",
+    "beam deflection",
+    "plasticity",
+    "fatigue",
+    "energy methods",
+    "mechanics of materials ii",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Strength of Materials II",
+    "Advanced Mechanics of Materials",
+    "Solid Mechanics II"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tadeson.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3425c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tadeson.app",
+    "appleId": "6852307653"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tadeson.app"
+  },
+  "developer": "EqualInformation"
+}

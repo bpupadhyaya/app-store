@@ -1,0 +1,50 @@
+{
+  "slug": "infrastructure-energy-prism",
+  "name": "Infrastructure Energy: Prism",
+  "subtitle": "Systems behind cities",
+  "categories": [
+    "civil-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how energy and infrastructure systems are planned, financed and governed, and how they shape city form and equity.",
+  "longDescription": "Learn how energy and infrastructure systems are planned, financed and governed, and how they shape city form and equity. Subjects covered include energy systems, infrastructure finance, grid planning, regulation and equity.\n\nIn the Classical view you move unit by unit in the traditional order, starting from energy systems, reaching infrastructure finance, and finishing with equity; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to weigh where a new substation should go and who bears the costs.\n\nThe app adapts to you: short quizzes find the gaps in infrastructure and energy and steer you to the material and problems that fill them. Written for graduate level work in infrastructure and energy, starting with energy systems.",
+  "tags": [
+    "energy systems",
+    "infrastructure finance",
+    "grid planning",
+    "regulation",
+    "equity",
+    "infrastructure and energy",
+    "infrastructure planning",
+    "urban infrastructure",
+    "public utilities",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "infrastructure planning",
+    "energy systems",
+    "urban infrastructure",
+    "public utilities"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dumizir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c525c4",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dumizir.app",
+    "appleId": "6852337621"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dumizir.app"
+  },
+  "developer": "EqualInformation"
+}

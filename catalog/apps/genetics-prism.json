@@ -1,0 +1,45 @@
+{
+  "slug": "genetics-prism",
+  "name": "Genetics: Prism",
+  "subtitle": "Heredity and genomes",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Genetics: Mendelian inheritance, linkage and mutation, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Start with Mendelian inheritance and keep going until you are comfortable with gene regulation. Genetics covers genetics at undergraduate level, one practical step at a time.\n\nThe Classical view follows the usual textbook order, so Mendelian inheritance comes before mutation. The Real-World view turns the same material into practical problems in which linkage must be applied, not just recited.\n\nFrequent checks in Genetics keep you honest. If you need another pass at Mendelian inheritance, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "genetics",
+    "mendelian inheritance",
+    "linkage",
+    "mutation",
+    "gene regulation",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Intro Genetics",
+    "Classical Genetics",
+    "Genetics and Genomics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-feluva.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7fc525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.feluva.app",
+    "appleId": "6852328912"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.feluva.app"
+  },
+  "developer": "EqualInformation"
+}

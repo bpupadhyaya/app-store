@@ -1,0 +1,50 @@
+{
+  "slug": "hands-on-astronomy-prism",
+  "name": "Hands-On Astronomy: Prism",
+  "subtitle": "Observing the night sky",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how to plan and carry out observations, use telescopes and cameras, and turn raw images into astronomical measurements.",
+  "longDescription": "Learn how to plan and carry out observations, use telescopes and cameras, and turn raw images into astronomical measurements. The sequence takes in celestial coordinates, telescopes, imaging, photometry and data reduction.\n\nClassical view lays the material out the way a textbook would, with celestial coordinates first and data reduction later, and it checks your understanding with quizzes that explain each answer in detail. Prefer practice first? The Real-World view gives you jobs to do, such as how to plan an observing night and choose targets that are well placed in the sky.\n\nQuizzes along the way measure what you know about hands-on astronomy, then the app points you to the next topics and extra practice where you are weakest. Written for undergraduate level work in hands-on astronomy, starting with celestial coordinates.",
+  "tags": [
+    "celestial coordinates",
+    "telescopes",
+    "imaging",
+    "photometry",
+    "data reduction",
+    "hands-on astronomy",
+    "observational astronomy",
+    "astrophotography",
+    "night sky",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "observational astronomy",
+    "telescopes",
+    "astrophotography",
+    "night sky"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-munivi.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#63c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.munivi.app",
+    "appleId": "6852347391"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.munivi.app"
+  },
+  "developer": "EqualInformation"
+}

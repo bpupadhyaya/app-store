@@ -1,0 +1,45 @@
+{
+  "slug": "japanese-kana-prism",
+  "name": "Japanese Kana: Prism",
+  "subtitle": "Hiragana and katakana",
+  "categories": [
+    "languages-linguistics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the Japanese kana scripts, with adaptive practice on reading, writing and sound.",
+  "longDescription": "Hiragana and katakana are the two syllabaries of Japanese. You learn each character, its sound, stroke order and common words using them.\n\nTwo views, one subject: Classical lays out hiragana, katakana and stroke order like a good course, while Real-World frames them as problems from practice. As a learner you read a short menu written in katakana and recognize borrowed words.\n\nShort adaptive quizzes on hiragana and katakana give a full explanation after every answer, then point you to what to study next. Japanese Kana is pitched at undergraduate level.",
+  "tags": [
+    "japanese",
+    "kana",
+    "hiragana",
+    "katakana",
+    "writing system",
+    "learn japanese",
+    "reading",
+    "language"
+  ],
+  "aliases": [
+    "learn kana",
+    "japanese syllabary",
+    "hiragana and katakana"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gikaken.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d6286e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gikaken.app",
+    "appleId": "6852561243"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gikaken.app"
+  },
+  "developer": "EqualInformation"
+}

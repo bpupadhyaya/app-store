@@ -1,0 +1,46 @@
+{
+  "slug": "nonlinear-dynamics-i-prism",
+  "name": "Nonlinear Dynamics I: Prism",
+  "subtitle": "Systems that bifurcate",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "Study how nonlinear systems behave over time: fixed points, limit cycles, bifurcations and the route to complex behaviour.",
+  "longDescription": "Study how nonlinear systems behave over time: fixed points, limit cycles, bifurcations and the route to complex behaviour. This app suits learners at both levels: newcomers can build up steadily toward phase portraits in Nonlinear Dynamics I, while advanced learners can jump ahead.\n\nTypical stops on the path: fixed points, limit cycles, bifurcations and phase portraits.\n\nThe Classical view walks through nonlinear dynamics unit by unit, while the Real-World view starts from realistic situations and pulls in limit cycles when the problem demands it. Adaptive quizzes keep the pace right for you, with step-by-step explanations after every item on fixed points.",
+  "tags": [
+    "nonlinear dynamics",
+    "bifurcation",
+    "limit cycles",
+    "phase portraits",
+    "dynamical systems",
+    "stability",
+    "oscillators",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Dynamical Systems",
+    "Nonlinear Systems",
+    "Bifurcation Theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kulasin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30cecb",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kulasin.app",
+    "appleId": "6852381901"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kulasin.app"
+  },
+  "developer": "EqualInformation"
+}

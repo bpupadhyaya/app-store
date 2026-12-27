@@ -1,0 +1,47 @@
+{
+  "slug": "language-structure-i-prism",
+  "name": "Language Structure I: Prism",
+  "subtitle": "Sounds and words in structure",
+  "categories": [
+    "languages-linguistics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Analyse patterns of speech sounds and word building across languages, discovering rules from raw data sets.",
+  "longDescription": "Analyse patterns of speech sounds and word building across languages, discovering rules from raw data sets. It is designed for the undergraduate level, and it quietly fills gaps in earlier material needed for data puzzles in Language Structure I.\n\nTypical stops on the path: phonemes, morphemes, stress patterns and data puzzles.\n\nEach quiz question on phonemes is followed by a worked explanation, and the app notices which ideas in phonology and morphology are still shaky so it can serve more of exactly those. Choose Classical for a steady syllabus order or Real-World for practical scenarios involving morphemes.",
+  "tags": [
+    "phonology",
+    "morphology",
+    "phonemes",
+    "morphemes",
+    "linguistic analysis",
+    "language data",
+    "word formation",
+    "phonology and morphology",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Sound and Word Structure",
+    "Linguistic Structure I",
+    "Morphophonology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-semubun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6bce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.semubun.app",
+    "appleId": "6852512780"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.semubun.app"
+  },
+  "developer": "EqualInformation"
+}

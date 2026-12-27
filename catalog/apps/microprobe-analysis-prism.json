@@ -1,0 +1,50 @@
+{
+  "slug": "microprobe-analysis-prism",
+  "name": "Microprobe Analysis: Prism",
+  "subtitle": "Mapping mineral composition",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how an electron Microprobe measures tiny mineral grains, and how to plan, run and interpret an analysis.",
+  "longDescription": "Learn how an electron Microprobe measures tiny mineral grains, and how to plan, run and interpret an analysis. Along the way the material covers electron-matter interactions, X-ray detection, standards, corrections and mapping.\n\nThe Classical view is the ordered route, so electron-matter interactions is where you begin and mapping is where you end up, with explained quiz answers throughout. With the Real-World view you learn by doing, for instance when you choose conditions that keep a fragile mineral from being damaged.\n\nAs you answer questions on Microprobe analysis, the app notes where you slip and shapes your next steps around those weak spots. The content is aimed at undergraduate level study of Microprobe analysis, from electron-matter interactions onward.",
+  "tags": [
+    "electron-matter interactions",
+    "x-ray detection",
+    "standards",
+    "corrections",
+    "mapping",
+    "microprobe analysis",
+    "electron microprobe",
+    "microanalysis",
+    "mineral chemistry",
+    "x-ray spectroscopy",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "electron microprobe",
+    "microanalysis",
+    "mineral chemistry",
+    "x-ray spectroscopy"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bufodi.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c57925",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bufodi.app",
+    "appleId": "6852347025"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bufodi.app"
+  },
+  "developer": "EqualInformation"
+}

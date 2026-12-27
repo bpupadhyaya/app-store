@@ -1,0 +1,46 @@
+{
+  "slug": "graph-theory-prism",
+  "name": "Graph Theory: Prism",
+  "subtitle": "Networks and their structure",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "Study graphs and networks: connectivity, matchings, colourings, planar graphs and extremal problems.",
+  "longDescription": "Study graphs and networks: connectivity, matchings, colourings, planar graphs and extremal problems. Written for learners at both levels, the path through planarity in Graph Theory starts gently and goes as far as you want to take it.\n\nYou will practise connectivity early, and return to matchings, graph colouring and planarity as your skills grow.\n\nQuizzes and checkpoints respond to what you know, so time goes to the parts of graph theory that need it, such as matchings. Every answer is explained, and you can flip between Classical and Real-World views while working on connectivity.",
+  "tags": [
+    "graph theory",
+    "networks",
+    "graph coloring",
+    "matching",
+    "trees",
+    "planar graphs",
+    "discrete mathematics",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Graphs and Networks",
+    "Combinatorial Graph Theory",
+    "Network Theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fufeno.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#96ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fufeno.app",
+    "appleId": "6852380783"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fufeno.app"
+  },
+  "developer": "EqualInformation"
+}

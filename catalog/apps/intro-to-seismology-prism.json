@@ -1,0 +1,50 @@
+{
+  "slug": "intro-to-seismology-prism",
+  "name": "Intro to Seismology: Prism",
+  "subtitle": "How earthquakes shake Earth",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate-level introduction to seismology: waves, earthquake sources, and what seismic data tell us about the planet's interior.",
+  "longDescription": "A graduate-level introduction to seismology: waves, earthquake sources, and what seismic data tell us about the planet's interior. Subjects covered include elastic waves, travel times, earthquake sources, seismograms and Earth's layers.\n\nIn the Classical view you move unit by unit in the traditional order, starting from elastic waves, reaching travel times, and finishing with Earth's layers; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to locate an earthquake from arrival times at three stations.\n\nThe app adapts to you: short quizzes find the gaps in seismology and steer you to the material and problems that fill them. Written for graduate level work in seismology, starting with elastic waves.",
+  "tags": [
+    "elastic waves",
+    "travel times",
+    "earthquake sources",
+    "seismograms",
+    "earth's layers",
+    "seismology",
+    "earthquakes",
+    "seismic waves",
+    "earth interior",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "seismology",
+    "earthquakes",
+    "seismic waves",
+    "earth interior"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tinagar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c225c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tinagar.app",
+    "appleId": "6852347846"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tinagar.app"
+  },
+  "developer": "EqualInformation"
+}

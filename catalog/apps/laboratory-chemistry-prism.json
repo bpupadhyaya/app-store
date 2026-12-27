@@ -1,0 +1,46 @@
+{
+  "slug": "laboratory-chemistry-prism",
+  "name": "Laboratory Chemistry: Prism",
+  "subtitle": "Learning chemistry by doing",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Laboratory Chemistry: synthesis, purification and analysis, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "If you want to really understand synthesis, Laboratory Chemistry lets you practise it rather than just read about it. Along the way you meet error analysis and reporting.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on purification, analysis and error analysis.\n\nAdaptive quizzes follow your progress through purification and error analysis, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "chemistry lab",
+    "synthesis",
+    "purification",
+    "analysis",
+    "error analysis",
+    "laboratory chemistry",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Chemistry Laboratory",
+    "Lab Chemistry",
+    "General Chemistry Lab"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zokogur.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c5b0",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zokogur.app",
+    "appleId": "6852318834"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zokogur.app"
+  },
+  "developer": "EqualInformation"
+}

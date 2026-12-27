@@ -1,0 +1,50 @@
+{
+  "slug": "neuroscience-research-prism",
+  "name": "Neuroscience Research: Prism",
+  "subtitle": "Reading and planning studies",
+  "categories": [
+    "neuroscience",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Build the skills to read primary Neuroscience papers and plan your own projects, from hypothesis to figure.",
+  "longDescription": "Build the skills to read primary Neuroscience papers and plan your own projects, from hypothesis to figure. Subjects covered include reading papers, forming hypotheses, controls, data presentation and peer review.\n\nIn the Classical view you move unit by unit in the traditional order, starting from reading papers, reaching forming hypotheses, and finishing with peer review; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to critique a figure and suggest the one control that is missing.\n\nThe app adapts to you: short quizzes find the gaps in Neuroscience research and steer you to the material and problems that fill them. Written for graduate level work in Neuroscience research, starting with reading papers.",
+  "tags": [
+    "reading papers",
+    "forming hypotheses",
+    "controls",
+    "data presentation",
+    "peer review",
+    "neuroscience research",
+    "reading scientific papers",
+    "research skills",
+    "scientific method",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "neuroscience research",
+    "reading scientific papers",
+    "research skills",
+    "scientific method"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tadelex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#59c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tadelex.app",
+    "appleId": "6852335152"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tadelex.app"
+  },
+  "developer": "EqualInformation"
+}

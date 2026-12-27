@@ -1,0 +1,45 @@
+{
+  "slug": "intro-to-photography-prism",
+  "name": "Intro to Photography: Prism",
+  "subtitle": "Learning to see with a camera",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Photography: exposure, composition and light, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Intro to Photography follows the ideas that matter most in photography at undergraduate level: exposure, composition and light, and later editing and printing.\n\nIntro to Photography: two views, one subject. In Classical you study exposure and composition unit by unit; in Real-World you tackle tasks that involve light, starting with the areas where you are weakest.\n\nAdaptive quizzes follow your progress through composition and editing, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "photography",
+    "exposure",
+    "composition",
+    "lighting",
+    "editing",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Photography Basics",
+    "Camera Skills",
+    "Digital Photography Basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vesevi.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#84c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vesevi.app",
+    "appleId": "6852316823"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vesevi.app"
+  },
+  "developer": "EqualInformation"
+}

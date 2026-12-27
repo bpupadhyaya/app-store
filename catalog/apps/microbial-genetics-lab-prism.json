@@ -1,0 +1,46 @@
+{
+  "slug": "microbial-genetics-lab-prism",
+  "name": "Microbial Genetics Lab: Prism",
+  "subtitle": "Genetics with microbes",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Microbial Genetics Lab: mutant screens, conjugation and transduction, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Microbial Genetics Lab follows the ideas that matter most in microbial genetics lab at undergraduate level: mutant screens, conjugation and transduction, and later complementation and strain construction.\n\nThe Classical view follows the usual textbook order, so mutant screens comes before transduction. The Real-World view turns the same material into practical problems in which conjugation must be applied, not just recited.\n\nQuestions get easier or harder depending on how you do on transduction, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "microbial genetics",
+    "bacteria",
+    "mutants",
+    "conjugation",
+    "lab",
+    "microbial genetics lab",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Experimental Microbial Genetics",
+    "Bacterial Genetics Lab",
+    "Microbiology Genetics Lab"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rimasa.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c5257f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rimasa.app",
+    "appleId": "6852328957"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rimasa.app"
+  },
+  "developer": "EqualInformation"
+}

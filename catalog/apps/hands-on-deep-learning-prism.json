@@ -1,0 +1,50 @@
+{
+  "slug": "hands-on-deep-learning-prism",
+  "name": "Hands-On Deep Learning: Prism",
+  "subtitle": "Neural nets for business",
+  "categories": [
+    "artificial-intelligence",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to build, train and test neural network models, and to judge when they are useful for business problems.",
+  "longDescription": "Learn to build, train and test neural network models, and to judge when they are useful for business problems. Typical topics are neural network basics, training and overfitting, image and text models, evaluation and deployment.\n\nChoose the Classical view if you like a conventional sequence; neural network basics and training and overfitting are early stops, and every quiz item is followed by a worked explanation. Real-World problems in this view are set up as realistic tasks; one example is to train a small model and check whether it beats a simple baseline.\n\nYour results shape what comes next: weaker areas of hands-on deep learning return with new questions and explanations until they firm up. Suited to graduate level study of hands-on deep learning, with explanations that start from first principles in neural network basics.",
+  "tags": [
+    "neural network basics",
+    "training and overfitting",
+    "image and text models",
+    "evaluation",
+    "deployment",
+    "hands-on deep learning",
+    "deep learning",
+    "neural networks",
+    "machine learning",
+    "ai for business",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "deep learning",
+    "neural networks",
+    "machine learning",
+    "ai for business"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zibitux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52546",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zibitux.app",
+    "appleId": "6852363010"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zibitux.app"
+  },
+  "developer": "EqualInformation"
+}

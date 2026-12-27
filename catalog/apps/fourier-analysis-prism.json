@@ -1,0 +1,47 @@
+{
+  "slug": "fourier-analysis-prism",
+  "name": "Fourier Analysis: Prism",
+  "subtitle": "Waves as sums of simple parts",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Break functions into frequencies, from Fourier series to transforms and distributions, and see where they apply.",
+  "longDescription": "Break functions into frequencies, from Fourier series to transforms and distributions, and see where they apply. Work on Plancherel theorem in Fourier Analysis is pitched at the undergraduate level.\n\nAlong the way you will meet Fourier series, Fourier transform, convolution and Plancherel theorem.\n\nExpect plenty of short, adaptive questions on Fourier series and Fourier transform, each explained in detail afterwards. The Classical view gives you the traditional order for Fourier analysis; the Real-World view gives you problems in the form they appear in practice.",
+  "tags": [
+    "fourier analysis",
+    "fourier transform",
+    "fourier series",
+    "harmonic analysis",
+    "signal processing",
+    "convolution",
+    "frequency",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Harmonic Analysis",
+    "Fourier Methods",
+    "Fourier Transforms"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vapugum.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3047",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vapugum.app",
+    "appleId": "6852379600"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vapugum.app"
+  },
+  "developer": "EqualInformation"
+}

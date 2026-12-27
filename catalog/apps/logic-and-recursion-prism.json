@@ -1,0 +1,45 @@
+{
+  "slug": "logic-and-recursion-prism",
+  "name": "Logic and Recursion: Prism",
+  "subtitle": "Self-reference, formal logic",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Explore logic, recursion and self-reference with puzzles and adaptive quizzes at undergraduate level.",
+  "longDescription": "Recursive definitions and self-referring statements lie at the heart of logic and computing. You study formal systems, limits of proof and how simple rules produce rich patterns.\n\nClassical view: a syllabus-style path through recursion, formal systems and self-reference. Real-World view: formal systems and recursion as tasks you might face in practice. You act as a puzzle solver tracing a recursive definition step by step to see why it terminates.\n\nThe app watches how you do on recursion, formal systems and self-reference and adjusts the next questions, always explaining the answer in full. Logic and Recursion is pitched at undergraduate level.",
+  "tags": [
+    "logic",
+    "recursion",
+    "formal systems",
+    "self-reference",
+    "computability",
+    "mathematical logic",
+    "puzzles",
+    "philosophy"
+  ],
+  "aliases": [
+    "recursion and logic",
+    "self-reference",
+    "formal logic and recursion"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nerabom.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7e28d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nerabom.app",
+    "appleId": "6852552010"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nerabom.app"
+  },
+  "developer": "EqualInformation"
+}

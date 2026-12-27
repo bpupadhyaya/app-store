@@ -1,0 +1,45 @@
+{
+  "slug": "holographic-imaging-prism",
+  "name": "Holographic Imaging: Prism",
+  "subtitle": "Recording light fields",
+  "categories": [
+    "physics",
+    "electrical-engineering",
+    "education"
+  ],
+  "shortDescription": "Learn how holography records and reproduces light, with adaptive quizzes at both levels.",
+  "longDescription": "Holography stores both the intensity and phase of light so a scene can be reconstructed. You study interference, diffraction and how holograms are made and used.\n\nTwo views, one subject: Classical lays out interference, diffraction and reconstruction like a good course, while Real-World frames them as problems from practice. As an optics student you work out how a reference beam and an object beam produce a recorded pattern.\n\nEvery quiz item, from interference to reconstruction, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Holographic Imaging is suited to learners at both undergraduate and graduate levels.",
+  "tags": [
+    "holography",
+    "holographic imaging",
+    "optics",
+    "interference",
+    "diffraction",
+    "3d imaging",
+    "wave optics",
+    "physics"
+  ],
+  "aliases": [
+    "holograms",
+    "holographic recording",
+    "light field imaging"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bonavem.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d68e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bonavem.app",
+    "appleId": "6852556119"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bonavem.app"
+  },
+  "developer": "EqualInformation"
+}

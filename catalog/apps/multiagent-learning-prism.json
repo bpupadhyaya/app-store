@@ -1,0 +1,45 @@
+{
+  "slug": "multiagent-learning-prism",
+  "name": "Multiagent Learning: Prism",
+  "subtitle": "Agents that learn together",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "shortDescription": "Multiagent Learning: stochastic games, equilibria and coordination, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "Learn Multiagent learning by doing. In Multiagent Learning you move from stochastic games to equilibria, then take on coordination, learning rules and cooperative AI.\n\nClassical keeps things in clear teaching order, with stochastic games early and learning rules later. Real-World reframes the same content as jobs and problems, so you meet coordination as it would arise on the ground.\n\nIn Multiagent Learning, questions get easier or harder depending on how you do on coordination, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "multiagent systems",
+    "reinforcement learning",
+    "game theory",
+    "coordination",
+    "equilibria",
+    "multiagent learning",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Multi-Agent Learning",
+    "Multiagent Reinforcement Learning",
+    "Learning in Games"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dadezil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4925c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dadezil.app",
+    "appleId": "6852328556"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dadezil.app"
+  },
+  "developer": "EqualInformation"
+}

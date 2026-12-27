@@ -1,0 +1,46 @@
+{
+  "slug": "mems-fabrication-prism",
+  "name": "MEMS Fabrication: Prism",
+  "subtitle": "Microelectromechanical systems",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "MEMS Fabrication: surface micromachining, bulk etching and sensors, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "MEMS Fabrication follows the ideas that matter most in mems fabrication at graduate level: surface micromachining, bulk etching and sensors, and later actuators and packaging.\n\nThe Classical view follows the usual textbook order, so surface micromachining comes before sensors. The Real-World view turns the same material into practical problems in which bulk etching must be applied, not just recited.\n\nFrequent checks in MEMS Fabrication keep you honest. If you need another pass at surface micromachining, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "mems",
+    "micromachining",
+    "sensors",
+    "actuators",
+    "microfabrication",
+    "mems fabrication",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Microelectromechanical Systems",
+    "MEMS Design",
+    "MEMS Devices"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nabano.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c569",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nabano.app",
+    "appleId": "6852324753"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nabano.app"
+  },
+  "developer": "EqualInformation"
+}

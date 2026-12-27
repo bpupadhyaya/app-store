@@ -1,0 +1,45 @@
+{
+  "slug": "interactive-music-prism",
+  "name": "Interactive Music: Prism",
+  "subtitle": "Music that responds to you",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to build interactive music systems that respond to input, with adaptive quizzes and design exercises.",
+  "longDescription": "Interactive music reacts to gestures, sensors or data in real time. You study mapping inputs to sound, latency and designing instruments that feel playable.\n\nClassical view: a syllabus-style path through sensors, mapping and real-time sound. Real-World view: mapping and sensors as tasks you might face in practice. As an instrument designer you decide how a sensor's motion should control volume and pitch so the result feels natural.\n\nEvery quiz item, from sensors to real-time sound, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Interactive Music is pitched at undergraduate level.",
+  "tags": [
+    "interactive music",
+    "music technology",
+    "sensors",
+    "interactive installation",
+    "digital instruments",
+    "sound",
+    "human-computer interaction",
+    "real-time"
+  ],
+  "aliases": [
+    "interactive music systems",
+    "digital instrument design",
+    "responsive music"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-puvamil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d698",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.puvamil.app",
+    "appleId": "6852539113"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.puvamil.app"
+  },
+  "developer": "EqualInformation"
+}

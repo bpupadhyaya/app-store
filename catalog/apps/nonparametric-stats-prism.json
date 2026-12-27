@@ -1,0 +1,46 @@
+{
+  "slug": "nonparametric-stats-prism",
+  "name": "Nonparametric Stats: Prism",
+  "subtitle": "Statistics, few assumptions",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "shortDescription": "Test and estimate with few distributional assumptions, using ranks, permutations, bootstrap and smoothing.",
+  "longDescription": "Test and estimate with few distributional assumptions, using ranks, permutations, bootstrap and smoothing. Written for learners at both levels, the path through kernel smoothing in Nonparametric Stats starts gently and goes as far as you want to take it.\n\nYou will practise rank tests early, and return to bootstrap, permutation tests and kernel smoothing as your skills grow.\n\nLearn Nonparametric statistics in the Classical view for clear structure, or in the Real-World view when you want to see how rank tests gets used outside the classroom. Frequent adaptive quizzes on bootstrap and kernel smoothing, with full explanations, keep you moving forward.",
+  "tags": [
+    "nonparametric statistics",
+    "bootstrap",
+    "permutation test",
+    "rank tests",
+    "kernel density",
+    "distribution-free",
+    "statistics",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Distribution-Free Methods",
+    "Bootstrap Methods",
+    "Rank-Based Statistics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-diveton.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3095",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.diveton.app",
+    "appleId": "6852382879"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.diveton.app"
+  },
+  "developer": "EqualInformation"
+}

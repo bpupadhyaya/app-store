@@ -1,0 +1,45 @@
+{
+  "slug": "experimental-chemistry-prism",
+  "name": "Experimental Chemistry: Prism",
+  "subtitle": "Designing chemical experiments",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Experimental Chemistry: hypotheses, controls and calorimetry, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Experimental Chemistry follows the ideas that matter most in experimental chemistry at undergraduate level: hypotheses, controls and calorimetry, and later kinetics runs and interpreting data.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on controls, calorimetry and kinetics runs.\n\nQuestions get easier or harder depending on how you do on calorimetry, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "experimental chemistry",
+    "calorimetry",
+    "kinetics",
+    "data analysis",
+    "experiment design",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Intro to Experimental Chemistry",
+    "Chemistry Experiments",
+    "Experimental Methods in Chemistry"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gomomam.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c525ab",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gomomam.app",
+    "appleId": "6852318793"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gomomam.app"
+  },
+  "developer": "EqualInformation"
+}

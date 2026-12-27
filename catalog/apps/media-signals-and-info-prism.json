@@ -1,0 +1,45 @@
+{
+  "slug": "media-signals-and-info-prism",
+  "name": "Media Signals and Info: Prism",
+  "subtitle": "Signals and info in media",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the signal and information ideas behind modern media, with adaptive quizzes on sampling, coding and compression.",
+  "longDescription": "Digital media rests on sampling, coding and compression. You study Signals, systems, entropy and how images and audio are stored and transmitted.\n\nWork through sampling, coding and compression the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. You act as an engineer choosing how aggressively to compress audio before quality becomes unacceptable.\n\nEvery quiz item, from sampling to compression, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Media Signals is pitched at undergraduate level.",
+  "tags": [
+    "signals and systems",
+    "information theory",
+    "sampling",
+    "compression",
+    "digital media",
+    "coding",
+    "entropy",
+    "signal processing"
+  ],
+  "aliases": [
+    "signals systems and information in media",
+    "media technology signals",
+    "information and media signals"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rodelen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d65b28",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rodelen.app",
+    "appleId": "6852555940"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rodelen.app"
+  },
+  "developer": "EqualInformation"
+}

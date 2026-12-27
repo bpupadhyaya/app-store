@@ -1,0 +1,48 @@
+{
+  "slug": "ict-in-community-dev-prism",
+  "name": "ICT in Community Dev: Prism",
+  "subtitle": "Digital tools for communities",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Explore how information technology can strengthen community work, and where it can widen gaps if used carelessly.",
+  "longDescription": "Explore how information technology can strengthen community work, and where it can widen gaps if used carelessly. You will meet digital divide, community data, mapping tools, civic technology and privacy.\n\nWork through the Classical view for a structured tour: digital divide, then community data, then on to privacy, with an explanation after every question you answer. The Real-World view frames the material around concrete tasks, among them: decide which tool a neighborhood group should use to share news with residents.\n\nAn adaptive loop of quick quizzes and targeted follow-up keeps your study of technology in community development focused on what you have not yet mastered. Suited to graduate level study of technology in community development, with explanations that start from first principles in digital divide.",
+  "tags": [
+    "digital divide",
+    "community data",
+    "mapping tools",
+    "civic technology",
+    "privacy",
+    "technology in community development",
+    "community development",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "civic technology",
+    "community development",
+    "digital divide",
+    "community data"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kizumen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#68c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kizumen.app",
+    "appleId": "6852341138"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kizumen.app"
+  },
+  "developer": "EqualInformation"
+}

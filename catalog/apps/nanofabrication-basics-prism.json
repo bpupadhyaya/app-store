@@ -1,0 +1,45 @@
+{
+  "slug": "nanofabrication-basics-prism",
+  "name": "Nanofabrication Basics: Prism",
+  "subtitle": "Making things nanoscale",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "shortDescription": "Nanofabrication Basics: cleanroom Basics, lithography and thin-film deposition, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "This app explores cleanroom Basics and what comes after it: thin-film deposition, etching and imaging. It is written for for learners at both levels study of Nanofabrication Basics.\n\nPrefer theory first in Nanofabrication Basics? The Classical view builds up from cleanroom Basics. Prefer problems first in Nanofabrication Basics? The Real-World view poses realistic tasks involving lithography and etching and lets the theory follow.\n\nQuick quizzes and tests in Nanofabrication Basics tune the path for you. When you stumble on etching, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "nanofabrication",
+    "nanotechnology",
+    "cleanroom",
+    "lithography",
+    "thin films",
+    "nanofabrication basics",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Nanomaker",
+    "Nano Making",
+    "Intro Nanofabrication"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pazatol.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a025c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pazatol.app",
+    "appleId": "6852328296"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pazatol.app"
+  },
+  "developer": "EqualInformation"
+}

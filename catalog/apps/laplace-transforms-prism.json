@@ -1,0 +1,47 @@
+{
+  "slug": "laplace-transforms-prism",
+  "name": "Laplace Transforms: Prism",
+  "subtitle": "Transform tricks for equations",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Turn differential equations into algebra with Laplace Transforms, handling switches, impulses and delays in circuits and mechanics.",
+  "longDescription": "Turn differential equations into algebra with Laplace Transforms, handling switches, impulses and delays in circuits and mechanics. Work on convolution in Laplace Transforms is pitched at the undergraduate level.\n\nYou will practise Laplace transform early, and return to step functions, impulse response and convolution as your skills grow.\n\nThe Classical view walks through Laplace Transforms unit by unit, while the Real-World view starts from realistic situations and pulls in step functions when the problem demands it. Adaptive quizzes keep the pace right for you, with step-by-step explanations after every item on Laplace transform.",
+  "tags": [
+    "laplace transform",
+    "differential equations",
+    "transfer function",
+    "impulse",
+    "convolution",
+    "circuits",
+    "engineering mathematics",
+    "laplace transforms",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Laplace Methods",
+    "Transform Methods",
+    "Operational Calculus"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fifisun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3083ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fifisun.app",
+    "appleId": "6852377340"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fifisun.app"
+  },
+  "developer": "EqualInformation"
+}

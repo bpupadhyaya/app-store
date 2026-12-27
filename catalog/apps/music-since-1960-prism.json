@@ -1,0 +1,45 @@
+{
+  "slug": "music-since-1960-prism",
+  "name": "Music Since 1960: Prism",
+  "subtitle": "Recent music and technology",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study music from 1960 on, including minimalism, electronics and crossover styles, with adaptive listening quizzes.",
+  "longDescription": "After 1960 composers and performers mixed genres, embraced technology and questioned the concert hall. You explore minimalism, world influences and electronic sound.\n\nClassical view: a syllabus-style path through minimalism, electronics and crossover. Real-World view: electronics and minimalism as tasks you might face in practice. As a festival director you plan a program that connects experimental and popular work.\n\nQuizzes adapt as you answer: miss a question on electronics and you get a clear explanation and more practice there before moving on from minimalism. Music Since 1960 is pitched at undergraduate level.",
+  "tags": [
+    "contemporary music",
+    "music since 1960",
+    "minimalism",
+    "electronic music",
+    "experimental",
+    "postmodern",
+    "music history",
+    "listening"
+  ],
+  "aliases": [
+    "recent music",
+    "postwar music",
+    "music of today"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lasufon.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b528d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lasufon.app",
+    "appleId": "6852536407"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lasufon.app"
+  },
+  "developer": "EqualInformation"
+}

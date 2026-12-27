@@ -1,0 +1,46 @@
+{
+  "slug": "micro-nano-processing-prism",
+  "name": "Micro Nano Processing: Prism",
+  "subtitle": "Making microdevices",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Micro Nano Processing: photolithography, etching and deposition, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Micro Nano Processing is a hands-on way to study micro Nano Processing at undergraduate level. You work through photolithography, etching and deposition, then build on that with doping and cleanroom practice.\n\nMicro Nano Processing: two views, one subject. In Classical you study photolithography and etching unit by unit; in Real-World you tackle tasks that involve deposition, starting with the areas where you are weakest.\n\nAdaptive quizzes follow your progress through etching and doping, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "microfabrication",
+    "photolithography",
+    "etching",
+    "cleanroom",
+    "semiconductor processing",
+    "micro nano processing",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Micro Nano Processing Technology",
+    "Semiconductor Processing",
+    "Chip Fabrication Basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tivigi.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c52c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tivigi.app",
+    "appleId": "6852321602"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tivigi.app"
+  },
+  "developer": "EqualInformation"
+}

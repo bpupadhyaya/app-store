@@ -1,0 +1,45 @@
+{
+  "slug": "learning-media-tech-prism",
+  "name": "Learning Media Tech: Prism",
+  "subtitle": "How tech shapes education",
+  "categories": [
+    "education-teaching",
+    "neuroscience",
+    "education"
+  ],
+  "shortDescription": "Explore how media and technology influence learning, with adaptive quizzes at both levels.",
+  "longDescription": "Technology changes how people practice, collaborate and get feedback. You study theories of learning and evaluate claims about educational tools.\n\nClassical view: a syllabus-style path through learning theory, feedback and collaboration. Real-World view: feedback and learning theory as tasks you might face in practice. You act as a school adviser evaluating whether a new learning app is worth buying.\n\nThe app watches how you do on learning theory, feedback and collaboration and adjusts the next questions, always explaining the answer in full. Learning and Technology is suited to learners at both undergraduate and graduate levels.",
+  "tags": [
+    "learning technology",
+    "education",
+    "learning sciences",
+    "educational media",
+    "instructional design",
+    "edtech",
+    "cognition",
+    "pedagogy"
+  ],
+  "aliases": [
+    "learning media and technology",
+    "technology in education",
+    "learning sciences"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bididi.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#48d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bididi.app",
+    "appleId": "6852546656"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bididi.app"
+  },
+  "developer": "EqualInformation"
+}

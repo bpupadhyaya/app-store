@@ -1,0 +1,45 @@
+{
+  "slug": "kanji-for-japanese-v-prism",
+  "name": "Kanji for Japanese V: Prism",
+  "subtitle": "Learning kanji, part one",
+  "categories": [
+    "languages-linguistics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn Japanese kanji step by step, with adaptive practice on meanings, readings and compounds.",
+  "longDescription": "Kanji can be learned systematically through components and compounds. You practice recognizing, reading and writing characters in context.\n\nClassical view: a syllabus-style path through radicals, readings and compounds. Real-World view: readings and radicals as tasks you might face in practice. As a learner you guess the meaning of an unfamiliar compound from its component characters.\n\nEvery quiz item, from radicals to compounds, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Kanji Intermediate is pitched at undergraduate level.",
+  "tags": [
+    "kanji",
+    "japanese",
+    "learn kanji",
+    "characters",
+    "radicals",
+    "readings",
+    "vocabulary",
+    "language"
+  ],
+  "aliases": [
+    "kanji learning",
+    "japanese kanji",
+    "kanji practice"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-derime.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9ad628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.derime.app",
+    "appleId": "6852561462"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.derime.app"
+  },
+  "developer": "EqualInformation"
+}

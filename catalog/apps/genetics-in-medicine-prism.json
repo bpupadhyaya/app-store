@@ -1,0 +1,44 @@
+{
+  "slug": "genetics-in-medicine-prism",
+  "name": "Genetics in Medicine: Prism",
+  "subtitle": "Molecular biology in medicine",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "shortDescription": "Learn how molecular biology and genetics inform medicine, with adaptive quizzes at both levels.",
+  "longDescription": "Genetic disease arises from changes in DNA that alter proteins and pathways. You study inheritance patterns, mutations and how genetic tests guide care.\n\nWork through inheritance, mutations and genetic testing the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. As a genetic counselor you explain a family's risk using an inheritance pedigree.\n\nShort adaptive quizzes on inheritance and mutations give a full explanation after every answer, then point you to what to study next. Medical Genetics is suited to learners at both undergraduate and graduate levels.",
+  "tags": [
+    "medical genetics",
+    "molecular biology",
+    "inheritance",
+    "mutations",
+    "genetic testing",
+    "pedigrees",
+    "genomics",
+    "medicine"
+  ],
+  "aliases": [
+    "genetics in medicine",
+    "molecular genetics",
+    "human genetics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nidemi.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9428d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nidemi.app",
+    "appleId": "6852553502"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nidemi.app"
+  },
+  "developer": "EqualInformation"
+}

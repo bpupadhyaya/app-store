@@ -1,0 +1,46 @@
+{
+  "slug": "micro-nano-eng-lab-prism",
+  "name": "Micro Nano Eng Lab: Prism",
+  "subtitle": "Experiments at small scales",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Micro and Nano Lab: microfabrication, microscopy and nanomaterials, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Micro Nano Eng Lab is a hands-on way to study micro and Nano lab at graduate level. You work through microfabrication, microscopy and nanomaterials, then build on that with device testing and lab safety.\n\nMicro Nano Eng Lab: two views, one subject. In Classical you study microfabrication and microscopy unit by unit; in Real-World you tackle tasks that involve nanomaterials, starting with the areas where you are weakest.\n\nAdaptive quizzes follow your progress through microscopy and device testing, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "nanotechnology",
+    "microfabrication",
+    "microscopy",
+    "laboratory",
+    "mems",
+    "micro and nano lab",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Micro Nano Engineering Laboratory",
+    "Nanoscale Lab",
+    "Micro/Nano Lab"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kitupon.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c525c2",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kitupon.app",
+    "appleId": "6852312134"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kitupon.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "mechanical-eng-tools-prism",
+  "name": "Mechanical Eng Tools: Prism",
+  "subtitle": "A toolkit for engineers",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Mechanical Engineering Tools: CAD, MATLAB scripting and data acquisition, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Learn mechanical engineering Tools by doing. In Mechanical Eng Tools you move from CAD to MATLAB scripting, then take on data acquisition, measurement uncertainty and reports.\n\nChoose your path through Mechanical Eng Tools. Classical lays the topics out in syllabus order, from CAD to measurement uncertainty; Real-World presents them as situations you might meet in practice, such as a decision involving MATLAB scripting.\n\nAfter each quiz the app adjusts what you see: more work on data acquisition if that area is shaky, a move forward if it is solid. In Mechanical Eng Tools, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "cad",
+    "matlab",
+    "data acquisition",
+    "measurement",
+    "engineering tools",
+    "mechanical engineering tools",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Engineering Tools",
+    "Mechanical Tools",
+    "Tools for Mechanical Engineers"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-melezor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c56a25",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.melezor.app",
+    "appleId": "6852311889"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.melezor.app"
+  },
+  "developer": "EqualInformation"
+}

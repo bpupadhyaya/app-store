@@ -1,0 +1,45 @@
+{
+  "slug": "neural-coding-of-sound-prism",
+  "name": "Neural Coding of Sound: Prism",
+  "subtitle": "Perception and coding",
+  "categories": [
+    "neuroscience",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how neurons encode sound features, with graduate-level adaptive quizzes on pitch, loudness and localization.",
+  "longDescription": "Sound features like pitch, loudness and location are represented in patterns of neural firing. You study rate and timing codes and how they relate to perception.\n\nClassical view: a syllabus-style path through rate codes, timing codes and localization. Real-World view: timing codes and rate codes as tasks you might face in practice. As a researcher you decide whether a response pattern carries pitch information by timing or rate.\n\nShort adaptive quizzes on rate codes and timing codes give a full explanation after every answer, then point you to what to study next. Neural Coding of Sound is pitched at graduate level.",
+  "tags": [
+    "neural coding",
+    "auditory perception",
+    "pitch",
+    "loudness",
+    "sound localization",
+    "neuroscience",
+    "psychophysics",
+    "graduate neuroscience"
+  ],
+  "aliases": [
+    "neural coding and perception of sound",
+    "auditory coding",
+    "sound perception"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mevelax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d6d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mevelax.app",
+    "appleId": "6852554884"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mevelax.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "media-tech-history-prism",
+  "name": "Media Tech History: Prism",
+  "subtitle": "Tools of communication",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Trace the history of media and technology, with graduate-level adaptive quizzes on writing, print, broadcast and digital eras.",
+  "longDescription": "Each communications technology brings new habits, institutions and anxieties. You study how historians periodize media history and what the archive can show.\n\nIn the Classical view you take writing and print, broadcasting and digital networks in a clear textbook order. The Real-World view recasts writing and print and digital networks as practical problems. You act as a historian choosing which technology best explains a change in public life.\n\nEvery quiz item, from writing and print to digital networks, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Media Technology History is pitched at graduate level.",
+  "tags": [
+    "media history",
+    "history of technology",
+    "communication history",
+    "print",
+    "broadcast",
+    "digital media",
+    "graduate seminar",
+    "media archaeology"
+  ],
+  "aliases": [
+    "history of media and technology",
+    "media archaeology",
+    "communication history"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vaneba.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d1d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vaneba.app",
+    "appleId": "6852547464"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vaneba.app"
+  },
+  "developer": "EqualInformation"
+}

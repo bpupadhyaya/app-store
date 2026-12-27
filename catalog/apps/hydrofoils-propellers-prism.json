@@ -1,0 +1,46 @@
+{
+  "slug": "hydrofoils-propellers-prism",
+  "name": "Hydrofoils Propellers: Prism",
+  "subtitle": "Lifting surfaces in water",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Hydrofoils and Propellers: foil theory, lifting-line and cavitation, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Hydrofoils Propellers is a hands-on way to study Hydrofoils and Propellers at graduate level. You work through foil theory, lifting-line and cavitation, then build on that with propeller design and blade loading.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on lifting-line, cavitation and propeller design.\n\nFrequent checks in Hydrofoils Propellers keep you honest. If you need another pass at foil theory, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "propeller",
+    "hydrofoil",
+    "cavitation",
+    "lifting line",
+    "marine propulsion",
+    "hydrofoils and propellers",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Propeller Theory",
+    "Marine Propellers",
+    "Foil and Propeller Design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-feramin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c5254b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.feramin.app",
+    "appleId": "6852311285"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.feramin.app"
+  },
+  "developer": "EqualInformation"
+}

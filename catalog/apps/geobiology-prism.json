@@ -1,0 +1,51 @@
+{
+  "slug": "geobiology-prism",
+  "name": "Geobiology: Prism",
+  "subtitle": "Life and the Earth together",
+  "categories": [
+    "earth-environment",
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Explore how living things and the planet have shaped each other, from early microbes to the minerals and chemistry they leave behind.",
+  "longDescription": "Explore how living things and the planet have shaped each other, from early microbes to the minerals and chemistry they leave behind. Along the way the material covers early life, microbial metabolism, biomineralization, the rock fossil record and mass extinctions.\n\nThe Classical view is the ordered route, so early life is where you begin and mass extinctions is where you end up, with explained quiz answers throughout. With the Real-World view you learn by doing, for instance when you read a chemical signature in a rock as evidence of ancient life.\n\nAs you answer questions on geobiology, the app notes where you slip and shapes your next steps around those weak spots. Suited to undergraduate level study of geobiology, with explanations that start from first principles in early life.",
+  "tags": [
+    "early life",
+    "microbial metabolism",
+    "biomineralization",
+    "the rock fossil record",
+    "mass extinctions",
+    "geobiology",
+    "earth history",
+    "microbial geology",
+    "paleobiology",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "geobiology",
+    "earth history",
+    "microbial geology",
+    "paleobiology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nolisa.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a5c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nolisa.app",
+    "appleId": "6852346008"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nolisa.app"
+  },
+  "developer": "EqualInformation"
+}

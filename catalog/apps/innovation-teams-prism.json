@@ -1,0 +1,50 @@
+{
+  "slug": "innovation-teams-prism",
+  "name": "Innovation Teams: Prism",
+  "subtitle": "Running creative groups",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how to assemble and lead Teams that create new technologies and products, with practice on real design problems.",
+  "longDescription": "Learn how to assemble and lead Teams that create new technologies and products, with practice on real design problems. Subjects covered include team composition, ideation, prototyping, decisions and presenting.\n\nIn the Classical view you move unit by unit in the traditional order, starting from team composition, reaching ideation, and finishing with presenting; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to run an ideation session that produces options, then narrow them down.\n\nThe app adapts to you: short quizzes find the gaps in innovation Teams and steer you to the material and problems that fill them. Written for graduate level work in innovation Teams, starting with team composition.",
+  "tags": [
+    "team composition",
+    "ideation",
+    "prototyping",
+    "decisions",
+    "presenting",
+    "innovation teams",
+    "design thinking",
+    "product teams",
+    "team creativity",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "innovation teams",
+    "design thinking",
+    "product teams",
+    "team creativity"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ninusal.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#bf25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ninusal.app",
+    "appleId": "6852357384"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ninusal.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "intro-comp-neuroscience-prism",
+  "name": "Intro Comp Neuroscience: Prism",
+  "subtitle": "Modeling the brain",
+  "categories": [
+    "computer-science",
+    "neuroscience",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how to model neurons and networks, with graduate-level adaptive quizzes on equations, simulation and coding.",
+  "longDescription": "Computational Neuroscience uses mathematics to explain how neurons compute. You study membrane models, spiking, synapses and simple network dynamics.\n\nIn the Classical view you take membrane models, spiking and networks in a clear textbook order. The Real-World view recasts membrane models and networks as practical problems. As a modeler you simulate a neuron's response to current and explain why it fires.\n\nShort adaptive quizzes on membrane models and spiking give a full explanation after every answer, then point you to what to study next. Computational Neuroscience is pitched at graduate level.",
+  "tags": [
+    "computational neuroscience",
+    "neuron models",
+    "spiking",
+    "synapses",
+    "neural networks",
+    "simulation",
+    "hodgkin-huxley",
+    "graduate neuroscience"
+  ],
+  "aliases": [
+    "intro to computational neuroscience",
+    "neural modeling",
+    "brain modeling"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gimaval.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#83d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gimaval.app",
+    "appleId": "6852564212"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gimaval.app"
+  },
+  "developer": "EqualInformation"
+}

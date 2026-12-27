@@ -1,0 +1,45 @@
+{
+  "slug": "intro-to-civic-media-prism",
+  "name": "Intro to Civic Media: Prism",
+  "subtitle": "Media for communities",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how media is used to strengthen communities and civic life, with adaptive quizzes and case studies.",
+  "longDescription": "Civic media includes tools and stories that help communities share information and take action. You study participation, local news and technology for civic goals.\n\nTwo views, one subject: Classical lays out participation, local news and community tools like a good course, while Real-World frames them as problems from practice. You act as a community organizer choosing the best channel to reach neighbors about a local issue.\n\nQuizzes adapt as you answer: miss a question on local news and you get a clear explanation and more practice there before moving on from participation. Civic Media is pitched at undergraduate level.",
+  "tags": [
+    "civic media",
+    "community media",
+    "civic technology",
+    "participation",
+    "local news",
+    "social change",
+    "media studies",
+    "engagement"
+  ],
+  "aliases": [
+    "media for civic life",
+    "civic technology basics",
+    "community engagement media"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lapizal.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d63428",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lapizal.app",
+    "appleId": "6852546239"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lapizal.app"
+  },
+  "developer": "EqualInformation"
+}

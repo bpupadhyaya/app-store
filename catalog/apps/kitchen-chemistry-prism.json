@@ -1,0 +1,45 @@
+{
+  "slug": "kitchen-chemistry-prism",
+  "name": "Kitchen Chemistry: Prism",
+  "subtitle": "Science in your kitchen",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn chemistry through cooking, with adaptive quizzes on reactions, emulsions, acids and heat.",
+  "longDescription": "Cooking is chemistry you can taste. You learn why dough rises, how sauces emulsify, what browning is and how acids and bases change texture and flavor.\n\nIn the Classical view you take emulsions, browning reactions and acids and bases in a clear textbook order. The Real-World view recasts emulsions and acids and bases as practical problems. You act as a recipe developer figuring out why a batter collapses and how to fix it.\n\nQuizzes adapt as you answer: miss a question on browning reactions and you get a clear explanation and more practice there before moving on from emulsions. Kitchen Chemistry is pitched at undergraduate level.",
+  "tags": [
+    "kitchen chemistry",
+    "food science",
+    "cooking",
+    "emulsions",
+    "maillard reaction",
+    "acids and bases",
+    "chemistry",
+    "recipes"
+  ],
+  "aliases": [
+    "chemistry of cooking",
+    "food chemistry",
+    "culinary science"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kaketir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d685",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kaketir.app",
+    "appleId": "6852552544"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kaketir.app"
+  },
+  "developer": "EqualInformation"
+}

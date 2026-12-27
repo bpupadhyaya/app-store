@@ -1,0 +1,48 @@
+{
+  "slug": "intro-system-dynamics-prism",
+  "name": "Intro System Dynamics: Prism",
+  "subtitle": "Modeling change over time",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to model how systems change over time using stocks, flows and feedback loops, applied to business and policy.",
+  "longDescription": "Learn to model how systems change over time using stocks, flows and feedback loops, applied to business and policy. Subjects covered include stocks and flows, feedback loops, delays, causal loop diagrams and simulation.\n\nIn the Classical view you move unit by unit in the traditional order, starting from stocks and flows, reaching feedback loops, and finishing with simulation; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to model why a company that hires fast during growth then overshoots.\n\nThe app adapts to you: short quizzes find the gaps in system dynamics and steer you to the material and problems that fill them. Suited to graduate level study of system dynamics, with explanations that start from first principles in stocks and flows.",
+  "tags": [
+    "stocks and flows",
+    "feedback loops",
+    "delays",
+    "causal loop diagrams",
+    "simulation",
+    "system dynamics",
+    "systems modeling",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "system dynamics",
+    "systems modeling",
+    "feedback loops",
+    "stocks and flows"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nenibi.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c553",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nenibi.app",
+    "appleId": "6852363859"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nenibi.app"
+  },
+  "developer": "EqualInformation"
+}

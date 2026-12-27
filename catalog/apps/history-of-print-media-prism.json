@@ -1,0 +1,45 @@
+{
+  "slug": "history-of-print-media-prism",
+  "name": "History of Print Media: Prism",
+  "subtitle": "How information tech evolved",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Follow the history of media from printing presses to the web, with adaptive quizzes on how technology shapes reading.",
+  "longDescription": "Each information technology changed who could publish and who could read. You compare printing, the telegraph, broadcasting and the internet and the habits they created.\n\nIn the Classical view you take printing, broadcasting and the internet in a clear textbook order. The Real-World view recasts printing and the internet as practical problems. You act as a media strategist predicting how a new platform will change news habits using older transitions as evidence.\n\nQuizzes adapt as you answer: miss a question on broadcasting and you get a clear explanation and more practice there before moving on from printing. Print to Digital Media is pitched at undergraduate level.",
+  "tags": [
+    "media history",
+    "print culture",
+    "digital media",
+    "information history",
+    "journalism",
+    "communication",
+    "printing press",
+    "internet history"
+  ],
+  "aliases": [
+    "history of media",
+    "print to digital",
+    "communication history"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pimikom.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8028d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pimikom.app",
+    "appleId": "6852530378"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pimikom.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "geodynamics-seminar-prism",
+  "name": "Geodynamics Seminar: Prism",
+  "subtitle": "Frontiers in Earth deformation",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A seminar-style tour of current research questions in geodynamics, from subduction and plate boundaries to rheology.",
+  "longDescription": "A seminar-style tour of current research questions in geodynamics, from subduction and plate boundaries to rheology. Along the way the material covers subduction dynamics, plate boundary forces, rheology, modeling approaches and recent literature.\n\nThe Classical view is the ordered route, so subduction dynamics is where you begin and recent literature is where you end up, with explained quiz answers throughout. With the Real-World view you learn by doing, for instance when you evaluate whether a published model is consistent with an observed plate motion.\n\nAs you answer questions on geodynamics seminar, the app notes where you slip and shapes your next steps around those weak spots. Suited to graduate level study of geodynamics seminar, with explanations that start from first principles in subduction dynamics.",
+  "tags": [
+    "subduction dynamics",
+    "plate boundary forces",
+    "rheology",
+    "modeling approaches",
+    "recent literature",
+    "geodynamics seminar",
+    "subduction",
+    "tectonic modeling",
+    "research literature",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "geodynamics seminar",
+    "subduction",
+    "tectonic modeling",
+    "research literature"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-volapun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c525a6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.volapun.app",
+    "appleId": "6852348624"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.volapun.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "human-pathology-prism",
+  "name": "Human Pathology: Prism",
+  "subtitle": "Principles of disease",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "shortDescription": "Learn the principles and practice of human pathology, with adaptive quizzes on cell injury, inflammation and tumors.",
+  "longDescription": "Pathology explains disease by examining changes in cells and tissues. You study injury, inflammation, repair, neoplasia and how findings guide diagnosis.\n\nTwo views, one subject: Classical lays out cell injury, inflammation and neoplasia like a good course, while Real-World frames them as problems from practice. You act as a pathologist matching a tissue description to a likely diagnosis.\n\nThe app watches how you do on cell injury, inflammation and neoplasia and adjusts the next questions, always explaining the answer in full. Human Pathology is suited to learners at both undergraduate and graduate levels.",
+  "tags": [
+    "pathology",
+    "human disease",
+    "inflammation",
+    "cell injury",
+    "neoplasia",
+    "histology",
+    "diagnosis",
+    "medicine"
+  ],
+  "aliases": [
+    "principles of human pathology",
+    "disease mechanisms",
+    "medical pathology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sefufix.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2854d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sefufix.app",
+    "appleId": "6852553352"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sefufix.app"
+  },
+  "developer": "EqualInformation"
+}

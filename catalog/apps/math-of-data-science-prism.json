@@ -1,0 +1,47 @@
+{
+  "slug": "math-of-data-science-prism",
+  "name": "Math of Data Science: Prism",
+  "subtitle": "The maths behind data science",
+  "categories": [
+    "mathematics",
+    "statistics-data",
+    "education"
+  ],
+  "shortDescription": "Gather the linear algebra, probability and optimisation that underlies modern data science and its algorithms.",
+  "longDescription": "Gather the linear algebra, probability and optimisation that underlies modern data science and its algorithms. Written for learners at both levels, the path through optimization in Math of Data Science starts gently and goes as far as you want to take it.\n\nTopics include high-dimensional data, random projections, spectral methods and optimization.\n\nPractice is adaptive: get high-dimensional data right and the app moves on, miss it and you get a clearer explanation and a fresh related question. You can study data science mathematics in Classical order or take on Real-World problems whenever you prefer.",
+  "tags": [
+    "data science",
+    "linear algebra",
+    "probability",
+    "optimization",
+    "high-dimensional data",
+    "statistics",
+    "machine learning math",
+    "data science mathematics",
+    "undergraduate and graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Mathematics of Data Science",
+    "Data Science Foundations",
+    "Math for Data"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-simatel.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#53ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.simatel.app",
+    "appleId": "6852385030"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.simatel.app"
+  },
+  "developer": "EqualInformation"
+}

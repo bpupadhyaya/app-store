@@ -1,0 +1,50 @@
+{
+  "slug": "geophysical-turbulence-prism",
+  "name": "Geophysical Turbulence: Prism",
+  "subtitle": "Chaotic planetary-scale flow",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how turbulence behaves in the ocean and atmosphere, where rotation and layering change the usual rules.",
+  "longDescription": "Learn how turbulence behaves in the ocean and atmosphere, where rotation and layering change the usual rules. Core ideas include turbulent cascades, two-dimensional turbulence, eddy transport, statistical descriptions and predictability.\n\nThe Classical view follows a syllabus-style order, so turbulent cascades comes before two-dimensional turbulence, and each unit ends with quiz questions that explain every answer. Switch to the Real-World view and the concepts show up as situations to solve, one of which asks you to explain why energy flows toward larger scales in rotating flow.\n\nPractice questions on geophysical turbulence adjust to your performance, so time goes where it helps most. Suited to graduate level study of geophysical turbulence, with explanations that start from first principles in turbulent cascades.",
+  "tags": [
+    "turbulent cascades",
+    "two-dimensional turbulence",
+    "eddy transport",
+    "statistical descriptions",
+    "predictability",
+    "geophysical turbulence",
+    "turbulence",
+    "eddies",
+    "fluid dynamics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "geophysical turbulence",
+    "turbulence",
+    "eddies",
+    "fluid dynamics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-baminom.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#57c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.baminom.app",
+    "appleId": "6852349053"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.baminom.app"
+  },
+  "developer": "EqualInformation"
+}

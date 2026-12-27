@@ -1,0 +1,45 @@
+{
+  "slug": "materials-transport-prism",
+  "name": "Materials Transport: Prism",
+  "subtitle": "Diffusion and flow",
+  "categories": [
+    "materials-science",
+    "education"
+  ],
+  "shortDescription": "Materials Transport: Fick's laws, atomic diffusion and heat flow, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "Materials Transport is a hands-on way to study Materials transport for learners at both undergraduate and graduate levels. You work through Fick's laws, atomic diffusion and heat flow, then build on that with fluid flow in processing and boundary conditions.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on atomic diffusion, heat flow and fluid flow in processing.\n\nQuestions get easier or harder depending on how you do on heat flow, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "diffusion",
+    "fick's laws",
+    "heat conduction",
+    "transport phenomena",
+    "materials processing",
+    "materials transport",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Transport Phenomena in Materials",
+    "Diffusion in Solids",
+    "Materials Transport Phenomena"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zatuvix.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c5a0",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zatuvix.app",
+    "appleId": "6852314149"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zatuvix.app"
+  },
+  "developer": "EqualInformation"
+}

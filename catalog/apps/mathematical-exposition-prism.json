@@ -1,0 +1,48 @@
+{
+  "slug": "mathematical-exposition-prism",
+  "name": "Mathematical Exposition: Prism",
+  "subtitle": "Explaining maths clearly",
+  "categories": [
+    "mathematics",
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise writing and presenting mathematical ideas: structure an argument, choose notation and tell a clear story about a result.",
+  "longDescription": "Practise writing and presenting mathematical ideas: structure an argument, choose notation and tell a clear story about a result. Work on peer review in Mathematical Exposition is pitched at the undergraduate level.\n\nYou will practise proof writing early, and return to notation, exposition and peer review as your skills grow.\n\nPractice is adaptive: get proof writing right and the app moves on, miss it and you get a clearer explanation and a fresh related question. You can study mathematical communication in Classical order or take on Real-World problems whenever you prefer.",
+  "tags": [
+    "mathematical writing",
+    "proofs",
+    "communication",
+    "exposition",
+    "notation",
+    "latex",
+    "mathematics",
+    "mathematical communication",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Math Writing",
+    "Mathematical Exposition",
+    "Writing Proofs"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-robukun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30cea9",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.robukun.app",
+    "appleId": "6852378702"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.robukun.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "geo-thermodynamics-prism",
+  "name": "Geo Thermodynamics: Prism",
+  "subtitle": "Equilibrium in rocks, fluids",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Apply thermodynamics to geological systems: mineral stability, solutions, reactions and the conditions inside the Earth.",
+  "longDescription": "Apply thermodynamics to geological systems: mineral stability, solutions, reactions and the conditions inside the Earth. Along the way the material covers Gibbs free energy, mineral equilibria, solution models, fluid-rock interaction and P-T diagrams.\n\nThe Classical view is the ordered route, so Gibbs free energy is where you begin and P-T diagrams is where you end up, with explained quiz answers throughout. With the Real-World view you learn by doing, for instance when you work out the pressure and temperature at which two minerals react.\n\nAs you answer questions on geochemical thermodynamics, the app notes where you slip and shapes your next steps around those weak spots. Written for graduate level work in geochemical thermodynamics, starting with Gibbs free energy.",
+  "tags": [
+    "gibbs free energy",
+    "mineral equilibria",
+    "solution models",
+    "fluid-rock interaction",
+    "p-t diagrams",
+    "geochemical thermodynamics",
+    "thermodynamics in geology",
+    "mineral stability",
+    "geochemistry",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "geochemical thermodynamics",
+    "thermodynamics in geology",
+    "mineral stability",
+    "geochemistry"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-relorim.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c5253c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.relorim.app",
+    "appleId": "6852347834"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.relorim.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "games-for-education-prism",
+  "name": "Games for Education: Prism",
+  "subtitle": "Designing games that teach",
+  "categories": [
+    "education-teaching",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how to design, prototype and test Games that support learning, and how to judge whether they actually work.",
+  "longDescription": "Learn how to design, prototype and test Games that support learning, and how to judge whether they actually work. Expect to spend time on game mechanics and learning, feedback loops, prototyping, playtesting and measuring learning.\n\nTake the Classical view to follow the field in its usual teaching order, from game mechanics and learning through feedback loops, with explanations after each quiz answer. In the Real-World view you apply the ideas to tasks that look like real work: decide which game rule rewards the thinking you want students to practice.\n\nStudy of educational Games here is personalised: the app reads your quiz answers and chooses follow-up material to match. Written for graduate level work in educational Games, starting with game mechanics and learning.",
+  "tags": [
+    "game mechanics and learning",
+    "feedback loops",
+    "prototyping",
+    "playtesting",
+    "measuring learning",
+    "educational games",
+    "game-based learning",
+    "learning game design",
+    "serious games",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "educational games",
+    "game-based learning",
+    "learning game design",
+    "serious games"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tuzasel.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#82c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tuzasel.app",
+    "appleId": "6852337298"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tuzasel.app"
+  },
+  "developer": "EqualInformation"
+}

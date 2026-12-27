@@ -1,0 +1,46 @@
+{
+  "slug": "machine-learning-prism",
+  "name": "Machine Learning: Prism",
+  "subtitle": "Learning theory and methods",
+  "categories": [
+    "artificial-intelligence",
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Machine Learning: generalization, kernels and boosting, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Learn machine learning by doing. In Machine Learning you move from generalization to kernels, then take on boosting, probabilistic models and neural networks.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on kernels, boosting and probabilistic models.\n\nAdaptive quizzes follow your progress through kernels and probabilistic models, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "machine learning",
+    "kernels",
+    "boosting",
+    "generalization",
+    "probabilistic models",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "ML",
+    "Statistical Learning",
+    "Machine Learning Theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zarepan.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#79c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zarepan.app",
+    "appleId": "6852326591"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zarepan.app"
+  },
+  "developer": "EqualInformation"
+}

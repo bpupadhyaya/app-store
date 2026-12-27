@@ -1,0 +1,45 @@
+{
+  "slug": "how-to-make-anything-prism",
+  "name": "How to Make Anything: Prism",
+  "subtitle": "Digital fabrication",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how to design and make almost anything with digital fabrication, with graduate-level adaptive quizzes.",
+  "longDescription": "Digital fabrication tools make prototyping fast and flexible. You study 3D printing, laser cutting, CNC machining, electronics and how to document a build.\n\nTwo views, one subject: Classical lays out 3D printing, laser cutting and electronics like a good course, while Real-World frames them as problems from practice. As a maker you choose the right process for each part of a small device.\n\nQuizzes adapt as you answer: miss a question on laser cutting and you get a clear explanation and more practice there before moving on from 3D printing. Making Anything is pitched at graduate level.",
+  "tags": [
+    "digital fabrication",
+    "3d printing",
+    "laser cutting",
+    "cnc",
+    "maker",
+    "electronics",
+    "prototyping",
+    "fab lab"
+  ],
+  "aliases": [
+    "how to make almost anything",
+    "fab lab",
+    "personal fabrication"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sivevur.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d63728",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sivevur.app",
+    "appleId": "6852557088"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sivevur.app"
+  },
+  "developer": "EqualInformation"
+}

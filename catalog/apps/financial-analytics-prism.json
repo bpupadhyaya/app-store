@@ -1,0 +1,50 @@
+{
+  "slug": "financial-analytics-prism",
+  "name": "Financial Analytics: Prism",
+  "subtitle": "Data-driven finance",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Apply data analysis and computing to finance: working with market data, modeling returns and testing strategies.",
+  "longDescription": "Apply data analysis and computing to finance: working with market data, modeling returns and testing strategies. The sequence takes in market data, return modeling, risk measures, backtesting and simulation.\n\nClassical view lays the material out the way a textbook would, with market data first and simulation later, and it checks your understanding with quizzes that explain each answer in detail. Prefer practice first? The Real-World view gives you jobs to do, such as how to test whether a trading rule survives once you account for luck.\n\nQuizzes along the way measure what you know about financial analytics, then the app points you to the next topics and extra practice where you are weakest. Written for graduate level work in financial analytics, starting with market data.",
+  "tags": [
+    "market data",
+    "return modeling",
+    "risk measures",
+    "backtesting",
+    "simulation",
+    "financial analytics",
+    "quantitative finance",
+    "financial data",
+    "risk modeling",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "financial analytics",
+    "quantitative finance",
+    "financial data",
+    "risk modeling"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gikolim.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9cc525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gikolim.app",
+    "appleId": "6852358825"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gikolim.app"
+  },
+  "developer": "EqualInformation"
+}

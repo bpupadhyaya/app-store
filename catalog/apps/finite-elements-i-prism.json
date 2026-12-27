@@ -1,0 +1,46 @@
+{
+  "slug": "finite-elements-i-prism",
+  "name": "Finite Elements I: Prism",
+  "subtitle": "Finite element basics",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Finite Elements I: shape functions, assembly and truss and beam Elements, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "This app explores shape functions and what comes after it: truss and beam Elements, heat conduction and convergence. It is written for undergraduate level study of finite Elements i.\n\nFinite Elements I: two views, one subject. In Classical you study shape functions and assembly unit by unit; in Real-World you tackle tasks that involve truss and beam Elements, starting with the areas where you are weakest.\n\nAfter each quiz the app adjusts what you see: more work on truss and beam Elements if that area is shaky, a move forward if it is solid. In Finite Elements I, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "finite element method",
+    "fea",
+    "shape functions",
+    "assembly",
+    "convergence",
+    "finite elements i",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Finite Element Analysis I",
+    "FEM Basics",
+    "Finite Element Method"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zuvisir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c5252a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zuvisir.app",
+    "appleId": "6852310852"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zuvisir.app"
+  },
+  "developer": "EqualInformation"
+}

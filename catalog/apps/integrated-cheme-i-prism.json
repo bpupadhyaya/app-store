@@ -1,0 +1,51 @@
+{
+  "slug": "integrated-cheme-i-prism",
+  "name": "Integrated ChemE I: Prism",
+  "subtitle": "Integrated problems, part one",
+  "categories": [
+    "chemical-engineering",
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Pull together transport, thermodynamics and reactions to analyze and design complete chemical processes.",
+  "longDescription": "Pull together transport, thermodynamics and reactions to analyze and design complete chemical processes. The sequence takes in material and energy balances, process flow diagrams, unit operation selection, equipment sizing and process economics.\n\nClassical view lays the material out the way a textbook would, with material and energy balances first and process economics later, and it checks your understanding with quizzes that explain each answer in detail. Prefer practice first? The Real-World view gives you jobs to do, such as how to put together a flowsheet and check that its mass balance closes.\n\nQuizzes along the way measure what you know about chemical engineering design, then the app points you to the next topics and extra practice where you are weakest. Written for undergraduate level work in chemical engineering design, starting with material and energy balances.",
+  "tags": [
+    "material and energy balances",
+    "process flow diagrams",
+    "unit operation selection",
+    "equipment sizing",
+    "process economics",
+    "chemical engineering design",
+    "chemical process design",
+    "process flowsheet",
+    "unit operations",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "chemical process design",
+    "chemical engineering design",
+    "process flowsheet",
+    "unit operations"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-taliki.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c58a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.taliki.app",
+    "appleId": "6852336012"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.taliki.app"
+  },
+  "developer": "EqualInformation"
+}

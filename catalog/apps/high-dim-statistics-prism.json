@@ -1,0 +1,46 @@
+{
+  "slug": "high-dim-statistics-prism",
+  "name": "High-Dim Statistics: Prism",
+  "subtitle": "Statistics with many variables",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "shortDescription": "Understand estimation and testing when features outnumber samples, using sparsity, concentration and regularisation.",
+  "longDescription": "Understand estimation and testing when features outnumber samples, using sparsity, concentration and regularisation. Written for learners at both levels, the path through covariance estimation in High-Dim Statistics starts gently and goes as far as you want to take it.\n\nAlong the way you will meet sparsity, lasso, concentration inequalities and covariance estimation.\n\nQuizzes and checkpoints respond to what you know, so time goes to the parts of high-dimensional statistics that need it, such as lasso. Every answer is explained, and you can flip between Classical and Real-World views while working on sparsity.",
+  "tags": [
+    "high-dimensional statistics",
+    "lasso",
+    "sparsity",
+    "regularization",
+    "concentration",
+    "covariance",
+    "statistical learning",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Statistics in High Dimensions",
+    "Sparse Estimation",
+    "Modern Statistics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tibasor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce306d",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tibasor.app",
+    "appleId": "6852506990"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tibasor.app"
+  },
+  "developer": "EqualInformation"
+}

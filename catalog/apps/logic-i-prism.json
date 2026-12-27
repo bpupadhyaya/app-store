@@ -1,0 +1,47 @@
+{
+  "slug": "logic-i-prism",
+  "name": "Logic I: Prism",
+  "subtitle": "Rules of valid reasoning",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to build and test arguments with propositional and predicate logic, truth tables and formal proofs.",
+  "longDescription": "Learn to build and test arguments with propositional and predicate logic, truth tables and formal proofs. It is designed for the undergraduate level, and it quietly fills gaps in earlier material needed for validity in Logic I.\n\nTypical stops on the path: truth tables, natural deduction, quantifiers and validity.\n\nSwitch between the Classical view, which follows a textbook-style order through formal logic (truth tables, validity and more), and the Real-World view, which poses problems the way they turn up in practice. Short adaptive quizzes on truth tables adjust what comes next, and every answer comes with a full explanation.",
+  "tags": [
+    "logic",
+    "formal logic",
+    "propositional logic",
+    "predicate logic",
+    "truth tables",
+    "proofs",
+    "validity",
+    "critical thinking",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Symbolic Logic",
+    "Propositional Logic",
+    "Introductory Logic"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-famaru.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce65",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.famaru.app",
+    "appleId": "6852512380"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.famaru.app"
+  },
+  "developer": "EqualInformation"
+}

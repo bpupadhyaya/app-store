@@ -1,0 +1,45 @@
+{
+  "slug": "galileo-experiments-prism",
+  "name": "Galileo Experiments: Prism",
+  "subtitle": "Recreating Galileo-era science",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Recreate famous early Experiments with simple tools and learn the physics behind them, with adaptive quizzes.",
+  "longDescription": "Early scientists measured motion with pendulums, ramps and water clocks. You repeat these ideas in virtual form and compare your results with the theory.\n\nIn the Classical view you take inclined planes, pendulums and measurement in a clear textbook order. The Real-World view recasts inclined planes and measurement as practical problems. You act as a lab assistant measuring how long a ball takes to roll down a ramp at different angles.\n\nThe app watches how you do on inclined planes, pendulums and measurement and adjusts the next questions, always explaining the answer in full. Historic Experiments is pitched at undergraduate level.",
+  "tags": [
+    "history of science",
+    "galileo",
+    "experiments",
+    "mechanics",
+    "physics",
+    "motion",
+    "pendulum",
+    "measurement"
+  ],
+  "aliases": [
+    "recreating experiments",
+    "historical experiments",
+    "early physics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dapuzu.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d64a28",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dapuzu.app",
+    "appleId": "6852547678"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dapuzu.app"
+  },
+  "developer": "EqualInformation"
+}

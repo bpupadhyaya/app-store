@@ -1,0 +1,50 @@
+{
+  "slug": "human-memory-learning-prism",
+  "name": "Human Memory Learning: Prism",
+  "subtitle": "Remembering and forgetting",
+  "categories": [
+    "neuroscience",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate-level survey of human memory research: encoding, retrieval, false memory and the theories that try to explain them.",
+  "longDescription": "A graduate-level survey of human memory research: encoding, retrieval, false memory and the theories that try to explain them. Core ideas include encoding and retrieval, working memory models, semantic memory, false memory and amnesia case studies.\n\nThe Classical view follows a syllabus-style order, so encoding and retrieval comes before working memory models, and each unit ends with quiz questions that explain every answer. Switch to the Real-World view and the concepts show up as situations to solve, one of which asks you to design a short experiment that separates two competing memory theories.\n\nPractice questions on human memory adjust to your performance, so time goes where it helps most. Suited to graduate level study of human memory, with explanations that start from first principles in encoding and retrieval.",
+  "tags": [
+    "encoding and retrieval",
+    "working memory models",
+    "semantic memory",
+    "false memory",
+    "amnesia case studies",
+    "human memory",
+    "cognitive psychology",
+    "memory research",
+    "learning theory",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "human memory",
+    "cognitive psychology",
+    "memory research",
+    "learning theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dulaken.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#87c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dulaken.app",
+    "appleId": "6852332337"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dulaken.app"
+  },
+  "developer": "EqualInformation"
+}

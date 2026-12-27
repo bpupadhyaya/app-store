@@ -1,0 +1,46 @@
+{
+  "slug": "finite-elements-ii-prism",
+  "name": "Finite Elements II: Prism",
+  "subtitle": "FEM for fluids, nonlinear",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Finite Elements II: incompressible flow, mixed formulations and nonlinear materials, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Finite Elements II is a hands-on way to study finite Elements ii at undergraduate level. You work through incompressible flow, mixed formulations and nonlinear materials, then build on that with time integration and error control.\n\nPrefer theory first in Finite Elements II? The Classical view builds up from incompressible flow. Prefer problems first in Finite Elements II? The Real-World view poses realistic tasks involving mixed formulations and time integration and lets the theory follow.\n\nFrequent checks in Finite Elements II keep you honest. If you need another pass at incompressible flow, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "finite element method",
+    "fea",
+    "nonlinear",
+    "fluid simulation",
+    "time integration",
+    "finite elements ii",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Finite Element Analysis II",
+    "Advanced FEM",
+    "Nonlinear Finite Elements"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-davipun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c54f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.davipun.app",
+    "appleId": "6852310879"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.davipun.app"
+  },
+  "developer": "EqualInformation"
+}

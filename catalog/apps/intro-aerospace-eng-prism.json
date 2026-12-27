@@ -1,0 +1,47 @@
+{
+  "slug": "intro-aerospace-eng-prism",
+  "name": "Intro Aerospace Eng: Prism",
+  "subtitle": "Flight, rockets and design",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Get a first tour of how aircraft and spacecraft are conceived, from lift and drag to orbits and the systems that keep vehicles flying.",
+  "longDescription": "Get a first tour of how aircraft and spacecraft are conceived, from lift and drag to orbits and the systems that keep vehicles flying. Work on mission design in Intro Aerospace Eng is pitched at the undergraduate level.\n\nYou will practise lift and drag early, and return to orbit basics, vehicle structures and mission design as your skills grow.\n\nLearn Aerospace engineering in the Classical view for clear structure, or in the Real-World view when you want to see how lift and drag gets used outside the classroom. Frequent adaptive quizzes on orbit basics and mission design, with full explanations, keep you moving forward.",
+  "tags": [
+    "aerospace",
+    "aeronautics",
+    "astronautics",
+    "aircraft",
+    "spacecraft",
+    "flight",
+    "orbits",
+    "introduction",
+    "aerospace engineering",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Intro to Aerospace",
+    "Aeronautics and Astronautics",
+    "Flight Basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-litupo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30cea0",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.litupo.app",
+    "appleId": "6852366010"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.litupo.app"
+  },
+  "developer": "EqualInformation"
+}

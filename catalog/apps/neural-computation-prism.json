@@ -1,0 +1,48 @@
+{
+  "slug": "neural-computation-prism",
+  "name": "Neural Computation: Prism",
+  "subtitle": "How brains compute",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Treat the nervous system as a computing device, studying coding, memory, decision circuits and the algorithms neurons might run.",
+  "longDescription": "Treat the nervous system as a computing device, studying coding, memory, decision circuits and the algorithms neurons might run. Core ideas include neural coding, attractor networks, decision circuits, reinforcement learning in the brain and sparse representations.\n\nThe Classical view follows a syllabus-style order, so neural coding comes before attractor networks, and each unit ends with quiz questions that explain every answer. Switch to the Real-World view and the concepts show up as situations to solve, one of which asks you to show how a ring of neurons can hold a remembered direction.\n\nPractice questions on neural computation adjust to your performance, so time goes where it helps most. The content is aimed at undergraduate level study of neural computation, from neural coding onward.",
+  "tags": [
+    "neural coding",
+    "attractor networks",
+    "decision circuits",
+    "reinforcement learning in the brain",
+    "sparse representations",
+    "neural computation",
+    "theoretical neuroscience",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "neural computation",
+    "theoretical neuroscience",
+    "neural coding",
+    "attractor networks"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-takofom.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52e25",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.takofom.app",
+    "appleId": "6852333411"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.takofom.app"
+  },
+  "developer": "EqualInformation"
+}

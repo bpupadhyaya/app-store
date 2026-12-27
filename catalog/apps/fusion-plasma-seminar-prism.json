@@ -1,0 +1,46 @@
+{
+  "slug": "fusion-plasma-seminar-prism",
+  "name": "Fusion Plasma Seminar: Prism",
+  "subtitle": "Magnetic fusion in focus",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "shortDescription": "Hear the big questions of fusion energy: confinement, heating, materials and the path from experiments to power plants.",
+  "longDescription": "Hear the big questions of fusion energy: confinement, heating, materials and the path from experiments to power plants. This app suits learners at both levels: newcomers can build up steadily toward fusion materials in Fusion Plasma Seminar, while advanced learners can jump ahead.\n\nAlong the way you will meet tokamaks, confinement, plasma heating and fusion materials.\n\nThe app learns from each answer you give in fusion energy, steering you to the next best question about tokamaks or confinement and explaining the reasoning in full. Classical view for the usual order of fusion energy (fusion materials included), Real-World view for applied problems; the choice is yours.",
+  "tags": [
+    "fusion energy",
+    "plasma physics",
+    "tokamak",
+    "magnetic confinement",
+    "nuclear fusion",
+    "energy",
+    "seminar",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Fusion Plasma",
+    "Nuclear Fusion",
+    "Tokamak Physics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nuvovan.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3080ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nuvovan.app",
+    "appleId": "6852508631"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nuvovan.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "multivariable-calculus-prism",
+  "name": "Multivariable Calculus: Prism",
+  "subtitle": "Calculus in many variables",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Extend calculus to surfaces and space with partial derivatives, gradients, multiple integrals and constrained optimisation.",
+  "longDescription": "Extend calculus to surfaces and space with partial derivatives, gradients, multiple integrals and constrained optimisation. It is designed for the undergraduate level, and it quietly fills gaps in earlier material needed for Lagrange multipliers in Multivariable Calculus.\n\nYou will practise partial derivatives early, and return to gradients, double and triple integrals and Lagrange multipliers as your skills grow.\n\nThe app learns from each answer you give in Multivariable calculus, steering you to the next best question about partial derivatives or gradients and explaining the reasoning in full. Classical view for the usual order of Multivariable calculus (Lagrange multipliers included), Real-World view for applied problems; the choice is yours.",
+  "tags": [
+    "multivariable calculus",
+    "partial derivatives",
+    "gradient",
+    "multiple integrals",
+    "lagrange multipliers",
+    "calculus 3",
+    "vectors",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Calculus III",
+    "Multivariate Calculus",
+    "Calculus of Several Variables"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tugafer.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ca30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tugafer.app",
+    "appleId": "6852376977"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tugafer.app"
+  },
+  "developer": "EqualInformation"
+}

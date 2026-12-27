@@ -1,0 +1,46 @@
+{
+  "slug": "mechanical-assembly-prism",
+  "name": "Mechanical Assembly: Prism",
+  "subtitle": "Putting products together",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Mechanical Assembly: tolerance stack-up, fit and joints and assembly sequences, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Mechanical Assembly is a hands-on way to study mechanical assembly at graduate level. You work through tolerance stack-up, fit and joints and assembly sequences, then build on that with fixtures and key characteristics.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on fit and joints, assembly sequences and fixtures.\n\nAdaptive quizzes follow your progress through fit and joints and fixtures, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "assembly",
+    "tolerance stack-up",
+    "fixtures",
+    "joining",
+    "product development",
+    "mechanical assembly",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Assembly Design",
+    "Design for Assembly",
+    "Mechanical Assembly Engineering"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lobopim.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5025c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lobopim.app",
+    "appleId": "6852312781"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lobopim.app"
+  },
+  "developer": "EqualInformation"
+}

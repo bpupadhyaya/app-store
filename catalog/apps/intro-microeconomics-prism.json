@@ -1,0 +1,49 @@
+{
+  "slug": "intro-microeconomics-prism",
+  "name": "Intro Microeconomics: Prism",
+  "subtitle": "Choices, markets and prices",
+  "categories": [
+    "economics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Start with the building blocks of economics: how people and firms choose, how markets set prices and when markets fall short.",
+  "longDescription": "Start with the building blocks of economics: how people and firms choose, how markets set prices and when markets fall short. Subjects covered include supply and demand, consumer choice, costs and competition, monopoly and externalities.\n\nIn the Classical view you move unit by unit in the traditional order, starting from supply and demand, reaching consumer choice, and finishing with externalities; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to predict what happens to the price of coffee when a frost cuts supply.\n\nThe app adapts to you: short quizzes find the gaps in Microeconomics and steer you to the material and problems that fill them. The content is aimed at undergraduate level study of Microeconomics, from supply and demand onward.",
+  "tags": [
+    "supply and demand",
+    "consumer choice",
+    "costs and competition",
+    "monopoly",
+    "externalities",
+    "microeconomics",
+    "principles of economics",
+    "economics 101",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "microeconomics",
+    "principles of economics",
+    "supply and demand",
+    "economics 101"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lifuger.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7f25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lifuger.app",
+    "appleId": "6852349609"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lifuger.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "honors-diff-equations-prism",
+  "name": "Honors Diff Equations: Prism",
+  "subtitle": "Differential equations, deeper",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study existence, uniqueness, stability and qualitative behaviour of solutions with more mathematical care than a standard first course.",
+  "longDescription": "Study existence, uniqueness, stability and qualitative behaviour of solutions with more mathematical care than a standard first course. Content sits at the undergraduate level, with prerequisites for bifurcations in Honors Diff Equations are revisited when you need them.\n\nThe syllabus of ideas runs through existence and uniqueness, stability, eigen-analysis and bifurcations.\n\nExpect plenty of short, adaptive questions on existence and uniqueness and stability, each explained in detail afterwards. The Classical view gives you the traditional order for differential Equations theory; the Real-World view gives you problems in the form they appear in practice.",
+  "tags": [
+    "differential equations",
+    "stability",
+    "existence uniqueness",
+    "eigenvalues",
+    "dynamical systems",
+    "honors",
+    "qualitative analysis",
+    "differential equations theory",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Advanced ODEs",
+    "Honors Differential Equations",
+    "Theory of ODEs"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zaligar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3055",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zaligar.app",
+    "appleId": "6852377571"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zaligar.app"
+  },
+  "developer": "EqualInformation"
+}

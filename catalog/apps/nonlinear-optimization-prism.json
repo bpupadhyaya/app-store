@@ -1,0 +1,45 @@
+{
+  "slug": "nonlinear-optimization-prism",
+  "name": "Nonlinear Optimization: Prism",
+  "subtitle": "Optimization beyond linear",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "Nonlinear Optimization: gradient methods, Newton's method and constraints, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "Start with gradient methods and keep going until you are comfortable with KKT conditions. Nonlinear Optimization covers nonlinear optimization for learners at both undergraduate and graduate levels, one practical step at a time.\n\nClassical keeps things in clear teaching order, with gradient methods early and KKT conditions later. Real-World reframes the same content as jobs and problems, so you meet constraints as it would arise on the ground.\n\nQuestions get easier or harder depending on how you do on constraints, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "nonlinear programming",
+    "kkt",
+    "gradient descent",
+    "newton method",
+    "constrained optimization",
+    "nonlinear optimization",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Nonlinear Programming",
+    "Nonlinear Optimization Methods",
+    "Continuous Optimization"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-binolem.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3fc525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.binolem.app",
+    "appleId": "6852322107"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.binolem.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "nonlinear-dynamics-ii-prism",
+  "name": "Nonlinear Dynamics II: Prism",
+  "subtitle": "Nonlinear dynamics, continued",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "Continue with chaos, fractals, pattern formation and spatially extended systems with applications in physics and biology.",
+  "longDescription": "Continue with chaos, fractals, pattern formation and spatially extended systems with applications in physics and biology. Written for learners at both levels, the path through coupled oscillators in Nonlinear Dynamics II starts gently and goes as far as you want to take it.\n\nYou will practise strange attractors early, and return to Lyapunov exponents, pattern formation and coupled oscillators as your skills grow.\n\nExpect plenty of short, adaptive questions on strange attractors and Lyapunov exponents, each explained in detail afterwards. The Classical view gives you the traditional order for nonlinear dynamics; the Real-World view gives you problems in the form they appear in practice.",
+  "tags": [
+    "nonlinear dynamics",
+    "chaos",
+    "fractals",
+    "pattern formation",
+    "lyapunov exponent",
+    "oscillators",
+    "complex systems",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Chaos and Nonlinear Systems",
+    "Pattern Formation",
+    "Advanced Dynamical Systems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pimeper.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30a3",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pimeper.app",
+    "appleId": "6852381990"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pimeper.app"
+  },
+  "developer": "EqualInformation"
+}

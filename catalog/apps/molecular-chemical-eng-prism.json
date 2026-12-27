@@ -1,0 +1,49 @@
+{
+  "slug": "molecular-chemical-eng-prism",
+  "name": "Molecular Chemical Eng: Prism",
+  "subtitle": "Chemistry at molecular scale",
+  "categories": [
+    "chemistry",
+    "chemical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Use molecular-level thinking to design materials and processes, from intermolecular forces to simulation and self-assembly.",
+  "longDescription": "Use molecular-level thinking to design materials and processes, from intermolecular forces to simulation and self-assembly. Typical topics are intermolecular forces, statistical mechanics, molecular simulation, self-assembly and interfacial phenomena.\n\nChoose the Classical view if you like a conventional sequence; intermolecular forces and statistical mechanics are early stops, and every quiz item is followed by a worked explanation. Real-World problems in this view are set up as realistic tasks; one example is to estimate how surface tension arises from molecular interactions.\n\nYour results shape what comes next: weaker areas of molecular engineering return with new questions and explanations until they firm up. The content is aimed at graduate level study of molecular engineering, from intermolecular forces onward.",
+  "tags": [
+    "intermolecular forces",
+    "statistical mechanics",
+    "molecular simulation",
+    "self-assembly",
+    "interfacial phenomena",
+    "molecular engineering",
+    "surface science",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "molecular engineering",
+    "molecular simulation",
+    "self-assembly",
+    "surface science"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-funital.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25a9c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.funital.app",
+    "appleId": "6852336248"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.funital.app"
+  },
+  "developer": "EqualInformation"
+}

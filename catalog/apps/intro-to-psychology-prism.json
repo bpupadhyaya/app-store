@@ -1,0 +1,50 @@
+{
+  "slug": "intro-to-psychology-prism",
+  "name": "Intro to Psychology: Prism",
+  "subtitle": "Mind, behavior and method",
+  "categories": [
+    "psychology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Get a grounded introduction to how psychologists study thought and behavior, from memory and perception to development and disorders.",
+  "longDescription": "Get a grounded introduction to how psychologists study thought and behavior, from memory and perception to development and disorders. Subjects covered include research methods, learning and memory, perception, development and personality and disorders.\n\nIn the Classical view you move unit by unit in the traditional order, starting from research methods, reaching learning and memory, and finishing with personality and disorders; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to judge whether a study's design really supports the claim made about it.\n\nThe app adapts to you: short quizzes find the gaps in psychology and steer you to the material and problems that fill them. Suited to undergraduate level study of psychology, with explanations that start from first principles in research methods.",
+  "tags": [
+    "research methods",
+    "learning and memory",
+    "perception",
+    "development",
+    "personality and disorders",
+    "psychology",
+    "introductory psychology",
+    "psych 101",
+    "intro to psychology",
+    "human behavior",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "introductory psychology",
+    "psych 101",
+    "intro to psychology",
+    "human behavior"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-delogu.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#258dc5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.delogu.app",
+    "appleId": "6852331778"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.delogu.app"
+  },
+  "developer": "EqualInformation"
+}

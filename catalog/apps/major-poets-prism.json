@@ -1,0 +1,45 @@
+{
+  "slug": "major-poets-prism",
+  "name": "Major Poets: Prism",
+  "subtitle": "Reading major poems",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to read poems closely, from sound and form to imagery and argument, with adaptive quizzes.",
+  "longDescription": "Poetry compresses meaning into rhythm, image and form. You study meter, rhyme, metaphor and how a poem's shape supports its meaning.\n\nClassical view: a syllabus-style path through meter and rhyme, imagery and poetic form. Real-World view: imagery and meter and rhyme as tasks you might face in practice. You act as an anthology editor selecting and ordering poems to tell a story across a collection.\n\nShort adaptive quizzes on meter and rhyme and imagery give a full explanation after every answer, then point you to what to study next. Poetry is pitched at undergraduate level.",
+  "tags": [
+    "poetry",
+    "poems",
+    "meter",
+    "rhyme",
+    "imagery",
+    "sonnet",
+    "poetic form",
+    "literature"
+  ],
+  "aliases": [
+    "reading poetry",
+    "major poets",
+    "poetry analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-voberon.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d028d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.voberon.app",
+    "appleId": "6852532648"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.voberon.app"
+  },
+  "developer": "EqualInformation"
+}

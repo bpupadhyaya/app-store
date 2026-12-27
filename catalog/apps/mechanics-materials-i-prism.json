@@ -1,0 +1,46 @@
+{
+  "slug": "mechanics-materials-i-prism",
+  "name": "Mechanics Materials I: Prism",
+  "subtitle": "Loads, stress and bending",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Mechanics of Materials I: axial stress, shear and beam bending, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Start with axial stress and keep going until you are comfortable with torsion. Mechanics Materials I covers mechanics of Materials i at undergraduate level, one practical step at a time.\n\nClassical keeps things in clear teaching order, with axial stress early and torsion later. Real-World reframes the same content as jobs and problems, so you meet beam bending as it would arise on the ground.\n\nFrequent checks in Mechanics Materials I keep you honest. If you need another pass at axial stress, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "mechanics of materials",
+    "mohr's circle",
+    "beams",
+    "torsion",
+    "stress",
+    "mechanics of materials i",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Strength of Materials I",
+    "Mechanics and Materials",
+    "Solid Mechanics I"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bafiber.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#45c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bafiber.app",
+    "appleId": "6852307696"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bafiber.app"
+  },
+  "developer": "EqualInformation"
+}

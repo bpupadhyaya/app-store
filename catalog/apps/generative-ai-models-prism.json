@@ -1,0 +1,45 @@
+{
+  "slug": "generative-ai-models-prism",
+  "name": "Generative AI Models: Prism",
+  "subtitle": "Modern generative models",
+  "categories": [
+    "artificial-intelligence",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study modern generative AI Models, with graduate-level adaptive quizzes on architectures, training and risks.",
+  "longDescription": "Generative Models learn to create text, images and more. You study transformers, diffusion, training data, evaluation and responsible deployment.\n\nClassical view: a syllabus-style path through transformers, diffusion and evaluation. Real-World view: diffusion and transformers as tasks you might face in practice. You act as a researcher evaluating whether a model's outputs are novel or memorized.\n\nShort adaptive quizzes on transformers and diffusion give a full explanation after every answer, then point you to what to study next. Generative AI Models is pitched at graduate level.",
+  "tags": [
+    "generative ai",
+    "transformers",
+    "diffusion models",
+    "deep learning",
+    "language models",
+    "evaluation",
+    "machine learning",
+    "graduate computing"
+  ],
+  "aliases": [
+    "generative models",
+    "generative artificial intelligence",
+    "large language models"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mirefox.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d3d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mirefox.app",
+    "appleId": "6852564291"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mirefox.app"
+  },
+  "developer": "EqualInformation"
+}

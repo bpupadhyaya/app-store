@@ -1,0 +1,47 @@
+{
+  "slug": "hecke-algebras-prism",
+  "name": "Hecke Algebras: Prism",
+  "subtitle": "Hecke algebras and symmetry",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Explore Hecke Algebras, deformations of group Algebras that appear in representation theory, knot theory and number theory.",
+  "longDescription": "Explore Hecke Algebras, deformations of group Algebras that appear in representation theory, knot theory and number theory. Content sits at the graduate level, with prerequisites for q-deformation in Hecke Algebras are revisited when you need them.\n\nThe syllabus of ideas runs through Coxeter groups, Iwahori-Hecke Algebras, Kazhdan-Lusztig and q-deformation.\n\nLearn Hecke Algebras in the Classical view for clear structure, or in the Real-World view when you want to see how Coxeter groups gets used outside the classroom. Frequent adaptive quizzes on Iwahori-Hecke Algebras and q-deformation, with full explanations, keep you moving forward.",
+  "tags": [
+    "hecke algebras",
+    "coxeter groups",
+    "representation theory",
+    "kazhdan-lusztig",
+    "algebra",
+    "quantum groups",
+    "graduate",
+    "adaptive learning",
+    "study app",
+    "quiz practice"
+  ],
+  "aliases": [
+    "Iwahori-Hecke Algebras",
+    "Coxeter Algebras",
+    "Deformations of Group Algebras"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-paziron.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3088",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.paziron.app",
+    "appleId": "6852383517"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.paziron.app"
+  },
+  "developer": "EqualInformation"
+}

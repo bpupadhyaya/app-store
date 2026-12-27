@@ -1,0 +1,47 @@
+{
+  "slug": "neutron-interactions-prism",
+  "name": "Neutron Interactions: Prism",
+  "subtitle": "How neutrons meet nuclei",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Examine neutron scattering, absorption and fission cross sections, and how they determine reactor behaviour and measurement.",
+  "longDescription": "Examine neutron scattering, absorption and fission cross sections, and how they determine reactor behaviour and measurement. It is designed for the graduate level, and it quietly fills gaps in earlier material needed for fission yields in Neutron Interactions.\n\nYou will practise cross sections early, and return to resonances, neutron scattering and fission yields as your skills grow.\n\nLearn neutron physics in the Classical view for clear structure, or in the Real-World view when you want to see how cross sections gets used outside the classroom. Frequent adaptive quizzes on resonances and fission yields, with full explanations, keep you moving forward.",
+  "tags": [
+    "neutron physics",
+    "cross sections",
+    "neutron scattering",
+    "resonances",
+    "fission",
+    "nuclear data",
+    "reactor physics",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Neutron Interactions",
+    "Nuclear Cross Sections",
+    "Neutron Science"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-famegix.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6430ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.famegix.app",
+    "appleId": "6852509254"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.famegix.app"
+  },
+  "developer": "EqualInformation"
+}

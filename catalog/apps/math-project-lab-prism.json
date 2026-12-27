@@ -1,0 +1,47 @@
+{
+  "slug": "math-project-lab-prism",
+  "name": "Math Project Lab: Prism",
+  "subtitle": "Mathematics project laboratory",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Practise doing mathematics: choose a problem, explore examples, formulate conjectures and write up what you found.",
+  "longDescription": "Practise doing mathematics: choose a problem, explore examples, formulate conjectures and write up what you found. It is designed for the graduate level, and it quietly fills gaps in earlier material needed for write-ups in Math Project Lab.\n\nAlong the way you will meet experimentation, conjectures, proof attempts and write-ups.\n\nPractice is adaptive: get experimentation right and the app moves on, miss it and you get a clearer explanation and a fresh related question. You can study mathematical research in Classical order or take on Real-World problems whenever you prefer.",
+  "tags": [
+    "math research",
+    "problem solving",
+    "proofs",
+    "conjectures",
+    "mathematical writing",
+    "projects",
+    "exploration",
+    "mathematical research",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Math Research Project",
+    "Exploring Mathematics",
+    "Math Lab"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-begigom.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#60ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.begigom.app",
+    "appleId": "6852384282"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.begigom.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "intro-to-archaeology-prism",
+  "name": "Intro to Archaeology: Prism",
+  "subtitle": "Understanding the human past",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Archaeology: excavation methods, dating and artifacts, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "If you want to really understand excavation methods, Intro to Archaeology lets you practise it rather than just read about it. Along the way you meet early settlements and interpreting evidence.\n\nChoose your path through Intro to Archaeology. Classical lays the topics out in syllabus order, from excavation methods to early settlements; Real-World presents them as situations you might meet in practice, such as a decision involving dating.\n\nAfter each quiz the app adjusts what you see: more work on artifacts if that area is shaky, a move forward if it is solid. In Intro to Archaeology, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "archaeology",
+    "dating methods",
+    "artifacts",
+    "prehistory",
+    "anthropology",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Human Past",
+    "Archaeological Methods",
+    "Archaeology Basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rodobel.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ae25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rodobel.app",
+    "appleId": "6852314930"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rodobel.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "intro-to-propulsion-prism",
+  "name": "Intro to Propulsion: Prism",
+  "subtitle": "Engines that move vehicles",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Meet the basic thermodynamics of jets, turbofans and rockets, and see how thrust, efficiency and fuel use trade off.",
+  "longDescription": "Meet the basic thermodynamics of jets, turbofans and rockets, and see how thrust, efficiency and fuel use trade off. Work on nozzle flow in Intro to Propulsion is pitched at the undergraduate level.\n\nAlong the way you will meet thrust equation, gas turbines, specific impulse and nozzle flow.\n\nPractice is adaptive: get thrust equation right and the app moves on, miss it and you get a clearer explanation and a fresh related question. You can study propulsion in Classical order or take on Real-World problems whenever you prefer.",
+  "tags": [
+    "propulsion",
+    "jet engine",
+    "gas turbine",
+    "thrust",
+    "rocket",
+    "turbofan",
+    "aerospace",
+    "cycle analysis",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Jet Propulsion",
+    "Aircraft Engines",
+    "Propulsion Fundamentals"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kiligax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6c30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kiligax.app",
+    "appleId": "6852367638"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kiligax.app"
+  },
+  "developer": "EqualInformation"
+}

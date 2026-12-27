@@ -1,0 +1,47 @@
+{
+  "slug": "intelligent-transport-prism",
+  "name": "Intelligent Transport: Prism",
+  "subtitle": "Smart roads and vehicles",
+  "categories": [
+    "earth-environment",
+    "civil-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Intelligent Transport: traffic sensing, signal control and connected vehicles, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "If you want to really understand traffic sensing, Intelligent Transport lets you practise it rather than just read about it. Along the way you meet tolling and information systems.\n\nClassical keeps things in clear teaching order, with traffic sensing early and tolling later. Real-World reframes the same content as jobs and problems, so you meet connected vehicles as it would arise on the ground.\n\nFrequent checks in Intelligent Transport keep you honest. If you need another pass at traffic sensing, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "its",
+    "traffic control",
+    "connected vehicles",
+    "sensing",
+    "smart mobility",
+    "intelligent transport",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Intelligent Transportation Systems",
+    "Smart Transportation",
+    "ITS"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pozogur.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52567",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pozogur.app",
+    "appleId": "6852306558"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pozogur.app"
+  },
+  "developer": "EqualInformation"
+}

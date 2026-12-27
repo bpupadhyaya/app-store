@@ -1,0 +1,46 @@
+{
+  "slug": "geometric-combinatorics-prism",
+  "name": "Geometric Combinatorics: Prism",
+  "subtitle": "Polytopes and combinatorics",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "Meet polytopes, simplicial complexes and matroids, and learn how their faces and counts reveal hidden structure.",
+  "longDescription": "Meet polytopes, simplicial complexes and matroids, and learn how their faces and counts reveal hidden structure. This app suits learners at both levels: newcomers can build up steadily toward f-vectors in Geometric Combinatorics, while advanced learners can jump ahead.\n\nAlong the way you will meet polytopes, simplicial complexes, matroids and f-vectors.\n\nExpect plenty of short, adaptive questions on polytopes and simplicial complexes, each explained in detail afterwards. The Classical view gives you the traditional order for geometric Combinatorics; the Real-World view gives you problems in the form they appear in practice.",
+  "tags": [
+    "geometric combinatorics",
+    "polytopes",
+    "simplicial complexes",
+    "matroids",
+    "convex geometry",
+    "discrete geometry",
+    "combinatorics",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Polytope Theory",
+    "Combinatorial Geometry",
+    "Convex Polytopes"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vurona.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30aa",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vurona.app",
+    "appleId": "6852381209"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vurona.app"
+  },
+  "developer": "EqualInformation"
+}

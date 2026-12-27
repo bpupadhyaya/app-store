@@ -1,0 +1,47 @@
+{
+  "slug": "modal-logic-prism",
+  "name": "Modal Logic: Prism",
+  "subtitle": "Possibility, necessity, time",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study logics of necessity and possibility, with Kripke semantics, accessibility relations and applications to knowledge and time.",
+  "longDescription": "Study logics of necessity and possibility, with Kripke semantics, accessibility relations and applications to knowledge and time. Content sits at the graduate level, with prerequisites for temporal logic in Modal Logic are revisited when you need them.\n\nThe syllabus of ideas runs through Kripke semantics, possible worlds, accessibility relations and temporal logic.\n\nEach quiz question on Kripke semantics is followed by a worked explanation, and the app notices which ideas in modal logic are still shaky so it can serve more of exactly those. Choose Classical for a steady syllabus order or Real-World for practical scenarios involving possible worlds.",
+  "tags": [
+    "modal logic",
+    "possible worlds",
+    "kripke",
+    "necessity",
+    "possibility",
+    "temporal logic",
+    "epistemic logic",
+    "logic",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Possible World Semantics",
+    "Philosophical Logic",
+    "Kripke Models"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sabikon.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#72ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sabikon.app",
+    "appleId": "6852512479"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sabikon.app"
+  },
+  "developer": "EqualInformation"
+}

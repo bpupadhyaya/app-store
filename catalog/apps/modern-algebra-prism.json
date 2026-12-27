@@ -1,0 +1,47 @@
+{
+  "slug": "modern-algebra-prism",
+  "name": "Modern Algebra: Prism",
+  "subtitle": "Algebra, the full toolkit",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Survey the major algebraic structures in one place, with a focus on how groups, rings and modules connect.",
+  "longDescription": "Survey the major algebraic structures in one place, with a focus on how groups, rings and modules connect. Work on classification in Modern Algebra is pitched at the graduate level.\n\nTypical stops on the path: group actions, ring ideals, module theory and classification.\n\nLearn algebra in the Classical view for clear structure, or in the Real-World view when you want to see how group actions gets used outside the classroom. Frequent adaptive quizzes on ring ideals and classification, with full explanations, keep you moving forward.",
+  "tags": [
+    "algebra",
+    "groups",
+    "rings",
+    "modules",
+    "fields",
+    "graduate algebra",
+    "abstract algebra",
+    "qualifying exam",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Graduate Algebra",
+    "Algebra Survey",
+    "Modern Algebra"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kinirix.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce308f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kinirix.app",
+    "appleId": "6852383249"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kinirix.app"
+  },
+  "developer": "EqualInformation"
+}

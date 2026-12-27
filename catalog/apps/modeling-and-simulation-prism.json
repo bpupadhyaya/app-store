@@ -1,0 +1,46 @@
+{
+  "slug": "modeling-and-simulation-prism",
+  "name": "Modeling and Simulation: Prism",
+  "subtitle": "Computational modelling basics",
+  "categories": [
+    "materials-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Modeling and Simulation: setting up models, discretization and Monte Carlo, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Modeling and Simulation is a hands-on way to study modeling and simulation at undergraduate level. You work through setting up models, discretization and Monte Carlo, then build on that with molecular and continuum views and verification.\n\nModeling and Simulation: two views, one subject. In Classical you study setting up models and discretization unit by unit; in Real-World you tackle tasks that involve Monte Carlo, starting with the areas where you are weakest.\n\nQuestions get easier or harder depending on how you do on Monte Carlo, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "simulation",
+    "modeling",
+    "monte carlo",
+    "discretization",
+    "verification",
+    "modeling and simulation",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Intro to Modeling and Simulation",
+    "Computational Modeling",
+    "Simulation Methods"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rufogil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2571c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rufogil.app",
+    "appleId": "6852313153"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rufogil.app"
+  },
+  "developer": "EqualInformation"
+}

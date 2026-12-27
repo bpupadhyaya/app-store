@@ -1,0 +1,46 @@
+{
+  "slug": "intro-to-deep-learning-prism",
+  "name": "Intro to Deep Learning: Prism",
+  "subtitle": "Starting deep learning",
+  "categories": [
+    "artificial-intelligence",
+    "computer-science",
+    "education"
+  ],
+  "shortDescription": "Deep Learning Basics: perceptrons, gradient descent and CNNs, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "Intro to Deep Learning follows the ideas that matter most in deep learning basics for learners at both undergraduate and graduate levels: perceptrons, gradient descent and CNNs, and later RNNs and training tips.\n\nClassical keeps things in clear teaching order, with perceptrons early and RNNs later. Real-World reframes the same content as jobs and problems, so you meet CNNs as it would arise on the ground.\n\nAdaptive quizzes follow your progress through gradient descent and RNNs, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "deep learning",
+    "neural networks",
+    "gradient descent",
+    "cnn",
+    "rnn",
+    "deep learning basics",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Deep Learning Intro",
+    "Neural Network Basics",
+    "Deep Learning Basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-safugem.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2fc525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.safugem.app",
+    "appleId": "6852328504"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.safugem.app"
+  },
+  "developer": "EqualInformation"
+}

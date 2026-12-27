@@ -1,0 +1,46 @@
+{
+  "slug": "high-speed-circuits-prism",
+  "name": "High-Speed Circuits: Prism",
+  "subtitle": "Fast communication circuits",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "High-Speed Circuits: RF amplifiers, oscillators and mixers, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "If you want to really understand RF amplifiers, High-Speed Circuits lets you practise it rather than just read about it. Along the way you meet PLLs and layout for speed.\n\nThe Classical view follows the usual textbook order, so RF amplifiers comes before mixers. The Real-World view turns the same material into practical problems in which oscillators must be applied, not just recited.\n\nAfter each quiz the app adjusts what you see: more work on mixers if that area is shaky, a move forward if it is solid. In High-Speed Circuits, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "rf circuits",
+    "pll",
+    "oscillator",
+    "mixer",
+    "high speed",
+    "high-speed circuits",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "High Speed Communication Circuits",
+    "RF Circuit Design",
+    "Radio Frequency Integrated Circuits"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kidirer.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c53b25",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kidirer.app",
+    "appleId": "6852324856"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kidirer.app"
+  },
+  "developer": "EqualInformation"
+}

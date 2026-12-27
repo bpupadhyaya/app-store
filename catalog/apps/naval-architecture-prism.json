@@ -1,0 +1,45 @@
+{
+  "slug": "naval-architecture-prism",
+  "name": "Naval Architecture: Prism",
+  "subtitle": "Principles of ship design",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Naval Architecture: hydrostatics, stability and resistance, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Naval Architecture follows the ideas that matter most in naval architecture at graduate level: hydrostatics, stability and resistance, and later ship geometry and weight and balance.\n\nNaval Architecture: two views, one subject. In Classical you study hydrostatics and stability unit by unit; in Real-World you tackle tasks that involve resistance, starting with the areas where you are weakest.\n\nShort adaptive quizzes notice where you are unsure, perhaps on stability, and steer you to the right material next. Every answer in Naval Architecture comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "naval architecture",
+    "hydrostatics",
+    "ship stability",
+    "resistance",
+    "ship geometry",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Ship Theory",
+    "Principles of Naval Architecture",
+    "Ship Stability"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-telipen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52536",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.telipen.app",
+    "appleId": "6852312065"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.telipen.app"
+  },
+  "developer": "EqualInformation"
+}

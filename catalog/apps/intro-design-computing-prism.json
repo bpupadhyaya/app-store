@@ -1,0 +1,44 @@
+{
+  "slug": "intro-design-computing-prism",
+  "name": "Intro Design Computing: Prism",
+  "subtitle": "Computing for designers",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "shortDescription": "Design Computing: scripting, parametric models and data, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "If you want to really understand scripting, Intro Design Computing lets you practise it rather than just read about it. Along the way you meet algorithms for form and visual programming.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on parametric models, data and algorithms for form.\n\nFrequent checks in Intro Design Computing keep you honest. If you need another pass at scripting, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "design computing",
+    "parametric design",
+    "scripting",
+    "algorithms",
+    "visual programming",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Intro to Design Computing",
+    "Computational Design Basics",
+    "Design Computation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-supepex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5f25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.supepex.app",
+    "appleId": "6852317466"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.supepex.app"
+  },
+  "developer": "EqualInformation"
+}

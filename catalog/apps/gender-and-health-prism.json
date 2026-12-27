@@ -1,0 +1,45 @@
+{
+  "slug": "gender-and-health-prism",
+  "name": "Gender and Health: Prism",
+  "subtitle": "Society and wellbeing",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study how gender affects health and health care, with adaptive quizzes on research, access and outcomes.",
+  "longDescription": "Gender influences exposure, access and treatment in health care. You study research design, women's health, men's health and global differences.\n\nIn the Classical view you take access, research design and outcomes in a clear textbook order. The Real-World view recasts access and outcomes as practical problems. As a public-health researcher you examine data for gender gaps in access to care.\n\nThe app watches how you do on access, research design and outcomes and adjusts the next questions, always explaining the answer in full. Gender and Health is pitched at undergraduate level.",
+  "tags": [
+    "gender and health",
+    "women's health",
+    "public health",
+    "health disparities",
+    "research",
+    "society",
+    "gender studies",
+    "health policy"
+  ],
+  "aliases": [
+    "gender health and society",
+    "health and gender",
+    "gendered health"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lavinir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d62874",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lavinir.app",
+    "appleId": "6852567072"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lavinir.app"
+  },
+  "developer": "EqualInformation"
+}

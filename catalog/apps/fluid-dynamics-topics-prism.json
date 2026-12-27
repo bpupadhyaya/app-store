@@ -1,0 +1,45 @@
+{
+  "slug": "fluid-dynamics-topics-prism",
+  "name": "Fluid Dynamics Topics: Prism",
+  "subtitle": "Advanced fluid flow",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study advanced Topics in fluid dynamics, with graduate-level adaptive quizzes on flows, stability and turbulence.",
+  "longDescription": "Fluid dynamics governs weather, flight and pipelines. You study the governing equations, boundary layers, stability and turbulence in selected problems.\n\nTwo views, one subject: Classical lays out boundary layers, stability and turbulence like a good course, while Real-World frames them as problems from practice. You act as an analyst deciding whether a flow is likely to become turbulent and why.\n\nQuizzes adapt as you answer: miss a question on stability and you get a clear explanation and more practice there before moving on from boundary layers. Fluid Dynamics Topics is pitched at graduate level.",
+  "tags": [
+    "fluid dynamics",
+    "navier-stokes",
+    "turbulence",
+    "boundary layer",
+    "stability",
+    "fluid mechanics",
+    "flow",
+    "graduate engineering"
+  ],
+  "aliases": [
+    "topics in fluid dynamics",
+    "advanced fluid mechanics",
+    "fluid flow topics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-taludor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8cd628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.taludor.app",
+    "appleId": "6852559312"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.taludor.app"
+  },
+  "developer": "EqualInformation"
+}

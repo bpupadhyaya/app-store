@@ -1,0 +1,50 @@
+{
+  "slug": "finance-theory-ii-prism",
+  "name": "Finance Theory II: Prism",
+  "subtitle": "Markets and derivatives",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Continue into derivatives, option pricing, market efficiency and capital structure, and how they shape real decisions.",
+  "longDescription": "Continue into derivatives, option pricing, market efficiency and capital structure, and how they shape real decisions. The path runs through options, binomial pricing, market efficiency, capital structure and risk management.\n\nClassical view mirrors a standard syllabus, taking options before risk management, and each quiz you finish includes a step-by-step explanation of the answers. The Real-World view turns the same ideas into practical problems, such as when you price a simple option by building a replicating portfolio.\n\nAdaptive quizzes on finance theory watch your progress and recommend what to revisit and what to try next. The content is aimed at graduate level study of finance theory, from options onward.",
+  "tags": [
+    "options",
+    "binomial pricing",
+    "market efficiency",
+    "capital structure",
+    "risk management",
+    "finance theory",
+    "derivatives",
+    "option pricing",
+    "financial theory",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "derivatives",
+    "option pricing",
+    "financial theory",
+    "market efficiency"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vivote.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9025c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vivote.app",
+    "appleId": "6852358436"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vivote.app"
+  },
+  "developer": "EqualInformation"
+}

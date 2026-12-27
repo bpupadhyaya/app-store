@@ -1,0 +1,45 @@
+{
+  "slug": "fmri-data-analysis-prism",
+  "name": "fMRI Data Analysis: Prism",
+  "subtitle": "Brain imaging methods",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how functional MRI data are analyzed, with graduate-level adaptive quizzes on preprocessing and statistics.",
+  "longDescription": "Functional MRI measures brain activity through blood-flow changes. You study preprocessing, general linear models and correcting for multiple comparisons.\n\nTwo views, one subject: Classical lays out preprocessing, general linear model and multiple comparisons like a good course, while Real-World frames them as problems from practice. You act as a neuroimaging analyst choosing a threshold that balances false positives and missed activity.\n\nEvery quiz item, from preprocessing to multiple comparisons, comes with a step-by-step explanation, and your results decide which topic appears next. Here, fMRI Data Analysis is pitched at graduate level.",
+  "tags": [
+    "fmri",
+    "neuroimaging",
+    "brain imaging",
+    "data analysis",
+    "glm",
+    "statistics",
+    "neuroscience",
+    "graduate neuroscience"
+  ],
+  "aliases": [
+    "functional mri analysis",
+    "fmri methods",
+    "brain imaging analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-detoder.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#abd628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.detoder.app",
+    "appleId": "6852554537"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.detoder.app"
+  },
+  "developer": "EqualInformation"
+}

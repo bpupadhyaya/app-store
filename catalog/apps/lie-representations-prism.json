@@ -1,0 +1,47 @@
+{
+  "slug": "lie-representations-prism",
+  "name": "Lie Representations: Prism",
+  "subtitle": "Representations of Lie groups",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how Lie groups and algebras act on vector spaces, from SU(2) to Peter-Weyl and the Borel-Weil construction.",
+  "longDescription": "Learn how Lie groups and algebras act on vector spaces, from SU(2) to Peter-Weyl and the Borel-Weil construction. Content sits at the graduate level, with prerequisites for Verma modules in Lie Representations are revisited when you need them.\n\nExpect to spend time on weights and SU(2), then move on to Peter-Weyl theorem and Verma modules.\n\nPractice is adaptive: get weights right and the app moves on, miss it and you get a clearer explanation and a fresh related question. You can study lie group Representations in Classical order or take on Real-World problems whenever you prefer.",
+  "tags": [
+    "lie representations",
+    "highest weight",
+    "su(2)",
+    "compact groups",
+    "peter-weyl",
+    "representation theory",
+    "lie algebras",
+    "lie group representations",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Representation of Lie Groups",
+    "Highest Weight Theory",
+    "Compact Group Representations"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-varutox.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#67ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.varutox.app",
+    "appleId": "6852383550"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.varutox.app"
+  },
+  "developer": "EqualInformation"
+}

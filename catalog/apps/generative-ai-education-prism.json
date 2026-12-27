@@ -1,0 +1,45 @@
+{
+  "slug": "generative-ai-education-prism",
+  "name": "Generative AI Education: Prism",
+  "subtitle": "Generative AI in schools",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "shortDescription": "Generative AI Education: how generative models work, classroom use and prompting, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "Learn generative ai education by doing. In Generative AI Education you move from how generative models work to classroom use, then take on prompting, limits and risks and lesson design.\n\nPrefer theory first in Generative AI Education? The Classical view builds up from how generative models work. Prefer problems first in Generative AI Education? The Real-World view poses realistic tasks involving classroom use and limits and risks and lets the theory follow.\n\nQuestions get easier or harder depending on how you do on prompting, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "generative ai",
+    "education",
+    "prompting",
+    "llm",
+    "classroom",
+    "generative ai education",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "AI in K-12 Education",
+    "Generative AI for Teachers",
+    "Teaching with AI"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bedagin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c571",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bedagin.app",
+    "appleId": "6852328143"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bedagin.app"
+  },
+  "developer": "EqualInformation"
+}

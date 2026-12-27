@@ -1,0 +1,45 @@
+{
+  "slug": "marine-vehicle-control-prism",
+  "name": "Marine Vehicle Control: Prism",
+  "subtitle": "Steering ships and subs",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "shortDescription": "Marine Vehicle Control: vehicle equations of motion, maneuvering and autopilots, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "Learn marine vehicle control by doing. In Marine Vehicle Control you move from vehicle equations of motion to maneuvering, then take on autopilots, thrust allocation and navigation.\n\nPrefer theory first in Marine Vehicle Control? The Classical view builds up from vehicle equations of motion. Prefer problems first in Marine Vehicle Control? The Real-World view poses realistic tasks involving maneuvering and thrust allocation and lets the theory follow.\n\nShort adaptive quizzes notice where you are unsure, perhaps on maneuvering, and steer you to the right material next. Every answer in Marine Vehicle Control comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "marine control",
+    "auv",
+    "autopilot",
+    "maneuvering",
+    "navigation",
+    "marine vehicle control",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Maneuvering and Control of Marine Vehicles",
+    "Underwater Vehicle Control",
+    "Ship Control"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tulemax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52580",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tulemax.app",
+    "appleId": "6852311084"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tulemax.app"
+  },
+  "developer": "EqualInformation"
+}

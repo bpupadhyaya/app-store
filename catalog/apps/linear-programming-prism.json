@@ -1,0 +1,45 @@
+{
+  "slug": "linear-programming-prism",
+  "name": "Linear Programming: Prism",
+  "subtitle": "Mathematical programming",
+  "categories": [
+    "mathematics",
+    "computer-science",
+    "education"
+  ],
+  "shortDescription": "Linear Programming: simplex method, duality and sensitivity, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "Linear Programming is a hands-on way to study linear Programming for learners at both undergraduate and graduate levels. You work through simplex method, duality and sensitivity, then build on that with network flows and integer ideas.\n\nClassical keeps things in clear teaching order, with simplex method early and network flows later. Real-World reframes the same content as jobs and problems, so you meet sensitivity as it would arise on the ground.\n\nAdaptive quizzes follow your progress through duality and network flows, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "linear programming",
+    "simplex",
+    "duality",
+    "optimization",
+    "operations research",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Mathematical Programming",
+    "Intro to Linear Optimization",
+    "LP and Optimization"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kodatax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c5256d",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kodatax.app",
+    "appleId": "6852321852"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kodatax.app"
+  },
+  "developer": "EqualInformation"
+}

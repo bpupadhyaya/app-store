@@ -1,0 +1,45 @@
+{
+  "slug": "information-theory-prism",
+  "name": "Information Theory: Prism",
+  "subtitle": "Mathematics of communication",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Information Theory: entropy, source coding and channel capacity, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "If you want to really understand entropy, Information Theory lets you practise it rather than just read about it. Along the way you meet rate-distortion and error exponents.\n\nChoose your path through Information Theory. Classical lays the topics out in syllabus order, from entropy to rate-distortion; Real-World presents them as situations you might meet in practice, such as a decision involving source coding.\n\nShort adaptive quizzes notice where you are unsure, perhaps on source coding, and steer you to the right material next. Every answer in Information Theory comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "information theory",
+    "entropy",
+    "channel capacity",
+    "source coding",
+    "shannon",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Shannon Theory",
+    "Information Theory Fundamentals",
+    "Coding and Information"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dapovox.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2588c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dapovox.app",
+    "appleId": "6852322909"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dapovox.app"
+  },
+  "developer": "EqualInformation"
+}

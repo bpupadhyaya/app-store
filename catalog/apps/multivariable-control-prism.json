@@ -1,0 +1,44 @@
+{
+  "slug": "multivariable-control-prism",
+  "name": "Multivariable Control: Prism",
+  "subtitle": "Controlling coupled systems",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "Multivariable Control: MIMO systems, singular values and robustness, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "This app explores MIMO systems and what comes after it: robustness, LQG and loop shaping. It is written for for learners at both levels study of Multivariable control.\n\nPrefer theory first in Multivariable Control? The Classical view builds up from MIMO systems. Prefer problems first in Multivariable Control? The Real-World view poses realistic tasks involving singular values and LQG and lets the theory follow.\n\nFrequent checks in Multivariable Control keep you honest. If you need another pass at MIMO systems, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "multivariable control",
+    "mimo",
+    "robust control",
+    "lqg",
+    "loop shaping",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Multivariable Control Systems",
+    "MIMO Control",
+    "Robust Control"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-votumo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#259cc5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.votumo.app",
+    "appleId": "6852321903"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.votumo.app"
+  },
+  "developer": "EqualInformation"
+}

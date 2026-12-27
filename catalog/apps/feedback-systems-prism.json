@@ -1,0 +1,44 @@
+{
+  "slug": "feedback-systems-prism",
+  "name": "Feedback Systems: Prism",
+  "subtitle": "Feedback theory and design",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "shortDescription": "Feedback Systems: loop gain, stability criteria and Nyquist, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "If you want to really understand loop gain, Feedback Systems lets you practise it rather than just read about it. Along the way you meet compensation and state feedback.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on stability criteria, Nyquist and compensation.\n\nQuick quizzes and tests in Feedback Systems tune the path for you. When you stumble on compensation, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "feedback systems",
+    "nyquist",
+    "stability",
+    "compensation",
+    "control",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Feedback Control Systems",
+    "Control Feedback",
+    "Feedback Theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lirupix.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52538",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lirupix.app",
+    "appleId": "6852322206"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lirupix.app"
+  },
+  "developer": "EqualInformation"
+}

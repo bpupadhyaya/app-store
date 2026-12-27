@@ -1,0 +1,46 @@
+{
+  "slug": "introductory-biology-prism",
+  "name": "Introductory Biology: Prism",
+  "subtitle": "A survey of modern biology",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Introductory Biology: cells, genetics and biochemistry, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "This app explores cells and what comes after it: biochemistry, molecular biology and evolution. It is written for undergraduate level study of introductory biology.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on genetics, biochemistry and molecular biology.\n\nQuick quizzes and tests in Introductory Biology tune the path for you. When you stumble on molecular biology, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "biology",
+    "cell biology",
+    "genetics",
+    "evolution",
+    "molecular biology",
+    "introductory biology",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Intro Biology",
+    "Biology 101",
+    "General Biology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zasili.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c550",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zasili.app",
+    "appleId": "6852328646"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zasili.app"
+  },
+  "developer": "EqualInformation"
+}

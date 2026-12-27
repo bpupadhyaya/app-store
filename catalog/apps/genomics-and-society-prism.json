@@ -1,0 +1,45 @@
+{
+  "slug": "genomics-and-society-prism",
+  "name": "Genomics and Society: Prism",
+  "subtitle": "Genomes, computing, economics",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how Genomics interacts with computing, economics and society, with graduate-level adaptive quizzes.",
+  "longDescription": "Genomic data raise questions of privacy, access and fairness. You examine data sharing, costs and the policy choices around genetic information.\n\nTwo views, one subject: Classical lays out privacy, access and data sharing like a good course, while Real-World frames them as problems from practice. You act as a policy advisor deciding how a hospital should share genomic data for research.\n\nQuizzes adapt as you answer: miss a question on access and you get a clear explanation and more practice there before moving on from privacy. Genomics and Society is pitched at graduate level.",
+  "tags": [
+    "genomics",
+    "bioethics",
+    "data privacy",
+    "economics",
+    "policy",
+    "computational biology",
+    "society",
+    "graduate seminar"
+  ],
+  "aliases": [
+    "genomics computing economics and society",
+    "genomic policy",
+    "genetics and society"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vufibim.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3628d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vufibim.app",
+    "appleId": "6852554070"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vufibim.app"
+  },
+  "developer": "EqualInformation"
+}

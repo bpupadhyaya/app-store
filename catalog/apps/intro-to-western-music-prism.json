@@ -1,0 +1,45 @@
+{
+  "slug": "intro-to-western-music-prism",
+  "name": "Intro to Western Music: Prism",
+  "subtitle": "Classical music for listeners",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the main styles and ideas of Western music, from chant to modern works, with adaptive listening quizzes.",
+  "longDescription": "Western music history moves from medieval chant through baroque and classical to romantic and modern idioms. You learn to recognize styles, forms and instruments by ear and eye.\n\nWork through chant and polyphony, sonata form and the orchestra the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. As a concert programmer you choose a balanced program and write notes that help listeners follow it.\n\nEvery quiz item, from chant and polyphony to the orchestra, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Western Music is pitched at undergraduate level.",
+  "tags": [
+    "western music",
+    "classical music",
+    "music history",
+    "baroque",
+    "romantic",
+    "music appreciation",
+    "orchestra",
+    "listening"
+  ],
+  "aliases": [
+    "intro to classical music",
+    "music appreciation",
+    "history of western music"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-taline.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#286ed6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.taline.app",
+    "appleId": "6852535982"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.taline.app"
+  },
+  "developer": "EqualInformation"
+}

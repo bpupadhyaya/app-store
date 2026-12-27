@@ -1,0 +1,46 @@
+{
+  "slug": "machine-learning-theory-prism",
+  "name": "Machine Learning Theory: Prism",
+  "subtitle": "Why learning algorithms work",
+  "categories": [
+    "artificial-intelligence",
+    "education"
+  ],
+  "shortDescription": "Study the mathematics of machine learning: generalisation, sample complexity, VC dimension and online learning.",
+  "longDescription": "Study the mathematics of machine learning: generalisation, sample complexity, VC dimension and online learning. Written for learners at both levels, the path through online learning in Machine Learning Theory starts gently and goes as far as you want to take it.\n\nTypical stops on the path: PAC learning, VC dimension, generalisation bounds and online learning.\n\nPractice is adaptive: get PAC learning right and the app moves on, miss it and you get a clearer explanation and a fresh related question. You can study learning theory in Classical order or take on Real-World problems whenever you prefer.",
+  "tags": [
+    "machine learning theory",
+    "pac learning",
+    "vc dimension",
+    "generalization",
+    "sample complexity",
+    "statistical learning",
+    "theory",
+    "learning theory",
+    "undergraduate and graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Statistical Learning Theory",
+    "Computational Learning",
+    "PAC Learning"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dufudum.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce5b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dufudum.app",
+    "appleId": "6852382429"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dufudum.app"
+  },
+  "developer": "EqualInformation"
+}

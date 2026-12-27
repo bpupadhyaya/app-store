@@ -1,0 +1,46 @@
+{
+  "slug": "molecular-biology-lab-prism",
+  "name": "Molecular Biology Lab: Prism",
+  "subtitle": "Core molecular biology skills",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Molecular Biology Lab: pipetting, DNA extraction and PCR, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Molecular Biology Lab follows the ideas that matter most in molecular biology lab at undergraduate level: pipetting, DNA extraction and PCR, and later gel electrophoresis and cloning.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on DNA extraction, PCR and gel electrophoresis.\n\nAdaptive quizzes follow your progress through DNA extraction and gel electrophoresis, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "molecular biology",
+    "pcr",
+    "gel electrophoresis",
+    "cloning",
+    "lab techniques",
+    "molecular biology lab",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Experimental Molecular Biology",
+    "Molecular Lab",
+    "Molecular Biology Techniques"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pukana.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2557c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pukana.app",
+    "appleId": "6852328669"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pukana.app"
+  },
+  "developer": "EqualInformation"
+}

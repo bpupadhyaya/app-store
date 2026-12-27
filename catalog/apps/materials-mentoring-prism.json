@@ -1,0 +1,45 @@
+{
+  "slug": "materials-mentoring-prism",
+  "name": "Materials Mentoring: Prism",
+  "subtitle": "Mentoring and methods",
+  "categories": [
+    "materials-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Build skills for Materials research and Mentoring, with adaptive quizzes on lab habits, communication and teamwork.",
+  "longDescription": "Research in Materials science depends on careful methods and good communication. You practice keeping a notebook, planning experiments and supporting teammates.\n\nIn the Classical view you take notebooks, experiment planning and teamwork in a clear textbook order. The Real-World view recasts notebooks and teamwork as practical problems. As a lab member you plan an experiment, define controls and record results so another person can repeat it.\n\nQuizzes adapt as you answer: miss a question on experiment planning and you get a clear explanation and more practice there before moving on from notebooks. Materials Research Skills is pitched at undergraduate level.",
+  "tags": [
+    "materials science",
+    "research skills",
+    "mentoring",
+    "lab notebook",
+    "experiment design",
+    "communication",
+    "teamwork",
+    "engineering"
+  ],
+  "aliases": [
+    "materials mentoring",
+    "materials lab skills",
+    "materials research methods"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-basagar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d689",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.basagar.app",
+    "appleId": "6852562084"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.basagar.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "intro-nuclear-physics-prism",
+  "name": "Intro Nuclear Physics: Prism",
+  "subtitle": "Inside the nucleus",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn nuclear structure and reactions: binding energy, decay modes, cross sections and models of the nucleus.",
+  "longDescription": "Learn nuclear structure and reactions: binding energy, decay modes, cross sections and models of the nucleus. Work on nuclear models in Intro Nuclear Physics is pitched at the undergraduate level.\n\nTypical stops on the path: binding energy, radioactive decay, cross sections and nuclear models.\n\nTwo ways to study nuclear physics: a Classical sequence that mirrors how the subject is usually taught, and a Real-World sequence built around applied problems. Quizzes adapt to your answers, and detailed explanations show the reasoning behind radioactive decay and the rest.",
+  "tags": [
+    "nuclear physics",
+    "radioactive decay",
+    "binding energy",
+    "cross section",
+    "nuclear structure",
+    "radiation",
+    "isotopes",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Intro Nuclear Physics",
+    "Nuclear Structure",
+    "Nuclear Reactions"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nekanox.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3052",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nekanox.app",
+    "appleId": "6852508698"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nekanox.app"
+  },
+  "developer": "EqualInformation"
+}

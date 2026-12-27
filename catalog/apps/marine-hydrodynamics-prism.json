@@ -1,0 +1,45 @@
+{
+  "slug": "marine-hydrodynamics-prism",
+  "name": "Marine Hydrodynamics: Prism",
+  "subtitle": "Fluid forces at sea",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Marine Hydrodynamics: potential flow, wave theory and added mass, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Learn marine hydrodynamics by doing. In Marine Hydrodynamics you move from potential flow to wave theory, then take on added mass, hull resistance and wave loads.\n\nClassical keeps things in clear teaching order, with potential flow early and hull resistance later. Real-World reframes the same content as jobs and problems, so you meet added mass as it would arise on the ground.\n\nShort adaptive quizzes notice where you are unsure, perhaps on wave theory, and steer you to the right material next. Every answer in Marine Hydrodynamics comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "marine hydrodynamics",
+    "naval architecture",
+    "wave theory",
+    "hull resistance",
+    "potential flow",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Ship Hydrodynamics",
+    "Ocean Hydrodynamics",
+    "Hydrodynamics of Ships"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vatimen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a8c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vatimen.app",
+    "appleId": "6852311229"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vatimen.app"
+  },
+  "developer": "EqualInformation"
+}

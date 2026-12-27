@@ -1,0 +1,46 @@
+{
+  "slug": "fracture-and-fatigue-prism",
+  "name": "Fracture and Fatigue: Prism",
+  "subtitle": "How cracks start and grow",
+  "categories": [
+    "materials-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Fracture and Fatigue: stress intensity, toughness and crack growth laws, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Fracture and Fatigue is a hands-on way to study fracture and fatigue at graduate level. You work through stress intensity, toughness and crack growth laws, then build on that with fatigue life and failure analysis.\n\nThe Classical view follows the usual textbook order, so stress intensity comes before crack growth laws. The Real-World view turns the same material into practical problems in which toughness must be applied, not just recited.\n\nQuick quizzes and tests in Fracture and Fatigue tune the path for you. When you stumble on fatigue life, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "fracture mechanics",
+    "fatigue",
+    "stress intensity",
+    "crack growth",
+    "failure analysis",
+    "fracture and fatigue",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Fracture Mechanics",
+    "Fatigue of Materials",
+    "Failure of Materials"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tomudax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7925c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tomudax.app",
+    "appleId": "6852314535"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tomudax.app"
+  },
+  "developer": "EqualInformation"
+}

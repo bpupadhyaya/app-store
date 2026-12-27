@@ -1,0 +1,51 @@
+{
+  "slug": "geophysics-essentials-prism",
+  "name": "Geophysics Essentials: Prism",
+  "subtitle": "Physics of the Earth",
+  "categories": [
+    "earth-environment",
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how physics reveals Earth's interior: gravity, magnetism, seismic waves and heat flow.",
+  "longDescription": "Learn how physics reveals Earth's interior: gravity, magnetism, seismic waves and heat flow. Subjects covered include gravity, magnetism, seismic waves, heat flow and Earth's interior.\n\nIn the Classical view you move unit by unit in the traditional order, starting from gravity, reaching magnetism, and finishing with Earth's interior; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to infer the depth of a buried density anomaly from a gravity profile.\n\nThe app adapts to you: short quizzes find the gaps in geophysics and steer you to the material and problems that fill them. The content is aimed at undergraduate level study of geophysics, from gravity onward.",
+  "tags": [
+    "gravity",
+    "magnetism",
+    "seismic waves",
+    "heat flow",
+    "earth's interior",
+    "geophysics",
+    "solid earth geophysics",
+    "seismology",
+    "gravity and magnetics",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "geophysics",
+    "solid earth geophysics",
+    "seismology",
+    "gravity and magnetics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vozodol.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c5255d",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vozodol.app",
+    "appleId": "6852347154"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vozodol.app"
+  },
+  "developer": "EqualInformation"
+}

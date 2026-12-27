@@ -1,0 +1,48 @@
+{
+  "slug": "mathematics-of-ml-prism",
+  "name": "Mathematics of ML: Prism",
+  "subtitle": "The mathematics of learning",
+  "categories": [
+    "artificial-intelligence",
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Understand the linear algebra, optimisation and probability that make modern machine learning algorithms work.",
+  "longDescription": "Understand the linear algebra, optimisation and probability that make modern machine learning algorithms work. It is designed for the graduate level, and it quietly fills gaps in earlier material needed for kernels in Mathematics of ML.\n\nTypical stops on the path: gradient descent, convexity, high-dimensional geometry and kernels.\n\nTwo ways to study machine learning mathematics: a Classical sequence that mirrors how the subject is usually taught, and a Real-World sequence built around applied problems. Quizzes adapt to your answers, and detailed explanations show the reasoning behind convexity and the rest.",
+  "tags": [
+    "machine learning mathematics",
+    "optimization",
+    "convexity",
+    "gradient descent",
+    "kernels",
+    "statistics",
+    "deep learning theory",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Maths for Machine Learning",
+    "ML Foundations",
+    "Optimization for ML"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rukelur.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#74ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rukelur.app",
+    "appleId": "6852383087"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rukelur.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "health-care-technology-prism",
+  "name": "Health Care Technology: Prism",
+  "subtitle": "IT in health care",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how information technology supports health care delivery, with graduate-level adaptive quizzes on records, standards and workflow.",
+  "longDescription": "Health care depends on information that is accurate, secure and shared. You study electronic records, interoperability standards and how systems fit clinical work.\n\nClassical view: a syllabus-style path through electronic records, interoperability and workflow. Real-World view: interoperability and electronic records as tasks you might face in practice. As a health IT analyst you redesign a workflow so a nurse needs fewer clicks to record vitals.\n\nQuizzes adapt as you answer: miss a question on interoperability and you get a clear explanation and more practice there before moving on from electronic records. Health IT is pitched at graduate level.",
+  "tags": [
+    "health information technology",
+    "electronic health records",
+    "interoperability",
+    "hl7",
+    "clinical workflow",
+    "health systems",
+    "informatics",
+    "graduate health"
+  ],
+  "aliases": [
+    "information technology in the health care system",
+    "health it",
+    "healthcare information systems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ronodum.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d64528",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ronodum.app",
+    "appleId": "6852555100"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ronodum.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "graduate-econometrics-prism",
+  "name": "Graduate Econometrics: Prism",
+  "subtitle": "Graduate methods",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate treatment of econometric theory: asymptotics, GMM, panel data and identification, with careful attention to assumptions.",
+  "longDescription": "A graduate treatment of econometric theory: asymptotics, GMM, panel data and identification, with careful attention to assumptions. Core ideas include asymptotic theory, GMM, panel data, identification and robust inference.\n\nThe Classical view follows a syllabus-style order, so asymptotic theory comes before GMM, and each unit ends with quiz questions that explain every answer. Switch to the Real-World view and the concepts show up as situations to solve, one of which asks you to check what assumptions make an instrument valid.\n\nPractice questions on econometrics adjust to your performance, so time goes where it helps most. Written for graduate level work in econometrics, starting with asymptotic theory.",
+  "tags": [
+    "asymptotic theory",
+    "gmm",
+    "panel data",
+    "identification",
+    "robust inference",
+    "econometrics",
+    "graduate econometrics",
+    "asymptotics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "graduate econometrics",
+    "gmm",
+    "panel data",
+    "asymptotics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-repodix.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c55d25",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.repodix.app",
+    "appleId": "6852351173"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.repodix.app"
+  },
+  "developer": "EqualInformation"
+}

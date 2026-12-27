@@ -1,0 +1,45 @@
+{
+  "slug": "materials-processing-prism",
+  "name": "Materials Processing: Prism",
+  "subtitle": "Making materials into parts",
+  "categories": [
+    "materials-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Materials Processing: casting, heat treatment and powder routes, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "This app explores casting and what comes after it: powder routes, thin films and process-structure links. It is written for undergraduate level study of Materials Processing.\n\nMaterials Processing: two views, one subject. In Classical you study casting and heat treatment unit by unit; in Real-World you tackle tasks that involve powder routes, starting with the areas where you are weakest.\n\nAdaptive quizzes follow your progress through heat treatment and thin films, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "materials processing",
+    "casting",
+    "heat treatment",
+    "powder metallurgy",
+    "thin films",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Processing of Materials",
+    "Manufacturing Materials",
+    "Materials Manufacturing"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-boradu.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c5c1",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.boradu.app",
+    "appleId": "6852313530"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.boradu.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "intro-to-media-studies-prism",
+  "name": "Intro to Media Studies: Prism",
+  "subtitle": "Media and audiences explained",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Get a grounding in how media works, who makes it and how audiences respond, with adaptive quizzes.",
+  "longDescription": "Media Studies asks how newspapers, television, games and social platforms shape information and culture. You learn core concepts such as representation, ownership and audience.\n\nWork through representation, media ownership and audiences the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. As a media analyst you break down a news story to show whose view is shown and whose is missing.\n\nEvery quiz item, from representation to audiences, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Media Studies is pitched at undergraduate level.",
+  "tags": [
+    "media studies",
+    "mass communication",
+    "representation",
+    "audiences",
+    "journalism",
+    "social media",
+    "cultural studies",
+    "communication"
+  ],
+  "aliases": [
+    "introduction to media",
+    "media and communication",
+    "media analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fipudem.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6fd628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fipudem.app",
+    "appleId": "6852533408"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fipudem.app"
+  },
+  "developer": "EqualInformation"
+}

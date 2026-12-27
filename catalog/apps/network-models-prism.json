@@ -1,0 +1,47 @@
+{
+  "slug": "network-models-prism",
+  "name": "Network Models: Prism",
+  "subtitle": "Graphs, flows, shortest paths",
+  "categories": [
+    "earth-environment",
+    "civil-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Network Models: shortest path, minimum spanning tree and maximum flow, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "If you want to really understand shortest path, Network Models lets you practise it rather than just read about it. Along the way you meet assignment problems and network design.\n\nChoose your path through Network Models. Classical lays the topics out in syllabus order, from shortest path to assignment problems; Real-World presents them as situations you might meet in practice, such as a decision involving minimum spanning tree.\n\nFrequent checks in Network Models keep you honest. If you need another pass at shortest path, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "network optimization",
+    "graph theory",
+    "max flow",
+    "shortest path",
+    "operations research",
+    "network models",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Network Optimization",
+    "Graph Algorithms for Engineers",
+    "Network Flows"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kepalil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c55a25",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kepalil.app",
+    "appleId": "6852305720"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kepalil.app"
+  },
+  "developer": "EqualInformation"
+}

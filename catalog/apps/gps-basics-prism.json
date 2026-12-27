@@ -1,0 +1,50 @@
+{
+  "slug": "gps-basics-prism",
+  "name": "GPS Basics: Prism",
+  "subtitle": "Positioning for everyone",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A gentle introduction to how satellite navigation works, how accurate it is and where it is used in science and daily life.",
+  "longDescription": "A gentle introduction to how satellite navigation works, how accurate it is and where it is used in science and daily life. You will meet satellite constellations, timing, signal travel, error sources and applications.\n\nWork through the Classical view for a structured tour: satellite constellations, then timing, then on to applications, with an explanation after every question you answer. The Real-World view frames the material around concrete tasks, among them: show how four satellites give you a position and the time.\n\nAn adaptive loop of quick quizzes and targeted follow-up keeps your study of gps Basics focused on what you have not yet mastered. Written for undergraduate level work in gps Basics, starting with satellite constellations.",
+  "tags": [
+    "satellite constellations",
+    "timing",
+    "signal travel",
+    "error sources",
+    "applications",
+    "gps basics",
+    "satellite navigation",
+    "gnss",
+    "positioning",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "gps basics",
+    "satellite navigation",
+    "gnss",
+    "positioning"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-detedan.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c54a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.detedan.app",
+    "appleId": "6852349444"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.detedan.app"
+  },
+  "developer": "EqualInformation"
+}

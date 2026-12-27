@@ -1,0 +1,48 @@
+{
+  "slug": "medical-imaging-prism",
+  "name": "Medical Imaging: Prism",
+  "subtitle": "Radiation in diagnosis, care",
+  "categories": [
+    "health-medicine",
+    "biomedical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how X-rays, CT, nuclear medicine and radiotherapy use radiation to see and treat disease, and how doses are managed.",
+  "longDescription": "Learn how X-rays, CT, nuclear medicine and radiotherapy use radiation to see and treat disease, and how doses are managed. Content sits at the undergraduate level, with prerequisites for dose management in Medical Imaging are revisited when you need them.\n\nTopics include X-ray Imaging, CT, radioisotopes and dose management.\n\nExpect plenty of short, adaptive questions on X-ray Imaging and CT, each explained in detail afterwards. The Classical view gives you the traditional order for medical Imaging; the Real-World view gives you problems in the form they appear in practice.",
+  "tags": [
+    "medical imaging",
+    "radiation",
+    "x-ray",
+    "ct scan",
+    "nuclear medicine",
+    "radiotherapy",
+    "radiology",
+    "dosimetry",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Radiation Medicine",
+    "Medical Radiation Physics",
+    "Diagnostic Imaging"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kesilam.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5d30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kesilam.app",
+    "appleId": "6852546083"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kesilam.app"
+  },
+  "developer": "EqualInformation"
+}

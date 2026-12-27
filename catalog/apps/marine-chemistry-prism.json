@@ -1,0 +1,50 @@
+{
+  "slug": "marine-chemistry-prism",
+  "name": "Marine Chemistry: Prism",
+  "subtitle": "The chemistry of seawater",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study what is dissolved in the ocean, how it gets there, and how chemistry links to life, climate and the sediment record.",
+  "longDescription": "Study what is dissolved in the ocean, how it gets there, and how chemistry links to life, climate and the sediment record. Expect to spend time on seawater composition, carbonate chemistry, nutrients, trace metals and air-sea exchange.\n\nTake the Classical view to follow the field in its usual teaching order, from seawater composition through carbonate chemistry, with explanations after each quiz answer. In the Real-World view you apply the ideas to tasks that look like real work: calculate how adding carbon dioxide changes seawater acidity.\n\nStudy of marine chemistry here is personalised: the app reads your quiz answers and chooses follow-up material to match. Suited to graduate level study of marine chemistry, with explanations that start from first principles in seawater composition.",
+  "tags": [
+    "seawater composition",
+    "carbonate chemistry",
+    "nutrients",
+    "trace metals",
+    "air-sea exchange",
+    "marine chemistry",
+    "seawater",
+    "ocean acidification",
+    "chemical oceanography",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "marine chemistry",
+    "seawater",
+    "ocean acidification",
+    "chemical oceanography"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ninega.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52f25",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ninega.app",
+    "appleId": "6852348234"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ninega.app"
+  },
+  "developer": "EqualInformation"
+}

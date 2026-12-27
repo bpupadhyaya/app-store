@@ -1,0 +1,46 @@
+{
+  "slug": "linear-pdes-prism",
+  "name": "Linear PDEs: Prism",
+  "subtitle": "Linear PDEs, in depth",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "Develop a thorough toolkit for linear PDEs: fundamental solutions, distributions, Green's functions and spectral methods.",
+  "longDescription": "Develop a thorough toolkit for linear PDEs: fundamental solutions, distributions, Green's functions and spectral methods. This app suits learners at both levels: newcomers can build up steadily toward spectral theory in Linear PDEs, while advanced learners can jump ahead.\n\nTypical stops on the path: fundamental solutions, distributions, Green's functions and spectral theory.\n\nThe Classical view walks through linear pdes unit by unit, while the Real-World view starts from realistic situations and pulls in distributions when the problem demands it. Adaptive quizzes keep the pace right for you, with step-by-step explanations after every item on fundamental solutions.",
+  "tags": [
+    "linear pde",
+    "green's function",
+    "distributions",
+    "fundamental solution",
+    "spectral methods",
+    "analysis",
+    "mathematical physics",
+    "linear pdes",
+    "undergraduate and graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Linear Partial Differential Equations",
+    "Green's Functions",
+    "PDE Methods"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sitomar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30cebe",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sitomar.app",
+    "appleId": "6852381108"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sitomar.app"
+  },
+  "developer": "EqualInformation"
+}

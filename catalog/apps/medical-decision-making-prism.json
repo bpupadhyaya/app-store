@@ -1,0 +1,46 @@
+{
+  "slug": "medical-decision-making-prism",
+  "name": "Medical Decision Making: Prism",
+  "subtitle": "Helping clinicians decide",
+  "categories": [
+    "health-medicine",
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how decision-support systems assist clinical choices, with graduate-level adaptive quizzes on rules, probabilities and usability.",
+  "longDescription": "Decision support combines rules, probability and clear presentation. You study alerts, risk calculators, Bayesian reasoning and how to avoid alert fatigue.\n\nClassical view: a syllabus-style path through rules, Bayesian reasoning and alert design. Real-World view: Bayesian reasoning and rules as tasks you might face in practice. As a designer you decide when an alert should fire and when it should stay quiet.\n\nThe app watches how you do on rules, Bayesian reasoning and alert design and adjusts the next questions, always explaining the answer in full. Medical Decision Support is pitched at graduate level.",
+  "tags": [
+    "clinical decision support",
+    "bayesian reasoning",
+    "medical informatics",
+    "risk calculators",
+    "alerts",
+    "health it",
+    "decision making",
+    "graduate health"
+  ],
+  "aliases": [
+    "medical decision making",
+    "clinical decision support systems",
+    "decision support in medicine"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-virazum.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d67f28",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.virazum.app",
+    "appleId": "6852555487"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.virazum.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "nanometer-technology-prism",
+  "name": "Nanometer Technology: Prism",
+  "subtitle": "Patterning the very small",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Nanometer Technology: electron-beam lithography, x-ray lithography and nanoimprint, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "This app explores electron-beam lithography and what comes after it: nanoimprint, self-assembly and nanodevices. It is written for graduate level study of Nanometer technology.\n\nThe Classical view follows the usual textbook order, so electron-beam lithography comes before nanoimprint. The Real-World view turns the same material into practical problems in which x-ray lithography must be applied, not just recited.\n\nQuestions get easier or harder depending on how you do on nanoimprint, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "nanotechnology",
+    "lithography",
+    "e-beam",
+    "nanofabrication",
+    "nanopatterning",
+    "nanometer technology",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Submicrometer Technology",
+    "Nanoscale Patterning",
+    "Nanofabrication"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vesitom.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#66c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vesitom.app",
+    "appleId": "6852325041"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vesitom.app"
+  },
+  "developer": "EqualInformation"
+}

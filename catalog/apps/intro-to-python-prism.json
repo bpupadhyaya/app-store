@@ -1,0 +1,46 @@
+{
+  "slug": "intro-to-python-prism",
+  "name": "Intro to Python: Prism",
+  "subtitle": "Learning Python",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Python Basics: values and variables, control flow and functions, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "If you want to really understand values and variables, Intro to Python lets you practise it rather than just read about it. Along the way you meet lists and dictionaries and simple projects.\n\nPrefer theory first in Intro to Python? The Classical view builds up from values and variables. Prefer problems first in Intro to Python? The Real-World view poses realistic tasks involving control flow and lists and dictionaries and lets the theory follow.\n\nQuick quizzes and tests in Intro to Python tune the path for you. When you stumble on lists and dictionaries, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "python",
+    "programming basics",
+    "functions",
+    "lists",
+    "dictionaries",
+    "python basics",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Python for Beginners",
+    "Python Programming",
+    "Python Intro"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lirusar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c562",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lirusar.app",
+    "appleId": "6852321931"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lirusar.app"
+  },
+  "developer": "EqualInformation"
+}

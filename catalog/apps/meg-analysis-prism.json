@@ -1,0 +1,46 @@
+{
+  "slug": "meg-analysis-prism",
+  "name": "MEG Analysis: Prism",
+  "subtitle": "Magnetoencephalography",
+  "categories": [
+    "neuroscience",
+    "artificial-intelligence",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how magnetoencephalography data are collected and analyzed, with graduate-level adaptive quizzes on signals and source estimation.",
+  "longDescription": "MEG measures tiny magnetic fields from brain activity. You study sensors, noise reduction, time-frequency analysis and source estimation.\n\nWork through sensors, noise reduction and source estimation the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. You act as a researcher cleaning MEG data and estimating where a response originates.\n\nThe app watches how you do on sensors, noise reduction and source estimation and adjusts the next questions, always explaining the answer in full. MEG Analysis is pitched at graduate level.",
+  "tags": [
+    "meg",
+    "magnetoencephalography",
+    "neuroimaging",
+    "signal processing",
+    "source localization",
+    "brain",
+    "neuroscience",
+    "graduate neuroscience"
+  ],
+  "aliases": [
+    "meg workshop",
+    "meg methods",
+    "brain magnetic signals"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-derifun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d641",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.derifun.app",
+    "appleId": "6852568216"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.derifun.app"
+  },
+  "developer": "EqualInformation"
+}

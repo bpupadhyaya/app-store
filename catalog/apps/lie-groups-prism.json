@@ -1,0 +1,47 @@
+{
+  "slug": "lie-groups-prism",
+  "name": "Lie Groups: Prism",
+  "subtitle": "Continuous symmetry groups",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Combine geometry and algebra in the study of Lie Groups, their Lie algebras, exponential maps and homogeneous spaces.",
+  "longDescription": "Combine geometry and algebra in the study of Lie Groups, their Lie algebras, exponential maps and homogeneous spaces. Work on Haar measure in Lie Groups is pitched at the graduate level.\n\nTypical stops on the path: matrix Groups, exponential map, homogeneous spaces and Haar measure.\n\nExpect plenty of short, adaptive questions on matrix Groups and exponential map, each explained in detail afterwards. The Classical view gives you the traditional order for lie Groups; the Real-World view gives you problems in the form they appear in practice.",
+  "tags": [
+    "lie groups",
+    "matrix groups",
+    "exponential map",
+    "differential geometry",
+    "symmetry",
+    "homogeneous spaces",
+    "topology",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Continuous Groups",
+    "Lie Group Theory",
+    "Geometry of Lie Groups"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fobizum.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9e30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fobizum.app",
+    "appleId": "6852383651"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fobizum.app"
+  },
+  "developer": "EqualInformation"
+}

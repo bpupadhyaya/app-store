@@ -1,0 +1,45 @@
+{
+  "slug": "intro-to-cad-prism",
+  "name": "Intro to CAD: Prism",
+  "subtitle": "Computer-aided design basics",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the basics of computer-aided design for making real objects, with adaptive quizzes on sketches, solids and assemblies.",
+  "longDescription": "CAD lets you design parts on screen before making them. You practice sketching with constraints, building solid models, assembling parts and preparing drawings.\n\nClassical view: a syllabus-style path through sketches, solid modeling and assemblies. Real-World view: solid modeling and sketches as tasks you might face in practice. You act as a product designer modeling a bracket and adjusting a dimension so it still fits its mating part.\n\nShort adaptive quizzes on sketches and solid modeling give a full explanation after every answer, then point you to what to study next. CAD Design is pitched at undergraduate level.",
+  "tags": [
+    "cad",
+    "computer-aided design",
+    "solid modeling",
+    "3d modeling",
+    "parametric design",
+    "engineering drawing",
+    "assemblies",
+    "design"
+  ],
+  "aliases": [
+    "how to cad almost anything",
+    "intro to cad",
+    "3d cad basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kusiko.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d66428",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kusiko.app",
+    "appleId": "6852560036"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kusiko.app"
+  },
+  "developer": "EqualInformation"
+}

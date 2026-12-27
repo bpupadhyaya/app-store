@@ -1,0 +1,45 @@
+{
+  "slug": "nobel-prize-literature-prism",
+  "name": "Nobel Prize Literature: Prism",
+  "subtitle": "Award-winning authors",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Read and discuss award-winning literature from around the world, with adaptive quizzes on themes and craft.",
+  "longDescription": "Prize-winning writers often take on large questions with distinct styles. You read excerpts and ask what makes the work distinctive and how awards shape what gets read.\n\nClassical view: a syllabus-style path through themes, style and literary reputation. Real-World view: style and themes as tasks you might face in practice. You are a prize juror comparing two books against clear criteria and defending your ranking.\n\nShort adaptive quizzes on themes and style give a full explanation after every answer, then point you to what to study next. Prizewinning Literature is pitched at undergraduate level.",
+  "tags": [
+    "nobel prize literature",
+    "literary prizes",
+    "world literature",
+    "award-winning books",
+    "fiction",
+    "poetry",
+    "literary criticism",
+    "humanities"
+  ],
+  "aliases": [
+    "nobel literature",
+    "prize-winning authors",
+    "literary awards"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-maludal.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d62867",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.maludal.app",
+    "appleId": "6852533599"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.maludal.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "mathematical-statistics-prism",
+  "name": "Mathematical Statistics: Prism",
+  "subtitle": "Estimation and testing theory",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study the theory beneath statistical methods: sufficiency, likelihood, optimal tests and asymptotic behaviour of estimators.",
+  "longDescription": "Study the theory beneath statistical methods: sufficiency, likelihood, optimal tests and asymptotic behaviour of estimators. Content sits at the graduate level, with prerequisites for asymptotics in Mathematical Statistics are revisited when you need them.\n\nTopics include maximum likelihood, sufficiency, Neyman-Pearson and asymptotics.\n\nThe app learns from each answer you give in mathematical statistics, steering you to the next best question about maximum likelihood or sufficiency and explaining the reasoning in full. Classical view for the usual order of mathematical statistics (asymptotics included), Real-World view for applied problems; the choice is yours.",
+  "tags": [
+    "mathematical statistics",
+    "maximum likelihood",
+    "sufficiency",
+    "hypothesis testing",
+    "estimation theory",
+    "asymptotics",
+    "bayesian",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Statistical Theory",
+    "Theoretical Statistics",
+    "Statistical Inference Theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-goditi.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9030ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.goditi.app",
+    "appleId": "6852383053"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.goditi.app"
+  },
+  "developer": "EqualInformation"
+}

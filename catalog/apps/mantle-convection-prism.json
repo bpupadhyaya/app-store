@@ -1,0 +1,49 @@
+{
+  "slug": "mantle-convection-prism",
+  "name": "Mantle Convection: Prism",
+  "subtitle": "The slow flow beneath our feet",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate course on how heat drives flow in the mantle, shaping plates, hot spots and the planet's long-term evolution.",
+  "longDescription": "A graduate course on how heat drives flow in the mantle, shaping plates, hot spots and the planet's long-term evolution. Along the way the material covers Rayleigh number, thermal convection, viscosity structure, plumes and numerical models.\n\nThe Classical view is the ordered route, so Rayleigh number is where you begin and numerical models is where you end up, with explained quiz answers throughout. With the Real-World view you learn by doing, for instance when you decide from a dimensionless number whether a layer will convect.\n\nAs you answer questions on mantle convection, the app notes where you slip and shapes your next steps around those weak spots. The content is aimed at graduate level study of mantle convection, from Rayleigh number onward.",
+  "tags": [
+    "rayleigh number",
+    "thermal convection",
+    "viscosity structure",
+    "plumes",
+    "numerical models",
+    "mantle convection",
+    "mantle plumes",
+    "earth dynamics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "mantle convection",
+    "mantle plumes",
+    "thermal convection",
+    "earth dynamics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-futunom.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52571",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.futunom.app",
+    "appleId": "6852348021"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.futunom.app"
+  },
+  "developer": "EqualInformation"
+}

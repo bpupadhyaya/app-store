@@ -1,0 +1,49 @@
+{
+  "slug": "investments-prism",
+  "name": "Investments: Prism",
+  "subtitle": "Portfolios, asset pricing",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how investors allocate across stocks, bonds and other assets, and how risk, return and market structure interact.",
+  "longDescription": "Learn how investors allocate across stocks, bonds and other assets, and how risk, return and market structure interact. You will meet portfolio choice, asset pricing, diversification, bond markets and performance evaluation.\n\nWork through the Classical view for a structured tour: portfolio choice, then asset pricing, then on to performance evaluation, with an explanation after every question you answer. The Real-World view frames the material around concrete tasks, among them: build a two-asset portfolio and measure its risk and return.\n\nAn adaptive loop of quick quizzes and targeted follow-up keeps your study of Investments focused on what you have not yet mastered. The content is aimed at graduate level study of Investments, from portfolio choice onward.",
+  "tags": [
+    "portfolio choice",
+    "asset pricing",
+    "diversification",
+    "bond markets",
+    "performance evaluation",
+    "investments",
+    "portfolio management",
+    "stock market",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "investments",
+    "portfolio management",
+    "asset pricing",
+    "stock market"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pumuvil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c5b1",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pumuvil.app",
+    "appleId": "6852358730"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pumuvil.app"
+  },
+  "developer": "EqualInformation"
+}

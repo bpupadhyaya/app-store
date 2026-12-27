@@ -1,0 +1,50 @@
+{
+  "slug": "game-theory-prism",
+  "name": "Game Theory: Prism",
+  "subtitle": "Models of strategic behavior",
+  "categories": [
+    "economics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study the theory of games, from static and dynamic games to incomplete information and equilibrium refinement.",
+  "longDescription": "Study the theory of games, from static and dynamic games to incomplete information and equilibrium refinement. The path runs through normal and extensive form, subgame perfection, Bayesian games, mixed strategies and refinements.\n\nClassical view mirrors a standard syllabus, taking normal and extensive form before refinements, and each quiz you finish includes a step-by-step explanation of the answers. The Real-World view turns the same ideas into practical problems, such as when you find all equilibria of a simple entry game and discard the implausible ones.\n\nAdaptive quizzes on game theory watch your progress and recommend what to revisit and what to try next. Suited to graduate level study of game theory, with explanations that start from first principles in normal and extensive form.",
+  "tags": [
+    "normal and extensive form",
+    "subgame perfection",
+    "bayesian games",
+    "mixed strategies",
+    "refinements",
+    "game theory",
+    "nash equilibrium",
+    "extensive form games",
+    "strategic interaction",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "game theory",
+    "nash equilibrium",
+    "extensive form games",
+    "strategic interaction"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-figonom.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c56a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.figonom.app",
+    "appleId": "6852350416"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.figonom.app"
+  },
+  "developer": "EqualInformation"
+}

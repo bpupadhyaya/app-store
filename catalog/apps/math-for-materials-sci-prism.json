@@ -1,0 +1,47 @@
+{
+  "slug": "math-for-materials-sci-prism",
+  "name": "Math for Materials Sci: Prism",
+  "subtitle": "Mathematics for materials work",
+  "categories": [
+    "materials-science",
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Materials Math: tensors, Fourier methods and diffusion equations, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "This app explores tensors and what comes after it: diffusion equations, probability and numerical tools. It is written for undergraduate level study of Materials math.\n\nChoose your path through Math for Materials Sci. Classical lays the topics out in syllabus order, from tensors to probability; Real-World presents them as situations you might meet in practice, such as a decision involving Fourier methods.\n\nAdaptive quizzes follow your progress through Fourier methods and probability, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "mathematics",
+    "tensors",
+    "fourier",
+    "diffusion equation",
+    "numerical methods",
+    "materials math",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Math for Materials Scientists",
+    "Applied Math Materials",
+    "Mathematics for Materials Engineers"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mofonax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a0c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mofonax.app",
+    "appleId": "6852313298"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mofonax.app"
+  },
+  "developer": "EqualInformation"
+}

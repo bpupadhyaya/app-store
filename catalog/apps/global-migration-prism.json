@@ -1,0 +1,46 @@
+{
+  "slug": "global-migration-prism",
+  "name": "Global Migration: Prism",
+  "subtitle": "People on the move",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "shortDescription": "Study why people migrate, how states and societies respond, and the politics of borders, refugees and citizenship.",
+  "longDescription": "Study why people migrate, how states and societies respond, and the politics of borders, refugees and citizenship. This app suits learners at both levels: newcomers can build up steadily toward integration in Global Migration, while advanced learners can jump ahead.\n\nYou will practise push and pull factors early, and return to refugee law, border control and integration as your skills grow.\n\nQuizzes and checkpoints respond to what you know, so time goes to the parts of migration that need it, such as refugee law. Every answer is explained, and you can flip between Classical and Real-World views while working on push and pull factors.",
+  "tags": [
+    "migration",
+    "immigration",
+    "refugees",
+    "borders",
+    "citizenship",
+    "global politics",
+    "demography",
+    "policy",
+    "undergraduate and graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Immigration Studies",
+    "Refugee Studies",
+    "Global Migration"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tusore.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce6d",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tusore.app",
+    "appleId": "6852371289"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tusore.app"
+  },
+  "developer": "EqualInformation"
+}

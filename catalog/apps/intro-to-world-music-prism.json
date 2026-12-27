@@ -1,0 +1,45 @@
+{
+  "slug": "intro-to-world-music-prism",
+  "name": "Intro to World Music: Prism",
+  "subtitle": "Music across cultures",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Listen across the world's music traditions and learn how rhythm, scale and instruments differ, with adaptive quizzes.",
+  "longDescription": "Music takes many forms across cultures, each with its own scales, rhythms and social roles. You compare traditions and learn basic listening vocabulary.\n\nIn the Classical view you take rhythm and meter, scales and tuning and ensembles in a clear textbook order. The Real-World view recasts rhythm and meter and ensembles as practical problems. You act as an ethnomusicologist describing how a community uses music in ceremonies and everyday life.\n\nThe app watches how you do on rhythm and meter, scales and tuning and ensembles and adjusts the next questions, always explaining the answer in full. World Music is pitched at undergraduate level.",
+  "tags": [
+    "world music",
+    "ethnomusicology",
+    "rhythm",
+    "scales",
+    "instruments",
+    "global music",
+    "listening",
+    "culture"
+  ],
+  "aliases": [
+    "music of the world",
+    "global music traditions",
+    "ethnomusicology intro"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fadegox.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d648",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fadegox.app",
+    "appleId": "6852536256"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fadegox.app"
+  },
+  "developer": "EqualInformation"
+}

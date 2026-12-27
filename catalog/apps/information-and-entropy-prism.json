@@ -1,0 +1,46 @@
+{
+  "slug": "information-and-entropy-prism",
+  "name": "Information and Entropy: Prism",
+  "subtitle": "Bits, noise and thermodynamics",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Information and Entropy: entropy, coding and compression, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Information and Entropy follows the ideas that matter most in information and entropy at undergraduate level: entropy, coding and compression, and later channel capacity and physical limits of computing.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on coding, compression and channel capacity.\n\nQuick quizzes and tests in Information and Entropy tune the path for you. When you stumble on channel capacity, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "information theory",
+    "entropy",
+    "compression",
+    "channel capacity",
+    "coding",
+    "information and entropy",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Entropy and Information",
+    "Information Theory Basics",
+    "Information Basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-niripum.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#255ac5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.niripum.app",
+    "appleId": "6852321079"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.niripum.app"
+  },
+  "developer": "EqualInformation"
+}

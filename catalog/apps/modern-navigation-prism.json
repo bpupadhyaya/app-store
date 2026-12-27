@@ -1,0 +1,50 @@
+{
+  "slug": "modern-navigation-prism",
+  "name": "Modern Navigation: Prism",
+  "subtitle": "Finding position on land, sea",
+  "categories": [
+    "transport-logistics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how positions are fixed, from maps and compasses to satellite systems, and how errors in measurement build up.",
+  "longDescription": "Learn how positions are fixed, from maps and compasses to satellite systems, and how errors in measurement build up. Core ideas include coordinate systems, dead reckoning, satellite positioning, error analysis and chart reading.\n\nThe Classical view follows a syllabus-style order, so coordinate systems comes before dead reckoning, and each unit ends with quiz questions that explain every answer. Switch to the Real-World view and the concepts show up as situations to solve, one of which asks you to work out your location from two bearings to known landmarks.\n\nPractice questions on modern navigation adjust to your performance, so time goes where it helps most. Written for undergraduate level work in modern navigation, starting with coordinate systems.",
+  "tags": [
+    "coordinate systems",
+    "dead reckoning",
+    "satellite positioning",
+    "error analysis",
+    "chart reading",
+    "modern navigation",
+    "navigation",
+    "gps",
+    "positioning",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "navigation",
+    "gps",
+    "positioning",
+    "coordinate systems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nolibar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#258bc5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nolibar.app",
+    "appleId": "6852347227"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nolibar.app"
+  },
+  "developer": "EqualInformation"
+}

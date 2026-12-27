@@ -1,0 +1,46 @@
+{
+  "slug": "macromolecular-flow-prism",
+  "name": "Macromolecular Flow: Prism",
+  "subtitle": "Polymers and biomolecules",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Macromolecular Flow: Brownian motion, polymer chains and hydrodynamic interaction, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Macromolecular Flow is a hands-on way to study Macromolecular flow at graduate level. You work through Brownian motion, polymer chains and hydrodynamic interaction, then build on that with sedimentation and rheology.\n\nThe Classical view follows the usual textbook order, so Brownian motion comes before hydrodynamic interaction. The Real-World view turns the same material into practical problems in which polymer chains must be applied, not just recited.\n\nAdaptive quizzes follow your progress through polymer chains and sedimentation, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "polymer rheology",
+    "brownian motion",
+    "macromolecules",
+    "hydrodynamics",
+    "biophysics",
+    "macromolecular flow",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Macromolecular Hydrodynamics",
+    "Polymer Flow",
+    "Molecular Hydrodynamics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sofelin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#73c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sofelin.app",
+    "appleId": "6852311695"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sofelin.app"
+  },
+  "developer": "EqualInformation"
+}

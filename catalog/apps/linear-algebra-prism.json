@@ -1,0 +1,47 @@
+{
+  "slug": "linear-algebra-prism",
+  "name": "Linear Algebra: Prism",
+  "subtitle": "Vectors, matrices and spaces",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Master systems of equations, matrices, determinants, eigenvalues and vector spaces, with geometric pictures along the way.",
+  "longDescription": "Master systems of equations, matrices, determinants, eigenvalues and vector spaces, with geometric pictures along the way. Content sits at the undergraduate level, with prerequisites for orthogonality in Linear Algebra are revisited when you need them.\n\nExpect to spend time on Gaussian elimination and vector spaces, then move on to eigenvalues and orthogonality.\n\nTwo ways to study linear algebra: a Classical sequence that mirrors how the subject is usually taught, and a Real-World sequence built around applied problems. Quizzes adapt to your answers, and detailed explanations show the reasoning behind vector spaces and the rest.",
+  "tags": [
+    "linear algebra",
+    "matrices",
+    "eigenvalues",
+    "vector spaces",
+    "determinants",
+    "linear transformations",
+    "gaussian elimination",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Matrix Algebra",
+    "Linear Systems",
+    "Vector Spaces"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-defera.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#34ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.defera.app",
+    "appleId": "6852377908"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.defera.app"
+  },
+  "developer": "EqualInformation"
+}

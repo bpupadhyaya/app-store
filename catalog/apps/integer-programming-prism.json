@@ -1,0 +1,49 @@
+{
+  "slug": "integer-programming-prism",
+  "name": "Integer Programming: Prism",
+  "subtitle": "Discrete decisions at scale",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how to model and solve problems that require yes-or-no and whole-number answers, with branch-and-bound and cutting planes.",
+  "longDescription": "Study how to model and solve problems that require yes-or-no and whole-number answers, with branch-and-bound and cutting planes. The path runs through modeling with integers, branch and bound, cutting planes, formulation strength and heuristics.\n\nClassical view mirrors a standard syllabus, taking modeling with integers before heuristics, and each quiz you finish includes a step-by-step explanation of the answers. The Real-World view turns the same ideas into practical problems, such as when you model a decision about which warehouses to open and solve it.\n\nAdaptive quizzes on integer Programming watch your progress and recommend what to revisit and what to try next. The content is aimed at graduate level study of integer Programming, from modeling with integers onward.",
+  "tags": [
+    "modeling with integers",
+    "branch and bound",
+    "cutting planes",
+    "formulation strength",
+    "heuristics",
+    "integer programming",
+    "mixed integer programming",
+    "combinatorial optimization",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "integer programming",
+    "mixed integer programming",
+    "combinatorial optimization",
+    "branch and bound"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vodilel.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c5254b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vodilel.app",
+    "appleId": "6852354277"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vodilel.app"
+  },
+  "developer": "EqualInformation"
+}

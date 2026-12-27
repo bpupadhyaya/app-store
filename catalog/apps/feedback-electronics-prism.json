@@ -1,0 +1,45 @@
+{
+  "slug": "feedback-electronics-prism",
+  "name": "Feedback Electronics: Prism",
+  "subtitle": "Feedback in circuits",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how feedback works in electronic systems, with adaptive quizzes on amplifiers, stability and control.",
+  "longDescription": "Feedback shapes the behavior of amplifiers and control systems. You study negative feedback, gain, bandwidth, stability and compensation.\n\nTwo views, one subject: Classical lays out negative feedback, stability and compensation like a good course, while Real-World frames them as problems from practice. As a circuit designer you add feedback to an amplifier and check how it changes gain and bandwidth.\n\nEvery quiz item, from negative feedback to compensation, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Feedback Electronics is pitched at undergraduate level.",
+  "tags": [
+    "feedback",
+    "electronics",
+    "amplifiers",
+    "control systems",
+    "stability",
+    "op amps",
+    "circuits",
+    "electrical engineering"
+  ],
+  "aliases": [
+    "electronic feedback systems",
+    "feedback amplifiers",
+    "feedback and control"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-penelam.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#99d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.penelam.app",
+    "appleId": "6852562797"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.penelam.app"
+  },
+  "developer": "EqualInformation"
+}

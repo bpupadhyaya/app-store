@@ -1,0 +1,47 @@
+{
+  "slug": "matrix-methods-prism",
+  "name": "Matrix Methods: Prism",
+  "subtitle": "Matrices that power data",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Use factorisations, least squares and the singular value decomposition on data, signals and machine learning problems.",
+  "longDescription": "Use factorisations, least squares and the singular value decomposition on data, signals and machine learning problems. It is designed for the undergraduate level, and it quietly fills gaps in earlier material needed for principal components in Matrix Methods.\n\nYou will practise least squares early, and return to SVD, QR factorisation and principal components as your skills grow.\n\nSwitch between the Classical view, which follows a textbook-style order through matrix Methods (least squares, principal components and more), and the Real-World view, which poses problems the way they turn up in practice. Short adaptive quizzes on least squares adjust what comes next, and every answer comes with a full explanation.",
+  "tags": [
+    "matrix methods",
+    "svd",
+    "least squares",
+    "linear algebra",
+    "data science",
+    "pca",
+    "numerical linear algebra",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Applied Linear Algebra",
+    "Matrix Computations",
+    "Linear Algebra for Data"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lozezun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5a30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lozezun.app",
+    "appleId": "6852378164"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lozezun.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "marine-autonomy-sensing-prism",
+  "name": "Marine Autonomy Sensing: Prism",
+  "subtitle": "Sensing and autonomy at sea",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Marine Autonomy: navigation, sensor fusion and acoustic communication, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "This app explores navigation and what comes after it: acoustic communication, autonomous vehicles and mission planning. It is written for undergraduate level study of marine autonomy.\n\nThe Classical view follows the usual textbook order, so navigation comes before acoustic communication. The Real-World view turns the same material into practical problems in which sensor fusion must be applied, not just recited.\n\nAdaptive quizzes follow your progress through sensor fusion and autonomous vehicles, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "autonomous vehicles",
+    "marine robotics",
+    "sensor fusion",
+    "acoustic communication",
+    "navigation",
+    "marine autonomy",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Marine Autonomy and Sensing",
+    "Autonomous Underwater Systems",
+    "Ocean Robotics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zudozal.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52578",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zudozal.app",
+    "appleId": "6852313261"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zudozal.app"
+  },
+  "developer": "EqualInformation"
+}

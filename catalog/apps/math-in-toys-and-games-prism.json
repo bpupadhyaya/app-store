@@ -1,0 +1,45 @@
+{
+  "slug": "math-in-toys-and-games-prism",
+  "name": "Math in Toys and Games: Prism",
+  "subtitle": "Mathematics of play",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Discover the mathematics hidden in Toys and Games, with adaptive quizzes on puzzles, symmetry and strategy.",
+  "longDescription": "Toys and Games use geometry, probability and logic. You explore tilings, mechanical puzzles, dice and simple game strategy.\n\nClassical view: a syllabus-style path through puzzles, symmetry and probability. Real-World view: symmetry and puzzles as tasks you might face in practice. As a toy designer you use symmetry to invent a new puzzle and check it has a solution.\n\nShort adaptive quizzes on puzzles and symmetry give a full explanation after every answer, then point you to what to study next. Math in Toys and Games is pitched at undergraduate level.",
+  "tags": [
+    "recreational mathematics",
+    "puzzles",
+    "games",
+    "symmetry",
+    "probability",
+    "geometry",
+    "toys",
+    "logic"
+  ],
+  "aliases": [
+    "mathematics in toys and games",
+    "math games",
+    "mathematical puzzles"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kipisa.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#63d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kipisa.app",
+    "appleId": "6852552403"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kipisa.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "music-composition-intro-prism",
+  "name": "Music Composition Intro: Prism",
+  "subtitle": "Starting to compose",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the first steps in writing your own music, from motifs to phrases, with adaptive exercises.",
+  "longDescription": "Composition begins with small ideas: a motif, a rhythm, a short phrase. You learn to develop, vary and arrange these ideas into a convincing piece.\n\nWork through motifs, phrases and variation the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. You act as a composer for a short video, creating a theme that fits the mood and can be varied.\n\nThe app watches how you do on motifs, phrases and variation and adjusts the next questions, always explaining the answer in full. Music Composition is pitched at undergraduate level.",
+  "tags": [
+    "music composition",
+    "composing",
+    "melody",
+    "motif",
+    "form",
+    "notation",
+    "arranging",
+    "creativity"
+  ],
+  "aliases": [
+    "intro to composition",
+    "learn to compose",
+    "songwriting basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vagigom.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7cd628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vagigom.app",
+    "appleId": "6852536214"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vagigom.app"
+  },
+  "developer": "EqualInformation"
+}

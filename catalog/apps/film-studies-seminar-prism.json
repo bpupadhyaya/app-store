@@ -1,0 +1,45 @@
+{
+  "slug": "film-studies-seminar-prism",
+  "name": "Film Studies Seminar: Prism",
+  "subtitle": "Advanced film study",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Engage with advanced film theory and criticism, with graduate-level adaptive quizzes and short readings.",
+  "longDescription": "Film scholarship uses theories of realism, spectatorship and genre to explain how movies work. You apply them to specific scenes and debate their strengths.\n\nIn the Classical view you take spectatorship, genre theory and realism in a clear textbook order. The Real-World view recasts spectatorship and realism as practical problems. You act as a journal author framing a new interpretation of a classic film.\n\nQuizzes adapt as you answer: miss a question on genre theory and you get a clear explanation and more practice there before moving on from spectatorship. Film Seminar is pitched at graduate level.",
+  "tags": [
+    "film theory",
+    "film criticism",
+    "cinema studies",
+    "spectatorship",
+    "genre",
+    "graduate seminar",
+    "film history",
+    "media"
+  ],
+  "aliases": [
+    "film studies seminar",
+    "advanced cinema studies",
+    "studies in film"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mozulin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#43d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mozulin.app",
+    "appleId": "6852535608"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mozulin.app"
+  },
+  "developer": "EqualInformation"
+}

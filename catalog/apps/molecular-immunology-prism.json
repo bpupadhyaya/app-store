@@ -1,0 +1,44 @@
+{
+  "slug": "molecular-immunology-prism",
+  "name": "Molecular Immunology: Prism",
+  "subtitle": "Cells and molecules of defense",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "shortDescription": "Study the cells and molecules of the immune system, with adaptive quizzes on innate and adaptive responses.",
+  "longDescription": "The immune system recognizes and eliminates threats while tolerating the self. You study antibodies, T cells, antigen presentation and immune disorders.\n\nTwo views, one subject: Classical lays out innate immunity, antibodies and T cells like a good course, while Real-World frames them as problems from practice. You act as an immunologist predicting what happens when a key signaling molecule is missing.\n\nShort adaptive quizzes on innate immunity and antibodies give a full explanation after every answer, then point you to what to study next. Immunology is suited to learners at both undergraduate and graduate levels.",
+  "tags": [
+    "immunology",
+    "innate immunity",
+    "adaptive immunity",
+    "antibodies",
+    "t cells",
+    "cytokines",
+    "autoimmunity",
+    "biology"
+  ],
+  "aliases": [
+    "molecular immunology",
+    "cellular immunology",
+    "immune system"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lulabo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#63d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lulabo.app",
+    "appleId": "6852553961"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lulabo.app"
+  },
+  "developer": "EqualInformation"
+}

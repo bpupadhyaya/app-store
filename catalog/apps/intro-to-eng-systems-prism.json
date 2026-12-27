@@ -1,0 +1,45 @@
+{
+  "slug": "intro-to-eng-systems-prism",
+  "name": "Intro to Eng Systems: Prism",
+  "subtitle": "Introduction to systems",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Get an introduction to engineering Systems thinking, with adaptive quizzes on components, interfaces and trade-offs.",
+  "longDescription": "A system is more than its parts; its interfaces and feedback determine behavior. You learn to describe a system, find requirements and weigh design trade-offs.\n\nIn the Classical view you take interfaces, requirements and trade-offs in a clear textbook order. The Real-World view recasts interfaces and trade-offs as practical problems. You act as a Systems engineer mapping how components of a delivery drone depend on one another.\n\nThe app watches how you do on interfaces, requirements and trade-offs and adjusts the next questions, always explaining the answer in full. Engineering Systems is pitched at undergraduate level.",
+  "tags": [
+    "engineering systems",
+    "systems engineering",
+    "requirements",
+    "interfaces",
+    "trade-offs",
+    "modeling",
+    "complex systems",
+    "design"
+  ],
+  "aliases": [
+    "introduction to systems engineering",
+    "systems thinking engineering",
+    "engineering system design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zidefom.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6bd628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zidefom.app",
+    "appleId": "6852549025"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zidefom.app"
+  },
+  "developer": "EqualInformation"
+}

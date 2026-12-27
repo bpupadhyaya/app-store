@@ -1,0 +1,46 @@
+{
+  "slug": "intro-to-mfg-systems-prism",
+  "name": "Intro to Mfg Systems: Prism",
+  "subtitle": "How factories flow",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Intro to Manufacturing Systems: production lines, cycle time and lean, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "This app explores production lines and what comes after it: lean, scheduling and quality. It is written for graduate level study of Intro to manufacturing Systems.\n\nClassical keeps things in clear teaching order, with production lines early and scheduling later. Real-World reframes the same content as jobs and problems, so you meet lean as it would arise on the ground.\n\nFrequent checks in Intro to Mfg Systems keep you honest. If you need another pass at production lines, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "manufacturing",
+    "production lines",
+    "cycle time",
+    "lean manufacturing",
+    "quality",
+    "intro to manufacturing systems",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Manufacturing Basics",
+    "Production Systems Intro",
+    "Factory Systems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-madafox.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#29c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.madafox.app",
+    "appleId": "6852312662"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.madafox.app"
+  },
+  "developer": "EqualInformation"
+}

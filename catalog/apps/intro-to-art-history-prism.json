@@ -1,0 +1,45 @@
+{
+  "slug": "intro-to-art-history-prism",
+  "name": "Intro to Art History: Prism",
+  "subtitle": "A tour of art history",
+  "categories": [
+    "history-humanities",
+    "arts-design",
+    "education"
+  ],
+  "shortDescription": "Art History: ancient to modern, styles and patronage, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "Intro to Art History follows the ideas that matter most in art history for learners at both undergraduate and graduate levels: ancient to modern, styles and patronage, and later looking closely and visual analysis.\n\nThe Classical view follows the usual textbook order, so ancient to modern comes before patronage. The Real-World view turns the same material into practical problems in which styles must be applied, not just recited.\n\nQuestions get easier or harder depending on how you do on patronage, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "art history",
+    "visual analysis",
+    "styles",
+    "renaissance",
+    "modern art",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "History of Art",
+    "Art History Survey",
+    "Art Survey"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-radate.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c566",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.radate.app",
+    "appleId": "6852317610"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.radate.app"
+  },
+  "developer": "EqualInformation"
+}

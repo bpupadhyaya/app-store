@@ -1,0 +1,46 @@
+{
+  "slug": "functional-genomics-prism",
+  "name": "Functional Genomics: Prism",
+  "subtitle": "Genome-scale data analysis",
+  "categories": [
+    "computer-science",
+    "biology",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Functional Genomics: expression arrays, clustering and regulatory motifs, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Start with expression arrays and keep going until you are comfortable with gene networks. Functional Genomics covers functional Genomics at graduate level, one practical step at a time.\n\nFunctional Genomics: two views, one subject. In Classical you study expression arrays and clustering unit by unit; in Real-World you tackle tasks that involve regulatory motifs, starting with the areas where you are weakest.\n\nFrequent checks in Functional Genomics keep you honest. If you need another pass at expression arrays, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "functional genomics",
+    "gene expression",
+    "clustering",
+    "regulatory networks",
+    "bioinformatics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Computational Functional Genomics",
+    "Genomic Data Analysis",
+    "Functional Genomics Analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vekepen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5e25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vekepen.app",
+    "appleId": "6852329417"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vekepen.app"
+  },
+  "developer": "EqualInformation"
+}

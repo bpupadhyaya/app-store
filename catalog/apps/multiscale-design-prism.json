@@ -1,0 +1,45 @@
+{
+  "slug": "multiscale-design-prism",
+  "name": "Multiscale Design: Prism",
+  "subtitle": "Systems spanning many scales",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Multiscale Design: scale effects, micro to macro design and modeling, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Multiscale Design follows the ideas that matter most in Multiscale design at graduate level: scale effects, micro to macro design and modeling, and later materials by design and case studies.\n\nPrefer theory first in Multiscale Design? The Classical view builds up from scale effects. Prefer problems first in Multiscale Design? The Real-World view poses realistic tasks involving micro to macro design and materials by design and lets the theory follow.\n\nShort adaptive quizzes notice where you are unsure, perhaps on micro to macro design, and steer you to the right material next. Every answer in Multiscale Design comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "multiscale design",
+    "systems design",
+    "scaling laws",
+    "microsystems",
+    "modeling",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Multi-Scale System Design",
+    "Design Across Scales Engineering",
+    "Scale-Aware Design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zudene.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5ec525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zudene.app",
+    "appleId": "6852312216"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zudene.app"
+  },
+  "developer": "EqualInformation"
+}

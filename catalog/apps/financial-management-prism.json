@@ -1,0 +1,48 @@
+{
+  "slug": "financial-management-prism",
+  "name": "Financial Management: Prism",
+  "subtitle": "Decisions inside the firm",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how companies decide what to invest in, how to fund it and how to return money to owners.",
+  "longDescription": "Learn how companies decide what to invest in, how to fund it and how to return money to owners. Typical topics are capital budgeting, cost of capital, financing choices, payout policy and working capital.\n\nChoose the Classical view if you like a conventional sequence; capital budgeting and cost of capital are early stops, and every quiz item is followed by a worked explanation. Real-World problems in this view are set up as realistic tasks; one example is to decide whether a project is worth doing once you set the right discount rate.\n\nYour results shape what comes next: weaker areas of financial management return with new questions and explanations until they firm up. Written for graduate level work in financial management, starting with capital budgeting.",
+  "tags": [
+    "capital budgeting",
+    "cost of capital",
+    "financing choices",
+    "payout policy",
+    "working capital",
+    "financial management",
+    "corporate finance",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "financial management",
+    "corporate finance",
+    "capital budgeting",
+    "cost of capital"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dipomex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7bc525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dipomex.app",
+    "appleId": "6852358549"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dipomex.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "fencing-prism",
+  "name": "Fencing: Prism",
+  "subtitle": "Blades and tactics",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn fencing basics, from stance and footwork to blade actions and scoring, with adaptive quizzes.",
+  "longDescription": "Fencing blends speed, distance and tactics. You study the three weapons, footwork, attacks, parries and how right of way works.\n\nIn the Classical view you take footwork, attacks and parries and right of way in a clear textbook order. The Real-World view recasts footwork and right of way as practical problems. As a fencer you decide whether to attack or defend based on distance and your opponent's habits.\n\nEvery quiz item, from footwork to right of way, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Fencing is pitched at undergraduate level.",
+  "tags": [
+    "fencing",
+    "foil",
+    "epee",
+    "sabre",
+    "footwork",
+    "parry",
+    "combat sports",
+    "olympic sports"
+  ],
+  "aliases": [
+    "learn fencing",
+    "fencing basics",
+    "fencing lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gadibo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28cdd6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gadibo.app",
+    "appleId": "6852558098"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gadibo.app"
+  },
+  "developer": "EqualInformation"
+}

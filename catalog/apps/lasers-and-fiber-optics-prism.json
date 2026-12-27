@@ -1,0 +1,45 @@
+{
+  "slug": "lasers-and-fiber-optics-prism",
+  "name": "Lasers and Fiber Optics: Prism",
+  "subtitle": "Light in technology",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Understand how Lasers and optical fibers work, with adaptive quizzes on light, gain and communication.",
+  "longDescription": "Lasers and fibers underpin modern communication and manufacturing. You study stimulated emission, laser cavities, guiding of light and attenuation in fiber.\n\nIn the Classical view you take stimulated emission, cavities and fiber guiding in a clear textbook order. The Real-World view recasts stimulated emission and fiber guiding as practical problems. You act as an optical engineer estimating the signal loss over a fiber link.\n\nEvery quiz item, from stimulated emission to fiber guiding, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Lasers and Fiber Optics is pitched at undergraduate level.",
+  "tags": [
+    "lasers",
+    "fiber optics",
+    "optics",
+    "photonics",
+    "stimulated emission",
+    "optical communication",
+    "light",
+    "physics"
+  ],
+  "aliases": [
+    "understanding lasers and fiber optics",
+    "laser physics",
+    "optical fibers"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rupupem.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d62858",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rupupem.app",
+    "appleId": "6852562332"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rupupem.app"
+  },
+  "developer": "EqualInformation"
+}

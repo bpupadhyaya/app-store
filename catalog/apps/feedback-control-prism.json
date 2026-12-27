@@ -1,0 +1,45 @@
+{
+  "slug": "feedback-control-prism",
+  "name": "Feedback Control: Prism",
+  "subtitle": "Designing feedback loops",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Feedback Control: PID tuning, root locus and Bode plots, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "If you want to really understand PID tuning, Feedback Control lets you practise it rather than just read about it. Along the way you meet stability margins and disturbance rejection.\n\nPrefer theory first in Feedback Control? The Classical view builds up from PID tuning. Prefer problems first in Feedback Control? The Real-World view poses realistic tasks involving root locus and stability margins and lets the theory follow.\n\nQuestions get easier or harder depending on how you do on Bode plots, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "feedback control",
+    "pid",
+    "bode plot",
+    "root locus",
+    "stability",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Control System Design",
+    "Analysis of Feedback Systems",
+    "Classical Control"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zoketam.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#80c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zoketam.app",
+    "appleId": "6852310833"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zoketam.app"
+  },
+  "developer": "EqualInformation"
+}

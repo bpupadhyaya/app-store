@@ -1,0 +1,45 @@
+{
+  "slug": "musical-analysis-prism",
+  "name": "Musical Analysis: Prism",
+  "subtitle": "Understanding scores",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn methods for analyzing music, from harmony to form and motif, with adaptive exercises on scores.",
+  "longDescription": "Analysis lets you explain how a piece works. You apply harmonic, formal and motivic methods to short works and compare which reveals the most.\n\nTwo views, one subject: Classical lays out harmonic analysis, form and motif like a good course, while Real-World frames them as problems from practice. As an analyst you write a one-page explanation of why a short piece feels complete.\n\nShort adaptive quizzes on harmonic analysis and form give a full explanation after every answer, then point you to what to study next. Musical Analysis is pitched at undergraduate level.",
+  "tags": [
+    "music analysis",
+    "score reading",
+    "harmonic analysis",
+    "form",
+    "motif",
+    "music theory",
+    "musicology",
+    "listening"
+  ],
+  "aliases": [
+    "analyzing music",
+    "music theory analysis",
+    "score analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-banopar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#66d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.banopar.app",
+    "appleId": "6852538325"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.banopar.app"
+  },
+  "developer": "EqualInformation"
+}

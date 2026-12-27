@@ -1,0 +1,50 @@
+{
+  "slug": "nuclear-and-particle-prism",
+  "name": "Nuclear and Particle: Prism",
+  "subtitle": "Nuclei and particles",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Survey the structure of atomic nuclei and the particles within them, from binding energy to the quark model.",
+  "longDescription": "Survey the structure of atomic nuclei and the particles within them, from binding energy to the quark model. You will meet nuclear binding energy, the shell model, radioactive decay, quark model and fundamental interactions.\n\nWork through the Classical view for a structured tour: nuclear binding energy, then the shell model, then on to fundamental interactions, with an explanation after every question you answer. The Real-World view frames the material around concrete tasks, among them: predict which decay a given unstable nucleus is likely to undergo.\n\nAn adaptive loop of quick quizzes and targeted follow-up keeps your study of nuclear physics focused on what you have not yet mastered. Written for graduate level work in nuclear physics, starting with nuclear binding energy.",
+  "tags": [
+    "nuclear binding energy",
+    "the shell model",
+    "radioactive decay",
+    "quark model",
+    "fundamental interactions",
+    "nuclear physics",
+    "particle physics",
+    "nuclear structure",
+    "subatomic physics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "nuclear physics",
+    "particle physics",
+    "nuclear structure",
+    "subatomic physics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-likanir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c54f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.likanir.app",
+    "appleId": "6852331196"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.likanir.app"
+  },
+  "developer": "EqualInformation"
+}

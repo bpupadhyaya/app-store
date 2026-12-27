@@ -1,0 +1,50 @@
+{
+  "slug": "gps-principles-prism",
+  "name": "GPS Principles: Prism",
+  "subtitle": "Precise satellite positioning",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how satellite positioning works at the scientific level, from signals and timing to the models used for centimeter accuracy.",
+  "longDescription": "Learn how satellite positioning works at the scientific level, from signals and timing to the models used for centimeter accuracy. Typical topics are satellite signals, timing, error sources, carrier phase and geodetic applications.\n\nChoose the Classical view if you like a conventional sequence; satellite signals and timing are early stops, and every quiz item is followed by a worked explanation. Real-World problems in this view are set up as realistic tasks; one example is to work out how a small clock error becomes a position error.\n\nYour results shape what comes next: weaker areas of gps Principles return with new questions and explanations until they firm up. Suited to graduate level study of gps Principles, with explanations that start from first Principles in satellite signals.",
+  "tags": [
+    "satellite signals",
+    "timing",
+    "error sources",
+    "carrier phase",
+    "geodetic applications",
+    "gps principles",
+    "gps",
+    "gnss",
+    "geodesy",
+    "satellite positioning",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "gps",
+    "gnss",
+    "geodesy",
+    "satellite positioning"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gineva.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#42c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gineva.app",
+    "appleId": "6852348040"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gineva.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "field-geology-i-prism",
+  "name": "Field Geology I: Prism",
+  "subtitle": "Fieldwork methods, part one",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the observation and mapping skills of the field geologist, from using a compass to recording and interpreting outcrops.",
+  "longDescription": "Learn the observation and mapping skills of the field geologist, from using a compass to recording and interpreting outcrops. The path runs through compass and map use, outcrop description, measuring structures, sampling and field notebooks.\n\nClassical view mirrors a standard syllabus, taking compass and map use before field notebooks, and each quiz you finish includes a step-by-step explanation of the answers. The Real-World view turns the same ideas into practical problems, such as when you plot a contact between two rock units from three measured points.\n\nAdaptive quizzes on field geology watch your progress and recommend what to revisit and what to try next. Written for undergraduate level work in field geology, starting with compass and map use.",
+  "tags": [
+    "compass and map use",
+    "outcrop description",
+    "measuring structures",
+    "sampling",
+    "field notebooks",
+    "field geology",
+    "geologic mapping",
+    "field methods",
+    "outcrop analysis",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "field geology",
+    "geologic mapping",
+    "field methods",
+    "outcrop analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kezoni.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c525b3",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kezoni.app",
+    "appleId": "6852347077"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kezoni.app"
+  },
+  "developer": "EqualInformation"
+}

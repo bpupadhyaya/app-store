@@ -1,0 +1,45 @@
+{
+  "slug": "health-informatics-prism",
+  "name": "Health Informatics: Prism",
+  "subtitle": "Informatics to improve health",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how Informatics is used to improve health globally, with graduate-level adaptive quizzes and case studies.",
+  "longDescription": "Health Informatics designs systems that make information useful in clinics and communities. You study data collection, mobile health and evaluation in low-resource settings.\n\nClassical view: a syllabus-style path through data collection, mobile health and evaluation. Real-World view: mobile health and data collection as tasks you might face in practice. As an Informatics lead you choose which health indicators a district clinic should track.\n\nEvery quiz item, from data collection to evaluation, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Health Informatics is pitched at graduate level.",
+  "tags": [
+    "health informatics",
+    "global health",
+    "mhealth",
+    "data systems",
+    "public health",
+    "evaluation",
+    "digital health",
+    "graduate health"
+  ],
+  "aliases": [
+    "global health informatics",
+    "informatics to improve health",
+    "digital health systems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tikafar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#289cd6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tikafar.app",
+    "appleId": "6852555172"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tikafar.app"
+  },
+  "developer": "EqualInformation"
+}

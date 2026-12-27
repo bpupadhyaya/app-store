@@ -1,0 +1,50 @@
+{
+  "slug": "network-optimization-prism",
+  "name": "Network Optimization: Prism",
+  "subtitle": "Flows, paths and trees",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn the algorithms for optimization on networks: shortest paths, maximum flow, minimum cost flow and spanning trees.",
+  "longDescription": "Learn the algorithms for optimization on networks: shortest paths, maximum flow, minimum cost flow and spanning trees. Expect to spend time on shortest paths, maximum flow, minimum cost flow, spanning trees and matching.\n\nTake the Classical view to follow the field in its usual teaching order, from shortest paths through maximum flow, with explanations after each quiz answer. In the Real-World view you apply the ideas to tasks that look like real work: find the cheapest way to route supplies through a road network.\n\nStudy of network optimization here is personalised: the app reads your quiz answers and chooses follow-up material to match. Suited to graduate level study of network optimization, with explanations that start from first principles in shortest paths.",
+  "tags": [
+    "shortest paths",
+    "maximum flow",
+    "minimum cost flow",
+    "spanning trees",
+    "matching",
+    "network optimization",
+    "graph algorithms",
+    "network flows",
+    "operations research",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "network optimization",
+    "graph algorithms",
+    "network flows",
+    "operations research"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nenimex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c52d",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nenimex.app",
+    "appleId": "6852354087"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nenimex.app"
+  },
+  "developer": "EqualInformation"
+}

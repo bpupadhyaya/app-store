@@ -1,0 +1,45 @@
+{
+  "slug": "intro-to-video-prism",
+  "name": "Intro to Video: Prism",
+  "subtitle": "Making short videos",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Video: framing, shooting and editing, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "This app explores framing and what comes after it: editing, sound and storytelling. It is written for undergraduate level study of video.\n\nIntro to Video: two views, one subject. In Classical you study framing and shooting unit by unit; in Real-World you tackle tasks that involve editing, starting with the areas where you are weakest.\n\nQuick quizzes and tests in Intro to Video tune the path for you. When you stumble on sound, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "video",
+    "filmmaking",
+    "editing",
+    "sound",
+    "storytelling",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Video Production",
+    "Video Art",
+    "Filmmaking Basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-topovur.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52527",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.topovur.app",
+    "appleId": "6852316967"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.topovur.app"
+  },
+  "developer": "EqualInformation"
+}

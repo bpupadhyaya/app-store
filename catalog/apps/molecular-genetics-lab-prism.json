@@ -1,0 +1,46 @@
+{
+  "slug": "molecular-genetics-lab-prism",
+  "name": "Molecular Genetics Lab: Prism",
+  "subtitle": "Hands-on gene analysis",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Molecular Genetics Lab: yeast genetics, mutagenesis and sequencing, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Learn molecular genetics lab by doing. In Molecular Genetics Lab you move from yeast genetics to mutagenesis, then take on sequencing, mapping genes and data analysis.\n\nThe Classical view follows the usual textbook order, so yeast genetics comes before sequencing. The Real-World view turns the same material into practical problems in which mutagenesis must be applied, not just recited.\n\nQuick quizzes and tests in Molecular Genetics Lab tune the path for you. When you stumble on mapping genes, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "molecular genetics",
+    "yeast",
+    "sequencing",
+    "gene mapping",
+    "lab",
+    "molecular genetics lab",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Experimental Molecular Genetics",
+    "Gene Analysis Lab",
+    "Genetics Lab"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-muzovum.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#50c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.muzovum.app",
+    "appleId": "6852328963"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.muzovum.app"
+  },
+  "developer": "EqualInformation"
+}

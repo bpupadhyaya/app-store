@@ -1,0 +1,47 @@
+{
+  "slug": "intro-probability-stats-prism",
+  "name": "Intro Probability Stats: Prism",
+  "subtitle": "Chance, data and inference",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how to describe randomness and draw conclusions from data, with distributions, expectation, estimation and tests.",
+  "longDescription": "Learn how to describe randomness and draw conclusions from data, with distributions, expectation, estimation and tests. Work on hypothesis tests in Intro Probability Stats is pitched at the undergraduate level.\n\nTypical stops on the path: random variables, distributions, confidence intervals and hypothesis tests.\n\nThe app learns from each answer you give in probability and statistics, steering you to the next best question about random variables or distributions and explaining the reasoning in full. Classical view for the usual order of probability and statistics (hypothesis tests included), Real-World view for applied problems; the choice is yours.",
+  "tags": [
+    "probability",
+    "statistics",
+    "distributions",
+    "hypothesis testing",
+    "confidence intervals",
+    "expectation",
+    "inference",
+    "probability and statistics",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Intro Statistics",
+    "Probability Theory",
+    "Statistical Inference"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-selakum.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30cb",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.selakum.app",
+    "appleId": "6852377786"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.selakum.app"
+  },
+  "developer": "EqualInformation"
+}

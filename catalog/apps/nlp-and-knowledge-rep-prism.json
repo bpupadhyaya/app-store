@@ -1,0 +1,46 @@
+{
+  "slug": "nlp-and-knowledge-rep-prism",
+  "name": "NLP and Knowledge Rep: Prism",
+  "subtitle": "Language and meaning",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "NLP and Knowledge: parsing, semantics and knowledge graphs, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "If you want to really understand parsing, NLP and Knowledge Rep lets you practise it rather than just read about it. Along the way you meet representation and question answering.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on semantics, knowledge graphs and representation.\n\nAfter each quiz the app adjusts what you see: more work on knowledge graphs if that area is shaky, a move forward if it is solid. In NLP and Knowledge Rep, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "natural language processing",
+    "nlp",
+    "semantics",
+    "knowledge representation",
+    "parsing",
+    "nlp and knowledge",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Natural Language Representation",
+    "Language and Computers",
+    "Computational Linguistics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lafozol.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c5b3",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lafozol.app",
+    "appleId": "6852326348"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lafozol.app"
+  },
+  "developer": "EqualInformation"
+}

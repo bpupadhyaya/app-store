@@ -1,0 +1,46 @@
+{
+  "slug": "history-of-computing-prism",
+  "name": "History of Computing: Prism",
+  "subtitle": "The story of computers",
+  "categories": [
+    "computer-science",
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Follow the history of Computing from calculators to the internet, with adaptive quizzes on machines, people and ideas.",
+  "longDescription": "Computing has a long history of devices, programmers and ideas. You study early calculators, mainframes, personal computers and the networked world.\n\nWork through early machines, personal computers and networks the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. You act as a museum guide connecting a punch card, a transistor and a smartphone.\n\nThe app watches how you do on early machines, personal computers and networks and adjusts the next questions, always explaining the answer in full. Computing History is pitched at undergraduate level.",
+  "tags": [
+    "history of computing",
+    "computers",
+    "mainframes",
+    "personal computers",
+    "internet",
+    "programming",
+    "technology",
+    "history"
+  ],
+  "aliases": [
+    "the history of computing",
+    "computer history",
+    "evolution of computers"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bomozal.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d6b5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bomozal.app",
+    "appleId": "6852565267"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bomozal.app"
+  },
+  "developer": "EqualInformation"
+}

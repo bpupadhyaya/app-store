@@ -1,0 +1,47 @@
+{
+  "slug": "intro-to-topology-prism",
+  "name": "Intro to Topology: Prism",
+  "subtitle": "Open sets, continuity, shape",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn point-set topology: open and closed sets, compactness, connectedness and the notion of continuity without distance.",
+  "longDescription": "Learn point-set topology: open and closed sets, compactness, connectedness and the notion of continuity without distance. Content sits at the graduate level, with prerequisites for quotient spaces in Intro to Topology are revisited when you need them.\n\nExpect to spend time on open sets and compactness, then move on to connectedness and quotient spaces.\n\nTwo ways to study topology: a Classical sequence that mirrors how the subject is usually taught, and a Real-World sequence built around applied problems. Quizzes adapt to your answers, and detailed explanations show the reasoning behind compactness and the rest.",
+  "tags": [
+    "topology",
+    "point-set topology",
+    "compactness",
+    "connectedness",
+    "continuity",
+    "metric spaces",
+    "general topology",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Point-Set Topology",
+    "General Topology",
+    "Intro Topology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-faduvo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce5c30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.faduvo.app",
+    "appleId": "6852384400"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.faduvo.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "nuclear-materials-prism",
+  "name": "Nuclear Materials: Prism",
+  "subtitle": "Materials in nuclear settings",
+  "categories": [
+    "materials-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how radiation, heat and corrosion change fuels and structural Materials, and how engineers select and test them.",
+  "longDescription": "Learn how radiation, heat and corrosion change fuels and structural Materials, and how engineers select and test them. Work on fuel behaviour in Nuclear Materials is pitched at the undergraduate level.\n\nAlong the way you will meet radiation damage, swelling, corrosion and fuel behaviour.\n\nPractice is adaptive: get radiation damage right and the app moves on, miss it and you get a clearer explanation and a fresh related question. You can study nuclear Materials in Classical order or take on Real-World problems whenever you prefer.",
+  "tags": [
+    "nuclear materials",
+    "radiation damage",
+    "fuel",
+    "corrosion",
+    "materials science",
+    "reactor materials",
+    "zirconium",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Reactor Materials",
+    "Radiation Damage",
+    "Materials for Nuclear Power"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tosozil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a1ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tosozil.app",
+    "appleId": "6852509394"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tosozil.app"
+  },
+  "developer": "EqualInformation"
+}

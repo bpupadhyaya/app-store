@@ -1,0 +1,47 @@
+{
+  "slug": "human-intelligence-prism",
+  "name": "Human Intelligence: Prism",
+  "subtitle": "Studying intelligence",
+  "categories": [
+    "computer-science",
+    "law-policy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Human Intelligence: reasoning, learning and language, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "If you want to really understand reasoning, Human Intelligence lets you practise it rather than just read about it. Along the way you meet models of the mind and AI comparisons.\n\nChoose your path through Human Intelligence. Classical lays the topics out in syllabus order, from reasoning to models of the mind; Real-World presents them as situations you might meet in practice, such as a decision involving learning.\n\nAfter each quiz the app adjusts what you see: more work on language if that area is shaky, a move forward if it is solid. In Human Intelligence, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "intelligence",
+    "cognitive science",
+    "reasoning",
+    "artificial intelligence",
+    "learning",
+    "human intelligence",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Human Intelligence Enterprise",
+    "Intelligence Studies",
+    "Cognition and AI"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-robiro.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#37c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.robiro.app",
+    "appleId": "6852325168"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.robiro.app"
+  },
+  "developer": "EqualInformation"
+}

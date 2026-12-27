@@ -1,0 +1,45 @@
+{
+  "slug": "medical-ai-prism",
+  "name": "Medical AI: Prism",
+  "subtitle": "AI in medicine",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how artificial intelligence is applied in medicine, with graduate-level adaptive quizzes on models, data and safety.",
+  "longDescription": "Medical AI includes risk prediction, image analysis and decision support. You study model training, validation, bias and clinical safety.\n\nTwo views, one subject: Classical lays out prediction, validation and bias like a good course, while Real-World frames them as problems from practice. As an analyst you check whether a model that works in one hospital will generalize to another.\n\nEvery quiz item, from prediction to bias, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Medical AI is pitched at graduate level.",
+  "tags": [
+    "medical ai",
+    "machine learning",
+    "clinical decision support",
+    "medical imaging",
+    "validation",
+    "bias",
+    "healthcare",
+    "graduate health"
+  ],
+  "aliases": [
+    "artificial intelligence in medicine",
+    "ai in healthcare",
+    "clinical machine learning"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bezupex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#37d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bezupex.app",
+    "appleId": "6852555298"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bezupex.app"
+  },
+  "developer": "EqualInformation"
+}

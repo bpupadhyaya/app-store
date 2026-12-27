@@ -1,0 +1,46 @@
+{
+  "slug": "groundwater-hydrology-prism",
+  "name": "Groundwater Hydrology: Prism",
+  "subtitle": "Water beneath the surface",
+  "categories": [
+    "earth-environment",
+    "civil-engineering",
+    "education"
+  ],
+  "shortDescription": "Groundwater Hydrology: darcy's law, aquifers and well hydraulics, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "Learn Groundwater hydrology by doing. In Groundwater Hydrology you move from darcy's law to aquifers, then take on well hydraulics, flow nets and contaminant plumes.\n\nChoose your path through Groundwater Hydrology. Classical lays the topics out in syllabus order, from darcy's law to flow nets; Real-World presents them as situations you might meet in practice, such as a decision involving aquifers.\n\nQuick quizzes and tests in Groundwater Hydrology tune the path for you. When you stumble on flow nets, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "groundwater",
+    "hydrogeology",
+    "darcy",
+    "aquifer",
+    "well hydraulics",
+    "groundwater hydrology",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Hydrogeology",
+    "Subsurface Hydrology",
+    "Groundwater Flow"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-patapil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2581c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.patapil.app",
+    "appleId": "6852307167"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.patapil.app"
+  },
+  "developer": "EqualInformation"
+}

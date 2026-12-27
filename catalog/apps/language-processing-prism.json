@@ -1,0 +1,50 @@
+{
+  "slug": "language-processing-prism",
+  "name": "Language Processing: Prism",
+  "subtitle": "Language in real time",
+  "categories": [
+    "neuroscience",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate look at how people understand and produce sentences, including parsing, ambiguity and the timing of comprehension.",
+  "longDescription": "A graduate look at how people understand and produce sentences, including parsing, ambiguity and the timing of comprehension. Typical topics are sentence parsing, ambiguity resolution, lexical access, speech production and eye-tracking methods.\n\nChoose the Classical view if you like a conventional sequence; sentence parsing and ambiguity resolution are early stops, and every quiz item is followed by a worked explanation. Real-World problems in this view are set up as realistic tasks; one example is to predict where readers slow down in a garden-path sentence.\n\nYour results shape what comes next: weaker areas of psycholinguistics return with new questions and explanations until they firm up. Suited to graduate level study of psycholinguistics, with explanations that start from first principles in sentence parsing.",
+  "tags": [
+    "sentence parsing",
+    "ambiguity resolution",
+    "lexical access",
+    "speech production",
+    "eye-tracking methods",
+    "psycholinguistics",
+    "language processing",
+    "sentence comprehension",
+    "psychology of language",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "psycholinguistics",
+    "language processing",
+    "sentence comprehension",
+    "psychology of language"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lumopon.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ac25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lumopon.app",
+    "appleId": "6852333785"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lumopon.app"
+  },
+  "developer": "EqualInformation"
+}

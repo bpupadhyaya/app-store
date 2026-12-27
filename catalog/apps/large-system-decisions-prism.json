@@ -1,0 +1,46 @@
+{
+  "slug": "large-system-decisions-prism",
+  "name": "Large System Decisions: Prism",
+  "subtitle": "Decisions in big systems",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Large System Decisions: solar thermal conversion, system architecture and uncertainty, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Large System Decisions follows the ideas that matter most in large system Decisions at graduate level: solar thermal conversion, system architecture and uncertainty, and later trade studies and life-cycle cost.\n\nThe Classical view follows the usual textbook order, so solar thermal conversion comes before uncertainty. The Real-World view turns the same material into practical problems in which system architecture must be applied, not just recited.\n\nAfter each quiz the app adjusts what you see: more work on uncertainty if that area is shaky, a move forward if it is solid. In Large System Decisions, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "systems architecture",
+    "energy conversion",
+    "trade studies",
+    "decision making",
+    "life cycle cost",
+    "large system decisions",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Large-Scale System Decisions",
+    "Energy System Design",
+    "Systems Trade Studies"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vinesem.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#78c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vinesem.app",
+    "appleId": "6852313173"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vinesem.app"
+  },
+  "developer": "EqualInformation"
+}

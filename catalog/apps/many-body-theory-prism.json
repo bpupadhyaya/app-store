@@ -1,0 +1,48 @@
+{
+  "slug": "many-body-theory-prism",
+  "name": "Many-Body Theory: Prism",
+  "subtitle": "Interacting quantum systems",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn the tools for systems of many interacting particles: second quantization, Green's functions and diagrammatic thinking.",
+  "longDescription": "Learn the tools for systems of many interacting particles: second quantization, Green's functions and diagrammatic thinking. The path runs through second quantization, Green's functions, Wick's theorem, the electron gas and quasiparticles.\n\nClassical view mirrors a standard syllabus, taking second quantization before quasiparticles, and each quiz you finish includes a step-by-step explanation of the answers. The Real-World view turns the same ideas into practical problems, such as when you estimate how interactions change the effective mass of an electron in a metal.\n\nAdaptive quizzes on many-body physics watch your progress and recommend what to revisit and what to try next. Written for graduate level work in many-body physics, starting with second quantization.",
+  "tags": [
+    "second quantization",
+    "green's functions",
+    "wick's theorem",
+    "the electron gas",
+    "quasiparticles",
+    "many-body physics",
+    "many-body theory",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "many-body theory",
+    "green's functions",
+    "second quantization",
+    "quasiparticles"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-referil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25aec5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.referil.app",
+    "appleId": "6852331011"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.referil.app"
+  },
+  "developer": "EqualInformation"
+}

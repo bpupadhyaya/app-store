@@ -1,0 +1,47 @@
+{
+  "slug": "math-methods-for-eng-prism",
+  "name": "Math Methods for Eng: Prism",
+  "subtitle": "Maths toolkit for engineers",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Gather the Methods engineers lean on: ODEs, Fourier series, linear algebra, transforms and approximation techniques.",
+  "longDescription": "Gather the Methods engineers lean on: ODEs, Fourier series, linear algebra, transforms and approximation techniques. It is designed for the undergraduate level, and it quietly fills gaps in earlier material needed for approximation in Math Methods for Eng.\n\nTypical stops on the path: Fourier series, linear systems, transforms and approximation.\n\nExpect plenty of short, adaptive questions on Fourier series and linear systems, each explained in detail afterwards. The Classical view gives you the traditional order for engineering mathematics; the Real-World view gives you problems in the form they appear in practice.",
+  "tags": [
+    "engineering mathematics",
+    "mathematical methods",
+    "fourier series",
+    "ode",
+    "linear algebra",
+    "transforms",
+    "applied mathematics",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Mathematical Methods",
+    "Advanced Engineering Math",
+    "Applied Math Methods"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-farogox.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce304e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.farogox.app",
+    "appleId": "6852378415"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.farogox.app"
+  },
+  "developer": "EqualInformation"
+}

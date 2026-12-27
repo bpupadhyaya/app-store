@@ -1,0 +1,45 @@
+{
+  "slug": "intro-to-astronomy-prism",
+  "name": "Intro to Astronomy: Prism",
+  "subtitle": "A tour of the universe",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Astronomy: stars and their lives, galaxies and planets, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Intro to Astronomy follows the ideas that matter most in astronomy at undergraduate level: stars and their lives, galaxies and planets, and later telescopes and cosmology basics.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on galaxies, planets and telescopes.\n\nQuestions get easier or harder depending on how you do on planets, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "astronomy",
+    "stars",
+    "galaxies",
+    "planets",
+    "cosmology",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Introductory Astronomy",
+    "Astronomy Basics",
+    "Astronomy Survey"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-marigi.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c544",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.marigi.app",
+    "appleId": "6852330184"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.marigi.app"
+  },
+  "developer": "EqualInformation"
+}

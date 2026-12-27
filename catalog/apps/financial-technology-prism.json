@@ -1,0 +1,47 @@
+{
+  "slug": "financial-technology-prism",
+  "name": "Financial Technology: Prism",
+  "subtitle": "Payments, lending and fintech",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Explore how software is reshaping banking, payments, lending and investing, and why new financial products succeed or stumble.",
+  "longDescription": "Explore how software is reshaping banking, payments, lending and investing, and why new financial products succeed or stumble. Work on regulatory sandboxes in Financial Technology is pitched at the undergraduate level.\n\nAlong the way you will meet digital payments, robo-advisors, peer-to-peer lending and regulatory sandboxes.\n\nSwitch between the Classical view, which follows a textbook-style order through financial technology (digital payments, regulatory sandboxes and more), and the Real-World view, which poses problems the way they turn up in practice. Short adaptive quizzes on digital payments adjust what comes next, and every answer comes with a full explanation.",
+  "tags": [
+    "fintech",
+    "digital banking",
+    "payments",
+    "neobanks",
+    "open banking",
+    "financial innovation",
+    "financial technology",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "FinTech",
+    "Digital Finance",
+    "Financial Innovation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ribokim.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b4ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ribokim.app",
+    "appleId": "6852365614"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ribokim.app"
+  },
+  "developer": "EqualInformation"
+}

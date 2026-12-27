@@ -1,0 +1,45 @@
+{
+  "slug": "modern-tokyo-history-prism",
+  "name": "Modern Tokyo History: Prism",
+  "subtitle": "The birth of modern Tokyo",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study how modern Tokyo took shape, with adaptive quizzes on maps, architecture and urban history.",
+  "longDescription": "Tokyo grew from a castle town to a vast modern metropolis. You use maps, images and records to trace how the city was rebuilt after fires, earthquakes and war.\n\nClassical view: a syllabus-style path through city maps, rebuilding and modernization. Real-World view: rebuilding and city maps as tasks you might face in practice. You act as an urban historian comparing two maps to explain how a neighborhood changed.\n\nThe app watches how you do on city maps, rebuilding and modernization and adjusts the next questions, always explaining the answer in full. Tokyo History is pitched at undergraduate level.",
+  "tags": [
+    "tokyo",
+    "japanese history",
+    "urban history",
+    "maps",
+    "architecture",
+    "modernization",
+    "city planning",
+    "history"
+  ],
+  "aliases": [
+    "history of tokyo",
+    "modern tokyo",
+    "birth of modern tokyo"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pipozin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8128d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pipozin.app",
+    "appleId": "6852561581"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pipozin.app"
+  },
+  "developer": "EqualInformation"
+}

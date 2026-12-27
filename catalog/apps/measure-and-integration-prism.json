@@ -1,0 +1,47 @@
+{
+  "slug": "measure-and-integration-prism",
+  "name": "Measure and Integration: Prism",
+  "subtitle": "Measure, size and integration",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Replace Riemann integration with the Lebesgue theory: measures, measurable functions, convergence theorems and product spaces.",
+  "longDescription": "Replace Riemann integration with the Lebesgue theory: measures, measurable functions, convergence theorems and product spaces. Content sits at the undergraduate level, with prerequisites for Fubini's theorem in Measure and Integration are revisited when you need them.\n\nThe syllabus of ideas runs through sigma-algebras, Lebesgue integral, monotone convergence and Fubini's theorem.\n\nSwitch between the Classical view, which follows a textbook-style order through measure theory (sigma-algebras, Fubini's theorem and more), and the Real-World view, which poses problems the way they turn up in practice. Short adaptive quizzes on sigma-algebras adjust what comes next, and every answer comes with a full explanation.",
+  "tags": [
+    "measure theory",
+    "lebesgue integral",
+    "integration",
+    "sigma algebra",
+    "probability foundations",
+    "analysis",
+    "convergence theorems",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Lebesgue Integration",
+    "Measure and Integration",
+    "Measure Theory Basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mulemux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6830ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mulemux.app",
+    "appleId": "6852379935"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mulemux.app"
+  },
+  "developer": "EqualInformation"
+}

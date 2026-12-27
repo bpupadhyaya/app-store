@@ -1,0 +1,50 @@
+{
+  "slug": "integrated-cheme-ii-prism",
+  "name": "Integrated ChemE II: Prism",
+  "subtitle": "Integrated problems, part two",
+  "categories": [
+    "chemical-engineering",
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Continue into larger design projects with safety, control and cost considerations alongside the core engineering calculations.",
+  "longDescription": "Continue into larger design projects with safety, control and cost considerations alongside the core engineering calculations. Subjects covered include plant design, safety and hazards, process economics, control strategy and environmental constraints.\n\nIn the Classical view you move unit by unit in the traditional order, starting from plant design, reaching safety and hazards, and finishing with environmental constraints; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to compare two designs by their cost, safety and environmental effects.\n\nThe app adapts to you: short quizzes find the gaps in chemical engineering design and steer you to the material and problems that fill them. Suited to undergraduate level study of chemical engineering design, with explanations that start from first principles in plant design.",
+  "tags": [
+    "plant design",
+    "safety and hazards",
+    "process economics",
+    "control strategy",
+    "environmental constraints",
+    "chemical engineering design",
+    "chemical engineering capstone",
+    "process safety",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "plant design",
+    "process economics",
+    "chemical engineering capstone",
+    "process safety"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bigofix.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c55b25",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bigofix.app",
+    "appleId": "6852336092"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bigofix.app"
+  },
+  "developer": "EqualInformation"
+}

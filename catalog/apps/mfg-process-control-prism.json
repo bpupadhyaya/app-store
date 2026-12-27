@@ -1,0 +1,46 @@
+{
+  "slug": "mfg-process-control-prism",
+  "name": "Mfg Process Control: Prism",
+  "subtitle": "Keeping production on target",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Manufacturing Process Control: statistical process control, run-to-run control and sensing, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Mfg Process Control follows the ideas that matter most in manufacturing process control at graduate level: statistical process control, run-to-run control and sensing, and later process models and yield.\n\nClassical keeps things in clear teaching order, with statistical process control early and process models later. Real-World reframes the same content as jobs and problems, so you meet sensing as it would arise on the ground.\n\nShort adaptive quizzes notice where you are unsure, perhaps on run-to-run control, and steer you to the right material next. Every answer in Mfg Process Control comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "process control",
+    "spc",
+    "manufacturing",
+    "quality",
+    "semiconductor manufacturing",
+    "manufacturing process control",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Control of Manufacturing",
+    "Statistical Process Control",
+    "Process Control for Manufacturing"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vupunin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2586c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vupunin.app",
+    "appleId": "6852312721"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vupunin.app"
+  },
+  "developer": "EqualInformation"
+}

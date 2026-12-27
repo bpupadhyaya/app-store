@@ -1,0 +1,45 @@
+{
+  "slug": "fundamentals-of-music-prism",
+  "name": "Fundamentals of Music: Prism",
+  "subtitle": "Notes, rhythm and scales",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the basics of reading and writing music, from notes and rhythm to scales and chords, with adaptive practice.",
+  "longDescription": "Reading music begins with the staff, pitch names and note values. You progress through time signatures, major and minor scales, intervals and simple chords.\n\nClassical view: a syllabus-style path through notation, scales and keys and intervals. Real-World view: scales and keys and notation as tasks you might face in practice. As a beginning musician you transcribe a short melody you hear and check it against the score.\n\nThe app watches how you do on notation, scales and keys and intervals and adjusts the next questions, always explaining the answer in full. Music Fundamentals is pitched at undergraduate level.",
+  "tags": [
+    "music theory",
+    "music fundamentals",
+    "notation",
+    "scales",
+    "intervals",
+    "rhythm",
+    "chords",
+    "ear training"
+  ],
+  "aliases": [
+    "basic music theory",
+    "reading music",
+    "music rudiments"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zasipar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7b28d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zasipar.app",
+    "appleId": "6852536326"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zasipar.app"
+  },
+  "developer": "EqualInformation"
+}

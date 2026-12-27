@@ -1,0 +1,45 @@
+{
+  "slug": "hydrodynamics-prism",
+  "name": "Hydrodynamics: Prism",
+  "subtitle": "Fluid motion around bodies",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Hydrodynamics: potential flow, added mass and wave forces, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Hydrodynamics is a hands-on way to study hydrodynamics at undergraduate level. You work through potential flow, added mass and wave forces, then build on that with drag and boundary layers.\n\nThe Classical view follows the usual textbook order, so potential flow comes before wave forces. The Real-World view turns the same material into practical problems in which added mass must be applied, not just recited.\n\nFrequent checks in Hydrodynamics keep you honest. If you need another pass at potential flow, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "hydrodynamics",
+    "potential flow",
+    "added mass",
+    "wave forces",
+    "drag",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Marine Hydrodynamics Basics",
+    "Fluid Forces on Bodies",
+    "Ocean Hydrodynamics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-movetur.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c3c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.movetur.app",
+    "appleId": "6852307864"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.movetur.app"
+  },
+  "developer": "EqualInformation"
+}

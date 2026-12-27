@@ -1,0 +1,45 @@
+{
+  "slug": "internet-in-communities-prism",
+  "name": "Internet in Communities: Prism",
+  "subtitle": "Networks for local communities",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how to build and run Internet networks for Communities, with adaptive quizzes on technology and governance.",
+  "longDescription": "Community networks bring connectivity where commercial coverage is thin. You study wireless links, costs, maintenance and who decides how the network is run.\n\nTwo views, one subject: Classical lays out wireless links, costs and governance like a good course, while Real-World frames them as problems from practice. You act as a network planner choosing tower locations to connect a school and a health center.\n\nQuizzes adapt as you answer: miss a question on costs and you get a clear explanation and more practice there before moving on from wireless links. Community Internet is pitched at undergraduate level.",
+  "tags": [
+    "community networks",
+    "internet access",
+    "wireless networks",
+    "connectivity",
+    "digital divide",
+    "ict for development",
+    "networking",
+    "rural internet"
+  ],
+  "aliases": [
+    "local internet technology",
+    "community broadband",
+    "internet for communities"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mazozir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8fd628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mazozir.app",
+    "appleId": "6852548661"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mazozir.app"
+  },
+  "developer": "EqualInformation"
+}

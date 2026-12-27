@@ -1,0 +1,45 @@
+{
+  "slug": "medical-tech-for-africa-prism",
+  "name": "Medical Tech for Africa: Prism",
+  "subtitle": "Health devices, low resource",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how health technologies are designed for low-resource regions, with adaptive quizzes on constraints and users.",
+  "longDescription": "Medical devices in resource-limited settings must be affordable, durable and easy to repair. You study design constraints and how to test with clinicians.\n\nTwo views, one subject: Classical lays out constraints, affordability and maintenance like a good course, while Real-World frames them as problems from practice. You act as a device designer cutting cost without sacrificing safety for a clinic tool.\n\nThe app watches how you do on constraints, affordability and maintenance and adjusts the next questions, always explaining the answer in full. Medical Technology Design is pitched at undergraduate level.",
+  "tags": [
+    "medical devices",
+    "global health",
+    "low-resource design",
+    "health technology",
+    "biomedical engineering",
+    "appropriate technology",
+    "design",
+    "africa"
+  ],
+  "aliases": [
+    "medical technologies for developing regions",
+    "global health engineering",
+    "health device design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-munifun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#47d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.munifun.app",
+    "appleId": "6852547744"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.munifun.app"
+  },
+  "developer": "EqualInformation"
+}

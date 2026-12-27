@@ -1,0 +1,45 @@
+{
+  "slug": "genomic-medicine-prism",
+  "name": "Genomic Medicine: Prism",
+  "subtitle": "Using genomes in care",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how genomic information is used in clinical care, with graduate-level adaptive quizzes on testing and interpretation.",
+  "longDescription": "Genomic medicine uses sequencing to diagnose disease and tailor therapy. You study variant interpretation, pharmacogenomics and counseling.\n\nIn the Classical view you take variant interpretation, pharmacogenomics and counseling in a clear textbook order. The Real-World view recasts variant interpretation and counseling as practical problems. As a clinical geneticist you classify a variant as benign, uncertain or pathogenic and explain the evidence.\n\nEvery quiz item, from variant interpretation to counseling, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Genomic Medicine is pitched at graduate level.",
+  "tags": [
+    "genomic medicine",
+    "precision medicine",
+    "sequencing",
+    "pharmacogenomics",
+    "variants",
+    "clinical genetics",
+    "genetic counseling",
+    "graduate medicine"
+  ],
+  "aliases": [
+    "clinical genomics",
+    "personalized medicine genomics",
+    "genomics in medicine"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vikubur.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d66928",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vikubur.app",
+    "appleId": "6852554327"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vikubur.app"
+  },
+  "developer": "EqualInformation"
+}

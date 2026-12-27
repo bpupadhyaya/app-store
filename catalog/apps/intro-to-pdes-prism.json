@@ -1,0 +1,47 @@
+{
+  "slug": "intro-to-pdes-prism",
+  "name": "Intro to PDEs: Prism",
+  "subtitle": "Heat, waves and fields",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Meet the classic PDEs of physics, solving them with separation of variables, characteristics and Fourier methods.",
+  "longDescription": "Meet the classic PDEs of physics, solving them with separation of variables, characteristics and Fourier methods. It is designed for the undergraduate level, and it quietly fills gaps in earlier material needed for separation of variables in Intro to PDEs.\n\nAlong the way you will meet heat equation, wave equation, Laplace equation and separation of variables.\n\nQuizzes and checkpoints respond to what you know, so time goes to the parts of partial differential equations that need it, such as wave equation. Every answer is explained, and you can flip between Classical and Real-World views while working on heat equation.",
+  "tags": [
+    "pde",
+    "partial differential equations",
+    "heat equation",
+    "wave equation",
+    "laplace equation",
+    "fourier methods",
+    "boundary value problems",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "PDEs",
+    "Intro to Partial Differential Equations",
+    "Mathematical Physics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fipapax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9dce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fipapax.app",
+    "appleId": "6852379985"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fipapax.app"
+  },
+  "developer": "EqualInformation"
+}

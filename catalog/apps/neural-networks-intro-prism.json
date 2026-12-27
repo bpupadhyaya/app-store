@@ -1,0 +1,50 @@
+{
+  "slug": "neural-networks-intro-prism",
+  "name": "Neural Networks Intro: Prism",
+  "subtitle": "Brain-inspired learning",
+  "categories": [
+    "artificial-intelligence",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate introduction to artificial neural Networks and their links to brain science: perceptrons, backpropagation and representations.",
+  "longDescription": "A graduate introduction to artificial neural Networks and their links to brain science: perceptrons, backpropagation and representations. The sequence takes in perceptrons, backpropagation, recurrent Networks, representation learning and connections to neuroscience.\n\nClassical view lays the material out the way a textbook would, with perceptrons first and connections to neuroscience later, and it checks your understanding with quizzes that explain each answer in detail. Prefer practice first? The Real-World view gives you jobs to do, such as how to trace how a weight update reduces the error on a single example.\n\nQuizzes along the way measure what you know about neural Networks, then the app points you to the next topics and extra practice where you are weakest. Suited to graduate level study of neural Networks, with explanations that start from first principles in perceptrons.",
+  "tags": [
+    "perceptrons",
+    "backpropagation",
+    "recurrent networks",
+    "representation learning",
+    "connections to neuroscience",
+    "neural networks",
+    "machine learning",
+    "deep learning basics",
+    "connectionism",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "neural networks",
+    "machine learning",
+    "deep learning basics",
+    "connectionism"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mumogom.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b225c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mumogom.app",
+    "appleId": "6852334074"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mumogom.app"
+  },
+  "developer": "EqualInformation"
+}

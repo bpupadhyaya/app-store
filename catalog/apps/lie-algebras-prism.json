@@ -1,0 +1,47 @@
+{
+  "slug": "lie-algebras-prism",
+  "name": "Lie Algebras: Prism",
+  "subtitle": "Symmetry of infinitesimals",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study Lie Algebras, the algebra of continuous symmetries: root systems, classification and highest-weight representations.",
+  "longDescription": "Study Lie Algebras, the algebra of continuous symmetries: root systems, classification and highest-weight representations. It is designed for the graduate level, and it quietly fills gaps in earlier material needed for weight theory in Lie Algebras.\n\nAlong the way you will meet root systems, Cartan subalgebras, Dynkin diagrams and weight theory.\n\nThe Classical view walks through lie Algebras unit by unit, while the Real-World view starts from realistic situations and pulls in Cartan subalgebras when the problem demands it. Adaptive quizzes keep the pace right for you, with step-by-step explanations after every item on root systems.",
+  "tags": [
+    "lie algebras",
+    "root systems",
+    "dynkin diagram",
+    "semisimple",
+    "representation theory",
+    "symmetry",
+    "algebra",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Lie Theory",
+    "Semisimple Lie Algebras",
+    "Root Systems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sadimur.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce70",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sadimur.app",
+    "appleId": "6852383620"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sadimur.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "mechanical-behavior-prism",
+  "name": "Mechanical Behavior: Prism",
+  "subtitle": "How materials deform and fail",
+  "categories": [
+    "materials-science",
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Mechanical Behavior: elasticity, dislocations and strengthening, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "If you want to really understand elasticity, Mechanical Behavior lets you practise it rather than just read about it. Along the way you meet creep and fracture.\n\nMechanical Behavior: two views, one subject. In Classical you study elasticity and dislocations unit by unit; in Real-World you tackle tasks that involve strengthening, starting with the areas where you are weakest.\n\nShort adaptive quizzes notice where you are unsure, perhaps on dislocations, and steer you to the right material next. Every answer in Mechanical Behavior comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "mechanical behavior",
+    "dislocations",
+    "creep",
+    "fracture",
+    "strengthening",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Mechanical Properties of Materials",
+    "Deformation of Materials",
+    "Materials Mechanics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-badenur.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c536",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.badenur.app",
+    "appleId": "6852313389"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.badenur.app"
+  },
+  "developer": "EqualInformation"
+}

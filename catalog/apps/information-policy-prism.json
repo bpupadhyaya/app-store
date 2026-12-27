@@ -1,0 +1,44 @@
+{
+  "slug": "information-policy-prism",
+  "name": "Information Policy: Prism",
+  "subtitle": "Law and policy of information",
+  "categories": [
+    "law-policy",
+    "education"
+  ],
+  "shortDescription": "Information Policy: privacy, intellectual property and network regulation, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "Start with privacy and keep going until you are comfortable with standards. Information Policy covers information policy for learners at both undergraduate and graduate levels, one practical step at a time.\n\nInformation Policy: two views, one subject. In Classical you study privacy and intellectual property unit by unit; in Real-World you tackle tasks that involve network regulation, starting with the areas where you are weakest.\n\nQuick quizzes and tests in Information Policy tune the path for you. When you stumble on standards, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "information policy",
+    "privacy",
+    "intellectual property",
+    "regulation",
+    "internet governance",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Foundations of Information Policy",
+    "Internet Policy",
+    "Technology Policy"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-liluta.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c5ab",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.liluta.app",
+    "appleId": "6852323140"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.liluta.app"
+  },
+  "developer": "EqualInformation"
+}

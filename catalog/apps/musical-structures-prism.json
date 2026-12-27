@@ -1,0 +1,45 @@
+{
+  "slug": "musical-structures-prism",
+  "name": "Musical Structures: Prism",
+  "subtitle": "How pieces are built",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study the forms music takes, from binary and rondo to sonata and fugue, with adaptive listening quizzes.",
+  "longDescription": "Musical form gives a piece shape and direction. You learn to hear repetition, contrast and development and describe the architecture of a composition.\n\nTwo views, one subject: Classical lays out binary and ternary form, sonata form and fugue like a good course, while Real-World frames them as problems from practice. As an analyst you draw a map of a piece's sections and explain how it keeps listeners oriented.\n\nThe app watches how you do on binary and ternary form, sonata form and fugue and adjusts the next questions, always explaining the answer in full. Musical Structures is pitched at undergraduate level.",
+  "tags": [
+    "musical form",
+    "music analysis",
+    "sonata",
+    "rondo",
+    "fugue",
+    "music theory",
+    "structure",
+    "listening"
+  ],
+  "aliases": [
+    "developing musical structures",
+    "music forms",
+    "form and analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bisasax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28ccd6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bisasax.app",
+    "appleId": "6852536342"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bisasax.app"
+  },
+  "developer": "EqualInformation"
+}

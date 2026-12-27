@@ -1,0 +1,47 @@
+{
+  "slug": "medical-device-design-prism",
+  "name": "Medical Device Design: Prism",
+  "subtitle": "Devices and implants",
+  "categories": [
+    "mechanical-engineering",
+    "health-medicine",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Medical Device Design: requirements, materials in the body and mechanical testing, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Learn medical device design by doing. In Medical Device Design you move from requirements to materials in the body, then take on mechanical testing, regulation basics and prototyping.\n\nPrefer theory first in Medical Device Design? In Medical Device Design, the Classical view builds up from requirements. Prefer problems first in Medical Device Design? The Real-World view poses realistic tasks involving materials in the body and regulation basics and lets the theory follow.\n\nAfter each quiz the app adjusts what you see: more work on mechanical testing if that area is shaky, a move forward if it is solid. In Medical Device Design, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "medical devices",
+    "implants",
+    "biomedical engineering",
+    "biomaterials",
+    "design controls",
+    "medical device design",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Design of Medical Devices",
+    "Implant Design",
+    "Biomedical Device Design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vumevur.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2530c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vumevur.app",
+    "appleId": "6852312426"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vumevur.app"
+  },
+  "developer": "EqualInformation"
+}

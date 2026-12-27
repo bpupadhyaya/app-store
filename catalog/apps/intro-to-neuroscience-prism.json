@@ -1,0 +1,49 @@
+{
+  "slug": "intro-to-neuroscience-prism",
+  "name": "Intro to Neuroscience: Prism",
+  "subtitle": "Neurons, circuits and behavior",
+  "categories": [
+    "neuroscience",
+    "education"
+  ],
+  "shortDescription": "Build a foundation in how the nervous system works, from the single neuron to brain regions and the behavior they produce.",
+  "longDescription": "Build a foundation in how the nervous system works, from the single neuron to brain regions and the behavior they produce. Core ideas include neurons and action potentials, synapses, sensory pathways, motor control and brain development.\n\nThe Classical view follows a syllabus-style order, so neurons and action potentials comes before synapses, and each unit ends with quiz questions that explain every answer. Switch to the Real-World view and the concepts show up as situations to solve, one of which asks you to follow a signal from a touched fingertip to the brain region that interprets it.\n\nPractice questions on Neuroscience adjust to your performance, so time goes where it helps most. The Neuroscience material works for learners at both undergraduate and graduate level, with room to go deeper.",
+  "tags": [
+    "neurons and action potentials",
+    "synapses",
+    "sensory pathways",
+    "motor control",
+    "brain development",
+    "neuroscience",
+    "introductory neuroscience",
+    "neurobiology",
+    "nervous system",
+    "brain basics",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "introductory neuroscience",
+    "neurobiology",
+    "nervous system",
+    "brain basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-buzosur.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#51c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.buzosur.app",
+    "appleId": "6852331717"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.buzosur.app"
+  },
+  "developer": "EqualInformation"
+}

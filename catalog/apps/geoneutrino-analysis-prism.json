@@ -1,0 +1,50 @@
+{
+  "slug": "geoneutrino-analysis-prism",
+  "name": "Geoneutrino Analysis: Prism",
+  "subtitle": "Earth radioactivity signals",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how detectors collect neutrinos from within the Earth and what they can reveal about heat and composition.",
+  "longDescription": "Learn how detectors collect neutrinos from within the Earth and what they can reveal about heat and composition. The path runs through radioactive heat, neutrino detection, Earth's composition, statistical analysis and uncertainty.\n\nClassical view mirrors a standard syllabus, taking radioactive heat before uncertainty, and each quiz you finish includes a step-by-step explanation of the answers. The Real-World view turns the same ideas into practical problems, such as when you estimate how much of Earth's heat comes from radioactive decay.\n\nAdaptive quizzes on Geoneutrino analysis watch your progress and recommend what to revisit and what to try next. Suited to undergraduate level study of Geoneutrino analysis, with explanations that start from first principles in radioactive heat.",
+  "tags": [
+    "radioactive heat",
+    "neutrino detection",
+    "earth's composition",
+    "statistical analysis",
+    "uncertainty",
+    "geoneutrino analysis",
+    "geoneutrinos",
+    "earth heat",
+    "neutrino physics",
+    "earth composition",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "geoneutrinos",
+    "earth heat",
+    "neutrino physics",
+    "earth composition"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lomokar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c5257e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lomokar.app",
+    "appleId": "6852346318"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lomokar.app"
+  },
+  "developer": "EqualInformation"
+}

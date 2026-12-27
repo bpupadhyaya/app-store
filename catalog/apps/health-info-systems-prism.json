@@ -1,0 +1,45 @@
+{
+  "slug": "health-info-systems-prism",
+  "name": "Health Info Systems: Prism",
+  "subtitle": "Systems for health programs",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study health information Systems used to improve care, with graduate-level adaptive quizzes on design and implementation.",
+  "longDescription": "Health information Systems collect and use data to run programs. You study requirements, data quality, deployment and how to train and support users.\n\nIn the Classical view you take requirements, data quality and deployment in a clear textbook order. The Real-World view recasts requirements and deployment as practical problems. You act as a project lead planning the rollout of a records system across several clinics.\n\nShort adaptive quizzes on requirements and data quality give a full explanation after every answer, then point you to what to study next. Health Information Systems is pitched at graduate level.",
+  "tags": [
+    "health information systems",
+    "his",
+    "health data",
+    "implementation",
+    "data quality",
+    "public health",
+    "informatics",
+    "graduate health"
+  ],
+  "aliases": [
+    "health information systems to improve care",
+    "his design",
+    "health systems informatics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kukamar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#95d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kukamar.app",
+    "appleId": "6852555770"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kukamar.app"
+  },
+  "developer": "EqualInformation"
+}

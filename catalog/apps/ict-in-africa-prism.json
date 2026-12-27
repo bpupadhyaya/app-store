@@ -1,0 +1,45 @@
+{
+  "slug": "ict-in-africa-prism",
+  "name": "ICT in Africa: Prism",
+  "subtitle": "Technology and development",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study how information and communication technology is used across Africa, with adaptive quizzes on mobile, access and impact.",
+  "longDescription": "Mobile phones and digital services are reshaping banking, health and learning in many countries. You study infrastructure, access and the opportunities and risks.\n\nWork through mobile access, digital services and infrastructure the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. You act as a development analyst assessing whether a mobile service reaches the people who most need it.\n\nThe app watches how you do on mobile access, digital services and infrastructure and adjusts the next questions, always explaining the answer in full. ICT in Africa is pitched at undergraduate level.",
+  "tags": [
+    "ict4d",
+    "africa",
+    "information technology",
+    "mobile money",
+    "development",
+    "digital divide",
+    "internet access",
+    "telecommunications"
+  ],
+  "aliases": [
+    "information and communication technology in africa",
+    "ict and development",
+    "digital africa"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vuvazen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#79d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vuvazen.app",
+    "appleId": "6852551964"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vuvazen.app"
+  },
+  "developer": "EqualInformation"
+}

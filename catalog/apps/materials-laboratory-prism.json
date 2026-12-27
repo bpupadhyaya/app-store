@@ -1,0 +1,46 @@
+{
+  "slug": "materials-laboratory-prism",
+  "name": "Materials Laboratory: Prism",
+  "subtitle": "Making and measuring materials",
+  "categories": [
+    "materials-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Materials Laboratory: sample preparation, microscopy and mechanical testing, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Learn Materials laboratory by doing. In Materials Laboratory you move from sample preparation to microscopy, then take on mechanical testing, thermal analysis and lab reports.\n\nChoose your path through Materials Laboratory. Classical lays the topics out in syllabus order, from sample preparation to thermal analysis; Real-World presents them as situations you might meet in practice, such as a decision involving microscopy.\n\nFrequent checks in Materials Laboratory keep you honest. If you need another pass at sample preparation, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "materials lab",
+    "microscopy",
+    "mechanical testing",
+    "characterization",
+    "sample preparation",
+    "materials laboratory",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Materials Characterization Lab",
+    "Materials Experiments",
+    "Materials Science Laboratory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bitemix.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#bb25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bitemix.app",
+    "appleId": "6852313296"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bitemix.app"
+  },
+  "developer": "EqualInformation"
+}

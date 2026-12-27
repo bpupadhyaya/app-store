@@ -1,0 +1,49 @@
+{
+  "slug": "memory-neuroscience-prism",
+  "name": "Memory Neuroscience: Prism",
+  "subtitle": "Neuroscience of remembering",
+  "categories": [
+    "neuroscience",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "See how the hippocampus, cortex and other regions work together to form, keep and retrieve memories.",
+  "longDescription": "See how the hippocampus, cortex and other regions work together to form, keep and retrieve memories. The sequence takes in hippocampus, memory consolidation, working memory circuits, emotional memory and amnesia.\n\nClassical view lays the material out the way a textbook would, with hippocampus first and amnesia later, and it checks your understanding with quizzes that explain each answer in detail. Prefer practice first? The Real-World view gives you jobs to do, such as how to explain why damage to one structure spares old memories but blocks new ones.\n\nQuizzes along the way measure what you know about memory and the brain, then the app points you to the next topics and extra practice where you are weakest. The content is aimed at undergraduate level study of memory and the brain, from hippocampus onward.",
+  "tags": [
+    "hippocampus",
+    "memory consolidation",
+    "working memory circuits",
+    "emotional memory",
+    "amnesia",
+    "memory and the brain",
+    "memory neuroscience",
+    "brain and memory",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "memory neuroscience",
+    "hippocampus",
+    "amnesia",
+    "brain and memory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pozagex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2595c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pozagex.app",
+    "appleId": "6852334871"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pozagex.app"
+  },
+  "developer": "EqualInformation"
+}

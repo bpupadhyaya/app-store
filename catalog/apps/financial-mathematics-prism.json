@@ -1,0 +1,47 @@
+{
+  "slug": "financial-mathematics-prism",
+  "name": "Financial Mathematics: Prism",
+  "subtitle": "Maths behind markets",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Price derivatives and manage risk with stochastic calculus, binomial models, Black-Scholes and portfolio theory.",
+  "longDescription": "Price derivatives and manage risk with stochastic calculus, binomial models, Black-Scholes and portfolio theory. Work on hedging in Financial Mathematics is pitched at the graduate level.\n\nAlong the way you will meet binomial trees, Black-Scholes, Ito calculus and hedging.\n\nPractice is adaptive: get binomial trees right and the app moves on, miss it and you get a clearer explanation and a fresh related question. You can study financial mathematics in Classical order or take on Real-World problems whenever you prefer.",
+  "tags": [
+    "financial mathematics",
+    "quantitative finance",
+    "black-scholes",
+    "options",
+    "stochastic calculus",
+    "derivatives pricing",
+    "risk management",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Quantitative Finance",
+    "Mathematical Finance",
+    "Derivatives Pricing"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fizevun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce62",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fizevun.app",
+    "appleId": "6852382981"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fizevun.app"
+  },
+  "developer": "EqualInformation"
+}

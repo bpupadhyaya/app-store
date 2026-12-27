@@ -1,0 +1,45 @@
+{
+  "slug": "literary-theory-prism",
+  "name": "Literary Theory: Prism",
+  "subtitle": "Ways of reading",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Get introduced to schools of literary theory such as formalism and feminism, with adaptive quizzes and examples.",
+  "longDescription": "Literary theory offers different lenses for interpreting texts. You apply formalist, historical, psychological, feminist and postcolonial lenses to short passages.\n\nIn the Classical view you take formalism, feminist criticism and postcolonial theory in a clear textbook order. The Real-World view recasts formalism and postcolonial theory as practical problems. You act as a critic reading one poem through three different lenses and comparing what each reveals.\n\nThe app watches how you do on formalism, feminist criticism and postcolonial theory and adjusts the next questions, always explaining the answer in full. Literary Theory is pitched at undergraduate level.",
+  "tags": [
+    "literary theory",
+    "literary criticism",
+    "formalism",
+    "feminist theory",
+    "structuralism",
+    "postcolonial",
+    "interpretation",
+    "humanities"
+  ],
+  "aliases": [
+    "theory of literature",
+    "critical theory",
+    "literary criticism"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pivonix.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6ed628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pivonix.app",
+    "appleId": "6852534377"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pivonix.app"
+  },
+  "developer": "EqualInformation"
+}

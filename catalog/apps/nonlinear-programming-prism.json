@@ -1,0 +1,50 @@
+{
+  "slug": "nonlinear-programming-prism",
+  "name": "Nonlinear Programming: Prism",
+  "subtitle": "Optimizing curved models",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate course on optimizing nonlinear functions, with optimality conditions, algorithms for constrained problems and convexity.",
+  "longDescription": "A graduate course on optimizing nonlinear functions, with optimality conditions, algorithms for constrained problems and convexity. Typical topics are convexity, optimality conditions, gradient methods, Newton's method and constraints.\n\nChoose the Classical view if you like a conventional sequence; convexity and optimality conditions are early stops, and every quiz item is followed by a worked explanation. Real-World problems in this view are set up as realistic tasks; one example is to check whether a candidate point is a true minimum of a constrained problem.\n\nYour results shape what comes next: weaker areas of nonlinear Programming return with new questions and explanations until they firm up. Written for graduate level work in nonlinear Programming, starting with convexity.",
+  "tags": [
+    "convexity",
+    "optimality conditions",
+    "gradient methods",
+    "newton's method",
+    "constraints",
+    "nonlinear programming",
+    "convex optimization",
+    "gradient descent",
+    "optimization theory",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "nonlinear programming",
+    "convex optimization",
+    "gradient descent",
+    "optimization theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lafekem.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#257ac5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lafekem.app",
+    "appleId": "6852354242"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lafekem.app"
+  },
+  "developer": "EqualInformation"
+}

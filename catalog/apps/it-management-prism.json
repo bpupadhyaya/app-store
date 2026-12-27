@@ -1,0 +1,51 @@
+{
+  "slug": "it-management-prism",
+  "name": "IT Management: Prism",
+  "subtitle": "Running technology at work",
+  "categories": [
+    "computer-science",
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how to manage information technology in an organization, from governance and budgets to security and teams.",
+  "longDescription": "Learn how to manage information technology in an organization, from governance and budgets to security and teams. Along the way the material covers governance, IT budgets, security, project delivery and vendor management.\n\nThe Classical view is the ordered route, so governance is where you begin and vendor management is where you end up, with explained quiz answers throughout. With the Real-World view you learn by doing, for instance when you prioritize competing IT requests when the budget covers only half of them.\n\nAs you answer questions on information technology management, the app notes where you slip and shapes your next steps around those weak spots. The content is aimed at undergraduate level study of information technology management, from governance onward.",
+  "tags": [
+    "governance",
+    "it budgets",
+    "security",
+    "project delivery",
+    "vendor management",
+    "information technology management",
+    "it management",
+    "technology management",
+    "it governance",
+    "information systems",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "it management",
+    "technology management",
+    "it governance",
+    "information systems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vamuni.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7525c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vamuni.app",
+    "appleId": "6852360336"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vamuni.app"
+  },
+  "developer": "EqualInformation"
+}

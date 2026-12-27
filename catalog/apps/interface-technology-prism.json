@@ -1,0 +1,45 @@
+{
+  "slug": "interface-technology-prism",
+  "name": "Interface Technology: Prism",
+  "subtitle": "Magic and interfaces",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Explore how technology can feel like magic through interface design, with graduate-level adaptive quizzes.",
+  "longDescription": "Great interfaces hide complexity so that results feel effortless. You study sensing, display, haptics and how to prototype surprising yet understandable interactions.\n\nWork through haptics, displays and gesture the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. You act as a designer inventing a gesture that does something useful without instructions.\n\nShort adaptive quizzes on haptics and displays give a full explanation after every answer, then point you to what to study next. Interface Technology is pitched at graduate level.",
+  "tags": [
+    "interface technology",
+    "human-computer interaction",
+    "haptics",
+    "gesture",
+    "displays",
+    "prototyping",
+    "interaction design",
+    "graduate media"
+  ],
+  "aliases": [
+    "indistinguishable from magic",
+    "interface design technology",
+    "advanced interfaces"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-biroti.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a2d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.biroti.app",
+    "appleId": "6852557729"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.biroti.app"
+  },
+  "developer": "EqualInformation"
+}

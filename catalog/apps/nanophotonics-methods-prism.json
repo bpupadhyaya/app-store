@@ -1,0 +1,47 @@
+{
+  "slug": "nanophotonics-methods-prism",
+  "name": "Nanophotonics Methods: Prism",
+  "subtitle": "Computing light at tiny scales",
+  "categories": [
+    "physics",
+    "electrical-engineering",
+    "education"
+  ],
+  "shortDescription": "Learn the numerical and analytic Methods used to design structures that guide and trap light at the nanometre scale.",
+  "longDescription": "Learn the numerical and analytic Methods used to design structures that guide and trap light at the nanometre scale. This app suits learners at both levels: newcomers can build up steadily toward mode solvers in Nanophotonics Methods, while advanced learners can jump ahead.\n\nTypical stops on the path: finite-difference time-domain, photonic crystals, plasmonics and mode solvers.\n\nTwo ways to study Nanophotonics: a Classical sequence that mirrors how the subject is usually taught, and a Real-World sequence built around applied problems. Quizzes adapt to your answers, and detailed explanations show the reasoning behind photonic crystals and the rest.",
+  "tags": [
+    "nanophotonics",
+    "photonics",
+    "optics",
+    "photonic crystals",
+    "plasmonics",
+    "fdtd",
+    "electromagnetics",
+    "numerical methods",
+    "undergraduate and graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Photonics Computation",
+    "Photonic Crystals",
+    "Computational Photonics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vekevo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#82ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vekevo.app",
+    "appleId": "6852382339"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vekevo.app"
+  },
+  "developer": "EqualInformation"
+}

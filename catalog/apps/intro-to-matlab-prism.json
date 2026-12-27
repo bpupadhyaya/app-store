@@ -1,0 +1,45 @@
+{
+  "slug": "intro-to-matlab-prism",
+  "name": "Intro to MATLAB: Prism",
+  "subtitle": "Computing in MATLAB",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "MATLAB: matrices, plotting and scripts and functions, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "This app explores matrices and what comes after it: scripts and functions, data import and simulation. It is written for undergraduate level study of matlab.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on plotting, scripts and functions and data import.\n\nAfter each quiz the app adjusts what you see: more work on scripts and functions if that area is shaky, a move forward if it is solid. In Intro to MATLAB, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "matlab",
+    "matrices",
+    "plotting",
+    "scripting",
+    "numerical computing",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "MATLAB Programming",
+    "MATLAB Basics",
+    "MATLAB for Beginners"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kotipax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c54d",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kotipax.app",
+    "appleId": "6852321239"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kotipax.app"
+  },
+  "developer": "EqualInformation"
+}

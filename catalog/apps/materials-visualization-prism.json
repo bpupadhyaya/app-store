@@ -1,0 +1,45 @@
+{
+  "slug": "materials-visualization-prism",
+  "name": "Materials Visualization: Prism",
+  "subtitle": "Seeing materials science",
+  "categories": [
+    "materials-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to visualize Materials science concepts such as crystals and defects, with adaptive quizzes.",
+  "longDescription": "Seeing structure helps make sense of Materials. You explore crystal lattices, grains, defects and how images and models reveal properties.\n\nTwo views, one subject: Classical lays out crystal lattices, defects and microstructure like a good course, while Real-World frames them as problems from practice. You act as a Materials scientist identifying a crystal structure from a diagram and predicting its density.\n\nShort adaptive quizzes on crystal lattices and defects give a full explanation after every answer, then point you to what to study next. Materials Visualization is pitched at undergraduate level.",
+  "tags": [
+    "materials science",
+    "crystal structure",
+    "defects",
+    "microstructure",
+    "visualization",
+    "metals",
+    "ceramics",
+    "engineering"
+  ],
+  "aliases": [
+    "visualizing materials science",
+    "crystal visualization",
+    "materials structure"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-telagor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d65628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.telagor.app",
+    "appleId": "6852562230"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.telagor.app"
+  },
+  "developer": "EqualInformation"
+}

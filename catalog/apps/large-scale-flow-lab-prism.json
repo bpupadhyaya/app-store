@@ -1,0 +1,50 @@
+{
+  "slug": "large-scale-flow-lab-prism",
+  "name": "Large-Scale Flow Lab: Prism",
+  "subtitle": "Rotating fluid experiments",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to use laboratory experiments and simple simulations to see how rotation and density shape large-scale flows.",
+  "longDescription": "Learn to use laboratory experiments and simple simulations to see how rotation and density shape large-scale flows. The path runs through rotating tank experiments, dimensionless numbers, flow visualization, scaling and comparison with theory.\n\nClassical view mirrors a standard syllabus, taking rotating tank experiments before comparison with theory, and each quiz you finish includes a step-by-step explanation of the answers. The Real-World view turns the same ideas into practical problems, such as when you predict how a stirred rotating tank organizes into columns.\n\nAdaptive quizzes on large-scale flow laboratory watch your progress and recommend what to revisit and what to try next. Suited to graduate level study of large-scale flow laboratory, with explanations that start from first principles in rotating tank experiments.",
+  "tags": [
+    "rotating tank experiments",
+    "dimensionless numbers",
+    "flow visualization",
+    "scaling",
+    "comparison with theory",
+    "large-scale flow laboratory",
+    "geophysical fluid laboratory",
+    "rotating fluids",
+    "fluid experiments",
+    "ocean atmosphere lab",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "geophysical fluid laboratory",
+    "rotating fluids",
+    "fluid experiments",
+    "ocean atmosphere lab"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-femidux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#257fc5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.femidux.app",
+    "appleId": "6852348792"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.femidux.app"
+  },
+  "developer": "EqualInformation"
+}

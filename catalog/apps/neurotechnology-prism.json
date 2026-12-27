@@ -1,0 +1,51 @@
+{
+  "slug": "neurotechnology-prism",
+  "name": "Neurotechnology: Prism",
+  "subtitle": "Tools to read the brain",
+  "categories": [
+    "neuroscience",
+    "artificial-intelligence",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how engineers record, image and stimulate neural activity, from electrodes to optogenetics and brain-machine interfaces.",
+  "longDescription": "Study how engineers record, image and stimulate neural activity, from electrodes to optogenetics and brain-machine interfaces. Typical topics are electrode recording, optogenetics, neural imaging, brain-machine interfaces and stimulation safety.\n\nChoose the Classical view if you like a conventional sequence; electrode recording and optogenetics are early stops, and every quiz item is followed by a worked explanation. Real-World problems in this view are set up as realistic tasks; one example is to select a recording method for a question that needs millisecond timing.\n\nYour results shape what comes next: weaker areas of Neurotechnology return with new questions and explanations until they firm up. Suited to graduate level study of Neurotechnology, with explanations that start from first principles in electrode recording.",
+  "tags": [
+    "electrode recording",
+    "optogenetics",
+    "neural imaging",
+    "brain-machine interfaces",
+    "stimulation safety",
+    "neurotechnology",
+    "neural engineering",
+    "brain-computer interface",
+    "neural recording",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "neurotechnology",
+    "neural engineering",
+    "brain-computer interface",
+    "neural recording"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fipodon.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c5253e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fipodon.app",
+    "appleId": "6852332322"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fipodon.app"
+  },
+  "developer": "EqualInformation"
+}

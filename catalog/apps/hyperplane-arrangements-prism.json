@@ -1,0 +1,46 @@
+{
+  "slug": "hyperplane-arrangements-prism",
+  "name": "Hyperplane Arrangements: Prism",
+  "subtitle": "Lines and planes in space",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "Study Arrangements of hyperplanes and the polynomials, posets and geometry that describe how they carve up space.",
+  "longDescription": "Study Arrangements of hyperplanes and the polynomials, posets and geometry that describe how they carve up space. Written for learners at both levels, the path through zonotopes in Hyperplane Arrangements starts gently and goes as far as you want to take it.\n\nThe syllabus of ideas runs through hyperplane Arrangements, characteristic polynomials, posets and zonotopes.\n\nThe Classical view walks through discrete geometry unit by unit, while the Real-World view starts from realistic situations and pulls in characteristic polynomials when the problem demands it. Adaptive quizzes keep the pace right for you, with step-by-step explanations after every item on hyperplane Arrangements.",
+  "tags": [
+    "hyperplane arrangements",
+    "discrete geometry",
+    "combinatorics",
+    "posets",
+    "polytopes",
+    "characteristic polynomial",
+    "algebraic combinatorics",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Arrangement Theory",
+    "Hyperplane Geometry",
+    "Combinatorial Geometry"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vefotum.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30cec4",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vefotum.app",
+    "appleId": "6852381366"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vefotum.app"
+  },
+  "developer": "EqualInformation"
+}

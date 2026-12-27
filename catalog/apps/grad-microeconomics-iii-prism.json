@@ -1,0 +1,49 @@
+{
+  "slug": "grad-microeconomics-iii-prism",
+  "name": "Grad Microeconomics III: Prism",
+  "subtitle": "Graduate theory, part three",
+  "categories": [
+    "economics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study games, information and incentives: how strategic and informed decision makers behave and how contracts can be designed.",
+  "longDescription": "Study games, information and incentives: how strategic and informed decision makers behave and how contracts can be designed. Core ideas include game theory, asymmetric information, signaling, screening and contract theory.\n\nThe Classical view follows a syllabus-style order, so game theory comes before asymmetric information, and each unit ends with quiz questions that explain every answer. Switch to the Real-World view and the concepts show up as situations to solve, one of which asks you to design a contract that gets an informed worker to reveal her ability.\n\nPractice questions on Microeconomics adjust to your performance, so time goes where it helps most. The content is aimed at graduate level study of Microeconomics, from game theory onward.",
+  "tags": [
+    "game theory",
+    "asymmetric information",
+    "signaling",
+    "screening",
+    "contract theory",
+    "microeconomics",
+    "information economics",
+    "mechanism design",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "information economics",
+    "contract theory",
+    "signaling",
+    "mechanism design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zeminil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#57c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zeminil.app",
+    "appleId": "6852350325"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zeminil.app"
+  },
+  "developer": "EqualInformation"
+}

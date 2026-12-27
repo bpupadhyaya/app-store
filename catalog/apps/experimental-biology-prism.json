@@ -1,0 +1,45 @@
+{
+  "slug": "experimental-biology-prism",
+  "name": "Experimental Biology: Prism",
+  "subtitle": "Open experiments in biology",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Experimental Biology: question framing, controls and imaging, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Experimental Biology is a hands-on way to study experimental biology at undergraduate level. You work through question framing, controls and imaging, then build on that with quantitative analysis and presentation.\n\nChoose your path through Experimental Biology. Classical lays the topics out in syllabus order, from question framing to quantitative analysis; Real-World presents them as situations you might meet in practice, such as a decision involving controls.\n\nAfter each quiz the app adjusts what you see: more work on imaging if that area is shaky, a move forward if it is solid. In Experimental Biology, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "experimental biology",
+    "imaging",
+    "controls",
+    "quantitative analysis",
+    "research methods",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Topics in Experimental Biology",
+    "Biology Experiments",
+    "Research Methods in Biology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zopidur.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c55725",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zopidur.app",
+    "appleId": "6852329183"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zopidur.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "info-technology-i-prism",
+  "name": "Info Technology I: Prism",
+  "subtitle": "Part one: systems and strategy",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how information systems create value for firms, and how to plan, buy and manage them well.",
+  "longDescription": "Study how information systems create value for firms, and how to plan, buy and manage them well. Core ideas include information systems, IT strategy, architecture, vendors and project risk.\n\nThe Classical view follows a syllabus-style order, so information systems comes before IT strategy, and each unit ends with quiz questions that explain every answer. Switch to the Real-World view and the concepts show up as situations to solve, one of which asks you to decide whether to build a system in-house or buy one.\n\nPractice questions on information technology adjust to your performance, so time goes where it helps most. Suited to graduate level study of information technology, with explanations that start from first principles in information systems.",
+  "tags": [
+    "information systems",
+    "it strategy",
+    "architecture",
+    "vendors",
+    "project risk",
+    "information technology",
+    "enterprise systems",
+    "technology management",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "information systems",
+    "it strategy",
+    "enterprise systems",
+    "technology management"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-runenar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5ac525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.runenar.app",
+    "appleId": "6852359977"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.runenar.app"
+  },
+  "developer": "EqualInformation"
+}

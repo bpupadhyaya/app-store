@@ -1,0 +1,44 @@
+{
+  "slug": "foundation-models-prism",
+  "name": "Foundation Models: Prism",
+  "subtitle": "Large models and generative AI",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "shortDescription": "Foundation Models: transformers, pretraining and fine-tuning, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "Foundation Models is a hands-on way to study foundation Models for learners at both undergraduate and graduate levels. You work through transformers, pretraining and fine-tuning, then build on that with diffusion Models and evaluation.\n\nClassical keeps things in clear teaching order, with transformers early and diffusion Models later. Real-World reframes the same content as jobs and problems, so you meet fine-tuning as it would arise on the ground.\n\nShort adaptive quizzes notice where you are unsure, perhaps on pretraining, and steer you to the right material next. Every answer in Foundation Models comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "foundation models",
+    "generative ai",
+    "transformers",
+    "llm",
+    "diffusion",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Generative AI",
+    "Large Language Models",
+    "Foundation Models and Generative AI"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sasupu.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5ec525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sasupu.app",
+    "appleId": "6852328342"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sasupu.app"
+  },
+  "developer": "EqualInformation"
+}

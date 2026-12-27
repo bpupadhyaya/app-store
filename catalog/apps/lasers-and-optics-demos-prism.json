@@ -1,0 +1,45 @@
+{
+  "slug": "lasers-and-optics-demos-prism",
+  "name": "Lasers and Optics Demos: Prism",
+  "subtitle": "Seeing lasers at work",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "See laser and optics concepts through demonstrations, with adaptive quizzes on interference, diffraction and polarization.",
+  "longDescription": "Demonstrations make wave optics tangible. You study interference patterns, diffraction, polarization and how Lasers are used in measurement.\n\nClassical view: a syllabus-style path through interference, diffraction and polarization. Real-World view: diffraction and interference as tasks you might face in practice. As a lab assistant you explain why a double slit makes a pattern of bright and dark fringes.\n\nEvery quiz item, from interference to polarization, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Laser Demonstrations is pitched at undergraduate level.",
+  "tags": [
+    "lasers",
+    "optics demonstrations",
+    "interference",
+    "diffraction",
+    "polarization",
+    "wave optics",
+    "physics",
+    "photonics"
+  ],
+  "aliases": [
+    "video demonstrations in lasers and optics",
+    "optics demos",
+    "laser demonstrations"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-suninar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d62b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.suninar.app",
+    "appleId": "6852562534"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.suninar.app"
+  },
+  "developer": "EqualInformation"
+}

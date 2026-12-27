@@ -1,0 +1,44 @@
+{
+  "slug": "gastroenterology-prism",
+  "name": "Gastroenterology: Prism",
+  "subtitle": "Digestive tract and liver",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "shortDescription": "Study the digestive tract and liver in health and disease, with adaptive quizzes at both levels.",
+  "longDescription": "Gastroenterology covers digestion, absorption and disorders of the gut and liver. You study acid-related disease, inflammatory bowel disease and liver conditions.\n\nClassical view: a syllabus-style path through digestion, inflammatory bowel disease and liver disease. Real-World view: inflammatory bowel disease and digestion as tasks you might face in practice. You act as a clinician working up a patient with abdominal pain and choosing the next test.\n\nShort adaptive quizzes on digestion and inflammatory bowel disease give a full explanation after every answer, then point you to what to study next. Gastroenterology is suited to learners at both undergraduate and graduate levels.",
+  "tags": [
+    "gastroenterology",
+    "digestive system",
+    "liver",
+    "gut",
+    "ibd",
+    "gerd",
+    "physiology",
+    "medicine"
+  ],
+  "aliases": [
+    "digestive diseases",
+    "gi medicine",
+    "gut and liver"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vovakar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d662",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vovakar.app",
+    "appleId": "6852553780"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vovakar.app"
+  },
+  "developer": "EqualInformation"
+}

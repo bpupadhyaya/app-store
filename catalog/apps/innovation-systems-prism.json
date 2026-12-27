@@ -1,0 +1,45 @@
+{
+  "slug": "innovation-systems-prism",
+  "name": "Innovation Systems: Prism",
+  "subtitle": "Science, technology and policy",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study how innovation Systems support science and technology, with adaptive quizzes on institutions, funding and networks.",
+  "longDescription": "Innovation arises from interactions among universities, firms and governments. You study research funding, clusters, intellectual property and policy tools.\n\nIn the Classical view you take institutions, funding and clusters in a clear textbook order. The Real-World view recasts institutions and clusters as practical problems. As a policy advisor you recommend ways to help a regional cluster grow.\n\nEvery quiz item, from institutions to clusters, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Innovation Systems is pitched at undergraduate level.",
+  "tags": [
+    "innovation systems",
+    "innovation policy",
+    "science policy",
+    "research funding",
+    "clusters",
+    "intellectual property",
+    "technology",
+    "economics"
+  ],
+  "aliases": [
+    "innovation systems for science technology and policy",
+    "national innovation systems",
+    "innovation policy"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-laginum.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#57d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.laginum.app",
+    "appleId": "6852566120"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.laginum.app"
+  },
+  "developer": "EqualInformation"
+}

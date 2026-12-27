@@ -1,0 +1,46 @@
+{
+  "slug": "game-design-prism",
+  "name": "Game Design: Prism",
+  "subtitle": "Advanced game design",
+  "categories": [
+    "arts-design",
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Advance your game design practice through systems, prototypes and critique, with graduate-level adaptive quizzes.",
+  "longDescription": "Graduate-level game design asks for deeper analysis of systems and player experience. You examine game economies, emergent behavior and design critique.\n\nWork through systems, economies and critique the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. You act as a lead designer defending a design decision against a playtest report.\n\nThe app watches how you do on systems, economies and critique and adjusts the next questions, always explaining the answer in full. Game Design Studio is pitched at graduate level.",
+  "tags": [
+    "game design",
+    "game systems",
+    "emergence",
+    "prototyping",
+    "playtesting",
+    "graduate studio",
+    "game economies",
+    "interactive media"
+  ],
+  "aliases": [
+    "advanced game design",
+    "game design graduate",
+    "design of games"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gudurom.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3c28d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gudurom.app",
+    "appleId": "6852546914"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gudurom.app"
+  },
+  "developer": "EqualInformation"
+}

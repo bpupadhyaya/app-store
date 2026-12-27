@@ -1,0 +1,45 @@
+{
+  "slug": "ml-for-healthcare-prism",
+  "name": "ML for Healthcare: Prism",
+  "subtitle": "Machine learning for medicine",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "shortDescription": "ML for Healthcare: clinical data, prediction models and fairness, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "This app explores clinical data and what comes after it: fairness, time series and validation. It is written for for learners at both levels study of ml for Healthcare.\n\nClassical keeps things in clear teaching order, with clinical data early and time series later. Real-World reframes the same content as jobs and problems, so you meet fairness as it would arise on the ground.\n\nQuick quizzes and tests in ML for Healthcare tune the path for you. When you stumble on time series, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "healthcare ai",
+    "clinical prediction",
+    "machine learning",
+    "medical data",
+    "fairness",
+    "ml for healthcare",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Machine Learning for Health",
+    "Clinical Machine Learning",
+    "Medical Machine Learning"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-paloful.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c57825",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.paloful.app",
+    "appleId": "6852328444"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.paloful.app"
+  },
+  "developer": "EqualInformation"
+}

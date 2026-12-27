@@ -1,0 +1,45 @@
+{
+  "slug": "media-debates-prism",
+  "name": "Media Debates: Prism",
+  "subtitle": "Current issues in media",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study current Debates in media, from platforms to policy, with graduate-level adaptive quizzes.",
+  "longDescription": "Media Debates address regulation, ownership, misinformation and technology. You read competing positions and practice constructing balanced arguments.\n\nIn the Classical view you take regulation, misinformation and ownership in a clear textbook order. The Real-World view recasts regulation and ownership as practical problems. You act as a policy analyst weighing arguments about platform responsibility.\n\nQuizzes adapt as you answer: miss a question on misinformation and you get a clear explanation and more practice there before moving on from regulation. Media Debates is pitched at graduate level.",
+  "tags": [
+    "media debates",
+    "media policy",
+    "misinformation",
+    "platforms",
+    "media regulation",
+    "communication",
+    "graduate seminar",
+    "journalism"
+  ],
+  "aliases": [
+    "current debates in media",
+    "media issues",
+    "contemporary media debates"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-getenel.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d62840",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.getenel.app",
+    "appleId": "6852547303"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.getenel.app"
+  },
+  "developer": "EqualInformation"
+}

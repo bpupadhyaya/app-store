@@ -1,0 +1,49 @@
+{
+  "slug": "intl-economics-i-prism",
+  "name": "Intl Economics I: Prism",
+  "subtitle": "Graduate trade and finance",
+  "categories": [
+    "economics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate view of international trade and finance: trade models, exchange rates, capital flows and open-economy policy.",
+  "longDescription": "A graduate view of international trade and finance: trade models, exchange rates, capital flows and open-economy policy. Subjects covered include trade models, gravity equation, exchange rates, capital flows and open-economy macro.\n\nIn the Classical view you move unit by unit in the traditional order, starting from trade models, reaching gravity equation, and finishing with open-economy macro; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to use the gravity equation to predict how distance reduces trade.\n\nThe app adapts to you: short quizzes find the gaps in international economics and steer you to the material and problems that fill them. Written for graduate level work in international economics, starting with trade models.",
+  "tags": [
+    "trade models",
+    "gravity equation",
+    "exchange rates",
+    "capital flows",
+    "open-economy macro",
+    "international economics",
+    "trade theory",
+    "open economy macroeconomics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "international economics",
+    "trade theory",
+    "exchange rates",
+    "open economy macroeconomics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gonusil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#29c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gonusil.app",
+    "appleId": "6852352293"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gonusil.app"
+  },
+  "developer": "EqualInformation"
+}

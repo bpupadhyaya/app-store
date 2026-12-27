@@ -1,0 +1,46 @@
+{
+  "slug": "nano-to-macro-transport-prism",
+  "name": "Nano to Macro Transport: Prism",
+  "subtitle": "Transport across scales",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Nano to Macro Transport: phonons, electrons and Boltzmann equation, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Learn Nano to macro transport by doing. In Nano to Macro Transport you move from phonons to electrons, then take on Boltzmann equation, thermal conductivity and nanoscale heat flow.\n\nThe Classical view follows the usual textbook order, so phonons comes before Boltzmann equation. The Real-World view turns the same material into practical problems in which electrons must be applied, not just recited.\n\nAfter each quiz the app adjusts what you see: more work on Boltzmann equation if that area is shaky, a move forward if it is solid. In Nano to Macro Transport, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "nanoscale heat transfer",
+    "phonons",
+    "boltzmann transport",
+    "thermal conductivity",
+    "nanotechnology",
+    "nano to macro transport",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Nanoscale Transport",
+    "Micro and Nano Heat Transfer",
+    "Transport Processes"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zegega.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9225c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zegega.app",
+    "appleId": "6852311673"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zegega.app"
+  },
+  "developer": "EqualInformation"
+}

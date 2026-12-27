@@ -1,0 +1,46 @@
+{
+  "slug": "magnetic-materials-prism",
+  "name": "Magnetic Materials: Prism",
+  "subtitle": "Magnets and magnetic order",
+  "categories": [
+    "materials-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Magnetic Materials: ferromagnetism, domains and hysteresis, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Magnetic Materials follows the ideas that matter most in magnetic Materials at graduate level: ferromagnetism, domains and hysteresis, and later soft and hard magnets and thin films.\n\nThe Classical view follows the usual textbook order, so ferromagnetism comes before hysteresis. The Real-World view turns the same material into practical problems in which domains must be applied, not just recited.\n\nFrequent checks in Magnetic Materials keep you honest. If you need another pass at ferromagnetism, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "magnetism",
+    "ferromagnetism",
+    "hysteresis",
+    "magnetic domains",
+    "spintronics",
+    "magnetic materials",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Magnetism in Materials",
+    "Magnetic Properties",
+    "Magnetics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-votuvir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52585",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.votuvir.app",
+    "appleId": "6852314660"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.votuvir.app"
+  },
+  "developer": "EqualInformation"
+}

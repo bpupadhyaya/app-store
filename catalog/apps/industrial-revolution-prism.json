@@ -1,0 +1,46 @@
+{
+  "slug": "industrial-revolution-prism",
+  "name": "Industrial Revolution: Prism",
+  "subtitle": "Making the modern world",
+  "categories": [
+    "history-humanities",
+    "economics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study the Industrial Revolution and its legacy, with adaptive quizzes on machines, factories, cities and labor.",
+  "longDescription": "The Industrial Revolution reshaped how people made goods and lived. You study steam, textiles, factories, urban growth and the labor movements that followed.\n\nIn the Classical view you take steam power, factories and urban growth in a clear textbook order. The Real-World view recasts steam power and urban growth as practical problems. You act as a historian weighing whether factory work improved or harmed ordinary lives.\n\nThe app watches how you do on steam power, factories and urban growth and adjusts the next questions, always explaining the answer in full. Industrial Revolution is pitched at undergraduate level.",
+  "tags": [
+    "industrial revolution",
+    "steam engine",
+    "factories",
+    "urbanization",
+    "labor history",
+    "economic history",
+    "textiles",
+    "history"
+  ],
+  "aliases": [
+    "making the modern world",
+    "industrialization",
+    "history of industry"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zikufe.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5028d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zikufe.app",
+    "appleId": "6852565233"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zikufe.app"
+  },
+  "developer": "EqualInformation"
+}

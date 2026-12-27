@@ -1,0 +1,46 @@
+{
+  "slug": "how-to-ai-anything-prism",
+  "name": "How to AI Anything: Prism",
+  "subtitle": "AI in practice",
+  "categories": [
+    "artificial-intelligence",
+    "law-policy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to apply AI to many kinds of problems, with graduate-level adaptive quizzes on models, data and evaluation.",
+  "longDescription": "Applying AI means framing a problem, preparing data, selecting a model and checking results. You study supervised learning, language and vision models and responsible use.\n\nTwo views, one subject: Classical lays out data preparation, model selection and evaluation like a good course, while Real-World frames them as problems from practice. As an AI practitioner you pick a model and an evaluation metric for a practical task and defend them.\n\nThe app watches how you do on data preparation, model selection and evaluation and adjusts the next questions, always explaining the answer in full. Applied Artificial Intelligence is pitched at graduate level.",
+  "tags": [
+    "artificial intelligence",
+    "machine learning",
+    "deep learning",
+    "applied ai",
+    "evaluation",
+    "datasets",
+    "responsible ai",
+    "graduate computing"
+  ],
+  "aliases": [
+    "how to ai almost anything",
+    "applied machine learning",
+    "practical ai"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-moguzel.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d67128",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.moguzel.app",
+    "appleId": "6852557232"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.moguzel.app"
+  },
+  "developer": "EqualInformation"
+}

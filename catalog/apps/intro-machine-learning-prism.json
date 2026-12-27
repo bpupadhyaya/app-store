@@ -1,0 +1,47 @@
+{
+  "slug": "intro-machine-learning-prism",
+  "name": "Intro Machine Learning: Prism",
+  "subtitle": "Learning from data",
+  "categories": [
+    "artificial-intelligence",
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Intro Machine Learning: linear models, classification and neural networks, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Intro Machine Learning follows the ideas that matter most in Intro machine learning at undergraduate level: linear models, classification and neural networks, and later clustering and overfitting.\n\nClassical keeps things in clear teaching order, with linear models early and clustering later. Real-World reframes the same content as jobs and problems, so you meet neural networks as it would arise on the ground.\n\nQuick quizzes and tests in Intro Machine Learning tune the path for you. When you stumble on clustering, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "machine learning",
+    "classification",
+    "neural networks",
+    "clustering",
+    "regression",
+    "intro machine learning",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Machine Learning Basics",
+    "Intro to ML",
+    "Fundamentals of Machine Learning"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-koburil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#32c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.koburil.app",
+    "appleId": "6852320656"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.koburil.app"
+  },
+  "developer": "EqualInformation"
+}

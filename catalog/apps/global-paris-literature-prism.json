@@ -1,0 +1,47 @@
+{
+  "slug": "global-paris-literature-prism",
+  "name": "Global Paris Literature: Prism",
+  "subtitle": "Paris and beyond in literature",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Read French texts that explore Paris as a global city, with migration, memory, modernity and language at their core.",
+  "longDescription": "Read French texts that explore Paris as a global city, with migration, memory, modernity and language at their core. Work on modernity in Global Paris Literature is pitched at the undergraduate level.\n\nTypical stops on the path: Paris, migration, memory and modernity.\n\nThe app learns from each answer you give in french literature, steering you to the next best question about Paris or migration and explaining the reasoning in full. Classical view for the usual order of french literature (modernity included), Real-World view for applied problems; the choice is yours.",
+  "tags": [
+    "french literature",
+    "paris",
+    "global french",
+    "migration",
+    "reading french",
+    "culture",
+    "literary analysis",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Paris in Literature",
+    "Global Paris",
+    "French Reading"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zopodil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce5430",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zopodil.app",
+    "appleId": "6852523304"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zopodil.app"
+  },
+  "developer": "EqualInformation"
+}

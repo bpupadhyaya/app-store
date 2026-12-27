@@ -1,0 +1,45 @@
+{
+  "slug": "literature-probability-prism",
+  "name": "Literature, Probability: Prism",
+  "subtitle": "Chance in stories and numbers",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Explore how literature treats luck, risk and prediction alongside basic probability ideas, with adaptive quizzes.",
+  "longDescription": "Writers have long used chance, fate and gambling as story engines, while mathematicians built tools to measure them. You connect narratives with simple probability reasoning.\n\nIn the Classical view you take chance and fate, risk and expected value in a clear textbook order. The Real-World view recasts chance and fate and expected value as practical problems. As an analyst you judge whether a character's decision was wise given the odds as they knew them.\n\nThe app watches how you do on chance and fate, risk and expected value and adjusts the next questions, always explaining the answer in full. Literature and Probability is pitched at undergraduate level.",
+  "tags": [
+    "probability",
+    "literature",
+    "risk",
+    "chance",
+    "gambling",
+    "decision making",
+    "storytelling",
+    "statistics"
+  ],
+  "aliases": [
+    "literature and chance",
+    "probability in stories",
+    "art of the probable"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gusizix.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d64728",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gusizix.app",
+    "appleId": "6852533555"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gusizix.app"
+  },
+  "developer": "EqualInformation"
+}

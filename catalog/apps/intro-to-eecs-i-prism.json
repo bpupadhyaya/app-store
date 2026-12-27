@@ -1,0 +1,46 @@
+{
+  "slug": "intro-to-eecs-i-prism",
+  "name": "Intro to EECS I: Prism",
+  "subtitle": "Electrical and computer basics",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Intro to EECS I: circuits, sensors and robots, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Intro to EECS I follows the ideas that matter most in Intro to eecs i at undergraduate level: circuits, sensors and robots, and later programming and system thinking.\n\nPrefer theory first in Intro to EECS I? The Classical view builds up from circuits. Prefer problems first in Intro to EECS I? The Real-World view poses realistic tasks involving sensors and programming and lets the theory follow.\n\nQuick quizzes and tests in Intro to EECS I tune the path for you. When you stumble on programming, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "eecs",
+    "electrical engineering",
+    "programming",
+    "robotics",
+    "circuits",
+    "intro to eecs i",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Intro Electrical Engineering and Computer Science",
+    "EECS I",
+    "Intro to Electrical Engineering"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tumirex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c54025",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tumirex.app",
+    "appleId": "6852320146"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tumirex.app"
+  },
+  "developer": "EqualInformation"
+}

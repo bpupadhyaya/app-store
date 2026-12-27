@@ -1,0 +1,46 @@
+{
+  "slug": "geometric-folding-prism",
+  "name": "Geometric Folding: Prism",
+  "subtitle": "Folding, linkages and origami",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Geometric Folding: linkage unfolding, origami design and polyhedra unfolding, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "If you want to really understand linkage unfolding, Geometric Folding lets you practise it rather than just read about it. Along the way you meet hinged dissections and algorithms.\n\nClassical keeps things in clear teaching order, with linkage unfolding early and hinged dissections later. Real-World reframes the same content as jobs and problems, so you meet polyhedra unfolding as it would arise on the ground.\n\nAfter each quiz the app adjusts what you see: more work on polyhedra unfolding if that area is shaky, a move forward if it is solid. In Geometric Folding, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "origami",
+    "folding",
+    "linkages",
+    "computational geometry",
+    "polyhedra",
+    "geometric folding",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Geometric Folding Algorithms",
+    "Origami Mathematics",
+    "Folding Algorithms"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tazuso.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#aec525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tazuso.app",
+    "appleId": "6852326226"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tazuso.app"
+  },
+  "developer": "EqualInformation"
+}

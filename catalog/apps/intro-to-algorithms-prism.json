@@ -1,0 +1,46 @@
+{
+  "slug": "intro-to-algorithms-prism",
+  "name": "Intro to Algorithms: Prism",
+  "subtitle": "Designing efficient algorithms",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Intro to Algorithms: sorting, divide and conquer and graph search, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Learn Intro to Algorithms by doing. In Intro to Algorithms you move from sorting to divide and conquer, then take on graph search, dynamic programming and hashing.\n\nIntro to Algorithms: two views, one subject. In Classical you study sorting and divide and conquer unit by unit; in Real-World you tackle tasks that involve graph search, starting with the areas where you are weakest.\n\nShort adaptive quizzes notice where you are unsure, perhaps on divide and conquer, and steer you to the right material next. Every answer in Intro to Algorithms comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "algorithms",
+    "sorting",
+    "dynamic programming",
+    "graphs",
+    "complexity",
+    "intro to algorithms",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Algorithms",
+    "Algorithm Analysis",
+    "Data Structures and Algorithms"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sitiran.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#96c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sitiran.app",
+    "appleId": "6852319938"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sitiran.app"
+  },
+  "developer": "EqualInformation"
+}

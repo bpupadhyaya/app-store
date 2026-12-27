@@ -1,0 +1,51 @@
+{
+  "slug": "intro-to-biocatalysis-prism",
+  "name": "Intro to Biocatalysis: Prism",
+  "subtitle": "Enzymes as catalysts",
+  "categories": [
+    "chemical-engineering",
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how enzymes catalyze reactions, how they can be engineered, and how they are used to make drugs, fuels and materials.",
+  "longDescription": "Learn how enzymes catalyze reactions, how they can be engineered, and how they are used to make drugs, fuels and materials. Expect to spend time on enzyme mechanisms, kinetics and inhibition, immobilization, protein engineering and biocatalytic processes.\n\nTake the Classical view to follow the field in its usual teaching order, from enzyme mechanisms through kinetics and inhibition, with explanations after each quiz answer. In the Real-World view you apply the ideas to tasks that look like real work: decide whether an enzyme or a chemical catalyst suits a given reaction.\n\nStudy of Biocatalysis here is personalised: the app reads your quiz answers and chooses follow-up material to match. Written for undergraduate level work in Biocatalysis, starting with enzyme mechanisms.",
+  "tags": [
+    "enzyme mechanisms",
+    "kinetics and inhibition",
+    "immobilization",
+    "protein engineering",
+    "biocatalytic processes",
+    "biocatalysis",
+    "enzymes",
+    "enzyme engineering",
+    "industrial biotechnology",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "biocatalysis",
+    "enzymes",
+    "enzyme engineering",
+    "industrial biotechnology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zupaver.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4cc525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zupaver.app",
+    "appleId": "6852336409"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zupaver.app"
+  },
+  "developer": "EqualInformation"
+}

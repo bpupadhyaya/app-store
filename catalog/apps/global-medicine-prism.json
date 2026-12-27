@@ -1,0 +1,45 @@
+{
+  "slug": "global-medicine-prism",
+  "name": "Global Medicine: Prism",
+  "subtitle": "Biology and global health",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Get an introduction to global medicine, with graduate-level adaptive quizzes on disease, systems and equity.",
+  "longDescription": "Global medicine addresses disease burdens that vary across regions. You study infectious disease, health systems, equity and how interventions are evaluated.\n\nTwo views, one subject: Classical lays out infectious disease, health systems and equity like a good course, while Real-World frames them as problems from practice. As a global health planner you choose the best use of a limited vaccination budget.\n\nQuizzes adapt as you answer: miss a question on health systems and you get a clear explanation and more practice there before moving on from infectious disease. Global Medicine is pitched at graduate level.",
+  "tags": [
+    "global health",
+    "global medicine",
+    "infectious disease",
+    "health equity",
+    "epidemiology",
+    "public health",
+    "health systems",
+    "graduate medicine"
+  ],
+  "aliases": [
+    "introduction to global medicine",
+    "global health basics",
+    "international health"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gefisa.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#aa28d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gefisa.app",
+    "appleId": "6852554768"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gefisa.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "musculoskeletal-disease-prism",
+  "name": "Musculoskeletal Disease: Prism",
+  "subtitle": "Bones, joints and muscles",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "shortDescription": "Study diseases of bones, joints and muscles, with adaptive quizzes on mechanisms and clinical reasoning for both levels.",
+  "longDescription": "Musculoskeletal pathophysiology explains conditions such as osteoporosis, arthritis and muscle disorders. You link tissue changes to symptoms, imaging and treatment.\n\nWork through osteoporosis, arthritis and muscle disorders the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. As a clinician-in-training you reason from a patient's pain pattern to the most likely joint disorder.\n\nThe app watches how you do on osteoporosis, arthritis and muscle disorders and adjusts the next questions, always explaining the answer in full. Musculoskeletal Disease is suited to learners at both undergraduate and graduate levels.",
+  "tags": [
+    "musculoskeletal",
+    "pathophysiology",
+    "arthritis",
+    "osteoporosis",
+    "bone disease",
+    "orthopedics",
+    "medicine",
+    "anatomy"
+  ],
+  "aliases": [
+    "musculoskeletal pathophysiology",
+    "bone and joint disease",
+    "orthopedic disease"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-donokir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#87d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.donokir.app",
+    "appleId": "6852553329"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.donokir.app"
+  },
+  "developer": "EqualInformation"
+}

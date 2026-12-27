@@ -1,0 +1,50 @@
+{
+  "slug": "fluid-mechanics-prism",
+  "name": "Fluid Mechanics: Prism",
+  "subtitle": "Flow at an advanced level",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate course on fluid mechanics for chemical engineers: Navier-Stokes equations, boundary layers and flows at small and large Reynolds numbers.",
+  "longDescription": "A graduate course on fluid mechanics for chemical engineers: Navier-Stokes equations, boundary layers and flows at small and large Reynolds numbers. The path runs through Navier-Stokes equations, lubrication theory, boundary layers, low Reynolds number flow and potential flow.\n\nClassical view mirrors a standard syllabus, taking Navier-Stokes equations before potential flow, and each quiz you finish includes a step-by-step explanation of the answers. The Real-World view turns the same ideas into practical problems, such as when you find the velocity profile of a thin film flowing down an incline.\n\nAdaptive quizzes on fluid mechanics watch your progress and recommend what to revisit and what to try next. Suited to graduate level study of fluid mechanics, with explanations that start from first principles in Navier-Stokes equations.",
+  "tags": [
+    "navier-stokes equations",
+    "lubrication theory",
+    "boundary layers",
+    "low reynolds number flow",
+    "potential flow",
+    "fluid mechanics",
+    "fluid dynamics",
+    "advanced fluid mechanics",
+    "navier-stokes",
+    "viscous flow",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "fluid dynamics",
+    "advanced fluid mechanics",
+    "navier-stokes",
+    "viscous flow"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ledidir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c5257b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ledidir.app",
+    "appleId": "6852336396"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ledidir.app"
+  },
+  "developer": "EqualInformation"
+}

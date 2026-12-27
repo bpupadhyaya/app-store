@@ -1,0 +1,45 @@
+{
+  "slug": "geometric-algebra-prism",
+  "name": "Geometric Algebra: Prism",
+  "subtitle": "Applied geometry with algebra",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn geometric algebra and its applications, with graduate-level adaptive quizzes on vectors, rotors and transformations.",
+  "longDescription": "Geometric algebra unifies vectors, complex numbers and rotations. You study the geometric product, rotors and applications to physics and graphics.\n\nIn the Classical view you take geometric product, rotors and transformations in a clear textbook order. The Real-World view recasts geometric product and transformations as practical problems. As a graphics engineer you represent a rotation with a rotor and compose two rotations.\n\nQuizzes adapt as you answer: miss a question on rotors and you get a clear explanation and more practice there before moving on from geometric product. Geometric Algebra is pitched at graduate level.",
+  "tags": [
+    "geometric algebra",
+    "clifford algebra",
+    "vectors",
+    "rotations",
+    "rotors",
+    "mathematical physics",
+    "graphics",
+    "graduate mathematics"
+  ],
+  "aliases": [
+    "applied geometric algebra",
+    "clifford algebra applications",
+    "geometric algebra basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ralepux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28afd6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ralepux.app",
+    "appleId": "6852563343"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ralepux.app"
+  },
+  "developer": "EqualInformation"
+}
