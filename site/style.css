@@ -108,3 +108,27 @@ img[width][height]{height:auto}
 .story .sbg{position:static;display:block;height:auto;aspect-ratio:16/9;opacity:1;margin-bottom:14px}
 .story>:not(.sbg){margin-inline:20px}
 .story:not(:has(.sbg)){padding-top:22px;min-height:240px;justify-content:flex-end}
+
+/* pagination, list search, filters, monograms */
+.pager{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;margin:22px 0}
+.pager .pg{min-width:42px;min-height:42px;padding:0 12px;display:inline-flex;align-items:center;justify-content:center;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--ink);font-weight:600}
+.pager .pg:hover{border-color:var(--brand);text-decoration:none}
+.pager .pg.cur{background:var(--brand);color:#fff;border-color:transparent}
+.pager .gap{color:var(--mute);padding:0 2px}
+.pager .pgof{width:100%;text-align:center;color:var(--mute);font-size:.88rem}
+.pager .jump{display:inline-flex;gap:6px}
+.pager .jump input{width:72px;font:inherit;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.pager .jump button{font:inherit;font-weight:700;border:0;border-radius:999px;padding:0 16px;background:var(--brand);color:#fff;cursor:pointer;min-height:42px}
+.lsearch{flex-wrap:wrap}
+.lsearch select,.filters select{font:inherit;min-height:48px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;width:100%}
+.count{color:var(--mute);margin:6px 0 12px}
+.chip.alt{border-style:dashed}
+.icon.mono{letter-spacing:-.02em;font-size:calc(var(--s,64px)*.36)}
+.aka{font-style:normal;font-weight:700;color:var(--ink)}
+.akaline{margin:4px 0 8px;font-weight:600}
+.soonnote,.soonlink{color:var(--mute)}
+.hsearch{display:none;margin-left:auto}
+.hsearch input{font:inherit;min-height:40px;width:210px;padding:0 16px;border-radius:999px;border:0;background:rgba(255,255,255,.16);color:#fff}
+.hsearch input::placeholder{color:rgba(255,255,255,.75)}
+@media(min-width:900px){.hsearch{display:block}.iconbtn.theme{margin-left:12px}}

@@ -20,12 +20,30 @@ const SITE = cat.config.siteUrl;
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const catById = Object.fromEntries(cat.categories.map(c => [c.id, c]));
 const bySlug = Object.fromEntries(cat.apps.map(a => [a.slug, a]));
-const kindOf = a => (catById[a.categories[0]] || {}).kind || 'app';
+const kindOf = a => a._kind || (a._kind = (catById[a.categories[0]] || {}).kind || 'app');
+// ---- ranking: live first, then in review, then coming soon (real cards), then placeholders; newest first inside a rank ----
+const isPh = a => !!a.placeholder;
+const stOf = a => a.ios.status === 'live' || a.android.status === 'live' ? 0 : a.ios.status === 'review' || a.android.status === 'review' ? 1 : isPh(a) ? 3 : 2;
+for (const a of cat.apps) { a._st = stOf(a); a._date = (a.updatedAt || '') + (a.releasedAt || ''); }
+const rankCmp = (x, y) => x._st - y._st || (x._st === 3 ? x.name.localeCompare(y.name) : y._date.localeCompare(x._date) || x.name.localeCompare(y.name));
+const ranked = [...cat.apps].sort(rankCmp);
+ranked.forEach((a, i) => { a._i = i; });
+const shown = a => a._st < 2;            // live or in review: allowed on Today, New and updated, collections, featured
+const byCat = new Map(), byTag = new Map();
+for (const a of ranked) { for (const c of a.categories) { if (!byCat.has(c)) byCat.set(c, []); byCat.get(c).push(a); } for (const t of a.tags || []) { if (!byTag.has(t)) byTag.set(t, []); byTag.get(t).push(a); } }
+const kindList = k => ranked.filter(a => kindOf(a) === k);
+const STR = (k, d) => S[k] || d;
+const STOPW = new Set(['of', 'the', 'and', 'for', 'to', 'in', 'a', 'an', '&']);
+function mono(a) { const nm = a.name.split(':')[0].replace(/[^A-Za-z0-9& ]/g, ' ').split(/\s+/).filter(w => w && !STOPW.has(w.toLowerCase())); if (nm.length >= 2) return (nm[0][0] + nm[1][0]).toUpperCase(); const w = nm[0] || a.name; return (w[0] + (w[1] || '')).replace(/^./, c => c.toUpperCase()); }
+const LEVELS = [['undergraduate', /undergrad|college|first[- ]year|sophomore/i], ['graduate', /\bgraduate\b|\bgrad\b|master|phd|doctoral/i], ['exam', /exam|gcse|a level|\bib\b|\bap\b|sat\b|gre\b|test prep|licen[cs]e|certif|\bpe\b|\bfe\b/i], ['k12', /k-12|grade \d|nursery|kindergarten|\bks\d\b|primary|elementary/i]];
+const levelOf = a => { if (a.level) return a.level; const h = [a.name, a.subtitle, ...(a.tags || [])].join(' '); for (const [id, re] of LEVELS) if (re.test(h)) return id; return ''; };
+const LV_NAMES = { undergraduate: 'Undergraduate', graduate: 'Graduate', exam: 'Exam prep', k12: 'K-12' };
+const akaOf = a => (a.knownAs || []).filter(x => !a.name.toLowerCase().includes(x.toLowerCase()));
 const V = crypto.createHash('sha1').update(fs.readFileSync(path.join(ROOT, 'site', 'style.css'))).update(fs.readFileSync(path.join(ROOT, 'site', 'site.js'))).digest('hex').slice(0, 8);
-const emitted = new Set(); let written = 0, skipped = 0;
+const emitted = new Set(); const sizes = new Map(); let written = 0, skipped = 0;
 function out(rel, data) {
   const p = path.join(DIST, rel); emitted.add(rel);
-  const buf = Buffer.isBuffer(data) ? data : Buffer.from(data);
+  const buf = Buffer.isBuffer(data) ? data : Buffer.from(data); sizes.set(rel, buf.length);
   try { if (fs.readFileSync(p).equals(buf)) { skipped++; return; } } catch {}
   fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, buf); written++;
 }
@@ -69,10 +87,10 @@ function iconUrl(a) { if (!exists(a.icon)) return ''; return IMG(a.icon, { width
 function iconHtml(a, size = 64, eager) {
   const st = `style="--s:${size}px;--a:${esc(a.accent || '#5b4be8')}"`;
   if (exists(a.icon)) { const i = IMG(a.icon, { widths: ICON_W, q: 85 }); const ss = i.variants.length > 1 ? ` srcset="${srcset(i, '__R__')}" sizes="${size}px"` : ''; return `<img class="icon" ${st} src="__R__${esc(i.fallback)}"${ss} alt="" width="${size}" height="${size}"${eager ? '' : ' loading="lazy"'} decoding="async">`; }
-  return `<span class="icon" ${st} aria-hidden="true">${esc(a.name[0])}</span>`;
+  return `<span class="icon mono" ${st} aria-hidden="true">${esc(mono(a))}</span>`;
 }
-function tile(a) { return `<a class="tile" href="__R__app/${a.slug}/">${iconHtml(a)}<span class="t"><b>${esc(a.name)}</b><small>${esc(a.subtitle)}</small></span>${a.ios.status === 'live' || a.android.status === 'live' ? '' : `<span class="badge">${S.comingSoon}</span>`}</a>`; }
-function page({ depth, title, desc, path: pth, body, nav = '', json, og, noindex }) {
+function tile(a) { const aka = akaOf(a)[0]; return `<a class="tile" href="__R__app/${a.slug}/">${iconHtml(a)}<span class="t"><b>${esc(a.name)}</b><small>${aka ? `<i class="aka">${esc(aka)}</i> &middot; ` : ''}${esc(a.subtitle)}</small></span>${a._st === 0 ? '' : `<span class="badge">${a._st === 1 ? S.inReview : S.comingSoon}</span>`}</a>`; }
+function page({ depth, title, desc, path: pth, body, nav = '', json, og, noindex, head = '' }) {
   const R = depth ? '../'.repeat(depth) : './';
   const t = title === S.today ? cat.config.siteName : `${title} | ${cat.config.siteName}`;
   const canon = SITE + pth; const ogImg = og ? SITE + og : SITE + 'og-default.png';
@@ -81,7 +99,7 @@ function page({ depth, title, desc, path: pth, body, nav = '', json, og, noindex
   const ICO = { today: '<path d="M4 5h16v14H4zM4 9h16M8 13h5"/>', games: '<path d="M7 9h10a4 4 0 0 1 4 4v1a3 3 0 0 1-5 2l-1-1H9l-1 1a3 3 0 0 1-5-2v-1a4 4 0 0 1 4-4zM8 11v4M6 13h4M16 12h.01M18 14h.01"/>', apps: '<path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/>', search: '<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/>' };
   const tabs = [['today', '', S.today], ['games', 'games/', S.games], ['apps', 'apps/', S.apps], ['search', 'search/', S.search]]
     .map(([k, h, n]) => `<a href="${R}${h}"${nav === k ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICO[k]}</svg><span>${n}</span></a>`).join('');
-  const html = `<!doctype html><html lang="${cat.config.locale}" data-base="${R}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(t)}</title><meta name="description" content="${esc(desc)}">${noindex ? '<meta name="robots" content="noindex">' : ''}<link rel="canonical" href="${canon}"><meta name="theme-color" content="#1a1148"><meta property="og:title" content="${esc(t)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="${canon}"><meta property="og:image" content="${ogImg}"><meta name="twitter:card" content="summary_large_image"><link rel="manifest" href="${R}manifest.webmanifest"><link rel="icon" href="${R}icon-192.png"><link rel="apple-touch-icon" href="${R}icon-192.png"><link rel="stylesheet" href="${R}style.css?v=__V__">${json ? `<script type="application/ld+json">${JSON.stringify(json).replace(/</g, '\\u003c')}</script>` : ''}<script>try{var t=localStorage.getItem('ei-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script></head><body><a class="skip" href="#main">${S.skip}</a><header class="top"><div class="wrap bar"><a class="brand" href="${R}">${BRAND_SVG}<span><b>App Store</b><small>EqualInformation</small></span></a><nav class="main" aria-label="Primary">${navItems}</nav><button class="iconbtn theme" id="theme" type="button" aria-label="${S.theme}">&#9680;</button></div></header><main id="main" class="wrap">${body}</main><footer class="foot"><div class="wrap cols"><span>&copy; EqualInformation. ${S.footerTag}</span><nav aria-label="Footer"><a href="${R}about/">${S.about}</a><a href="${R}developer/">${S.developer}</a><a href="https://equalinformation.com/" rel="noopener">equalinformation.com</a></nav></div></footer><nav class="tabbar" aria-label="Store tabs">${tabs}</nav><script>window.ASK_ENDPOINT=${JSON.stringify(cat.config.askEndpoint || '')};window.NO_RESULTS=${JSON.stringify(S.noResults)};window.WHY=${JSON.stringify(S.why)};window.SHARED=${JSON.stringify(S.shared)}</script><script src="${R}site.js?v=__V__" defer></script></body></html>`;
+  const html = `<!doctype html><html lang="${cat.config.locale}" data-base="${R}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(t)}</title><meta name="description" content="${esc(desc)}">${noindex ? '<meta name="robots" content="noindex">' : ''}<link rel="canonical" href="${canon}">${head.replace(/__R__/g, R)}<meta name="theme-color" content="#1a1148"><meta property="og:title" content="${esc(t)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="${canon}"><meta property="og:image" content="${ogImg}"><meta name="twitter:card" content="summary_large_image"><link rel="manifest" href="${R}manifest.webmanifest"><link rel="icon" href="${R}icon-192.png"><link rel="apple-touch-icon" href="${R}icon-192.png"><link rel="stylesheet" href="${R}style.css?v=__V__">${json ? `<script type="application/ld+json">${JSON.stringify(json).replace(/</g, '\\u003c')}</script>` : ''}<script>try{var t=localStorage.getItem('ei-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script></head><body><a class="skip" href="#main">${S.skip}</a><header class="top"><div class="wrap bar"><a class="brand" href="${R}">${BRAND_SVG}<span><b>App Store</b><small>EqualInformation</small></span></a><nav class="main" aria-label="Primary">${navItems}</nav><form class="hsearch" action="${R}search/" method="get" role="search"><input type="search" name="q" placeholder="${esc(S.searchPlaceholder)}" aria-label="${esc(S.searchPlaceholder)}" autocomplete="off"></form><button class="iconbtn theme" id="theme" type="button" aria-label="${S.theme}">&#9680;</button></div></header><main id="main" class="wrap">${body}</main><footer class="foot"><div class="wrap cols"><span>&copy; EqualInformation. ${S.footerTag}</span><nav aria-label="Footer"><a href="${R}coming-soon/">${STR('comingSoonList', 'Coming soon')}</a><a href="${R}about/">${S.about}</a><a href="${R}developer/">${S.developer}</a><a href="https://equalinformation.com/" rel="noopener">equalinformation.com</a></nav></div></footer><nav class="tabbar" aria-label="Store tabs">${tabs}</nav><script>window.ASK_ENDPOINT=${JSON.stringify(cat.config.askEndpoint || '')};window.NO_RESULTS=${JSON.stringify(S.noResults)};window.WHY=${JSON.stringify(S.why)};window.TXT=${JSON.stringify({ live: STR('live', 'Live'), review: S.inReview, soon: S.comingSoon, allStatus: STR('allStatus', 'Any status'), allKinds: STR('allKinds', 'Games and apps'), allSubjects: STR('allSubjects', 'Any subject'), allLevels: STR('allLevels', 'Any level'), games: S.games, apps: S.apps, matches: STR('matches', 'matches'), match: STR('match', 'match'), page: STR('page', 'Page'), of: STR('of', 'of'), prev: STR('prev', 'Previous'), next: STR('next', 'Next'), go: STR('go', 'Go'), more: STR('moreMatches', 'Only the best 1000 matches are listed; add a word to narrow it down.'), lv: LV_NAMES })};window.SHARED=${JSON.stringify(S.shared)}</script><script src="${R}site.js?v=__V__" defer></script></body></html>`;
   return html.replace(/__R__/g, R).replace(/__V__/g, V);
 }
 const storeBtns = a => ['ios', 'android'].map(p => {
@@ -89,7 +107,7 @@ const storeBtns = a => ['ios', 'android'].map(p => {
   if (s.status === 'live') return `<a class="store" href="${esc(s.url)}" rel="noopener" target="_blank"><span><small>${pre}</small>${name}</span></a>`;
   return `<span class="store soon" aria-label="${name}: ${s.status === 'review' ? S.inReview : S.comingSoon}"><span><small>${name}</small>${s.status === 'review' ? S.inReview : S.comingSoon}</span></span>`;
 }).join('');
-const sortNew = (x, y) => (y.updatedAt + y.releasedAt).localeCompare(x.updatedAt + x.releasedAt);
+const sortNew = rankCmp;
 const gradFor = a => `--g:linear-gradient(135deg,${a.accent || '#3b2bb8'},#1c5fb0)`;
 function storyCard(s) {
   const first = bySlug[(s.appSlugs || [])[0]];
@@ -102,9 +120,9 @@ const sec = (title, inner, more) => `<div class="sec-head"><h2>${esc(title)}</h2
 // ---- Today ----
 {
   // Daily rotation: today.json "rotation" (slugs) or every app with a hero; index = day number since epoch (UTC at build, local day in the browser).
-  const rotation = ((cat.today.rotation && cat.today.rotation.length ? cat.today.rotation : cat.apps.filter(x => exists(x.hero)).map(x => x.slug)).map(x => bySlug[x]).filter(Boolean));
+  const rotation = ((cat.today.rotation && cat.today.rotation.length ? cat.today.rotation : cat.apps.filter(x => exists(x.hero)).map(x => x.slug)).map(x => bySlug[x]).filter(x => x && shown(x)));
   const dayNo = Math.floor(Date.now() / 864e5);
-  const feat = rotation.length ? rotation[dayNo % rotation.length] : (bySlug[cat.today.featured] || [...cat.apps].sort(sortNew)[0]);
+  const feat = rotation.length ? rotation[dayNo % rotation.length] : (bySlug[cat.today.featured] || ranked[0]);
   const heroCard = (f, first) => {
     const heroImg = exists(f.hero) ? img(f.hero, { cls: 'bg', sizes: '(min-width:1180px) 1180px, 100vw', eager: first }) : '';
     return `<a class="hero-card reveal" style="${gradFor(f)}" href="__R__app/${f.slug}/">${heroImg}<span class="hero-in"><span><span class="kicker">${esc(f.editorial?.headline ? S.today : f.categories[0])}</span><h2>${esc(f.editorial?.headline || f.name)}</h2><p>${esc(f.shortDescription)}</p></span><span class="pill-app">${iconHtml(f, 52, 1)}<span><b>${esc(f.name)}</b><small>${esc(f.subtitle)}</small></span></span></span></a>`;
@@ -117,32 +135,61 @@ const sec = (title, inner, more) => `<div class="sec-head"><h2>${esc(title)}</h2
   const todayIso = new Date().toISOString().slice(0, 10);
   const stories = [...(cat.today.stories || [])].filter(x => x.date <= todayIso).sort((a, b) => b.date.localeCompare(a.date));
   if (stories.length) body += sec(S.today, `<div class="grid">${stories.map(storyCard).join('')}</div>`);
-  for (const c of cat.collections.slice(0, 6)) body += sec(c.title, row(c.appSlugs.map(s => bySlug[s]).filter(Boolean)), `<a href="__R__collection/${c.id}/">${S.allApps}</a>`);
-  body += sec(S.newAndUpdated, appGrid([...cat.apps].sort(sortNew).slice(0, 24)));
-  body += sec(S.categories, `<div class="grid">${cat.categories.map(c => `<a class="cat-card" style="--h:${c.hue || 250}" href="__R__category/${c.id}/"><b>${esc(c.name)}</b><p>${esc(c.blurb || '')}</p></a>`).join('')}</div>`);
+  for (const c of cat.collections.slice(0, 6)) body += sec(c.title, row(c.appSlugs.map(s => bySlug[s]).filter(x => x && shown(x))), `<a href="__R__collection/${c.id}/">${S.allApps}</a>`);
+  body += sec(S.newAndUpdated, appGrid(ranked.filter(shown).slice(0, 24)), `<a href="__R__new/">${S.allApps}</a>`);
+  { const nsoon = cat.apps.filter(x => x._st >= 2).length; if (nsoon) body += `<p class="soonlink"><a class="chip" href="__R__coming-soon/">${STR('comingSoonList', 'Coming soon')}: ${nsoon.toLocaleString('en-US')} ${STR('appsWord', 'apps')} &rsaquo;</a></p>`; }
+  body += sec(S.categories, `<div class="grid">${cat.categories.filter(c => !c.group).map(c => `<a class="cat-card" style="--h:${c.hue || 250}" href="__R__category/${c.id}/"><b>${esc(c.name)}</b><p>${esc(c.blurb || '')}</p></a>`).join('')}</div>`);
   out('index.html', page({ depth: 0, title: S.today, desc: 'Discover games and apps from EqualInformation. Each app page shows how it is priced.', path: '', body, nav: 'today', og: 'og-default.png' }));
 }
-// ---- Games / Apps / categories / collections ----
-function listing(kind, label, pth) {
-  const apps = cat.apps.filter(a => kindOf(a) === kind).sort(sortNew);
-  const cats = cat.categories.filter(c => c.kind === kind);
-  const body = `<h1>${label}</h1><div class="cats">${cats.map(c => `<a class="chip" href="__R__category/${c.id}/">${esc(c.name)}</a>`).join('')}</div>` + sec(S.newAndUpdated, appGrid(apps.slice(0, 48))) + cats.map(c => { const l = apps.filter(a => a.categories.includes(c.id)); return l.length ? sec(c.name, row(l.slice(0, 20)), `<a href="__R__category/${c.id}/">${S.allApps}</a>`) : ''; }).join('');
-  out(pth + 'index.html', page({ depth: 1, title: label, desc: `${label} from EqualInformation.`, path: pth, body, nav: kind === 'game' ? 'games' : 'apps' }));
+// ---- Games / Apps / categories / collections: paginated lists with search ----
+const PAGE = 60;
+const fmt = n => n.toLocaleString('en-US');
+// windowed pager: Prev, 1, ..., cur-2..cur+2, ..., last, Next, "Page x of y", jump box (JS reveals it)
+function pager(cur, total, url) {
+  if (total < 2) return '';
+  const set = new Set([1, total]); for (let k = cur - 2; k <= cur + 2; k++) if (k >= 1 && k <= total) set.add(k);
+  const nums = [...set].sort((x, y) => x - y); let h = ''; let prev = 0;
+  for (const n of nums) { if (prev && n - prev > 1) h += '<span class="gap" aria-hidden="true">&hellip;</span>'; h += n === cur ? `<a class="pg cur" aria-current="page" href="${url(n)}">${n}</a>` : `<a class="pg" href="${url(n)}" aria-label="${STR('page', 'Page')} ${n}">${n}</a>`; prev = n; }
+  return `<nav class="pager" aria-label="Pages" data-tpl="${url('{n}')}" data-total="${total}">${cur > 1 ? `<a class="pg step" rel="prev" href="${url(cur - 1)}">&lsaquo; ${STR('prev', 'Previous')}</a>` : ''}${h}${cur < total ? `<a class="pg step" rel="next" href="${url(cur + 1)}">${STR('next', 'Next')} &rsaquo;</a>` : ''}<span class="pgof">${STR('page', 'Page')} ${cur} ${STR('of', 'of')} ${fmt(total)}</span><form class="jump" hidden><input type="number" min="1" max="${total}" inputmode="numeric" aria-label="${STR('page', 'Page')}" placeholder="#"><button type="submit">${STR('go', 'Go')}</button></form></nav>`;
 }
-listing('game', S.games, 'games/'); listing('app', S.apps, 'apps/');
-const PAGE = 120;
-function paged(base, title, desc, sub, list, nav) {
+// search + filters on a list; scope limits the search to this list (kind / category / slugs)
+function lsearch(scope, { subject = false, kinds = false } = {}) {
+  const sc = esc(JSON.stringify(scope));
+  return `<form class="searchbox lsearch" role="search" data-scope="${sc}"><input type="search" autocomplete="off" placeholder="${esc(S.searchPlaceholder)}" aria-label="${esc(S.searchPlaceholder)}"><select data-f="st" aria-label="Status"><option value="">${STR('allStatus', 'Any status')}</option><option value="0">${STR('live', 'Live')}</option><option value="1">${S.inReview}</option><option value="2">${S.comingSoon}</option></select><select data-f="lv" aria-label="Level"><option value="">${STR('allLevels', 'Any level')}</option>${Object.entries(LV_NAMES).map(([k, v]) => `<option value="${k}">${v}</option>`).join('')}</select></form>`;
+}
+// list page set. base: 'apps/all/'; first page lives at base, then base+'page/N/'
+function listPages({ base, title, desc, sub = '', list, nav, scope, lead = '', chips = '', h1 }) {
   const pages = Math.max(1, Math.ceil(list.length / PAGE));
+  const u = n => `__R__${n === 1 ? base : `${base}page/${n}/`}`;
   for (let i = 0; i < pages; i++) {
-    const p = i ? `${base}page/${i + 1}/` : base, depth = p.split('/').filter(Boolean).length, R = '../'.repeat(depth);
-    const pager = pages > 1 ? `<nav class="cats" aria-label="Pages">${Array.from({ length: pages }, (_, k) => `<a class="chip" href="${R}${k ? `${base}page/${k + 1}/` : base}"${k === i ? ' aria-current="page"' : ''}>${k + 1}</a>`).join('')}</nav>` : '';
-    out(p + 'index.html', page({ depth, title, desc, path: p, nav, body: `<h1>${esc(title)}</h1><p class="lede">${esc(sub)}</p>${appGrid(list.slice(i * PAGE, (i + 1) * PAGE))}${pager}` }));
+    const n = i + 1, p = n === 1 ? base : `${base}page/${n}/`, depth = p.split('/').filter(Boolean).length;
+    const head = `${n > 1 ? `<link rel="prev" href="${u(n - 1)}">` : ''}${n < pages ? `<link rel="next" href="${u(n + 1)}">` : ''}`;
+    const body = `<h1>${esc(h1 || title)}</h1>${sub ? `<p class="lede">${esc(sub)}</p>` : ''}${n === 1 ? lead : ''}${chips}${lsearch(scope)}<p class="count" aria-live="polite">${fmt(list.length)} ${list.length === 1 ? STR('appWord', 'app') : STR('appsWord', 'apps')}</p><div id="lbase">${appGrid(list.slice(i * PAGE, (i + 1) * PAGE))}${pager(n, pages, u)}</div><div id="lsres" hidden><div class="results"></div><div class="pgslot"></div></div>`;
+    out(p + 'index.html', page({ depth, title: n > 1 ? `${title}: ${STR('page', 'Page')} ${n}` : title, desc, path: p, nav, body, head }));
   }
 }
-for (const c of cat.categories) paged(`category/${c.id}/`, c.name, `${c.name} apps and games from EqualInformation.`, c.blurb || '', cat.apps.filter(a => a.categories.includes(c.id)).sort(sortNew), c.kind === 'game' ? 'games' : 'apps');
-for (const c of cat.collections) paged(`collection/${c.id}/`, c.title, c.subtitle || c.title, c.subtitle || '', c.appSlugs.map(s => bySlug[s]).filter(Boolean), '');
+const catChips = list => `<div class="cats">${list.map(c => `<a class="chip" href="__R__category/${c.id}/">${esc(c.name)}</a>`).join('')}</div>`;
+const softLinks = (...l) => `<div class="cats">${l.map(([h, t]) => `<a class="chip alt" href="__R__${h}">${t}</a>`).join('')}</div>`;
+function listing(kind, label, pth) {
+  const all = kindList(kind), shownList = all.filter(shown), nsoon = all.length - shownList.length;
+  const cats = cat.categories.filter(c => c.kind === kind), subj = cats.filter(c => c.group === 'subject'), main = cats.filter(c => !c.group);
+  const rows = cats.map(c => ({ c, l: (byCat.get(c.id) || []).filter(a => kindOf(a) === kind && shown(a)) })).filter(x => x.l.length).sort((x, y) => y.l.length - x.l.length).slice(0, 10);
+  const body = `<h1>${label}</h1><p class="lede">${fmt(all.length)} ${kind === 'game' ? S.games.toLowerCase() : S.apps.toLowerCase()} &middot; ${fmt(shownList.length)} ${STR('available', 'available or in review')}${nsoon ? ` &middot; ${fmt(nsoon)} ${S.comingSoon.toLowerCase()}` : ''}</p>${lsearch({ kind })}<div id="lbase">${softLinks([`${pth}all/`, `${STR('browseAll', 'Browse all')} (${fmt(all.length)})`], ['coming-soon/' + (kind === 'game' ? 'games/' : 'apps/'), `${S.comingSoon} (${fmt(nsoon)})`])}${main.length ? catChips(main) : ''}${subj.length ? `<div class="sec-head"><h2>${STR('subjects', 'Subjects')}</h2></div>${catChips(subj)}` : ''}` + sec(S.newAndUpdated, appGrid(shownList.slice(0, 24))) + rows.map(({ c, l }) => sec(c.name, row(l.slice(0, 14)), `<a href="__R__category/${c.id}/">${S.allApps}</a>`)).join('') + `</div><div id="lsres" hidden><div class="results"></div><div class="pgslot"></div></div>`;
+  out(pth + 'index.html', page({ depth: 1, title: label, desc: `${label} from EqualInformation.`, path: pth, body, nav: kind === 'game' ? 'games' : 'apps' }));
+  listPages({ base: pth + 'all/', title: `${STR('all', 'All')} ${label.toLowerCase()}`, desc: `Every ${label.toLowerCase()} entry from EqualInformation, live first.`, list: all, nav: kind === 'game' ? 'games' : 'apps', scope: { kind }, chips: kind === 'app' && main.length ? catChips(main.concat(subj)) : catChips(cats) });
+}
+listing('game', S.games, 'games/'); listing('app', S.apps, 'apps/');
+for (const c of cat.categories) listPages({ base: `category/${c.id}/`, title: c.name, desc: `${c.name} apps and games from EqualInformation.`, sub: c.blurb || '', list: byCat.get(c.id) || [], nav: c.kind === 'game' ? 'games' : 'apps', scope: { cat: c.id } });
+for (const c of cat.collections) { const l = c.appSlugs.map(s => bySlug[s]).filter(x => x && shown(x)); listPages({ base: `collection/${c.id}/`, title: c.title, desc: c.subtitle || c.title, sub: c.subtitle || '', list: l, nav: '', scope: { slugs: l.map(x => x.slug) } }); }
+listPages({ base: 'new/', title: S.newAndUpdated, desc: 'New and updated apps and games from EqualInformation.', list: ranked.filter(shown), nav: 'today', scope: { max: 1 } });
+{ const soon = ranked.filter(a => a._st >= 2);
+  const sc = softLinks(['coming-soon/', STR('all', 'All')], ['coming-soon/games/', S.games], ['coming-soon/apps/', S.apps]);
+  listPages({ base: 'coming-soon/', title: STR('comingSoonList', 'Coming soon'), desc: 'Apps and games on the way from EqualInformation.', sub: STR('soonSub', 'Not on the stores yet. Each page tells you what the app is for.'), list: soon, nav: '', scope: { max: 2, min: 2 }, chips: sc });
+  listPages({ base: 'coming-soon/games/', title: `${STR('comingSoonList', 'Coming soon')}: ${S.games}`, desc: 'Games on the way from EqualInformation.', list: soon.filter(a => kindOf(a) === 'game'), nav: 'games', scope: { kind: 'game', min: 2 }, chips: sc });
+  listPages({ base: 'coming-soon/apps/', title: `${STR('comingSoonList', 'Coming soon')}: ${S.apps}`, desc: 'Apps on the way from EqualInformation.', list: soon.filter(a => kindOf(a) === 'app'), nav: 'apps', scope: { kind: 'app', min: 2 }, chips: sc }); }
 // ---- per-app Open Graph images (1200x630 jpg), built from hero + icon + name; cached in .cache/ ----
-const OGS = await ogImages(cat.apps.map(a => ({ key: a.slug, name: a.name, subtitle: a.subtitle, accent: a.accent, heroAbs: exists(a.hero) ? path.join(ROOT, a.hero) : '', iconAbs: exists(a.icon) ? path.join(ROOT, a.icon) : '', siteName: cat.config.siteName })));
+const shownTop = ranked.filter(shown).slice(0, 40);
+const OGS = await ogImages(cat.apps.filter(a => !isPh(a)).map(a => ({ key: a.slug, name: a.name, subtitle: a.subtitle, accent: a.accent, heroAbs: exists(a.hero) ? path.join(ROOT, a.hero) : '', iconAbs: exists(a.icon) ? path.join(ROOT, a.icon) : '', siteName: cat.config.siteName })));
 function appOg(a) { const jpg = OGS.get(a.slug); if (!jpg) return undefined; const rel = `og/${a.slug}.jpg`; out(rel, jpg); return rel; }
 // ---- app pages ----
 for (const a of cat.apps) {
@@ -151,15 +198,21 @@ for (const a of cat.apps) {
   const shotsHtml = ['phone', 'tablet'].map(dv => { const l = shots.filter(s => s.device === dv); return l.length ? `<div class="shots ${dv}" tabindex="0" role="region" aria-label="${S.screenshots} (${dv})">${l.map(s => `<figure>${img(s.src, { alt: s.caption || a.name, widths: [320, 640, 960], sizes: dv === 'tablet' ? '(min-width:700px) 420px, 70vw' : '(min-width:700px) 260px, 60vw' })}${s.caption ? `<figcaption>${esc(s.caption)}</figcaption>` : ''}</figure>`).join('')}</div>` : ''; }).join('');
   const hero = exists(a.hero) ? img(a.hero, { cls: 'hero-img', alt: a.name, sizes: '(min-width:1180px) 1180px, 100vw', eager: false }) : '';
   const rel = (a.related || []).map(s => bySlug[s]).filter(Boolean);
-  // You might also like: curated "related" first, then best tag/category overlap. More from EqualInformation: newest others.
-  const overlap = x => (x.tags || []).filter(t => (a.tags || []).includes(t)).length + x.categories.filter(c => a.categories.includes(c)).length * 2;
-  const like = [...rel, ...cat.apps.filter(x => x.slug !== a.slug && !rel.includes(x)).sort((x, y) => overlap(y) - overlap(x) || sortNew(x, y))].slice(0, 6);
-  const more = cat.apps.filter(x => x.slug !== a.slug && !like.includes(x)).sort(sortNew).slice(0, 8);
-  const soon = a.ios.status !== 'live' && a.android.status !== 'live';
+  // You might also like: curated first, then best category/tag overlap among the top-ranked members of each list (live apps rank first; no O(n^2)).
+  const sc = new Map(); const bump = (list, w, cap) => { for (let k = 0; k < Math.min(cap, list.length); k++) { const x = list[k]; if (x !== a) sc.set(x, (sc.get(x) || 0) + w); } };
+  for (const c of a.categories) bump(byCat.get(c) || [], 2, 80); for (const t of a.tags || []) bump(byTag.get(t) || [], 1, 40);
+  const cand = [...sc.entries()].filter(([x]) => !rel.includes(x)).sort((x, y) => y[1] - x[1] || x[0]._i - y[0]._i).map(e => e[0]);
+  let like;
+  if (isPh(a)) { // placeholders: a few live apps plus their neighbours in the same list, so related links spread across the catalogue
+    const own = byCat.get(a.categories[0]) || [], at = own.indexOf(a), nb = []; for (let k = 1; nb.length < 4 && k < 40; k++) for (const j of [at + k, at - k]) if (own[j] && own[j] !== a && !nb.includes(own[j]) && nb.length < 4) nb.push(own[j]);
+    like = [...rel, ...cand.filter(shown).slice(0, 4), ...nb].filter((x, k, arr) => arr.indexOf(x) === k).slice(0, 8);
+  } else like = [...rel, ...cand].slice(0, 6);
+  const more = isPh(a) ? [] : shownTop.filter(x => x !== a && !like.includes(x)).slice(0, 8);
+  
   const notify = a.ios.status !== 'live' || a.android.status !== 'live' ? `<a class="notify" href="mailto:${esc(cat.config.notifyEmail || 'support@equalinformation.com')}?subject=${encodeURIComponent('Notify me: ' + a.name)}&body=${encodeURIComponent('Please email me when ' + a.name + ' is available on ' + (a.ios.status !== 'live' && a.android.status !== 'live' ? 'iOS and Android' : a.ios.status !== 'live' ? 'iOS' : 'Android') + '.')}">${S.notify}</a>` : '';
   const share = `<button type="button" class="share" data-title="${esc(a.name)}" data-text="${esc(a.subtitle)}" data-url="${SITE}app/${a.slug}/">${S.share}</button>`;
-  const info = [[S.seller, a.developer], [S.price, a.price], [S.category, c0 ? c0.name : ''], [S.age, a.ageRating], [S.released, a.releasedAt], [S.updated, a.updatedAt], a.version ? [S.version, a.version] : null].filter(Boolean).map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('');
-  const body = `<section class="app-head reveal" style="--a:${esc(a.accent || '#5b4be8')}">${iconHtml(a, 128, 1)}<div><h1>${esc(a.name)}</h1><p class="sub">${esc(a.subtitle)}</p><div class="btns">${storeBtns(a)}</div><div class="btns sec2">${notify}${share}</div></div></section>${hero}
+  const info = [[S.seller, a.developer], [S.price, a.price], [S.category, a.categories.map(x => (catById[x] || {}).name).filter(Boolean).join(', ')], [S.age, a.ageRating], [S.released, a.releasedAt], [S.updated, a.updatedAt], a.version ? [S.version, a.version] : null].filter(Boolean).map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('');
+  const body = `<section class="app-head reveal" style="--a:${esc(a.accent || '#5b4be8')}">${iconHtml(a, 128, 1)}<div><h1>${esc(a.name)}</h1><p class="sub">${esc(a.subtitle)}</p>${(a.knownAs || []).length ? `<p class="akaline">${kindOf(a) === 'game' ? STR('classicGame', 'Classic game') : STR('alsoKnownAs', 'Also known as')}: ${(a.knownAs).map(esc).join(', ')}</p>` : ''}${isPh(a) ? `<p class="soonnote">${STR('soonNote', 'Coming soon. Not on the stores yet.')}</p>` : ''}<div class="btns">${storeBtns(a)}</div><div class="btns sec2">${notify}${share}</div></div></section>${hero}
   ${shotsHtml ? `<h2>${S.screenshots}</h2>${shotsHtml}` : ''}
   <div class="two"><div class="prose"><h2>${S.description}</h2>${md(a.longDescription)}<p class="callout">${esc(a.monetization)}.${/with ads/i.test(a.monetization) && !/one-time/i.test(a.monetization) ? ' ' + S.adNote : ''}</p>${a.editorial?.story ? `<h2>${esc(a.editorial.headline || '')}</h2>${md(a.editorial.story)}` : ''}${a.whatsNew ? `<h2>${S.whatsNew}</h2>${md(a.whatsNew)}` : ''}</div>
   <aside><h2>${S.info}</h2><dl class="info">${info}</dl><p>${a.privacyUrl ? `<a href="${esc(a.privacyUrl)}" rel="noopener">${S.privacy}</a>` : ''}${a.supportUrl ? ` &middot; <a href="${esc(a.supportUrl)}" rel="noopener">${S.support}</a>` : ''}</p>${(a.tags || []).length ? `<div class="cats">${a.tags.map(t => `<a class="chip" href="__R__search/?q=${encodeURIComponent(t)}">${esc(t)}</a>`).join('')}</div>` : ''}</aside></div>
@@ -167,25 +220,29 @@ for (const a of cat.apps) {
   const ld = { '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: a.name, description: a.shortDescription, applicationCategory: c0 && c0.kind === 'game' ? 'GameApplication' : 'UtilitiesApplication', operatingSystem: [a.ios.status === 'live' ? 'iOS' : null, a.android.status === 'live' ? 'Android' : null].filter(Boolean).join(', ') || 'iOS, Android', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, author: { '@type': 'Organization', name: a.developer, url: cat.config.developerUrl }, datePublished: a.releasedAt, dateModified: a.updatedAt, image: a.icon ? SITE + a.icon : undefined, contentRating: a.ageRating, url: SITE + `app/${a.slug}/` };
   out(`app/${a.slug}/index.html`, page({ depth: 2, title: `${a.name}: ${a.subtitle}`, desc: a.shortDescription, path: `app/${a.slug}/`, body, nav: kindOf(a) === 'game' ? 'games' : 'apps', json: ld, og: appOg(a) }));
 }
-// ---- search (sharded index) ----
+// ---- search (sharded index, best-ranked apps first so the first shard already answers most searches) ----
 {
   const SHARD = 500;
-  const recs = cat.apps.map(a => ({ s: a.slug, n: a.name, t: a.subtitle, k: kindOf(a), c: a.categories.map(x => (catById[x] || {}).name || x), g: a.tags || [], d: a.shortDescription, i: iconUrl(a), a: a.accent || '' }));
+  const recs = ranked.map(a => { const r = { s: a.slug, n: a.name, t: a.subtitle, k: kindOf(a), c: a.categories.map(x => (catById[x] || {}).name || x), ci: a.categories, g: a.tags || [], d: a.shortDescription.length > 110 ? a.shortDescription.slice(0, 107) + '...' : a.shortDescription, i: iconUrl(a), a: a.accent || '', st: a._st === 3 ? 2 : a._st }; if (!r.i) r.m = mono(a); if (a.knownAs?.length) r.ka = a.knownAs; if (a.aliases?.length) r.al = a.aliases; const lv = levelOf(a); if (lv) r.lv = lv; if (isPh(a)) r.p = 1; return r; });
   const n = Math.max(1, Math.ceil(recs.length / SHARD));
   for (let i = 0; i < n; i++) out(`search-index-${i}.json`, JSON.stringify(recs.slice(i * SHARD, (i + 1) * SHARD)));
   out('search-index.json', JSON.stringify({ shards: n, count: recs.length, synonyms: cat.synonyms }));
-  const sugg = ['a calm puzzle for the plane', 'games like ' + (cat.apps[0]?.name || 'puzzle'), 'play offline', 'brain training', 'for kids'];
-  const body = `<h1>${S.search}</h1><p class="lede">Type to search instantly, or press Ask to describe what you want in your own words.</p><form id="sform" class="searchbox" role="search"><input id="q" type="search" autocomplete="off" placeholder="${esc(S.askPlaceholder)}" aria-label="${S.searchPlaceholder}"><button type="submit">${S.ask}</button></form><div class="sugg">${sugg.map(s => `<button type="button">${esc(s)}</button>`).join('')}</div><div id="answer" class="answer" hidden aria-live="polite"></div><div id="results" class="results" aria-live="polite"></div><noscript><p>Search needs JavaScript. Browse <a href="__R__apps/">Apps</a> or <a href="__R__games/">Games</a>.</p></noscript>`;
+  const sugg = ['calculus', 'chess', 'a calm puzzle for the plane', 'thermodynamics', 'for kids'];
+  const subjOpts = cat.categories.map(c => `<option value="${c.id}">${esc(c.name)}</option>`).join('');
+  const body = `<h1>${S.search}</h1><p class="lede">Type to search instantly, or press Ask to describe what you want in your own words. Standard names and field keywords work: try "chess", "calculus" or "thermodynamics".</p><form id="sform" class="searchbox lsearch" role="search" data-scope="{}"><input id="q" type="search" autocomplete="off" placeholder="${esc(S.askPlaceholder)}" aria-label="${S.searchPlaceholder}"><button type="submit">${S.ask}</button><div class="filters"><select data-f="k" aria-label="Kind"><option value="">${STR('allKinds', 'Games and apps')}</option><option value="game">${S.games}</option><option value="app">${S.apps}</option></select><select data-f="st" aria-label="Status"><option value="">${STR('allStatus', 'Any status')}</option><option value="0">${STR('live', 'Live')}</option><option value="1">${S.inReview}</option><option value="2">${S.comingSoon}</option></select><select data-f="ci" aria-label="Subject"><option value="">${STR('allSubjects', 'Any subject')}</option>${subjOpts}</select><select data-f="lv" aria-label="Level"><option value="">${STR('allLevels', 'Any level')}</option>${Object.entries(LV_NAMES).map(([k, v]) => `<option value="${k}">${v}</option>`).join('')}</select></div></form><div class="sugg">${sugg.map(s => `<button type="button">${esc(s)}</button>`).join('')}</div><div id="answer" class="answer" hidden aria-live="polite"></div><p class="count" id="scount" aria-live="polite"></p><div id="results" class="results" aria-live="polite"></div><div class="pgslot" id="spg"></div><noscript><p>Search needs JavaScript. Browse <a href="__R__apps/">Apps</a> or <a href="__R__games/">Games</a>.</p></noscript>`;
   out('search/index.html', page({ depth: 1, title: S.search, desc: 'Search and ask the EqualInformation App Store.', path: 'search/', body, nav: 'search' }));
 }
 // ---- static pages ----
-out('developer/index.html', page({ depth: 1, title: S.developer, desc: 'Apps by EqualInformation.', path: 'developer/', body: `<h1>EqualInformation</h1><p class="lede">We make useful, friendly apps and games. Everything here is ours.</p>${sec(S.allApps, appGrid([...cat.apps].sort(sortNew)))}<p><a href="https://equalinformation.com/" rel="noopener">equalinformation.com</a></p>` }));
+listPages({ base: 'developer/', title: S.developer, h1: 'EqualInformation', desc: 'Apps by EqualInformation.', sub: 'We make useful, friendly apps and games. Everything here is ours.', list: ranked, nav: '', scope: {} });
 out('about/index.html', page({ depth: 1, title: S.about, desc: 'About the EqualInformation App Store.', path: 'about/', nav: '', body: `<h1>${S.about}</h1><div class="prose"><p>This is the EqualInformation App Store: a home for the apps and games we build ourselves. Each app page shows how it is priced.</p><p>Store buttons appear only when an app is live on the App Store or Google Play. Until then you will see "Coming soon", never a dead link.</p><p>Search understands plain language: try "a calm puzzle for the plane" or "games like Sample Pebbles".</p></div>` }));
 out('404.html', page({ depth: 0, title: 'Not found', desc: 'Page not found.', path: '404.html', noindex: true, body: `<h1>Page not found</h1><p class="lede">That page moved or never existed. <a href="__R__">Back to Today</a> or <a href="__R__search/">search</a>.</p>` }).replace('href="./style.css', 'href="/app-store/style.css').replace('src="./site.js', 'src="/app-store/site.js'));
 out('offline.html', page({ depth: 0, title: 'Offline', desc: S.offline, path: 'offline.html', noindex: true, body: `<h1>${S.offline}</h1>` }));
 // ---- seo / pwa ----
-const urls = [...emitted].filter(f => f.endsWith('index.html')).map(f => f.replace(/index\.html$/, ''));
-out('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.filter(u => !/page\/\d+\/$/.test(u) || true).map(u => `<url><loc>${SITE}${u}</loc></url>`).join('')}</urlset>`);
+const urls = [...emitted].filter(f => f.endsWith('index.html') && !/^(offline|404)/.test(f)).map(f => f.replace(/index\.html$/, ''));
+const SM = 40000, smN = Math.ceil(urls.length / SM);
+const smXml = l => `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${l.map(u => `<url><loc>${SITE}${u}</loc></url>`).join('')}</urlset>`;
+if (smN <= 1) out('sitemap.xml', smXml(urls));
+else { for (let i = 0; i < smN; i++) out(`sitemap-${i + 1}.xml`, smXml(urls.slice(i * SM, (i + 1) * SM))); out('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?><sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${Array.from({ length: smN }, (_, i) => `<sitemap><loc>${SITE}sitemap-${i + 1}.xml</loc></sitemap>`).join('')}</sitemapindex>`); }
 out('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE}sitemap.xml\n`);
 out('manifest.webmanifest', JSON.stringify({ name: cat.config.siteName, short_name: cat.config.shortName, start_url: './', scope: './', display: 'standalone', background_color: '#090b1c', theme_color: '#1a1148', icons: [{ src: 'icon-192.png', sizes: '192x192', type: 'image/png' }, { src: 'icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any maskable' }] }));
 out('icon-192.png', png(192, 192, grad)); out('icon-512.png', png(512, 512, grad)); out('og-default.png', png(1200, 630, grad));
@@ -194,7 +251,7 @@ for (const f of ['style.css', 'site.js']) out(f, fs.readFileSync(path.join(ROOT,
 function copyDir(src, rel) { if (!fs.existsSync(src)) return; for (const e of fs.readdirSync(src, { withFileTypes: true })) { const s = path.join(src, e.name), r = rel + '/' + e.name; if (e.isDirectory()) copyDir(s, r); else if (!e.name.startsWith('.') && !(HAVE_CWEBP && /\.webp$/i.test(e.name))) out(r, fs.readFileSync(s)); } }
 copyDir(path.join(ROOT, 'assets'), 'assets');
 // version + service worker
-const htmlSig = crypto.createHash('sha1'); for (const f of [...emitted].sort()) { if (f.endsWith('.html') || f.endsWith('.css') || f.endsWith('.js') || f.endsWith('.json')) htmlSig.update(f + fs.readFileSync(path.join(DIST, f)).length); }
+const htmlSig = crypto.createHash('sha1'); for (const f of [...emitted].sort()) { if (f.endsWith('.html') || f.endsWith('.css') || f.endsWith('.js') || f.endsWith('.json')) htmlSig.update(f + sizes.get(f)); }
 const swSrc = `const V='ei-${V}-${htmlSig.digest('hex').slice(0, 8)}';
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(['./','offline.html','style.css','site.js'])).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});

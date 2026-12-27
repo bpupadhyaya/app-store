@@ -35,7 +35,14 @@
   "family",
   "toddler",
   "kid-friendly",
-  "young"
+  "young",
+  "k-12",
+  "grade",
+  "school",
+  "elementary",
+  "primary",
+  "nursery",
+  "kindergarten"
  ],
  "quick": [
   "short",
@@ -97,5 +104,303 @@
   "plan",
   "strategy",
   "think-ahead"
+ ],
+ "calculus": [
+  "derivatives",
+  "derivative",
+  "integrals",
+  "integral",
+  "differentiation",
+  "integration",
+  "limits",
+  "differential-equations"
+ ],
+ "algebra": [
+  "linear-algebra",
+  "equations",
+  "polynomials",
+  "matrices",
+  "vectors",
+  "abstract-algebra"
+ ],
+ "statistics": [
+  "probability",
+  "stats",
+  "inference",
+  "regression",
+  "distributions",
+  "hypothesis-testing",
+  "data-analysis"
+ ],
+ "geometry": [
+  "trigonometry",
+  "trig",
+  "topology",
+  "shapes",
+  "angles"
+ ],
+ "mathematics": [
+  "maths",
+  "math",
+  "mathematical",
+  "numeracy"
+ ],
+ "thermodynamics": [
+  "heat",
+  "entropy",
+  "heat-transfer",
+  "thermal",
+  "energy",
+  "statistical-mechanics"
+ ],
+ "mechanics": [
+  "dynamics",
+  "statics",
+  "kinematics",
+  "newtonian",
+  "forces",
+  "motion"
+ ],
+ "electromagnetism": [
+  "electricity",
+  "magnetism",
+  "em",
+  "maxwell",
+  "fields",
+  "electrostatics"
+ ],
+ "quantum": [
+  "quantum-mechanics",
+  "wave-function",
+  "schrodinger",
+  "qm"
+ ],
+ "relativity": [
+  "spacetime",
+  "gravity",
+  "cosmology"
+ ],
+ "circuits": [
+  "electronics",
+  "analog",
+  "digital",
+  "signals",
+  "semiconductors",
+  "mosfet",
+  "op-amp"
+ ],
+ "programming": [
+  "coding",
+  "code",
+  "software",
+  "python",
+  "java",
+  "javascript",
+  "algorithms",
+  "data-structures"
+ ],
+ "ai": [
+  "artificial-intelligence",
+  "machine-learning",
+  "ml",
+  "neural-networks",
+  "deep-learning",
+  "data-science"
+ ],
+ "chemistry": [
+  "organic",
+  "inorganic",
+  "physical-chemistry",
+  "reactions",
+  "stoichiometry",
+  "molecules"
+ ],
+ "biology": [
+  "genetics",
+  "evolution",
+  "cell",
+  "ecology",
+  "physiology",
+  "biochemistry",
+  "molecular"
+ ],
+ "economics": [
+  "macroeconomics",
+  "microeconomics",
+  "macro",
+  "micro",
+  "markets",
+  "trade",
+  "econometrics"
+ ],
+ "finance": [
+  "accounting",
+  "investing",
+  "corporate-finance",
+  "valuation",
+  "banking",
+  "risk"
+ ],
+ "business": [
+  "management",
+  "marketing",
+  "strategy",
+  "operations",
+  "entrepreneurship",
+  "leadership"
+ ],
+ "psychology": [
+  "cognition",
+  "behavior",
+  "behaviour",
+  "neuroscience",
+  "perception",
+  "development"
+ ],
+ "medicine": [
+  "medical",
+  "anatomy",
+  "clinical",
+  "pharmacology",
+  "nursing",
+  "health",
+  "usmle"
+ ],
+ "law": [
+  "legal",
+  "contracts",
+  "torts",
+  "constitutional",
+  "policy",
+  "regulation"
+ ],
+ "history": [
+  "humanities",
+  "philosophy",
+  "literature",
+  "civilization",
+  "culture"
+ ],
+ "language": [
+  "linguistics",
+  "grammar",
+  "writing",
+  "english",
+  "vocabulary",
+  "phonics"
+ ],
+ "engineering": [
+  "design",
+  "fe-exam",
+  "pe-exam",
+  "professional-engineer",
+  "fundamentals"
+ ],
+ "astronomy": [
+  "space",
+  "astrophysics",
+  "planets",
+  "stars",
+  "orbits",
+  "telescope"
+ ],
+ "earth": [
+  "geology",
+  "climate",
+  "environment",
+  "oceans",
+  "weather",
+  "geoscience"
+ ],
+ "exam": [
+  "test-prep",
+  "gcse",
+  "a-level",
+  "ib",
+  "ap",
+  "sat",
+  "gre",
+  "mcat",
+  "lsat",
+  "practice-tests"
+ ],
+ "undergraduate": [
+  "college",
+  "university",
+  "bachelor",
+  "degree"
+ ],
+ "graduate": [
+  "masters",
+  "postgraduate",
+  "phd",
+  "doctoral"
+ ],
+ "chess": [
+  "chess-game",
+  "xiangqi",
+  "shogi",
+  "draughts"
+ ],
+ "checkers": [
+  "draughts",
+  "dame"
+ ],
+ "soccer": [
+  "football",
+  "free-kick"
+ ],
+ "football": [
+  "soccer",
+  "gridiron"
+ ],
+ "cards": [
+  "card-games",
+  "solitaire",
+  "patience",
+  "hearts",
+  "scopa"
+ ],
+ "dice": [
+  "ludo",
+  "pachisi",
+  "backgammon",
+  "snakes-and-ladders"
+ ],
+ "billiards": [
+  "pool",
+  "snooker",
+  "cue-sports",
+  "8-ball",
+  "9-ball"
+ ],
+ "sudoku": [
+  "number-puzzle",
+  "logic-puzzle",
+  "nonogram",
+  "picross"
+ ],
+ "crossword": [
+  "word-puzzle",
+  "word-game",
+  "word-ladder",
+  "wordsearch"
+ ],
+ "mahjong": [
+  "mah-jong",
+  "tile-game",
+  "rummy",
+  "okey"
+ ],
+ "darts": [
+  "bullseye",
+  "501"
+ ],
+ "tennis": [
+  "ping-pong",
+  "table-tennis",
+  "badminton",
+  "pickleball",
+  "racquet"
  ]
 }
