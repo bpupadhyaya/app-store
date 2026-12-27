@@ -1,29 +1,30 @@
 {
   "slug": "coding-theory-prism",
   "name": "Coding Theory: Prism",
-  "subtitle": "Theory of parallel computation",
+  "subtitle": "Detecting and fixing errors",
   "categories": [
     "computer-science",
+    "mathematics",
     "education"
   ],
   "level": "graduate",
-  "shortDescription": "Parallel Systems Theory: PRAM models, scheduling and lock-free methods, with adaptive quizzes and full explanations, graduate level.",
-  "longDescription": "If you want to really understand PRAM models, Coding Theory lets you practise it rather than just read about it. Along the way you meet communication and lower bounds.\n\nChoose your path through Coding Theory. Classical lays the topics out in syllabus order, from PRAM models to communication; Real-World presents them as situations you might meet in practice, such as a decision involving scheduling.\n\nFrequent checks in Coding Theory keep you honest. If you need another pass at PRAM models, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "shortDescription": "Study error-correcting codes: linear and cyclic codes, Hamming distance and decoding, with graduate-level adaptive quizzes and full explanations.",
+  "longDescription": "Every phone call, disk and space probe relies on codes that detect and repair errors. You learn how codewords are designed, why the distance between them decides how many errors can be fixed, and how to decode efficiently.\n\nThe Classical view builds the theory in order: block codes and Hamming distance, linear codes and parity checks, cyclic and BCH codes, then bounds on what is possible. The Real-World view sets practical problems. As a storage engineer you choose a code that survives a given error rate with the least overhead.\n\nShort adaptive quizzes notice where you are unsure, perhaps on syndrome decoding, and give more practice there. Every answer is explained step by step. Pitched at graduate level.",
   "tags": [
-    "parallel computing",
-    "pram",
-    "scheduling",
-    "lock-free",
-    "algorithms",
-    "parallel systems theory",
-    "graduate",
-    "adaptive learning",
-    "quiz"
+    "coding theory",
+    "error-correcting codes",
+    "hamming distance",
+    "linear codes",
+    "cyclic codes",
+    "syndrome decoding",
+    "information theory",
+    "graduate"
   ],
   "aliases": [
-    "Theory of Parallel Systems",
-    "Parallel Algorithms Theory",
-    "Parallel Computation Theory"
+    "error correction",
+    "error detecting codes",
+    "algebraic coding",
+    "channel coding"
   ],
   "price": "Free",
   "monetization": "Free core with an optional monthly Plus subscription",

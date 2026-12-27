@@ -1,0 +1,49 @@
+{
+  "slug": "newton-principia-prism",
+  "name": "Newton Principia: Prism",
+  "subtitle": "Motion, force and gravitation",
+  "categories": [
+    "physics",
+    "history-humanities",
+    "education"
+  ],
+  "subject": "Law and Permission",
+  "shortDescription": "Follow the reasoning of Newtonian natural philosophy: laws of motion, central forces and gravitation, with adaptive quizzes and full explanations.",
+  "longDescription": "Newton Principia traces how a few laws of motion and a law of gravitation were turned into a single account of falling bodies, planets and tides. You work through the laws of motion, motion under central forces, orbits and Kepler's area law, and the universal pull between masses.\n\nThe Classical view takes the ideas in a clear course order, from definitions of mass, force and momentum to orbits and the shape of the Earth. The Real-World view poses practical problems instead: as a mission planner you decide what speed keeps a satellite in a stable circular orbit, or why a comet speeds up near the Sun.\n\nShort adaptive quizzes notice where you are unsure, for example on central forces or orbital shapes, and send you to more practice there before moving on. Every answer comes with a full explanation, step by step where it helps. Pitched at undergraduate level.",
+  "tags": [
+    "newtonian mechanics",
+    "laws of motion",
+    "gravitation",
+    "central forces",
+    "orbits",
+    "kepler's laws",
+    "natural philosophy",
+    "history of physics",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Newton's laws",
+    "principles of natural philosophy",
+    "universal gravitation",
+    "history of mechanics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vaveror.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d628b4",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vaveror.app",
+    "appleId": "6852543051"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vaveror.app"
+  },
+  "developer": "EqualInformation",
+  "level": "undergraduate"
+}
