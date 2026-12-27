@@ -1,0 +1,46 @@
+{
+  "slug": "art-of-counting-prism",
+  "name": "Art of Counting: Prism",
+  "subtitle": "Counting ever more cleverly",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "Move beyond the basics of counting with bijective proofs, partition theory, formal power series and creative recurrences.",
+  "longDescription": "Move beyond the basics of counting with bijective proofs, partition theory, formal power series and creative recurrences. Written for learners at both levels, the path through q-analogues in Art of Counting starts gently and goes as far as you want to take it.\n\nYou will practise bijective proofs early, and return to partitions, formal series and q-analogues as your skills grow.\n\nTwo ways to study enumerative combinatorics: a Classical sequence that mirrors how the subject is usually taught, and a Real-World sequence built around applied problems. Quizzes adapt to your answers, and detailed explanations show the reasoning behind partitions and the rest.",
+  "tags": [
+    "enumerative combinatorics",
+    "bijections",
+    "partitions",
+    "generating functions",
+    "counting",
+    "q-analogs",
+    "combinatorics",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Advanced Counting",
+    "Counting Techniques",
+    "Combinatorial Counting"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pizuper.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce6930",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pizuper.app",
+    "appleId": "6852385099"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pizuper.app"
+  },
+  "developer": "EqualInformation"
+}

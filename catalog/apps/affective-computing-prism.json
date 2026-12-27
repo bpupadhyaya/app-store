@@ -1,0 +1,45 @@
+{
+  "slug": "affective-computing-prism",
+  "name": "Affective Computing: Prism",
+  "subtitle": "Machines and emotion",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how computers sense and respond to human emotion, with graduate-level adaptive quizzes on signals, models and ethics.",
+  "longDescription": "Affective Computing uses sensing and modeling to recognize and express emotion. You study physiological signals, facial expression analysis and ethical limits.\n\nWork through sensing, models and ethics the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. You act as a designer deciding what an assistant should do when it detects frustration.\n\nThe app watches how you do on sensing, models and ethics and adjusts the next questions, always explaining the answer in full. Affective Computing is pitched at graduate level.",
+  "tags": [
+    "affective computing",
+    "emotion recognition",
+    "human-computer interaction",
+    "machine learning",
+    "ethics",
+    "physiological signals",
+    "empathy",
+    "graduate computing"
+  ],
+  "aliases": [
+    "emotion computing",
+    "affective technology",
+    "emotion ai"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kisivun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2886d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kisivun.app",
+    "appleId": "6852556468"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kisivun.app"
+  },
+  "developer": "EqualInformation"
+}

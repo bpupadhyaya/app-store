@@ -1,0 +1,46 @@
+{
+  "slug": "digital-comm-ii-prism",
+  "name": "Digital Comm II: Prism",
+  "subtitle": "Coding and fading channels",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Digital Communications II: block codes, convolutional codes and Viterbi decoding, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Learn digital communications ii by doing. In Digital Comm II you move from block codes to convolutional codes, then take on Viterbi decoding, fading and capacity-approaching codes.\n\nChoose your path through Digital Comm II. Classical lays the topics out in syllabus order, from block codes to fading; Real-World presents them as situations you might meet in practice, such as a decision involving convolutional codes.\n\nFrequent checks in Digital Comm II keep you honest. If you need another pass at block codes, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "error correcting codes",
+    "convolutional codes",
+    "viterbi",
+    "fading channels",
+    "ldpc",
+    "digital communications ii",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Principles of Digital Communication II",
+    "Channel Coding",
+    "Error Control Coding"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-funanim.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2ac525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.funanim.app",
+    "appleId": "6852323093"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.funanim.app"
+  },
+  "developer": "EqualInformation"
+}

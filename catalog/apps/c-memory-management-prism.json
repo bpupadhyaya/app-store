@@ -1,0 +1,47 @@
+{
+  "slug": "c-memory-management-prism",
+  "name": "C++ Memory Management: Prism",
+  "subtitle": "Memory and objects in C++",
+  "categories": [
+    "computer-science",
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "C and C++ Memory: heap and stack, manual allocation and classes, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "This app explores heap and stack and what comes after it: classes, constructors and destructors and leaks. It is written for undergraduate level study of c and c++ memory.\n\nThe Classical view follows the usual textbook order, so heap and stack comes before classes. The Real-World view turns the same material into practical problems in which manual allocation must be applied, not just recited.\n\nFrequent checks in C++ Memory Management keep you honest. If you need another pass at heap and stack, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "c++",
+    "memory management",
+    "pointers",
+    "classes",
+    "destructors",
+    "c and c++ memory",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "C Memory Management",
+    "C++ Object Oriented",
+    "C++ Memory Basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zinizun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2525c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zinizun.app",
+    "appleId": "6852321462"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zinizun.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "computer-graphics-prism",
+  "name": "Computer Graphics: Prism",
+  "subtitle": "Rendering and modelling",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Computer Graphics: rasterization, ray tracing and shading, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Learn computer graphics by doing. In Computer Graphics you move from rasterization to ray tracing, then take on shading, curves and surfaces and animation basics.\n\nPrefer theory first in Computer Graphics? The Classical view builds up from rasterization. Prefer problems first in Computer Graphics? The Real-World view poses realistic tasks involving ray tracing and curves and surfaces and lets the theory follow.\n\nAdaptive quizzes follow your progress through ray tracing and curves and surfaces, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "computer graphics",
+    "ray tracing",
+    "rasterization",
+    "shading",
+    "3d modeling",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Graphics",
+    "3D Graphics",
+    "Rendering"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pazurer.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2529c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pazurer.app",
+    "appleId": "6852326096"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pazurer.app"
+  },
+  "developer": "EqualInformation"
+}

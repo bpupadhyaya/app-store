@@ -1,0 +1,45 @@
+{
+  "slug": "conversational-italian-prism",
+  "name": "Conversational Italian: Prism",
+  "subtitle": "Speaking Italian",
+  "categories": [
+    "artificial-intelligence",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to speak everyday Italian, with adaptive vocabulary and phrase practice.",
+  "longDescription": "Speaking a language begins with simple, useful phrases. You practice greetings, ordering food, asking directions and short conversations, with pronunciation tips.\n\nTwo views, one subject: Classical lays out greetings, ordering food and directions like a good course, while Real-World frames them as problems from practice. You act as a traveler ordering a meal and asking for the bill in a small trattoria.\n\nEvery quiz item, from greetings to directions, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Conversational Italian is pitched at undergraduate level.",
+  "tags": [
+    "italian",
+    "learn italian",
+    "conversational italian",
+    "speaking",
+    "vocabulary",
+    "pronunciation",
+    "travel italian",
+    "language"
+  ],
+  "aliases": [
+    "speak italian",
+    "italian for beginners",
+    "italian conversation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-niredil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d68d28",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.niredil.app",
+    "appleId": "6852553228"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.niredil.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "current-events-prism",
+  "name": "Current Events: Prism",
+  "subtitle": "Understanding the news",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to follow and analyze current Events and social issues, with adaptive quizzes on sources, context and argument.",
+  "longDescription": "Understanding the news means judging sources and seeing the background to a story. You practice comparing coverage and spotting framing and bias.\n\nClassical view: a syllabus-style path through sources, context and bias. Real-World view: context and sources as tasks you might face in practice. You act as an editor choosing which source best reports a developing story.\n\nEvery quiz item, from sources to bias, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Current Events is pitched at undergraduate level.",
+  "tags": [
+    "current events",
+    "news literacy",
+    "social issues",
+    "media literacy",
+    "civics",
+    "journalism",
+    "critical thinking",
+    "politics"
+  ],
+  "aliases": [
+    "social issues and current events",
+    "news analysis",
+    "understanding current affairs"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sutalir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9dd628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sutalir.app",
+    "appleId": "6852551522"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sutalir.app"
+  },
+  "developer": "EqualInformation"
+}

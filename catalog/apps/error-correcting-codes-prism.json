@@ -1,0 +1,46 @@
+{
+  "slug": "error-correcting-codes-prism",
+  "name": "Error-Correcting Codes: Prism",
+  "subtitle": "Protecting data from errors",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "shortDescription": "Design Codes that detect and correct errors in storage and communication, from Hamming to Reed-Solomon and modern constructions.",
+  "longDescription": "Design Codes that detect and correct errors in storage and communication, from Hamming to Reed-Solomon and modern constructions. This app suits learners at both levels: newcomers can build up steadily toward decoding in Error-Correcting Codes, while advanced learners can jump ahead.\n\nYou will practise Hamming Codes early, and return to Reed-Solomon, linear Codes and decoding as your skills grow.\n\nThe app learns from each answer you give in coding theory, steering you to the next best question about Hamming Codes or Reed-Solomon and explaining the reasoning in full. Classical view for the usual order of coding theory (decoding included), Real-World view for applied problems; the choice is yours.",
+  "tags": [
+    "error-correcting codes",
+    "coding theory",
+    "hamming",
+    "reed-solomon",
+    "information theory",
+    "linear codes",
+    "decoding",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Error Correction",
+    "Information and Coding",
+    "Coding and Information Theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dagikel.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8930ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dagikel.app",
+    "appleId": "6852382445"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dagikel.app"
+  },
+  "developer": "EqualInformation"
+}

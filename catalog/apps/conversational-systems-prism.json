@@ -1,0 +1,46 @@
+{
+  "slug": "conversational-systems-prism",
+  "name": "Conversational Systems: Prism",
+  "subtitle": "Talking with computers",
+  "categories": [
+    "artificial-intelligence",
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how computers converse by speech and text, with graduate-level adaptive quizzes on dialogue, recognition and design.",
+  "longDescription": "Conversational Systems combine speech recognition, language understanding and dialogue management. You study how to design turns, handle errors and measure success.\n\nTwo views, one subject: Classical lays out dialogue management, speech recognition and error recovery like a good course, while Real-World frames them as problems from practice. As a dialogue designer you plan how a voice assistant recovers when it mishears the user.\n\nThe app watches how you do on dialogue management, speech recognition and error recovery and adjusts the next questions, always explaining the answer in full. Conversational Systems is pitched at graduate level.",
+  "tags": [
+    "conversational ai",
+    "dialogue systems",
+    "speech recognition",
+    "natural language processing",
+    "voice interfaces",
+    "chatbots",
+    "human-computer interaction",
+    "graduate computing"
+  ],
+  "aliases": [
+    "conversational computer systems",
+    "voice assistants",
+    "dialog systems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-supibin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d62853",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.supibin.app",
+    "appleId": "6852556636"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.supibin.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "algebra-i-prism",
+  "name": "Algebra I: Prism",
+  "subtitle": "Foundations of algebra",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn algebra from expressions to equations and graphs, with adaptive practice and step-by-step explanations.",
+  "longDescription": "Algebra is the grammar of mathematics. You work with expressions, linear equations, inequalities, graphs and systems with plenty of worked steps.\n\nTwo views, one subject: Classical lays out linear equations, inequalities and graphing like a good course, while Real-World frames them as problems from practice. You act as a budget planner setting up equations to compare two phone plans.\n\nEvery quiz item, from linear equations to graphing, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Algebra I is pitched at undergraduate level.",
+  "tags": [
+    "algebra",
+    "algebra 1",
+    "linear equations",
+    "inequalities",
+    "graphing",
+    "expressions",
+    "systems of equations",
+    "mathematics"
+  ],
+  "aliases": [
+    "elementary algebra",
+    "algebra basics",
+    "algebra one"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tikusom.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d628a8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tikusom.app",
+    "appleId": "6852560530"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tikusom.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "ambient-intelligence-prism",
+  "name": "Ambient Intelligence: Prism",
+  "subtitle": "Designing smart spaces",
+  "categories": [
+    "law-policy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study designing environments that sense and respond, with graduate-level adaptive quizzes on sensing, models and privacy.",
+  "longDescription": "Ambient intelligence embeds computing into everyday spaces. You study sensing, context models, interaction and the privacy trade-offs involved.\n\nWork through sensing, context models and privacy the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. You act as a designer planning a room that adapts lighting and sound without being intrusive.\n\nEvery quiz item, from sensing to privacy, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Ambient Intelligence is pitched at graduate level.",
+  "tags": [
+    "ambient intelligence",
+    "smart environments",
+    "internet of things",
+    "context awareness",
+    "privacy",
+    "interaction design",
+    "sensors",
+    "graduate computing"
+  ],
+  "aliases": [
+    "social ambient design",
+    "smart spaces",
+    "intelligent environments"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-subopax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5ad628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.subopax.app",
+    "appleId": "6852557218"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.subopax.app"
+  },
+  "developer": "EqualInformation"
+}

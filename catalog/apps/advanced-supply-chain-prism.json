@@ -1,0 +1,45 @@
+{
+  "slug": "advanced-supply-chain-prism",
+  "name": "Advanced Supply Chain: Prism",
+  "subtitle": "Special topics in supply chain",
+  "categories": [
+    "transport-logistics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Explore advanced supply chain topics such as resilience and analytics, with graduate-level adaptive quizzes.",
+  "longDescription": "Beyond basics, supply chains involve global risk, data and new technology. You study disruption response, analytics and sustainable sourcing.\n\nClassical view: a syllabus-style path through disruption, analytics and sustainable sourcing. Real-World view: analytics and disruption as tasks you might face in practice. You act as a risk manager building a plan for a major supplier outage.\n\nQuizzes adapt as you answer: miss a question on analytics and you get a clear explanation and more practice there before moving on from disruption. Advanced Supply Chain is pitched at graduate level.",
+  "tags": [
+    "supply chain",
+    "resilience",
+    "analytics",
+    "risk management",
+    "global sourcing",
+    "operations",
+    "graduate business",
+    "logistics"
+  ],
+  "aliases": [
+    "advanced supply chain management",
+    "supply chain topics",
+    "supply chain analytics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-menuzom.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2881d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.menuzom.app",
+    "appleId": "6852549946"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.menuzom.app"
+  },
+  "developer": "EqualInformation"
+}

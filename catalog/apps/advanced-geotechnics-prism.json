@@ -1,0 +1,47 @@
+{
+  "slug": "advanced-geotechnics-prism",
+  "name": "Advanced Geotechnics: Prism",
+  "subtitle": "Foundations and slopes",
+  "categories": [
+    "civil-engineering",
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Advanced Geotechnics: shallow and deep foundations, retaining walls and slope stability, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Advanced Geotechnics follows the ideas that matter most in advanced geotechnics at graduate level: shallow and deep foundations, retaining walls and slope stability, and later ground improvement and site investigation.\n\nThe Classical view follows the usual textbook order, so shallow and deep foundations comes before slope stability. The Real-World view turns the same material into practical problems in which retaining walls must be applied, not just recited.\n\nQuestions get easier or harder depending on how you do on slope stability, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "geotechnical engineering",
+    "foundations",
+    "slope stability",
+    "retaining walls",
+    "piles",
+    "advanced geotechnics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Geotechnical Engineering",
+    "Foundation Engineering",
+    "Advanced Foundation Design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gimepin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52588",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gimepin.app",
+    "appleId": "6852307014"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gimepin.app"
+  },
+  "developer": "EqualInformation"
+}

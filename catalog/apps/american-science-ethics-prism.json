@@ -1,0 +1,45 @@
+{
+  "slug": "american-science-ethics-prism",
+  "name": "American Science Ethics: Prism",
+  "subtitle": "Science and moral questions",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study ethical questions in American science, with adaptive quizzes on research, medicine and public policy.",
+  "longDescription": "American science has faced debates on experimentation, consent and responsibility. You study historical cases and the rules that arose from them.\n\nTwo views, one subject: Classical lays out consent, oversight and responsibility like a good course, while Real-World frames them as problems from practice. As a review-board member you evaluate a proposed study and the protections participants need.\n\nEvery quiz item, from consent to responsibility, comes with a step-by-step explanation, and your results decide which topic appears next. Here, American Science Ethics is pitched at undergraduate level.",
+  "tags": [
+    "science ethics",
+    "research ethics",
+    "history of science",
+    "american history",
+    "consent",
+    "oversight",
+    "medical ethics",
+    "policy"
+  ],
+  "aliases": [
+    "american science ethical considerations",
+    "ethics of american science",
+    "science and ethics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kapanon.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#33d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kapanon.app",
+    "appleId": "6852565221"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kapanon.app"
+  },
+  "developer": "EqualInformation"
+}

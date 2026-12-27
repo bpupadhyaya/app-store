@@ -1,0 +1,46 @@
+{
+  "slug": "complex-digital-systems-prism",
+  "name": "Complex Digital Systems: Prism",
+  "subtitle": "Large digital designs",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Complex Digital Systems: hardware description, pipelining and verification, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "This app explores hardware description and what comes after it: verification, FPGAs and system integration. It is written for graduate level study of complex digital Systems.\n\nThe Classical view follows the usual textbook order, so hardware description comes before verification. The Real-World view turns the same material into practical problems in which pipelining must be applied, not just recited.\n\nQuick quizzes and tests in Complex Digital Systems tune the path for you. When you stumble on FPGAs, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "digital design",
+    "verilog",
+    "fpga",
+    "verification",
+    "pipelining",
+    "complex digital systems",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Complex Digital Design",
+    "Digital Systems Design",
+    "Hardware Design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rufozor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52572",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rufozor.app",
+    "appleId": "6852327158"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rufozor.app"
+  },
+  "developer": "EqualInformation"
+}

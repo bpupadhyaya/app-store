@@ -1,0 +1,45 @@
+{
+  "slug": "assistive-technology-prism",
+  "name": "Assistive Technology: Prism",
+  "subtitle": "Technology for accessibility",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Assistive Technology: user needs, mobility aids and screen readers, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Learn assistive technology by doing. In Assistive Technology you move from user needs to mobility aids, then take on screen readers, communication devices and design with users.\n\nChoose your path through Assistive Technology. Classical lays the topics out in syllabus order, from user needs to communication devices; Real-World presents them as situations you might meet in practice, such as a decision involving mobility aids.\n\nAdaptive quizzes follow your progress through mobility aids and communication devices, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "assistive technology",
+    "accessibility",
+    "rehabilitation engineering",
+    "inclusive design",
+    "disability",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Principles of Assistive Technology",
+    "Accessibility Technology",
+    "Rehabilitation Technology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-legate.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c57025",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.legate.app",
+    "appleId": "6852325183"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.legate.app"
+  },
+  "developer": "EqualInformation"
+}

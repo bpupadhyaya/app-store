@@ -1,0 +1,46 @@
+{
+  "slug": "amorphous-materials-prism",
+  "name": "Amorphous Materials: Prism",
+  "subtitle": "Glasses and disordered solids",
+  "categories": [
+    "materials-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Amorphous Materials: glass formation, structure of glass and viscosity, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "This app explores glass formation and what comes after it: viscosity, relaxation and metallic glasses. It is written for undergraduate level study of amorphous Materials.\n\nPrefer theory first in Amorphous Materials? The Classical view builds up from glass formation. Prefer problems first in Amorphous Materials? The Real-World view poses realistic tasks involving structure of glass and relaxation and lets the theory follow.\n\nAdaptive quizzes follow your progress through structure of glass and relaxation, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "glass",
+    "amorphous",
+    "metallic glass",
+    "viscosity",
+    "disordered solids",
+    "amorphous materials",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Glassy Materials",
+    "Glass Science",
+    "Non-Crystalline Materials"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fenosim.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9a25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fenosim.app",
+    "appleId": "6852313632"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fenosim.app"
+  },
+  "developer": "EqualInformation"
+}

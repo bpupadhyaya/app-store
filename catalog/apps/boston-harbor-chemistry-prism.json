@@ -1,0 +1,50 @@
+{
+  "slug": "boston-harbor-chemistry-prism",
+  "name": "Boston Harbor Chemistry: Prism",
+  "subtitle": "Chemistry of a harbor",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Investigate how chemistry changes in a coastal harbor, including salinity, nutrients, pollutants and the effect of human activity.",
+  "longDescription": "Investigate how chemistry changes in a coastal harbor, including salinity, nutrients, pollutants and the effect of human activity. Typical topics are salinity and mixing, nutrients, oxygen, pollutants and sampling.\n\nChoose the Classical view if you like a conventional sequence; salinity and mixing and nutrients are early stops, and every quiz item is followed by a worked explanation. Real-World problems in this view are set up as realistic tasks; one example is to read a depth profile and tell where the water has lost oxygen.\n\nYour results shape what comes next: weaker areas of coastal chemistry return with new questions and explanations until they firm up. The content is aimed at undergraduate level study of coastal chemistry, from salinity and mixing onward.",
+  "tags": [
+    "salinity and mixing",
+    "nutrients",
+    "oxygen",
+    "pollutants",
+    "sampling",
+    "coastal chemistry",
+    "estuary chemistry",
+    "water quality",
+    "marine chemistry",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "coastal chemistry",
+    "estuary chemistry",
+    "water quality",
+    "marine chemistry"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-begebux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25acc5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.begebux.app",
+    "appleId": "6852346541"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.begebux.app"
+  },
+  "developer": "EqualInformation"
+}

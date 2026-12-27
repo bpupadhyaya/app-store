@@ -1,0 +1,45 @@
+{
+  "slug": "design-optimization-prism",
+  "name": "Design Optimization: Prism",
+  "subtitle": "Design with optimization",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn multidisciplinary design optimization, with graduate-level adaptive quizzes on objectives, constraints and coupling.",
+  "longDescription": "Complex designs involve interacting disciplines such as structures and aerodynamics. You formulate objectives, constraints and solve trade-offs with optimization methods.\n\nWork through objectives, constraints and coupling the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. You act as a design engineer choosing parameters to minimize weight while meeting a strength limit.\n\nShort adaptive quizzes on objectives and constraints give a full explanation after every answer, then point you to what to study next. Design Optimization is pitched at graduate level.",
+  "tags": [
+    "design optimization",
+    "multidisciplinary optimization",
+    "mdo",
+    "trade-offs",
+    "constraints",
+    "engineering design",
+    "optimization",
+    "graduate engineering"
+  ],
+  "aliases": [
+    "multidisciplinary system design optimization",
+    "engineering optimization",
+    "mdo basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bokifil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d6282f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bokifil.app",
+    "appleId": "6852555753"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bokifil.app"
+  },
+  "developer": "EqualInformation"
+}

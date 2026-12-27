@@ -1,0 +1,47 @@
+{
+  "slug": "advanced-linear-algebra-prism",
+  "name": "Advanced Linear Algebra: Prism",
+  "subtitle": "Beyond basic linear algebra",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Go further with canonical forms, inner product spaces, tensor products and the structure of linear operators.",
+  "longDescription": "Go further with canonical forms, inner product spaces, tensor products and the structure of linear operators. Work on bilinear forms in Advanced Linear Algebra is pitched at the graduate level.\n\nYou will practise Jordan form early, and return to spectral theorem, tensor products and bilinear forms as your skills grow.\n\nSwitch between the Classical view, which follows a textbook-style order through advanced linear algebra (Jordan form, bilinear forms and more), and the Real-World view, which poses problems the way they turn up in practice. Short adaptive quizzes on Jordan form adjust what comes next, and every answer comes with a full explanation.",
+  "tags": [
+    "advanced linear algebra",
+    "jordan form",
+    "spectral theorem",
+    "inner product spaces",
+    "tensor products",
+    "matrix theory",
+    "abstract algebra",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Linear Algebra II",
+    "Matrix Theory",
+    "Abstract Linear Algebra"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kugoger.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3046ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kugoger.app",
+    "appleId": "6852382915"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kugoger.app"
+  },
+  "developer": "EqualInformation"
+}

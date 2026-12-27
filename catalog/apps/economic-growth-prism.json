@@ -1,0 +1,49 @@
+{
+  "slug": "economic-growth-prism",
+  "name": "Economic Growth: Prism",
+  "subtitle": "Why some countries get rich",
+  "categories": [
+    "economics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate course on growth theory and evidence: capital, ideas, institutions and the differences in income across nations.",
+  "longDescription": "A graduate course on growth theory and evidence: capital, ideas, institutions and the differences in income across nations. Subjects covered include Solow model, endogenous growth, human capital, institutions and convergence.\n\nIn the Classical view you move unit by unit in the traditional order, starting from Solow model, reaching endogenous growth, and finishing with convergence; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to predict how a rise in saving changes a country's income over time.\n\nThe app adapts to you: short quizzes find the gaps in economic growth and steer you to the material and problems that fill them. Suited to graduate level study of economic growth, with explanations that start from first principles in Solow model.",
+  "tags": [
+    "solow model",
+    "endogenous growth",
+    "human capital",
+    "institutions",
+    "convergence",
+    "economic growth",
+    "growth theory",
+    "development",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "economic growth",
+    "growth theory",
+    "solow model",
+    "development"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rugame.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c556",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rugame.app",
+    "appleId": "6852351629"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rugame.app"
+  },
+  "developer": "EqualInformation"
+}

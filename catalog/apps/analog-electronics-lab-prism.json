@@ -1,0 +1,46 @@
+{
+  "slug": "analog-electronics-lab-prism",
+  "name": "Analog Electronics Lab: Prism",
+  "subtitle": "Building analog circuits",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Analog Electronics Lab: op-amp circuits, filters and transistor amplifiers, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Learn Analog electronics lab by doing. In Analog Electronics Lab you move from op-amp circuits to filters, then take on transistor amplifiers, oscilloscope use and lab notebooks.\n\nChoose your path through Analog Electronics Lab. Classical lays the topics out in syllabus order, from op-amp circuits to oscilloscope use; Real-World presents them as situations you might meet in practice, such as a decision involving filters.\n\nAfter each quiz the app adjusts what you see: more work on transistor amplifiers if that area is shaky, a move forward if it is solid. In Analog Electronics Lab, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "analog electronics",
+    "op-amp",
+    "filters",
+    "oscilloscope",
+    "lab",
+    "analog electronics lab",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Introductory Analog Electronics",
+    "Analog Lab",
+    "Analog Circuits Lab"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gaderur.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#257bc5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gaderur.app",
+    "appleId": "6852321481"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gaderur.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "arduino-creative-design-prism",
+  "name": "Arduino Creative Design: Prism",
+  "subtitle": "Creative electronics",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn creative electronics with Arduino, with adaptive quizzes on circuits, code and interactive projects.",
+  "longDescription": "Arduino boards make it easy to sense and control the world. You learn circuits, digital and analog inputs, simple code and how to build interactive art and gadgets.\n\nClassical view: a syllabus-style path through inputs and outputs, sensors and code. Real-World view: sensors and inputs and outputs as tasks you might face in practice. You act as a maker wiring a light sensor and writing code that turns on a lamp at dusk.\n\nShort adaptive quizzes on inputs and outputs and sensors give a full explanation after every answer, then point you to what to study next. Arduino Design is pitched at undergraduate level.",
+  "tags": [
+    "arduino",
+    "electronics",
+    "microcontroller",
+    "sensors",
+    "programming",
+    "maker",
+    "interactive design",
+    "stem"
+  ],
+  "aliases": [
+    "collaborative design arduino",
+    "arduino projects",
+    "creative electronics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kigodum.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#60d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kigodum.app",
+    "appleId": "6852562103"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kigodum.app"
+  },
+  "developer": "EqualInformation"
+}

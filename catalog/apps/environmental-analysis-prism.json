@@ -1,0 +1,50 @@
+{
+  "slug": "environmental-analysis-prism",
+  "name": "Environmental Analysis: Prism",
+  "subtitle": "Measuring a changing world",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how to measure and interpret environmental data, from sampling and chemistry to statistics and uncertainty.",
+  "longDescription": "Learn how to measure and interpret environmental data, from sampling and chemistry to statistics and uncertainty. You will meet sampling design, chemical analysis, detection limits, statistics and data presentation.\n\nWork through the Classical view for a structured tour: sampling design, then chemical analysis, then on to data presentation, with an explanation after every question you answer. The Real-World view frames the material around concrete tasks, among them: decide how many samples you need to detect a change in water quality.\n\nAn adaptive loop of quick quizzes and targeted follow-up keeps your study of environmental analysis focused on what you have not yet mastered. The content is aimed at undergraduate level study of environmental analysis, from sampling design onward.",
+  "tags": [
+    "sampling design",
+    "chemical analysis",
+    "detection limits",
+    "statistics",
+    "data presentation",
+    "environmental analysis",
+    "environmental chemistry",
+    "environmental data",
+    "monitoring",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "environmental analysis",
+    "environmental chemistry",
+    "environmental data",
+    "monitoring"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fasutax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b525c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fasutax.app",
+    "appleId": "6852346103"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fasutax.app"
+  },
+  "developer": "EqualInformation"
+}

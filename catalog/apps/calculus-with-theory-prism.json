@@ -1,0 +1,47 @@
+{
+  "slug": "calculus-with-theory-prism",
+  "name": "Calculus with Theory: Prism",
+  "subtitle": "Calculus with proofs",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Take calculus with the reasoning included: precise limits, why theorems hold and how series and integrals are justified.",
+  "longDescription": "Take calculus with the reasoning included: precise limits, why theorems hold and how series and integrals are justified. Content sits at the undergraduate level, with prerequisites for Riemann integrals in Calculus with Theory are revisited when you need them.\n\nExpect to spend time on epsilon-delta limits and mean value theorem, then move on to series convergence and Riemann integrals.\n\nPractice is adaptive: get epsilon-delta limits right and the app moves on, miss it and you get a clearer explanation and a fresh related question. You can study calculus theory in Classical order or take on Real-World problems whenever you prefer.",
+  "tags": [
+    "calculus",
+    "real analysis",
+    "proofs",
+    "epsilon delta",
+    "series",
+    "sequences",
+    "mean value theorem",
+    "rigorous calculus",
+    "calculus theory",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Theoretical Calculus",
+    "Proof-Based Calculus",
+    "Honors Calculus"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tozezor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce9c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tozezor.app",
+    "appleId": "6852376877"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tozezor.app"
+  },
+  "developer": "EqualInformation"
+}

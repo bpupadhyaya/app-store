@@ -1,0 +1,46 @@
+{
+  "slug": "electromagnetism-ii-prism",
+  "name": "Electromagnetism II: Prism",
+  "subtitle": "Electrodynamics in depth",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Electromagnetism II: electrostatics, magnetostatics and radiation, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Electromagnetism II is a hands-on way to study electromagnetism ii at undergraduate level. You work through electrostatics, magnetostatics and radiation, then build on that with waves in media and potentials.\n\nClassical keeps things in clear teaching order, with electrostatics early and waves in media later. Real-World reframes the same content as jobs and problems, so you meet radiation as it would arise on the ground.\n\nAfter each quiz the app adjusts what you see: more work on radiation if that area is shaky, a move forward if it is solid. In Electromagnetism II, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "electromagnetism",
+    "electrodynamics",
+    "radiation",
+    "potentials",
+    "maxwell",
+    "electromagnetism ii",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Electrodynamics",
+    "Advanced Electromagnetism",
+    "Intermediate E&M"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kifalol.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c5256a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kifalol.app",
+    "appleId": "6852329815"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kifalol.app"
+  },
+  "developer": "EqualInformation"
+}

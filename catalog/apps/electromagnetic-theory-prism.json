@@ -1,0 +1,45 @@
+{
+  "slug": "electromagnetic-theory-prism",
+  "name": "Electromagnetic Theory: Prism",
+  "subtitle": "Electrodynamics, graduate",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Electromagnetic Theory: Maxwell's equations, potentials and radiation, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Electromagnetic Theory is a hands-on way to study electromagnetic theory at graduate level. You work through Maxwell's equations, potentials and radiation, then build on that with relativistic electrodynamics and scattering.\n\nThe Classical view follows the usual textbook order, so Maxwell's equations comes before radiation. The Real-World view turns the same material into practical problems in which potentials must be applied, not just recited.\n\nFrequent checks in Electromagnetic Theory keep you honest. In Electromagnetic Theory, if you need another pass at Maxwell's equations, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "electromagnetic theory",
+    "electrodynamics",
+    "radiation",
+    "relativistic electrodynamics",
+    "scattering",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Classical Electrodynamics",
+    "Advanced Electrodynamics",
+    "EM Theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rulorur.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25bac5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rulorur.app",
+    "appleId": "6852330525"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rulorur.app"
+  },
+  "developer": "EqualInformation"
+}

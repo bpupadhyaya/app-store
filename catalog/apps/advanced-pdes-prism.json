@@ -1,0 +1,46 @@
+{
+  "slug": "advanced-pdes-prism",
+  "name": "Advanced PDEs: Prism",
+  "subtitle": "Nonlinear and advanced PDEs",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "Explore nonlinear PDEs such as conservation laws and reaction-diffusion systems, with shocks, waves and well-posedness.",
+  "longDescription": "Explore nonlinear PDEs such as conservation laws and reaction-diffusion systems, with shocks, waves and well-posedness. Written for learners at both levels, the path through well-posedness in Advanced PDEs starts gently and goes as far as you want to take it.\n\nAlong the way you will meet conservation laws, shock waves, reaction-diffusion and well-posedness.\n\nSwitch between the Classical view, which follows a textbook-style order through advanced pdes (conservation laws, well-posedness and more), and the Real-World view, which poses problems the way they turn up in practice. Short adaptive quizzes on conservation laws adjust what comes next, and every answer comes with a full explanation.",
+  "tags": [
+    "nonlinear pde",
+    "conservation laws",
+    "shock waves",
+    "reaction diffusion",
+    "well-posedness",
+    "analysis",
+    "applied mathematics",
+    "advanced pdes",
+    "undergraduate and graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Nonlinear PDEs",
+    "Hyperbolic Equations",
+    "Advanced Partial Differential Equations"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nogutun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7530ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nogutun.app",
+    "appleId": "6852380884"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nogutun.app"
+  },
+  "developer": "EqualInformation"
+}

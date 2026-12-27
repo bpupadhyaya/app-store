@@ -1,0 +1,47 @@
+{
+  "slug": "bioengineering-lab-prism",
+  "name": "Bioengineering Lab: Prism",
+  "subtitle": "Measure and build in the lab",
+  "categories": [
+    "biomedical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Work through core wet-lab and measurement skills: assays, instruments, data analysis and clear technical reporting.",
+  "longDescription": "Work through core wet-lab and measurement skills: assays, instruments, data analysis and clear technical reporting. It is designed for the undergraduate level, and it quietly fills gaps in earlier material needed for lab reports in Bioengineering Lab.\n\nTypical stops on the path: assays, instrument calibration, data analysis and lab reports.\n\nSwitch between the Classical view, which follows a textbook-style order through Bioengineering lab (assays, lab reports and more), and the Real-World view, which poses problems the way they turn up in practice. Short adaptive quizzes on assays adjust what comes next, and every answer comes with a full explanation.",
+  "tags": [
+    "bioengineering lab",
+    "laboratory",
+    "assays",
+    "instrumentation",
+    "data analysis",
+    "lab techniques",
+    "biomedical engineering",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Biological Engineering Lab",
+    "Biolab Skills",
+    "Lab Methods"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nimonon.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3094ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nimonon.app",
+    "appleId": "6852507139"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nimonon.app"
+  },
+  "developer": "EqualInformation"
+}

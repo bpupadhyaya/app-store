@@ -1,0 +1,45 @@
+{
+  "slug": "engineering-innovation-prism",
+  "name": "Engineering Innovation: Prism",
+  "subtitle": "Design and invent",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the methods of engineering innovation, from ideation to testing, with adaptive quizzes and projects.",
+  "longDescription": "Innovation turns ideas into working solutions. You study brainstorming, prototyping, user feedback and how to learn quickly from failure.\n\nWork through ideation, prototyping and testing the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. You act as an inventor running a quick test to see which of three concepts is worth building.\n\nThe app watches how you do on ideation, prototyping and testing and adjusts the next questions, always explaining the answer in full. Engineering Innovation is pitched at undergraduate level.",
+  "tags": [
+    "engineering innovation",
+    "design thinking",
+    "invention",
+    "prototyping",
+    "creativity",
+    "product design",
+    "engineering design",
+    "entrepreneurship"
+  ],
+  "aliases": [
+    "engineering design and innovation",
+    "innovation methods",
+    "inventing"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dagakor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d62888",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dagakor.app",
+    "appleId": "6852549314"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dagakor.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "computability-theory-prism",
+  "name": "Computability Theory: Prism",
+  "subtitle": "Computability through programs",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Computability Theory: recursive functions, halting problem and interpreters, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Computability Theory is a hands-on way to study computability theory at graduate level. You work through recursive functions, halting problem and interpreters, then build on that with reductions and reflection.\n\nClassical keeps things in clear teaching order, with recursive functions early and reductions later. Real-World reframes the same content as jobs and problems, so you meet interpreters as it would arise on the ground.\n\nQuick quizzes and tests in Computability Theory tune the path for you. When you stumble on reductions, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "computability",
+    "halting problem",
+    "recursion",
+    "scheme",
+    "turing",
+    "computability theory",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Computability with Scheme",
+    "Theory of Computability",
+    "Computability and Programs"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kulibur.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c57e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kulibur.app",
+    "appleId": "6852326268"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kulibur.app"
+  },
+  "developer": "EqualInformation"
+}

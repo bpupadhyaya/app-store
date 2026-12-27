@@ -1,0 +1,45 @@
+{
+  "slug": "climate-data-stories-prism",
+  "name": "Climate Data Stories: Prism",
+  "subtitle": "Data storytelling",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to tell Stories with climate data, with graduate-level adaptive quizzes on charts, narrative and ethics.",
+  "longDescription": "Climate data can be powerful and confusing. You practice choosing charts, writing captions and telling a story that is true to the numbers.\n\nWork through charts, narrative and uncertainty the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. You act as a data journalist designing one chart that tells readers what changed and why it matters.\n\nShort adaptive quizzes on charts and narrative give a full explanation after every answer, then point you to what to study next. Climate Data Stories is pitched at graduate level.",
+  "tags": [
+    "data storytelling",
+    "climate data",
+    "data visualization",
+    "journalism",
+    "climate communication",
+    "statistics",
+    "narrative",
+    "graduate studio"
+  ],
+  "aliases": [
+    "climate data storytelling",
+    "data journalism",
+    "visual data stories"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kagadel.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a5d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kagadel.app",
+    "appleId": "6852546726"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kagadel.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "engineering-systems-prism",
+  "name": "Engineering Systems: Prism",
+  "subtitle": "Doctoral seminar",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Join a doctoral-style seminar in engineering Systems research, with graduate-level adaptive quizzes on methods and frameworks.",
+  "longDescription": "Engineering Systems scholarship asks how complex sociotechnical Systems behave. You read research, compare methods and frame your own research questions.\n\nWork through research frameworks, complexity and methods the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. You act as a doctoral student presenting a framework and defending its assumptions.\n\nQuizzes adapt as you answer: miss a question on complexity and you get a clear explanation and more practice there before moving on from research frameworks. Engineering Systems Seminar is pitched at graduate level.",
+  "tags": [
+    "engineering systems",
+    "doctoral seminar",
+    "complex systems",
+    "research methods",
+    "systems science",
+    "sociotechnical",
+    "graduate research",
+    "theory"
+  ],
+  "aliases": [
+    "integrating doctoral seminar in engineering systems",
+    "engineering systems research",
+    "systems science seminar"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pediker.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28c0d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pediker.app",
+    "appleId": "6852555965"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pediker.app"
+  },
+  "developer": "EqualInformation"
+}

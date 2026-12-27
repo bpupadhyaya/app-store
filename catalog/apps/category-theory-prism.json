@@ -1,0 +1,46 @@
+{
+  "slug": "category-theory-prism",
+  "name": "Category Theory: Prism",
+  "subtitle": "Mathematics of mathematics",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "Learn the abstract language of categories, functors, natural transformations, limits and adjunctions.",
+  "longDescription": "Learn the abstract language of categories, functors, natural transformations, limits and adjunctions. This app suits learners at both levels: newcomers can build up steadily toward adjunctions in Category Theory, while advanced learners can jump ahead.\n\nThe syllabus of ideas runs through functors, natural transformations, limits and colimits and adjunctions.\n\nSwitch between the Classical view, which follows a textbook-style order through category theory (functors, adjunctions and more), and the Real-World view, which poses problems the way they turn up in practice. Short adaptive quizzes on functors adjust what comes next, and every answer comes with a full explanation.",
+  "tags": [
+    "category theory",
+    "functors",
+    "natural transformations",
+    "adjunctions",
+    "limits",
+    "yoneda lemma",
+    "abstract algebra",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Categories",
+    "Abstract Nonsense",
+    "Categorical Algebra"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tezugax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#309bce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tezugax.app",
+    "appleId": "6852385210"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tezugax.app"
+  },
+  "developer": "EqualInformation"
+}

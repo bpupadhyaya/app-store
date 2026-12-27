@@ -1,0 +1,47 @@
+{
+  "slug": "elliptic-curves-prism",
+  "name": "Elliptic Curves: Prism",
+  "subtitle": "Cubic curves and cryptography",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Understand elliptic Curves: the group law, torsion, rank, modular connections and their role in cryptography.",
+  "longDescription": "Understand elliptic Curves: the group law, torsion, rank, modular connections and their role in cryptography. It is designed for the graduate level, and it quietly fills gaps in earlier material needed for L-functions in Elliptic Curves.\n\nTypical stops on the path: group law, torsion points, Mordell-Weil and L-functions.\n\nLearn elliptic Curves in the Classical view for clear structure, or in the Real-World view when you want to see how group law gets used outside the classroom. Frequent adaptive quizzes on torsion points and L-functions, with full explanations, keep you moving forward.",
+  "tags": [
+    "elliptic curves",
+    "ecc",
+    "cryptography",
+    "modular forms",
+    "mordell-weil",
+    "rational points",
+    "number theory",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Elliptic Curve Cryptography",
+    "Modular Curves",
+    "Cubic Curves"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lurezo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3081",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lurezo.app",
+    "appleId": "6852383668"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lurezo.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "computational-thinking-prism",
+  "name": "Computational Thinking: Prism",
+  "subtitle": "Data and computing ideas",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Computational Thinking: modelling with code, optimization and randomness, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Learn computational thinking by doing. In Computational Thinking you move from modelling with code to optimization, then take on randomness, statistics and visualization.\n\nChoose your path through Computational Thinking. Classical lays the topics out in syllabus order, from modelling with code to statistics; Real-World presents them as situations you might meet in practice, such as a decision involving optimization.\n\nShort adaptive quizzes notice where you are unsure, perhaps on optimization, and steer you to the right material next. Every answer in Computational Thinking comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "computational thinking",
+    "data science",
+    "python",
+    "simulation",
+    "statistics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Computational Thinking and Data Science",
+    "Intro Data Science",
+    "Computing for Data"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-minirin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#be25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.minirin.app",
+    "appleId": "6852319694"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.minirin.app"
+  },
+  "developer": "EqualInformation"
+}

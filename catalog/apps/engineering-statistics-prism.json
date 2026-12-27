@@ -1,0 +1,47 @@
+{
+  "slug": "engineering-statistics-prism",
+  "name": "Engineering Statistics: Prism",
+  "subtitle": "Statistics for engineers",
+  "categories": [
+    "earth-environment",
+    "civil-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Engineering Statistics: distributions, estimation and confidence intervals, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Engineering Statistics follows the ideas that matter most in engineering statistics at undergraduate level: distributions, estimation and confidence intervals, and later hypothesis tests and regression.\n\nPrefer theory first in Engineering Statistics? The Classical view builds up from distributions. Prefer problems first in Engineering Statistics? The Real-World view poses realistic tasks involving estimation and hypothesis tests and lets the theory follow.\n\nAdaptive quizzes follow your progress through estimation and hypothesis tests, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "statistics",
+    "probability",
+    "hypothesis testing",
+    "confidence intervals",
+    "regression",
+    "engineering statistics",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Probability and Statistics",
+    "Statistics for Engineers",
+    "Engineering Probability"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lozemol.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c53925",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lozemol.app",
+    "appleId": "6852306242"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lozemol.app"
+  },
+  "developer": "EqualInformation"
+}

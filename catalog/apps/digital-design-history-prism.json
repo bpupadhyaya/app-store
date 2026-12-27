@@ -1,0 +1,46 @@
+{
+  "slug": "digital-design-history-prism",
+  "name": "Digital Design History: Prism",
+  "subtitle": "Drawings and numbers",
+  "categories": [
+    "arts-design",
+    "electrical-engineering",
+    "education"
+  ],
+  "shortDescription": "Digital Design History: perspective, geometry and calculation, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "This app explores perspective and what comes after it: calculation, early computers and digital tools. It is written for for learners at both levels study of digital design history.\n\nChoose your path through Digital Design History. Classical lays the topics out in syllabus order, from perspective to early computers; Real-World presents them as situations you might meet in practice, such as a decision involving geometry.\n\nShort adaptive quizzes notice where you are unsure, perhaps on geometry, and steer you to the right material next. Every answer in Digital Design History comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "design history",
+    "drawing",
+    "geometry",
+    "computers",
+    "architecture",
+    "digital design history",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Drawings and Numbers",
+    "History of Digital Design",
+    "Design Computation History"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ditilix.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c59c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ditilix.app",
+    "appleId": "6852317825"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ditilix.app"
+  },
+  "developer": "EqualInformation"
+}

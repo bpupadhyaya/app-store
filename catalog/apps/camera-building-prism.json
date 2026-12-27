@@ -1,0 +1,45 @@
+{
+  "slug": "camera-building-prism",
+  "name": "Camera Building: Prism",
+  "subtitle": "Make a camera",
+  "categories": [
+    "civil-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how cameras work by building a simple one, with adaptive quizzes on light, lenses and image formation.",
+  "longDescription": "Cameras form images with light. You study pinholes, lenses, exposure and sensors and learn how to build and test a simple camera.\n\nTwo views, one subject: Classical lays out lenses, exposure and image formation like a good course, while Real-World frames them as problems from practice. As a maker you pick a pinhole size and exposure time for a sharp picture on a bright day.\n\nThe app watches how you do on lenses, exposure and image formation and adjusts the next questions, always explaining the answer in full. Camera Building is pitched at undergraduate level.",
+  "tags": [
+    "camera",
+    "optics",
+    "lenses",
+    "pinhole camera",
+    "photography",
+    "image sensor",
+    "exposure",
+    "stem"
+  ],
+  "aliases": [
+    "build a camera",
+    "diy camera",
+    "how cameras work"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-modanim.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d673",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.modanim.app",
+    "appleId": "6852561054"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.modanim.app"
+  },
+  "developer": "EqualInformation"
+}

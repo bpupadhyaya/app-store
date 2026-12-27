@@ -1,0 +1,50 @@
+{
+  "slug": "cognitive-processes-prism",
+  "name": "Cognitive Processes: Prism",
+  "subtitle": "How the mind handles info",
+  "categories": [
+    "neuroscience",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A survey of the core Processes of cognition: attention, memory, reasoning, problem solving and decision making.",
+  "longDescription": "A survey of the core Processes of cognition: attention, memory, reasoning, problem solving and decision making. Subjects covered include attention, memory, reasoning, problem solving and decision biases.\n\nIn the Classical view you move unit by unit in the traditional order, starting from attention, reaching memory, and finishing with decision biases; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to identify which mental process a described task is most likely taxing.\n\nThe app adapts to you: short quizzes find the gaps in cognitive Processes and steer you to the material and problems that fill them. The content is aimed at undergraduate level study of cognitive Processes, from attention onward.",
+  "tags": [
+    "attention",
+    "memory",
+    "reasoning",
+    "problem solving",
+    "decision biases",
+    "cognitive processes",
+    "cognitive psychology",
+    "cognition",
+    "mental processes",
+    "thinking and reasoning",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "cognitive psychology",
+    "cognition",
+    "mental processes",
+    "thinking and reasoning"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mimerux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#59c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mimerux.app",
+    "appleId": "6852334278"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mimerux.app"
+  },
+  "developer": "EqualInformation"
+}

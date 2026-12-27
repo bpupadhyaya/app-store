@@ -1,0 +1,46 @@
+{
+  "slug": "compiler-design-prism",
+  "name": "Compiler Design: Prism",
+  "subtitle": "From source to machine code",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Compiler Design: lexing and parsing, type checking and intermediate code, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "If you want to really understand lexing and parsing, Compiler Design lets you practise it rather than just read about it. Along the way you meet optimization and code generation.\n\nClassical keeps things in clear teaching order, with lexing and parsing early and optimization later. Real-World reframes the same content as jobs and problems, so you meet intermediate code as it would arise on the ground.\n\nQuestions get easier or harder depending on how you do on intermediate code, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "compilers",
+    "parsing",
+    "code generation",
+    "optimization",
+    "type checking",
+    "compiler design",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Compilers",
+    "Language Engineering",
+    "Computer Language Engineering"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rovodin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52561",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rovodin.app",
+    "appleId": "6852320595"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rovodin.app"
+  },
+  "developer": "EqualInformation"
+}

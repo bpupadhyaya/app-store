@@ -1,0 +1,46 @@
+{
+  "slug": "comp-biology-algorithms-prism",
+  "name": "Comp Biology Algorithms: Prism",
+  "subtitle": "Programming in C++",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "C++ Programming: syntax, classes and templates, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Comp Biology Algorithms follows the ideas that matter most in c++ programming at undergraduate level: syntax, classes and templates, and later STL containers and memory.\n\nChoose your path through Comp Biology Algorithms. Classical lays the topics out in syllabus order, from syntax to STL containers; Real-World presents them as situations you might meet in practice, such as a decision involving classes.\n\nShort adaptive quizzes notice where you are unsure, perhaps on classes, and steer you to the right material next. Every answer in Comp Biology Algorithms comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "c++",
+    "stl",
+    "templates",
+    "classes",
+    "object oriented",
+    "c++ programming",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Intro to C++",
+    "C++ Basics",
+    "C++ for Beginners"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-losovex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#aac525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.losovex.app",
+    "appleId": "6852321477"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.losovex.app"
+  },
+  "developer": "EqualInformation"
+}

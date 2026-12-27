@@ -1,0 +1,45 @@
+{
+  "slug": "auditory-molecular-bio-prism",
+  "name": "Auditory Molecular Bio: Prism",
+  "subtitle": "Molecules behind hearing",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study the molecular biology of the auditory system, with graduate-level adaptive quizzes on genes and cell biology.",
+  "longDescription": "Hearing depends on specialized proteins in hair cells and supporting tissue. You study genetic deafness, ion channels and regeneration research.\n\nTwo views, one subject: Classical lays out hair cell proteins, ion channels and genetic deafness like a good course, while Real-World frames them as problems from practice. As a geneticist you explain how a mutation in a channel gene could cause hearing loss.\n\nShort adaptive quizzes on hair cell proteins and ion channels give a full explanation after every answer, then point you to what to study next. Auditory Molecular Biology is pitched at graduate level.",
+  "tags": [
+    "auditory molecular biology",
+    "hearing loss",
+    "genetic deafness",
+    "hair cells",
+    "ion channels",
+    "molecular biology",
+    "otology",
+    "graduate biology"
+  ],
+  "aliases": [
+    "molecular biology for the auditory system",
+    "hearing genetics",
+    "molecular hearing"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bofubo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#71d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bofubo.app",
+    "appleId": "6852554849"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bofubo.app"
+  },
+  "developer": "EqualInformation"
+}

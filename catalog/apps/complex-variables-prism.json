@@ -1,0 +1,47 @@
+{
+  "slug": "complex-variables-prism",
+  "name": "Complex Variables: Prism",
+  "subtitle": "Numbers with an imaginary part",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Explore functions of a complex variable: analytic functions, contour integrals, residues and conformal maps for applications.",
+  "longDescription": "Explore functions of a complex variable: analytic functions, contour integrals, residues and conformal maps for applications. It is designed for the undergraduate level, and it quietly fills gaps in earlier material needed for conformal maps in Complex Variables.\n\nAlong the way you will meet analytic functions, Cauchy integral, residues and conformal maps.\n\nPractice is adaptive: get analytic functions right and the app moves on, miss it and you get a clearer explanation and a fresh related question. You can study complex Variables in Classical order or take on Real-World problems whenever you prefer.",
+  "tags": [
+    "complex variables",
+    "complex analysis",
+    "residues",
+    "contour integration",
+    "analytic functions",
+    "conformal mapping",
+    "imaginary numbers",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Complex Functions",
+    "Functions of a Complex Variable",
+    "Complex Numbers"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-savarom.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30cea3",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.savarom.app",
+    "appleId": "6852377776"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.savarom.app"
+  },
+  "developer": "EqualInformation"
+}

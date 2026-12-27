@@ -1,0 +1,45 @@
+{
+  "slug": "civic-media-studio-prism",
+  "name": "Civic Media Studio: Prism",
+  "subtitle": "Studio for community tools",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the design process for civic technology in a studio-style subject, with adaptive quizzes and projects.",
+  "longDescription": "Codesign means building tools with the people who will use them. You study listening, prototyping and testing technologies for community needs.\n\nClassical view: a syllabus-style path through codesign, prototyping and community needs. Real-World view: prototyping and codesign as tasks you might face in practice. You act as a designer running a workshop to find what a neighborhood actually wants from a new app.\n\nEvery quiz item, from codesign to community needs, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Civic Media Design is pitched at undergraduate level.",
+  "tags": [
+    "civic design",
+    "codesign",
+    "community technology",
+    "design studio",
+    "prototyping",
+    "user research",
+    "participatory design",
+    "civic media"
+  ],
+  "aliases": [
+    "civic media codesign",
+    "community design studio",
+    "participatory design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-funebun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9928d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.funebun.app",
+    "appleId": "6852546480"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.funebun.app"
+  },
+  "developer": "EqualInformation"
+}

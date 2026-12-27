@@ -1,0 +1,45 @@
+{
+  "slug": "cognitive-design-prism",
+  "name": "Cognitive Design: Prism",
+  "subtitle": "Industrial design intelligence",
+  "categories": [
+    "neuroscience",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how cognition informs product design, with graduate-level adaptive quizzes on perception, affordance and testing.",
+  "longDescription": "Good products fit how people perceive and think. You study affordances, mental models, feedback and ways to test designs with users.\n\nTwo views, one subject: Classical lays out affordances, mental models and user testing like a good course, while Real-World frames them as problems from practice. As a designer you test whether a new control is understood without instructions.\n\nShort adaptive quizzes on affordances and mental models give a full explanation after every answer, then point you to what to study next. Cognitive Design is pitched at graduate level.",
+  "tags": [
+    "industrial design",
+    "cognitive design",
+    "affordances",
+    "mental models",
+    "usability",
+    "user testing",
+    "product design",
+    "graduate design"
+  ],
+  "aliases": [
+    "industrial design intelligence",
+    "design cognition",
+    "cognitive product design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vugerum.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d6c8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vugerum.app",
+    "appleId": "6852556650"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vugerum.app"
+  },
+  "developer": "EqualInformation"
+}

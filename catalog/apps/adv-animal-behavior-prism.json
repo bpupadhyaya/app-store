@@ -1,0 +1,50 @@
+{
+  "slug": "adv-animal-behavior-prism",
+  "name": "Adv Animal Behavior: Prism",
+  "subtitle": "Advanced behavioral biology",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate-level continuation covering behavioral genetics, neural mechanisms and evolutionary models of animal behavior.",
+  "longDescription": "A graduate-level continuation covering behavioral genetics, neural mechanisms and evolutionary models of animal behavior. The path runs through behavioral genetics, neuroethology, game theory in evolution, cognition in animals and field methods.\n\nClassical view mirrors a standard syllabus, taking behavioral genetics before field methods, and each quiz you finish includes a step-by-step explanation of the answers. The Real-World view turns the same ideas into practical problems, such as when you model when cooperation can persist among animals that could cheat.\n\nAdaptive quizzes on animal behavior watch your progress and recommend what to revisit and what to try next. The content is aimed at graduate level study of animal behavior, from behavioral genetics onward.",
+  "tags": [
+    "behavioral genetics",
+    "neuroethology",
+    "game theory in evolution",
+    "cognition in animals",
+    "field methods",
+    "animal behavior",
+    "advanced animal behavior",
+    "behavioral ecology",
+    "evolutionary biology",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "advanced animal behavior",
+    "neuroethology",
+    "behavioral ecology",
+    "evolutionary biology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rubago.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#44c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rubago.app",
+    "appleId": "6852333045"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rubago.app"
+  },
+  "developer": "EqualInformation"
+}

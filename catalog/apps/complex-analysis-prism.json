@@ -1,0 +1,47 @@
+{
+  "slug": "complex-analysis-prism",
+  "name": "Complex Analysis: Prism",
+  "subtitle": "One complex variable",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Work through holomorphic functions, power series, residue calculus and the great theorems that follow from differentiability.",
+  "longDescription": "Work through holomorphic functions, power series, residue calculus and the great theorems that follow from differentiability. It is designed for the undergraduate level, and it quietly fills gaps in earlier material needed for argument principle in Complex Analysis.\n\nTypical stops on the path: holomorphic functions, Cauchy's theorem, Laurent series and argument principle.\n\nThe app learns from each answer you give in complex analysis, steering you to the next best question about holomorphic functions or Cauchy's theorem and explaining the reasoning in full. Classical view for the usual order of complex analysis (argument principle included), Real-World view for applied problems; the choice is yours.",
+  "tags": [
+    "complex analysis",
+    "holomorphic",
+    "cauchy integral formula",
+    "residue theorem",
+    "laurent series",
+    "analytic functions",
+    "proofs",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Complex Function Theory",
+    "Analytic Functions",
+    "Complex Analysis I"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mikalal.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30be",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mikalal.app",
+    "appleId": "6852379786"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mikalal.app"
+  },
+  "developer": "EqualInformation"
+}

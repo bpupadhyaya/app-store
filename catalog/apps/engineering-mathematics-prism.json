@@ -1,0 +1,46 @@
+{
+  "slug": "engineering-mathematics-prism",
+  "name": "Engineering Mathematics: Prism",
+  "subtitle": "ODEs and linear algebra",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Engineering Mathematics: first and second order ODEs, eigenvalues and systems of equations, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Learn engineering mathematics by doing. In Engineering Mathematics you move from first and second order ODEs to eigenvalues, then take on systems of equations, Laplace transforms and applications.\n\nEngineering Mathematics: two views, one subject. In Classical you study first and second order ODEs and eigenvalues unit by unit; in Real-World you tackle tasks that involve systems of equations, starting with the areas where you are weakest.\n\nShort adaptive quizzes notice where you are unsure, perhaps on eigenvalues, and steer you to the right material next. Every answer in Engineering Mathematics comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "differential equations",
+    "linear algebra",
+    "laplace transform",
+    "eigenvalues",
+    "engineering math",
+    "engineering mathematics",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Differential Equations for Engineers",
+    "Applied Math for Engineers",
+    "Linear Algebra and ODEs"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dorigun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2558c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dorigun.app",
+    "appleId": "6852308956"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dorigun.app"
+  },
+  "developer": "EqualInformation"
+}

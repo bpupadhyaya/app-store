@@ -1,0 +1,47 @@
+{
+  "slug": "advanced-soil-mechanics-prism",
+  "name": "Advanced Soil Mechanics: Prism",
+  "subtitle": "Deeper soil models",
+  "categories": [
+    "earth-environment",
+    "civil-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Advanced Soil Mechanics: stress paths, constitutive models and anisotropy, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "If you want to really understand stress paths, Advanced Soil Mechanics lets you practise it rather than just read about it. Along the way you meet cyclic loading and numerical examples.\n\nThe Classical view follows the usual textbook order, so stress paths comes before anisotropy. The Real-World view turns the same material into practical problems in which constitutive models must be applied, not just recited.\n\nAdaptive quizzes follow your progress through constitutive models and cyclic loading, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "soil mechanics",
+    "constitutive models",
+    "stress path",
+    "geotechnical",
+    "plasticity",
+    "advanced soil mechanics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Advanced Geomechanics",
+    "Soil Constitutive Models",
+    "Advanced Soil Behavior"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-segumin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25b6c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.segumin.app",
+    "appleId": "6852307034"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.segumin.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "engineering-uncertainty-prism",
+  "name": "Engineering Uncertainty: Prism",
+  "subtitle": "Risk and probability in design",
+  "categories": [
+    "earth-environment",
+    "civil-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Engineering Uncertainty: random variables, reliability and safety factors, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "If you want to really understand random variables, Engineering Uncertainty lets you practise it rather than just read about it. Along the way you meet Monte Carlo ideas and decision under risk.\n\nThe Classical view follows the usual textbook order, so random variables comes before safety factors. The Real-World view turns the same material into practical problems in which reliability must be applied, not just recited.\n\nFrequent checks in Engineering Uncertainty keep you honest. If you need another pass at random variables, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "probability",
+    "reliability",
+    "risk analysis",
+    "statistics",
+    "safety factor",
+    "engineering uncertainty",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Uncertainty Analysis",
+    "Engineering Risk",
+    "Probabilistic Design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dirisax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8225c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dirisax.app",
+    "appleId": "6852304801"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dirisax.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "atmospheric-radiation-prism",
+  "name": "Atmospheric Radiation: Prism",
+  "subtitle": "Light, heat and the climate",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how radiation passes through the atmosphere, the basis of the greenhouse effect, remote sensing and climate models.",
+  "longDescription": "Study how radiation passes through the atmosphere, the basis of the greenhouse effect, remote sensing and climate models. Subjects covered include blackbody radiation, absorption and emission, radiative transfer, greenhouse gases and remote sensing.\n\nIn the Classical view you move unit by unit in the traditional order, starting from blackbody radiation, reaching absorption and emission, and finishing with remote sensing; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to show how adding a gas layer raises a planet's surface temperature.\n\nThe app adapts to you: short quizzes find the gaps in atmospheric radiation and steer you to the material and problems that fill them. Written for graduate level work in atmospheric radiation, starting with blackbody radiation.",
+  "tags": [
+    "blackbody radiation",
+    "absorption and emission",
+    "radiative transfer",
+    "greenhouse gases",
+    "remote sensing",
+    "atmospheric radiation",
+    "greenhouse effect",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "atmospheric radiation",
+    "radiative transfer",
+    "greenhouse effect",
+    "remote sensing"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bekomul.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b425c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bekomul.app",
+    "appleId": "6852349047"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bekomul.app"
+  },
+  "developer": "EqualInformation"
+}

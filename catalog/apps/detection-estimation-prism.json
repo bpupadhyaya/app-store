@@ -1,0 +1,46 @@
+{
+  "slug": "detection-estimation-prism",
+  "name": "Detection Estimation: Prism",
+  "subtitle": "Decisions from noisy data",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Detection and Estimation: hypothesis testing, ROC curves and Kalman filter, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "This app explores hypothesis testing and what comes after it: Kalman filter, Wiener filtering and stochastic processes. It is written for graduate level study of detection and estimation.\n\nThe Classical view follows the usual textbook order, so hypothesis testing comes before Kalman filter. The Real-World view turns the same material into practical problems in which ROC curves must be applied, not just recited.\n\nAdaptive quizzes follow your progress through ROC curves and Wiener filtering, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "detection theory",
+    "estimation",
+    "kalman filter",
+    "hypothesis testing",
+    "wiener filter",
+    "detection and estimation",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Stochastic Processes Detection Estimation",
+    "Statistical Detection",
+    "Estimation Theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-belivum.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c576",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.belivum.app",
+    "appleId": "6852322541"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.belivum.app"
+  },
+  "developer": "EqualInformation"
+}

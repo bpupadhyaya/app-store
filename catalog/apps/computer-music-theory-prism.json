@@ -1,0 +1,46 @@
+{
+  "slug": "computer-music-theory-prism",
+  "name": "Computer Music Theory: Prism",
+  "subtitle": "Analyzing music with code",
+  "categories": [
+    "computer-science",
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Explore how computers analyze scores and sound, covering pitch, rhythm and pattern, with adaptive quizzes.",
+  "longDescription": "Computational music theory represents scores as data so patterns can be counted and tested. You learn about pitch classes, rhythm representations and simple pattern-finding.\n\nIn the Classical view you take pitch classes, pattern finding and corpus analysis in a clear textbook order. The Real-World view recasts pitch classes and corpus analysis as practical problems. You act as a data analyst counting how often a chord progression appears across a collection of songs.\n\nEvery quiz item, from pitch classes to corpus analysis, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Computational Music Theory is pitched at undergraduate level.",
+  "tags": [
+    "computational music",
+    "music theory",
+    "music information retrieval",
+    "pattern recognition",
+    "corpus analysis",
+    "music analysis",
+    "programming",
+    "data"
+  ],
+  "aliases": [
+    "music and computing",
+    "algorithmic analysis",
+    "computational musicology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-favamun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d66628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.favamun.app",
+    "appleId": "6852538831"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.favamun.app"
+  },
+  "developer": "EqualInformation"
+}

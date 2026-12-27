@@ -1,0 +1,45 @@
+{
+  "slug": "computational-camera-prism",
+  "name": "Computational Camera: Prism",
+  "subtitle": "Cameras and algorithms",
+  "categories": [
+    "computer-science",
+    "arts-design",
+    "education"
+  ],
+  "shortDescription": "Learn how computation extends what cameras can do, with adaptive quizzes at both levels.",
+  "longDescription": "Modern cameras combine optics with algorithms for sharper, brighter or even refocusable images. You study sensors, exposure, HDR, deblurring and light-field capture.\n\nIn the Classical view you take sensors, HDR and deblurring in a clear textbook order. The Real-World view recasts sensors and deblurring as practical problems. You act as an imaging engineer combining several exposures into one image with detail in both shadows and highlights.\n\nThe app watches how you do on sensors, HDR and deblurring and adjusts the next questions, always explaining the answer in full. Computational Photography is suited to learners at both undergraduate and graduate levels.",
+  "tags": [
+    "computational photography",
+    "computational camera",
+    "imaging",
+    "hdr",
+    "deblurring",
+    "image processing",
+    "optics",
+    "computer vision"
+  ],
+  "aliases": [
+    "computational camera and photography",
+    "smartphone photography algorithms",
+    "camera computing"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gududor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c028d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gududor.app",
+    "appleId": "6852556288"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gududor.app"
+  },
+  "developer": "EqualInformation"
+}

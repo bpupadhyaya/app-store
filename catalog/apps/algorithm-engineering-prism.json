@@ -1,0 +1,45 @@
+{
+  "slug": "algorithm-engineering-prism",
+  "name": "Algorithm Engineering: Prism",
+  "subtitle": "From algorithm to fast code",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Algorithm Engineering: experimental analysis, cache behaviour and data structure tuning, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "If you want to really understand experimental analysis, Algorithm Engineering lets you practise it rather than just read about it. Along the way you meet benchmarking and case studies.\n\nAlgorithm Engineering: two views, one subject. In Classical you study experimental analysis and cache behaviour unit by unit; in Real-World you tackle tasks that involve data structure tuning, starting with the areas where you are weakest.\n\nShort adaptive quizzes notice where you are unsure, perhaps on cache behaviour, and steer you to the right material next. Every answer in Algorithm Engineering comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "algorithm engineering",
+    "benchmarking",
+    "data structures",
+    "caches",
+    "experimental algorithmics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Engineering Algorithms",
+    "Practical Algorithms",
+    "Algorithm Implementation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kinuzal.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c525af",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kinuzal.app",
+    "appleId": "6852323328"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kinuzal.app"
+  },
+  "developer": "EqualInformation"
+}

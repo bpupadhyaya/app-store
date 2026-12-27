@@ -1,0 +1,51 @@
+{
+  "slug": "computational-cognition-prism",
+  "name": "Computational Cognition: Prism",
+  "subtitle": "Models of the thinking mind",
+  "categories": [
+    "computer-science",
+    "neuroscience",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how mathematical and computational models explain how people learn concepts, reason under uncertainty and make decisions.",
+  "longDescription": "Learn how mathematical and computational models explain how people learn concepts, reason under uncertainty and make decisions. Core ideas include Bayesian models of cognition, concept learning, categorization, decision models and rational analysis.\n\nThe Classical view follows a syllabus-style order, so Bayesian models of cognition comes before concept learning, and each unit ends with quiz questions that explain every answer. Switch to the Real-World view and the concepts show up as situations to solve, one of which asks you to fit a simple model to how people sort items into categories.\n\nPractice questions on computational cognitive science adjust to your performance, so time goes where it helps most. Written for undergraduate level work in computational cognitive science, starting with Bayesian models of cognition.",
+  "tags": [
+    "bayesian models of cognition",
+    "concept learning",
+    "categorization",
+    "decision models",
+    "rational analysis",
+    "computational cognitive science",
+    "computational cognition",
+    "cognitive modeling",
+    "bayesian cognition",
+    "cognitive science",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "computational cognition",
+    "cognitive modeling",
+    "bayesian cognition",
+    "cognitive science"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sibuken.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52587",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sibuken.app",
+    "appleId": "6852334254"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sibuken.app"
+  },
+  "developer": "EqualInformation"
+}

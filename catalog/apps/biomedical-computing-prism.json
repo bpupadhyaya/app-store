@@ -1,0 +1,46 @@
+{
+  "slug": "biomedical-computing-prism",
+  "name": "Biomedical Computing: Prism",
+  "subtitle": "Computing for medicine",
+  "categories": [
+    "health-medicine",
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn Computing methods used in medicine, with graduate-level adaptive quizzes on data, algorithms and clinical systems.",
+  "longDescription": "Medical Computing includes databases, algorithms and models used in clinical care and research. You study data structures, queries and building tools clinicians can trust.\n\nIn the Classical view you take data structures, queries and clinical systems in a clear textbook order. The Real-World view recasts data structures and clinical systems as practical problems. You act as a developer designing a lookup tool that must be fast, correct and easy to audit.\n\nThe app watches how you do on data structures, queries and clinical systems and adjusts the next questions, always explaining the answer in full. Medical Computing is pitched at graduate level.",
+  "tags": [
+    "medical computing",
+    "biomedical informatics",
+    "databases",
+    "algorithms",
+    "clinical systems",
+    "software",
+    "health data",
+    "graduate health"
+  ],
+  "aliases": [
+    "computing in medicine",
+    "medical informatics computing",
+    "clinical computing"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nolukex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4d28d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nolukex.app",
+    "appleId": "6852555564"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nolukex.app"
+  },
+  "developer": "EqualInformation"
+}

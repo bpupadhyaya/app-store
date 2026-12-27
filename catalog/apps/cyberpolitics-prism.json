@@ -1,0 +1,46 @@
+{
+  "slug": "cyberpolitics-prism",
+  "name": "Cyberpolitics: Prism",
+  "subtitle": "Security and conflict online",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "shortDescription": "Look at how states defend networks, conduct cyber operations and write rules for conduct in cyberspace.",
+  "longDescription": "Look at how states defend networks, conduct cyber operations and write rules for conduct in cyberspace. This app suits learners at both levels: newcomers can build up steadily toward cyber norms in Cyberpolitics, while advanced learners can jump ahead.\n\nTypical stops on the path: attribution, deterrence in cyberspace, critical infrastructure and cyber norms.\n\nEach quiz question on attribution is followed by a worked explanation, and the app notices which ideas in cybersecurity policy are still shaky so it can serve more of exactly those. Choose Classical for a steady syllabus order or Real-World for practical scenarios involving deterrence in cyberspace.",
+  "tags": [
+    "cybersecurity",
+    "cyber conflict",
+    "cyber policy",
+    "information security",
+    "deterrence",
+    "critical infrastructure",
+    "national security",
+    "cybersecurity policy",
+    "undergraduate and graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Cyber Conflict",
+    "Cyberpolitics",
+    "Cyber Strategy"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zodabar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a230ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zodabar.app",
+    "appleId": "6852371987"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zodabar.app"
+  },
+  "developer": "EqualInformation"
+}

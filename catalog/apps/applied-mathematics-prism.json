@@ -1,0 +1,46 @@
+{
+  "slug": "applied-mathematics-prism",
+  "name": "Applied Mathematics: Prism",
+  "subtitle": "Maths for modelling the world",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "Build and analyse models of physical and biological systems with scaling, perturbation and continuum tools.",
+  "longDescription": "Build and analyse models of physical and biological systems with scaling, perturbation and continuum tools. Written for learners at both levels, the path through stability in Applied Mathematics starts gently and goes as far as you want to take it.\n\nTypical stops on the path: nondimensionalisation, continuum models, perturbation and stability.\n\nEach quiz question on nondimensionalisation is followed by a worked explanation, and the app notices which ideas in applied mathematics are still shaky so it can serve more of exactly those. Choose Classical for a steady syllabus order or Real-World for practical scenarios involving continuum models.",
+  "tags": [
+    "applied mathematics",
+    "mathematical modeling",
+    "perturbation methods",
+    "nondimensionalization",
+    "continuum mechanics",
+    "dynamical systems",
+    "scaling",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Mathematical Modelling",
+    "Applied Math",
+    "Modeling with Equations"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dedatux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3061ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dedatux.app",
+    "appleId": "6852381405"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dedatux.app"
+  },
+  "developer": "EqualInformation"
+}

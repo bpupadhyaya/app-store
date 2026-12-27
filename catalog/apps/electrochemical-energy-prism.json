@@ -1,0 +1,51 @@
+{
+  "slug": "electrochemical-energy-prism",
+  "name": "Electrochemical Energy: Prism",
+  "subtitle": "Batteries, fuel cells and more",
+  "categories": [
+    "chemistry",
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how electrochemical devices store and convert energy, from electrode kinetics to the design of cells.",
+  "longDescription": "Study how electrochemical devices store and convert energy, from electrode kinetics to the design of cells. You will meet electrode kinetics, the Butler-Volmer equation, battery operation, fuel cells and transport in electrolytes.\n\nWork through the Classical view for a structured tour: electrode kinetics, then the Butler-Volmer equation, then on to transport in electrolytes, with an explanation after every question you answer. The Real-World view frames the material around concrete tasks, among them: estimate a cell's voltage loss at a given current.\n\nAn adaptive loop of quick quizzes and targeted follow-up keeps your study of electrochemical energy systems focused on what you have not yet mastered. Suited to graduate level study of electrochemical energy systems, with explanations that start from first principles in electrode kinetics.",
+  "tags": [
+    "electrode kinetics",
+    "the butler-volmer equation",
+    "battery operation",
+    "fuel cells",
+    "transport in electrolytes",
+    "electrochemical energy systems",
+    "electrochemical energy",
+    "batteries",
+    "electrochemistry",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "electrochemical energy",
+    "batteries",
+    "fuel cells",
+    "electrochemistry"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-risopi.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8325c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.risopi.app",
+    "appleId": "6852336357"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.risopi.app"
+  },
+  "developer": "EqualInformation"
+}

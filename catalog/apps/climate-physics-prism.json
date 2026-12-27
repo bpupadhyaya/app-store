@@ -1,0 +1,48 @@
+{
+  "slug": "climate-physics-prism",
+  "name": "Climate Physics: Prism",
+  "subtitle": "Earth's climate system",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate course on how physical processes set climate, from energy balance models to feedbacks, variability and sensitivity.",
+  "longDescription": "A graduate course on how physical processes set climate, from energy balance models to feedbacks, variability and sensitivity. Expect to spend time on energy balance models, climate feedbacks, ocean heat uptake, variability and climate sensitivity.\n\nTake the Classical view to follow the field in its usual teaching order, from energy balance models through climate feedbacks, with explanations after each quiz answer. In the Real-World view you apply the ideas to tasks that look like real work: estimate climate sensitivity from a simple model with a feedback term.\n\nStudy of climate physics here is personalised: the app reads your quiz answers and chooses follow-up material to match. The content is aimed at graduate level study of climate physics, from energy balance models onward.",
+  "tags": [
+    "energy balance models",
+    "climate feedbacks",
+    "ocean heat uptake",
+    "variability",
+    "climate sensitivity",
+    "climate physics",
+    "climate modeling",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "climate physics",
+    "climate sensitivity",
+    "climate feedbacks",
+    "climate modeling"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zusapal.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52585",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zusapal.app",
+    "appleId": "6852349282"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zusapal.app"
+  },
+  "developer": "EqualInformation"
+}

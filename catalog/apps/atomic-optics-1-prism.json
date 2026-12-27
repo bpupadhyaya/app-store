@@ -1,0 +1,50 @@
+{
+  "slug": "atomic-optics-1-prism",
+  "name": "Atomic Optics 1: Prism",
+  "subtitle": "Atoms in light fields",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Explore how atoms absorb, emit and scatter light, from two-level models to the physics behind lasers and spectroscopy.",
+  "longDescription": "Explore how atoms absorb, emit and scatter light, from two-level models to the physics behind lasers and spectroscopy. The sequence takes in two-level atoms, Rabi oscillations, spontaneous emission, selection rules and laser cooling basics.\n\nClassical view lays the material out the way a textbook would, with two-level atoms first and laser cooling basics later, and it checks your understanding with quizzes that explain each answer in detail. Prefer practice first? The Real-World view gives you jobs to do, such as how to predict how fast an atom flips between two states under a resonant laser.\n\nQuizzes along the way measure what you know about atomic and optical physics, then the app points you to the next topics and extra practice where you are weakest. The content is aimed at graduate level study of atomic and optical physics, from two-level atoms onward.",
+  "tags": [
+    "two-level atoms",
+    "rabi oscillations",
+    "spontaneous emission",
+    "selection rules",
+    "laser cooling basics",
+    "atomic and optical physics",
+    "atomic physics",
+    "quantum optics",
+    "atom-light interaction",
+    "laser physics",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "atomic physics",
+    "quantum optics",
+    "atom-light interaction",
+    "laser physics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mevovax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c55625",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mevovax.app",
+    "appleId": "6852330785"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mevovax.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "cryptography-topics-prism",
+  "name": "Cryptography Topics: Prism",
+  "subtitle": "Selected crypto topics",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Cryptography Topics: lattice-based crypto, pairings and secret sharing, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Learn cryptography Topics by doing. In Cryptography Topics you move from lattice-based crypto to pairings, then take on secret sharing, commitments and proof techniques.\n\nChoose your path through Cryptography Topics. Classical lays the Topics out in syllabus order, from lattice-based crypto to commitments; Real-World presents them as situations you might meet in practice, such as a decision involving pairings.\n\nQuestions get easier or harder depending on how you do on secret sharing, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "cryptography",
+    "lattices",
+    "pairings",
+    "secret sharing",
+    "commitments",
+    "cryptography topics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Selected Topics in Cryptography",
+    "Advanced Crypto Topics",
+    "Cryptographic Constructions"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mepedax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c125c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mepedax.app",
+    "appleId": "6852327529"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mepedax.app"
+  },
+  "developer": "EqualInformation"
+}

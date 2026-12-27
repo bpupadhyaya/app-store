@@ -1,0 +1,47 @@
+{
+  "slug": "advanced-semantics-prism",
+  "name": "Advanced Semantics: Prism",
+  "subtitle": "Meaning, formally",
+  "categories": [
+    "languages-linguistics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Model meaning with logic and type theory: quantification, tense, modality and the composition of sentence meaning.",
+  "longDescription": "Model meaning with logic and type theory: quantification, tense, modality and the composition of sentence meaning. Work on type theory in Advanced Semantics is pitched at the graduate level.\n\nTypical stops on the path: compositionality, quantifiers, tense and modality and type theory.\n\nQuizzes and checkpoints respond to what you know, so time goes to the parts of formal semantics that need it, such as quantifiers. Every answer is explained, and you can flip between Classical and Real-World views while working on compositionality.",
+  "tags": [
+    "formal semantics",
+    "compositionality",
+    "quantifiers",
+    "type theory",
+    "lambda calculus",
+    "logic",
+    "linguistics",
+    "modality",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Compositional Semantics",
+    "Semantic Theory",
+    "Logical Semantics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fakebem.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3730ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fakebem.app",
+    "appleId": "6852514127"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fakebem.app"
+  },
+  "developer": "EqualInformation"
+}

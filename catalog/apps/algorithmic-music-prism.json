@@ -1,0 +1,45 @@
+{
+  "slug": "algorithmic-music-prism",
+  "name": "Algorithmic Music: Prism",
+  "subtitle": "Music technology and sound",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the basics of sound design and music technology, from waveforms to effects, with adaptive exercises.",
+  "longDescription": "Sound design starts with understanding waves, frequency and amplitude, then moves to effects and mixing. You learn how to shape tone for music, games and film.\n\nTwo views, one subject: Classical lays out waveforms, effects and mixing like a good course, while Real-World frames them as problems from practice. As a game sound designer you build a footstep that sounds different on stone, wood and snow.\n\nQuizzes adapt as you answer: miss a question on effects and you get a clear explanation and more practice there before moving on from waveforms. Sound Design is pitched at undergraduate level.",
+  "tags": [
+    "sound design",
+    "music technology",
+    "audio",
+    "synthesis",
+    "effects",
+    "mixing",
+    "acoustics",
+    "game audio"
+  ],
+  "aliases": [
+    "music and technology",
+    "audio design",
+    "sound design basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fededan.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3328d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fededan.app",
+    "appleId": "6852538846"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fededan.app"
+  },
+  "developer": "EqualInformation"
+}

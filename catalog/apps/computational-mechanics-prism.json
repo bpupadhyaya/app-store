@@ -1,0 +1,47 @@
+{
+  "slug": "computational-mechanics-prism",
+  "name": "Computational Mechanics: Prism",
+  "subtitle": "Simulation by finite elements",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Understand how finite elements and numerical solvers turn physical laws into computer models of solids and fluids.",
+  "longDescription": "Understand how finite elements and numerical solvers turn physical laws into computer models of solids and fluids. Work on convergence in Computational Mechanics is pitched at the undergraduate level.\n\nYou will practise finite elements early, and return to meshing, stiffness matrices and convergence as your skills grow.\n\nExpect plenty of short, adaptive questions on finite elements and meshing, each explained in detail afterwards. The Classical view gives you the traditional order for computational mechanics; the Real-World view gives you problems in the form they appear in practice.",
+  "tags": [
+    "finite element",
+    "fea",
+    "numerical methods",
+    "simulation",
+    "computational mechanics",
+    "meshing",
+    "solvers",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Finite Element Analysis",
+    "Numerical Simulation",
+    "Computational Engineering"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pikuzux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pikuzux.app",
+    "appleId": "6852366692"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pikuzux.app"
+  },
+  "developer": "EqualInformation"
+}

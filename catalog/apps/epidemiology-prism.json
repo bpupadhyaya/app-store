@@ -1,0 +1,47 @@
+{
+  "slug": "epidemiology-prism",
+  "name": "Epidemiology: Prism",
+  "subtitle": "Disease patterns in people",
+  "categories": [
+    "nursing-allied-health",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how diseases spread and how risk is measured, with study designs, bias, rates and outbreak investigation.",
+  "longDescription": "Learn how diseases spread and how risk is measured, with study designs, bias, rates and outbreak investigation. It is designed for the undergraduate level, and it quietly fills gaps in earlier material needed for outbreak investigation in Epidemiology.\n\nYou will practise incidence and prevalence early, and return to cohort studies, confounding and outbreak investigation as your skills grow.\n\nThe Classical view walks through epidemiology unit by unit, while the Real-World view starts from realistic situations and pulls in cohort studies when the problem demands it. Adaptive quizzes keep the pace right for you, with step-by-step explanations after every item on incidence and prevalence.",
+  "tags": [
+    "epidemiology",
+    "public health",
+    "disease",
+    "risk factors",
+    "study design",
+    "biostatistics",
+    "outbreaks",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Public Health Epidemiology",
+    "Disease Epidemiology",
+    "Population Health"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vasabor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4cce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vasabor.app",
+    "appleId": "6852507003"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vasabor.app"
+  },
+  "developer": "EqualInformation"
+}

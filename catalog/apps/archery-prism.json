@@ -1,0 +1,45 @@
+{
+  "slug": "archery-prism",
+  "name": "Archery: Prism",
+  "subtitle": "Aim and technique",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn archery basics, from stance and draw to equipment and safety, with adaptive quizzes.",
+  "longDescription": "Archery rewards consistent form. You study stance, grip, draw, release, sights and range safety.\n\nTwo views, one subject: Classical lays out stance, draw and release and range safety like a good course, while Real-World frames them as problems from practice. You act as an archer diagnosing why your arrows are grouping to the left.\n\nQuizzes adapt as you answer: miss a question on draw and release and you get a clear explanation and more practice there before moving on from stance. Archery is pitched at undergraduate level.",
+  "tags": [
+    "archery",
+    "bow",
+    "target archery",
+    "technique",
+    "equipment",
+    "safety",
+    "sports",
+    "aiming"
+  ],
+  "aliases": [
+    "learn archery",
+    "archery basics",
+    "target shooting archery"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lifirar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7ed628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lifirar.app",
+    "appleId": "6852558008"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lifirar.app"
+  },
+  "developer": "EqualInformation"
+}

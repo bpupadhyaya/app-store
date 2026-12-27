@@ -1,0 +1,47 @@
+{
+  "slug": "environmental-computing-prism",
+  "name": "Environmental Computing: Prism",
+  "subtitle": "Data analysis for ecology",
+  "categories": [
+    "earth-environment",
+    "civil-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Environmental Computing: spreadsheet and script analysis, time series and regression, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "This app explores spreadsheet and script analysis and what comes after it: regression, mapping data and uncertainty in measurements. It is written for undergraduate level study of environmental Computing.\n\nThe Classical view follows the usual textbook order, so spreadsheet and script analysis comes before regression. The Real-World view turns the same material into practical problems in which time series must be applied, not just recited.\n\nQuick quizzes and tests in Environmental Computing tune the path for you. When you stumble on mapping data, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "environmental data",
+    "data analysis",
+    "regression",
+    "gis",
+    "time series",
+    "environmental computing",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Environmental Data Analysis",
+    "Computing for Environmental Science",
+    "Environmental Modeling Basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-varevol.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c5257b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.varevol.app",
+    "appleId": "6852305492"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.varevol.app"
+  },
+  "developer": "EqualInformation"
+}

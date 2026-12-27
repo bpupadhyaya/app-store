@@ -1,0 +1,46 @@
+{
+  "slug": "aerospace-biomedicine-prism",
+  "name": "Aerospace Biomedicine: Prism",
+  "subtitle": "Bodies in flight and space",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "shortDescription": "Look at what altitude, acceleration, radiation and weightlessness do to the human body, and how crews are protected.",
+  "longDescription": "Look at what altitude, acceleration, radiation and weightlessness do to the human body, and how crews are protected. This app suits learners at both levels: newcomers can build up steadily toward life support in Aerospace Biomedicine, while advanced learners can jump ahead.\n\nAlong the way you will meet hypoxia, g-forces, bone loss and life support.\n\nSwitch between the Classical view, which follows a textbook-style order through Aerospace medicine (hypoxia, life support and more), and the Real-World view, which poses problems the way they turn up in practice. Short adaptive quizzes on hypoxia adjust what comes next, and every answer comes with a full explanation.",
+  "tags": [
+    "aerospace medicine",
+    "space physiology",
+    "altitude",
+    "microgravity",
+    "life support",
+    "radiation",
+    "aviation health",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Space Medicine",
+    "Aviation Physiology",
+    "Flight Medicine"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rivomi.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3043",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rivomi.app",
+    "appleId": "6852367521"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rivomi.app"
+  },
+  "developer": "EqualInformation"
+}

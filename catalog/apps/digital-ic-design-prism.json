@@ -1,0 +1,45 @@
+{
+  "slug": "digital-ic-design-prism",
+  "name": "Digital IC Design: Prism",
+  "subtitle": "Designing digital chips",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "shortDescription": "Digital IC Design: CMOS logic, timing and power, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "Digital IC Design follows the ideas that matter most in digital ic design for learners at both undergraduate and graduate levels: CMOS logic, timing and power, and later interconnects and memory cells.\n\nThe Classical view follows the usual textbook order, so CMOS logic comes before power. The Real-World view turns the same material into practical problems in which timing must be applied, not just recited.\n\nAfter each quiz the app adjusts what you see: more work on power if that area is shaky, a move forward if it is solid. In Digital IC Design, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "vlsi",
+    "cmos",
+    "digital ic",
+    "timing",
+    "chip design",
+    "digital ic design",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Digital Integrated Circuits",
+    "VLSI Design",
+    "Digital Chip Design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gazavem.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2531c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gazavem.app",
+    "appleId": "6852322636"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gazavem.app"
+  },
+  "developer": "EqualInformation"
+}

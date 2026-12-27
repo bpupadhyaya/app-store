@@ -1,0 +1,50 @@
+{
+  "slug": "cognition-foundations-prism",
+  "name": "Cognition Foundations: Prism",
+  "subtitle": "Foundations of the mind",
+  "categories": [
+    "neuroscience",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Start with the big questions in cognitive science and the field's main ideas on representation, computation and mind.",
+  "longDescription": "Start with the big questions in cognitive science and the field's main ideas on representation, computation and mind. Along the way the material covers mental representation, computation and mind, language and thought, vision and attention and learning.\n\nThe Classical view is the ordered route, so mental representation is where you begin and learning is where you end up, with explained quiz answers throughout. With the Real-World view you learn by doing, for instance when you decide whether a described behavior is better explained by rules or by association.\n\nAs you answer questions on cognition, the app notes where you slip and shapes your next steps around those weak spots. Suited to undergraduate level study of cognition, with explanations that start from first principles in mental representation.",
+  "tags": [
+    "mental representation",
+    "computation and mind",
+    "language and thought",
+    "vision and attention",
+    "learning",
+    "cognition",
+    "foundations of cognition",
+    "cognitive science",
+    "philosophy of mind",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "foundations of cognition",
+    "cognitive science",
+    "philosophy of mind",
+    "mental representation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-risezan.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c548",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.risezan.app",
+    "appleId": "6852506814"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.risezan.app"
+  },
+  "developer": "EqualInformation"
+}

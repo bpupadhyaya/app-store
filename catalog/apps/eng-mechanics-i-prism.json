@@ -1,0 +1,47 @@
+{
+  "slug": "eng-mechanics-i-prism",
+  "name": "Eng Mechanics I: Prism",
+  "subtitle": "Stress, strain and deformation",
+  "categories": [
+    "earth-environment",
+    "civil-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Solid Mechanics Basics: stress and strain, axial members and bending of beams, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "This app explores stress and strain and what comes after it: bending of beams, torsion and combined loading. It is written for undergraduate level study of solid mechanics basics.\n\nChoose your path through Eng Mechanics I. Classical lays the topics out in syllabus order, from stress and strain to torsion; Real-World presents them as situations you might meet in practice, such as a decision involving axial members.\n\nQuick quizzes and tests in Eng Mechanics I tune the path for you. When you stumble on torsion, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "statics",
+    "strength of materials",
+    "stress strain",
+    "beams",
+    "torsion",
+    "solid mechanics basics",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Mechanics of Solids",
+    "Engineering Mechanics I",
+    "Strength of Materials"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-putusil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a3c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.putusil.app",
+    "appleId": "6852305968"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.putusil.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "biomolecular-systems-prism",
+  "name": "Biomolecular Systems: Prism",
+  "subtitle": "Molecules as machines",
+  "categories": [
+    "biomedical-engineering",
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "See cells as networks of molecular interactions and learn to model, measure and design them quantitatively.",
+  "longDescription": "See cells as networks of molecular interactions and learn to model, measure and design them quantitatively. It is designed for the undergraduate level, and it quietly fills gaps in earlier material needed for protein binding in Biomolecular Systems.\n\nYou will practise enzyme kinetics early, and return to signalling pathways, gene expression and protein binding as your skills grow.\n\nPractice is adaptive: get enzyme kinetics right and the app moves on, miss it and you get a clearer explanation and a fresh related question. You can study molecular bioengineering in Classical order or take on Real-World problems whenever you prefer.",
+  "tags": [
+    "molecular bioengineering",
+    "systems biology",
+    "enzyme kinetics",
+    "signaling",
+    "proteins",
+    "gene expression",
+    "modeling",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Biomolecular Systems",
+    "Molecular Systems Biology",
+    "Quantitative Cell Biology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-situtix.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce7730",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.situtix.app",
+    "appleId": "6852507443"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.situtix.app"
+  },
+  "developer": "EqualInformation"
+}

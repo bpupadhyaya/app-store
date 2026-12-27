@@ -1,0 +1,47 @@
+{
+  "slug": "eng-mechanics-ii-prism",
+  "name": "Eng Mechanics II: Prism",
+  "subtitle": "Dynamics and deformable bodies",
+  "categories": [
+    "earth-environment",
+    "civil-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Engineering Mechanics II: particle kinematics, rigid-body motion and energy and momentum, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "If you want to really understand particle kinematics, Eng Mechanics II lets you practise it rather than just read about it. Along the way you meet vibration and stability of members.\n\nEng Mechanics II: two views, one subject. In Classical you study particle kinematics and rigid-body motion unit by unit; in Real-World you tackle tasks that involve energy and momentum, starting with the areas where you are weakest.\n\nFrequent checks in Eng Mechanics II keep you honest. If you need another pass at particle kinematics, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "dynamics",
+    "kinematics",
+    "momentum",
+    "vibration",
+    "mechanics",
+    "engineering mechanics ii",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Dynamics for Engineers",
+    "Intermediate Mechanics",
+    "Engineering Dynamics Basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kasepor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c533",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kasepor.app",
+    "appleId": "6852305743"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kasepor.app"
+  },
+  "developer": "EqualInformation"
+}

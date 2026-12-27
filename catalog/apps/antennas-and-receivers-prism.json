@@ -1,0 +1,46 @@
+{
+  "slug": "antennas-and-receivers-prism",
+  "name": "Antennas and Receivers: Prism",
+  "subtitle": "Receiving signals",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Antennas and Receivers: antenna patterns, noise temperature and receiver design, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Learn Antennas and Receivers by doing. In Antennas and Receivers you move from antenna patterns to noise temperature, then take on receiver design, radar basics and link budgets.\n\nClassical keeps things in clear teaching order, with antenna patterns early and radar basics later. Real-World reframes the same content as jobs and problems, so you meet receiver design as it would arise on the ground.\n\nFrequent checks in Antennas and Receivers keep you honest. If you need another pass at antenna patterns, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "antennas",
+    "receivers",
+    "noise",
+    "radar",
+    "link budget",
+    "antennas and receivers",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Receivers Antennas Signals",
+    "Antenna Theory",
+    "RF Receivers"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-negevel.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a2c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.negevel.app",
+    "appleId": "6852324182"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.negevel.app"
+  },
+  "developer": "EqualInformation"
+}

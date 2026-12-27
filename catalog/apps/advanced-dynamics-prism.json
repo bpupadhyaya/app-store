@@ -1,0 +1,46 @@
+{
+  "slug": "advanced-dynamics-prism",
+  "name": "Advanced Dynamics: Prism",
+  "subtitle": "Lagrangian, rotating motion",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Advanced Dynamics: Lagrange's equations, constraints and rigid-body rotation, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Advanced Dynamics follows the ideas that matter most in advanced dynamics at undergraduate level: Lagrange's equations, constraints and rigid-body rotation, and later gyroscopes and stability.\n\nThe Classical view follows the usual textbook order, so Lagrange's equations comes before rigid-body rotation. In Advanced Dynamics, the Real-World view turns the same material into practical problems in which constraints must be applied, not just recited.\n\nQuick quizzes and tests in Advanced Dynamics tune the path for you. When you stumble on gyroscopes, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "lagrangian mechanics",
+    "rigid body",
+    "gyroscope",
+    "constraints",
+    "analytical dynamics",
+    "advanced dynamics",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Analytical Dynamics",
+    "Intermediate Dynamics",
+    "Lagrangian Dynamics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vufinel.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2537c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vufinel.app",
+    "appleId": "6852308045"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vufinel.app"
+  },
+  "developer": "EqualInformation"
+}

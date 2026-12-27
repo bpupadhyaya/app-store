@@ -1,0 +1,45 @@
+{
+  "slug": "engineering-economy-prism",
+  "name": "Engineering Economy: Prism",
+  "subtitle": "Money decisions in engineering",
+  "categories": [
+    "economics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn the economics of engineering decisions, with graduate-level adaptive quizzes on interest, cash flow and project choice.",
+  "longDescription": "Engineers compare projects using time value of money. You study present worth, rates of return, depreciation and sensitivity to assumptions.\n\nIn the Classical view you take time value of money, cash flow and project selection in a clear textbook order. The Real-World view recasts time value of money and project selection as practical problems. As an analyst you rank three projects by net present value under two discount rates.\n\nThe app watches how you do on time value of money, cash flow and project selection and adjusts the next questions, always explaining the answer in full. Engineering Economy is pitched at graduate level.",
+  "tags": [
+    "engineering economics",
+    "present value",
+    "cash flow",
+    "interest rates",
+    "depreciation",
+    "project evaluation",
+    "finance",
+    "graduate engineering"
+  ],
+  "aliases": [
+    "engineering economy module",
+    "engineering economics",
+    "economic analysis for engineers"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-donada.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#79d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.donada.app",
+    "appleId": "6852550548"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.donada.app"
+  },
+  "developer": "EqualInformation"
+}

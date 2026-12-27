@@ -1,0 +1,47 @@
+{
+  "slug": "biophysics-prism",
+  "name": "Biophysics: Prism",
+  "subtitle": "Physics for biology",
+  "categories": [
+    "physics",
+    "biology",
+    "education"
+  ],
+  "shortDescription": "Use physical ideas to explain living matter: forces on molecules, random motion, membranes and single-molecule experiments.",
+  "longDescription": "Use physical ideas to explain living matter: forces on molecules, random motion, membranes and single-molecule experiments. This app suits learners at both levels: newcomers can build up steadily toward molecular motors in Biophysics, while advanced learners can jump ahead.\n\nTypical stops on the path: Brownian motion, polymer physics, membrane electrostatics and molecular motors.\n\nEach quiz question on Brownian motion is followed by a worked explanation, and the app notices which ideas in biophysics are still shaky so it can serve more of exactly those. Choose Classical for a steady syllabus order or Real-World for practical scenarios involving polymer physics.",
+  "tags": [
+    "biophysics",
+    "molecular motors",
+    "membranes",
+    "polymers",
+    "single molecule",
+    "statistical mechanics",
+    "biology",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Physics of Life",
+    "Molecular Biophysics",
+    "Physical Biology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lesepax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce98",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lesepax.app",
+    "appleId": "6852507654"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lesepax.app"
+  },
+  "developer": "EqualInformation"
+}

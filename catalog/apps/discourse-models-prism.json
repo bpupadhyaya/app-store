@@ -1,0 +1,46 @@
+{
+  "slug": "discourse-models-prism",
+  "name": "Discourse Models: Prism",
+  "subtitle": "Computing with discourse",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Discourse Models: coherence, reference and dialogue, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Start with coherence and keep going until you are comfortable with discourse structure. Discourse Models covers discourse Models at graduate level, one practical step at a time.\n\nChoose your path through Discourse Models. Classical lays the topics out in syllabus order, from coherence to discourse structure; Real-World presents them as situations you might meet in practice, such as a decision involving reference.\n\nAfter each quiz the app adjusts what you see: more work on dialogue if that area is shaky, a move forward if it is solid. In Discourse Models, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "discourse",
+    "natural language",
+    "dialogue",
+    "coreference",
+    "text generation",
+    "discourse models",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Computational Models of Discourse",
+    "Discourse Analysis Computing",
+    "Dialogue Models"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-naginir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3525c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.naginir.app",
+    "appleId": "6852327264"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.naginir.app"
+  },
+  "developer": "EqualInformation"
+}

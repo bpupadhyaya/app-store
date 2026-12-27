@@ -1,0 +1,49 @@
+{
+  "slug": "biochemical-engineering-prism",
+  "name": "Biochemical Engineering: Prism",
+  "subtitle": "Engineering with living cells",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how bioreactors and bioprocesses work, from enzyme kinetics and cell growth to scale-up and product recovery.",
+  "longDescription": "Learn how bioreactors and bioprocesses work, from enzyme kinetics and cell growth to scale-up and product recovery. The path runs through enzyme kinetics, cell growth models, bioreactor design, oxygen transfer and downstream processing.\n\nClassical view mirrors a standard syllabus, taking enzyme kinetics before downstream processing, and each quiz you finish includes a step-by-step explanation of the answers. The Real-World view turns the same ideas into practical problems, such as when you estimate how fast a culture grows and how much oxygen it needs.\n\nAdaptive quizzes on biochemical engineering watch your progress and recommend what to revisit and what to try next. The content is aimed at undergraduate level study of biochemical engineering, from enzyme kinetics onward.",
+  "tags": [
+    "enzyme kinetics",
+    "cell growth models",
+    "bioreactor design",
+    "oxygen transfer",
+    "downstream processing",
+    "biochemical engineering",
+    "bioprocess engineering",
+    "bioreactors",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "bioprocess engineering",
+    "biochemical engineering",
+    "bioreactors",
+    "enzyme kinetics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kovape.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52545",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kovape.app",
+    "appleId": "6852335843"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kovape.app"
+  },
+  "developer": "EqualInformation"
+}

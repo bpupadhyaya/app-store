@@ -1,0 +1,47 @@
+{
+  "slug": "algebraic-geometry-prism",
+  "name": "Algebraic Geometry: Prism",
+  "subtitle": "Shapes defined by equations",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Connect polynomial equations to geometry through varieties, schemes, sheaves and the structure of curves and surfaces.",
+  "longDescription": "Connect polynomial equations to geometry through varieties, schemes, sheaves and the structure of curves and surfaces. It is designed for the graduate level, and it quietly fills gaps in earlier material needed for divisors in Algebraic Geometry.\n\nTypical stops on the path: varieties, schemes, sheaves and divisors.\n\nQuizzes and checkpoints respond to what you know, so time goes to the parts of algebraic geometry that need it, such as schemes. Every answer is explained, and you can flip between Classical and Real-World views while working on varieties.",
+  "tags": [
+    "algebraic geometry",
+    "varieties",
+    "schemes",
+    "sheaves",
+    "curves",
+    "polynomial equations",
+    "commutative algebra",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Scheme Theory",
+    "Algebraic Varieties",
+    "Geometry of Polynomials"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nevofe.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce4f30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nevofe.app",
+    "appleId": "6852383347"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nevofe.app"
+  },
+  "developer": "EqualInformation"
+}

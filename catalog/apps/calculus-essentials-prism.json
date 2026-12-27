@@ -1,0 +1,45 @@
+{
+  "slug": "calculus-essentials-prism",
+  "name": "Calculus Essentials: Prism",
+  "subtitle": "A first course in calculus",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn calculus from limits to integrals with adaptive practice and fully explained answers.",
+  "longDescription": "Calculus studies change and accumulation. You work through limits, derivatives, applications such as optimization and the integral with the fundamental theorem.\n\nClassical view: a syllabus-style path through limits, derivatives and integrals. Real-World view: derivatives and limits as tasks you might face in practice. You act as an engineer finding the dimensions of a container that holds a given volume with minimum material.\n\nQuizzes adapt as you answer: miss a question on derivatives and you get a clear explanation and more practice there before moving on from limits. Calculus Essentials is pitched at undergraduate level.",
+  "tags": [
+    "calculus",
+    "limits",
+    "derivatives",
+    "integrals",
+    "optimization",
+    "fundamental theorem",
+    "mathematics",
+    "differential calculus"
+  ],
+  "aliases": [
+    "intro calculus",
+    "calculus 1",
+    "single variable calculus"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zidope.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#287dd6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zidope.app",
+    "appleId": "6852560222"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zidope.app"
+  },
+  "developer": "EqualInformation"
+}

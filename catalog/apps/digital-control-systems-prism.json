@@ -1,0 +1,45 @@
+{
+  "slug": "digital-control-systems-prism",
+  "name": "Digital Control Systems: Prism",
+  "subtitle": "Controllers in discrete time",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "shortDescription": "Digital Control Systems: sampling, z-domain design and discretization, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "If you want to really understand sampling, Digital Control Systems lets you practise it rather than just read about it. Along the way you meet state feedback and implementation limits.\n\nClassical keeps things in clear teaching order, with sampling early and state feedback later. Real-World reframes the same content as jobs and problems, so you meet discretization as it would arise on the ground.\n\nQuestions get easier or harder depending on how you do on discretization, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "digital control",
+    "discrete-time",
+    "z-transform",
+    "state feedback",
+    "sampled data",
+    "digital control systems",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Discrete-Time Control",
+    "Computer Controlled Systems",
+    "Digital Controllers"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-popozo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c584",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.popozo.app",
+    "appleId": "6852311216"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.popozo.app"
+  },
+  "developer": "EqualInformation"
+}

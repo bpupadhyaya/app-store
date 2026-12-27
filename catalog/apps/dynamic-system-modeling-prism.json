@@ -1,0 +1,45 @@
+{
+  "slug": "dynamic-system-modeling-prism",
+  "name": "Dynamic System Modeling: Prism",
+  "subtitle": "Modelling dynamic systems",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "shortDescription": "Dynamic System Modeling: bond graphs, state equations and linear and nonlinear models, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "Dynamic System Modeling follows the ideas that matter most in dynamic system modeling for learners at both undergraduate and graduate levels: bond graphs, state equations and linear and nonlinear models, and later simulation and validation.\n\nPrefer theory first in Dynamic System Modeling? The Classical view builds up from bond graphs. Prefer problems first in Dynamic System Modeling? The Real-World view poses realistic tasks involving state equations and simulation and lets the theory follow.\n\nQuick quizzes and tests in Dynamic System Modeling tune the path for you. When you stumble on simulation, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "system modeling",
+    "bond graph",
+    "simulation",
+    "state space",
+    "dynamics",
+    "dynamic system modeling",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Modeling and Simulation of Dynamic Systems",
+    "System Dynamics Modeling",
+    "Dynamic Modeling"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-guvupe.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25afc5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.guvupe.app",
+    "appleId": "6852310780"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.guvupe.app"
+  },
+  "developer": "EqualInformation"
+}

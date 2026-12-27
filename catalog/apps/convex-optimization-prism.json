@@ -1,0 +1,45 @@
+{
+  "slug": "convex-optimization-prism",
+  "name": "Convex Optimization: Prism",
+  "subtitle": "Optimization with guarantees",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Convex Optimization: convex sets and functions, linear programming and duality, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "If you want to really understand convex sets and functions, Convex Optimization lets you practise it rather than just read about it. Along the way you meet gradient methods and applications.\n\nThe Classical view follows the usual textbook order, so convex sets and functions comes before duality. The Real-World view turns the same material into practical problems in which linear programming must be applied, not just recited.\n\nQuick quizzes and tests in Convex Optimization tune the path for you. When you stumble on gradient methods, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "convex optimization",
+    "linear programming",
+    "duality",
+    "gradient descent",
+    "optimization",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Optimization",
+    "Convex Programming",
+    "Intro Convex Optimization"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vudazun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25b0c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vudazun.app",
+    "appleId": "6852321411"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vudazun.app"
+  },
+  "developer": "EqualInformation"
+}

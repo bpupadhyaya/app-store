@@ -1,0 +1,47 @@
+{
+  "slug": "dirac-geometry-prism",
+  "name": "Dirac Geometry: Prism",
+  "subtitle": "Spinors, operators, geometry",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Meet Dirac operators, spin structures and index theory, key ingredients that link geometry, topology and physics.",
+  "longDescription": "Meet Dirac operators, spin structures and index theory, key ingredients that link geometry, topology and physics. Work on Clifford algebras in Dirac Geometry is pitched at the graduate level.\n\nTypical stops on the path: spin structures, Dirac operator, index theorem and Clifford algebras.\n\nSwitch between the Classical view, which follows a textbook-style order through Dirac operators (spin structures, Clifford algebras and more), and the Real-World view, which poses problems the way they turn up in practice. Short adaptive quizzes on spin structures adjust what comes next, and every answer comes with a full explanation.",
+  "tags": [
+    "dirac operator",
+    "spin geometry",
+    "index theorem",
+    "clifford algebras",
+    "differential geometry",
+    "mathematical physics",
+    "topology",
+    "dirac operators",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Spin Geometry",
+    "Index Theory",
+    "Atiyah-Singer Index"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-repofor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30a2ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.repofor.app",
+    "appleId": "6852384607"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.repofor.app"
+  },
+  "developer": "EqualInformation"
+}

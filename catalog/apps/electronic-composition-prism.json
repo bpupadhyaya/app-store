@@ -1,0 +1,46 @@
+{
+  "slug": "electronic-composition-prism",
+  "name": "Electronic Composition: Prism",
+  "subtitle": "Composing with computers",
+  "categories": [
+    "history-humanities",
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how to compose with software, sound synthesis and sequencing, with adaptive exercises.",
+  "longDescription": "Electronic composition combines recording, synthesis and editing to build new sounds. You explore oscillators, envelopes, filters and how to arrange sounds in time.\n\nWork through synthesis, sequencing and sampling the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. You act as a sound designer building a short soundscape from a handful of synthesized and recorded sounds.\n\nQuizzes adapt as you answer: miss a question on sequencing and you get a clear explanation and more practice there before moving on from synthesis. Electronic Composition is pitched at undergraduate level.",
+  "tags": [
+    "electronic music",
+    "computer music",
+    "synthesis",
+    "sequencing",
+    "sampling",
+    "sound design",
+    "daw",
+    "composition"
+  ],
+  "aliases": [
+    "composing with computers",
+    "electronic music composition",
+    "computer composition"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vepanom.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#50d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vepanom.app",
+    "appleId": "6852538722"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vepanom.app"
+  },
+  "developer": "EqualInformation"
+}

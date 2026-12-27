@@ -1,0 +1,46 @@
+{
+  "slug": "biomaterials-prism",
+  "name": "Biomaterials: Prism",
+  "subtitle": "Materials that meet the body",
+  "categories": [
+    "biomedical-engineering",
+    "education"
+  ],
+  "shortDescription": "Learn how synthetic and natural materials interact with tissue, from implants and scaffolds to degradable polymers.",
+  "longDescription": "Learn how synthetic and natural materials interact with tissue, from implants and scaffolds to degradable polymers. Written for learners at both levels, the path through degradable polymers in Biomaterials starts gently and goes as far as you want to take it.\n\nAlong the way you will meet implants, scaffolds, biocompatibility and degradable polymers.\n\nExpect plenty of short, adaptive questions on implants and scaffolds, each explained in detail afterwards. The Classical view gives you the traditional order for Biomaterials; the Real-World view gives you problems in the form they appear in practice.",
+  "tags": [
+    "biomaterials",
+    "implants",
+    "tissue engineering",
+    "biocompatibility",
+    "polymers",
+    "scaffolds",
+    "medical devices",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Biomedical Materials",
+    "Implant Materials",
+    "Biocompatible Materials"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-getorin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5030ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.getorin.app",
+    "appleId": "6852507816"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.getorin.app"
+  },
+  "developer": "EqualInformation"
+}

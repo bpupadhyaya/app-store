@@ -1,0 +1,48 @@
+{
+  "slug": "air-traffic-control-prism",
+  "name": "Air Traffic Control: Prism",
+  "subtitle": "Managing busy skies",
+  "categories": [
+    "aerospace-engineering",
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Explore how controllers separate aircraft, manage airspace and sequence arrivals, and how technology is changing the job.",
+  "longDescription": "Explore how controllers separate aircraft, manage airspace and sequence arrivals, and how technology is changing the job. Work on flow management in Air Traffic Control is pitched at the undergraduate level.\n\nYou will practise airspace classes early, and return to separation rules, radar and ADS-B and flow management as your skills grow.\n\nEach quiz question on airspace classes is followed by a worked explanation, and the app notices which ideas in air traffic management are still shaky so it can serve more of exactly those. Choose Classical for a steady syllabus order or Real-World for practical scenarios involving separation rules.",
+  "tags": [
+    "air traffic control",
+    "airspace",
+    "aviation",
+    "ads-b",
+    "radar",
+    "flight operations",
+    "separation",
+    "aviation safety",
+    "air traffic management",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Air Traffic Control",
+    "ATC",
+    "Airspace Management"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-simumin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30ac",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.simumin.app",
+    "appleId": "6852368284"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.simumin.app"
+  },
+  "developer": "EqualInformation"
+}

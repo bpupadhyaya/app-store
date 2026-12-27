@@ -1,0 +1,50 @@
+{
+  "slug": "comparative-land-use-prism",
+  "name": "Comparative Land Use: Prism",
+  "subtitle": "Land rules across countries",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Compare how different countries govern land use, and see what each approach assumes about property, the state and the market.",
+  "longDescription": "Compare how different countries govern land use, and see what each approach assumes about property, the state and the market. Subjects covered include land systems, planning traditions, property regimes, enforcement and reform.\n\nIn the Classical view you move unit by unit in the traditional order, starting from land systems, reaching planning traditions, and finishing with reform; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to compare how two systems would handle the same development proposal.\n\nThe app adapts to you: short quizzes find the gaps in comparative land use and steer you to the material and problems that fill them. Suited to graduate level study of comparative land use, with explanations that start from first principles in land systems.",
+  "tags": [
+    "land systems",
+    "planning traditions",
+    "property regimes",
+    "enforcement",
+    "reform",
+    "comparative land use",
+    "land policy",
+    "planning systems",
+    "international planning",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "comparative land use",
+    "land policy",
+    "planning systems",
+    "international planning"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kusata.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#91c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kusata.app",
+    "appleId": "6852344771"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kusata.app"
+  },
+  "developer": "EqualInformation"
+}

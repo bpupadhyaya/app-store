@@ -1,0 +1,50 @@
+{
+  "slug": "business-analytics-prism",
+  "name": "Business Analytics: Prism",
+  "subtitle": "Using data to run a business",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how businesses use data and models to guide marketing, operations and finance, and how to evaluate the evidence.",
+  "longDescription": "Learn how businesses use data and models to guide marketing, operations and finance, and how to evaluate the evidence. The sequence takes in descriptive analytics, predictive models, experiments, dashboards and ethical use.\n\nClassical view lays the material out the way a textbook would, with descriptive analytics first and ethical use later, and it checks your understanding with quizzes that explain each answer in detail. Prefer practice first? The Real-World view gives you jobs to do, such as how to decide whether a promotion's results come from the promotion or from chance.\n\nQuizzes along the way measure what you know about business analytics, then the app points you to the next topics and extra practice where you are weakest. Suited to graduate level study of business analytics, with explanations that start from first principles in descriptive analytics.",
+  "tags": [
+    "descriptive analytics",
+    "predictive models",
+    "experiments",
+    "dashboards",
+    "ethical use",
+    "business analytics",
+    "data analytics",
+    "analytics for business",
+    "data-driven decisions",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "business analytics",
+    "data analytics",
+    "analytics for business",
+    "data-driven decisions"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sosofun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c5b9",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sosofun.app",
+    "appleId": "6852353962"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sosofun.app"
+  },
+  "developer": "EqualInformation"
+}

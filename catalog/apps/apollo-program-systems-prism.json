@@ -1,0 +1,45 @@
+{
+  "slug": "apollo-program-systems-prism",
+  "name": "Apollo Program Systems: Prism",
+  "subtitle": "Engineering the moon landing",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study the engineering and management of the Apollo program, with graduate-level adaptive quizzes on Systems, risk and teamwork.",
+  "longDescription": "Apollo was a massive Systems engineering challenge. You study design choices, testing, failures and how organizations managed a huge program.\n\nWork through Systems engineering, testing and risk the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. As a mission planner you weigh the risk of a design change against its benefits.\n\nQuizzes adapt as you answer: miss a question on testing and you get a clear explanation and more practice there before moving on from Systems engineering. Apollo Program Systems is pitched at graduate level.",
+  "tags": [
+    "apollo program",
+    "space history",
+    "systems engineering",
+    "project management",
+    "risk",
+    "spaceflight",
+    "engineering history",
+    "graduate seminar"
+  ],
+  "aliases": [
+    "engineering apollo",
+    "moon landing engineering",
+    "apollo systems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nezivon.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2848d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nezivon.app",
+    "appleId": "6852566771"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nezivon.app"
+  },
+  "developer": "EqualInformation"
+}

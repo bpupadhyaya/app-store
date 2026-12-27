@@ -1,0 +1,46 @@
+{
+  "slug": "biotechnology-lab-prism",
+  "name": "Biotechnology Lab: Prism",
+  "subtitle": "Biotechnology in practice",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Biotechnology Lab: recombinant DNA, protein purification and cell culture, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "This app explores recombinant DNA and what comes after it: cell culture, assays and scale-up ideas. It is written for undergraduate level study of Biotechnology lab.\n\nThe Classical view follows the usual textbook order, so recombinant DNA comes before cell culture. The Real-World view turns the same material into practical problems in which protein purification must be applied, not just recited.\n\nShort adaptive quizzes notice where you are unsure, perhaps on protein purification, and steer you to the right material next. Every answer in Biotechnology Lab comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "biotechnology",
+    "recombinant dna",
+    "protein purification",
+    "cell culture",
+    "assays",
+    "biotechnology lab",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Experimental Molecular Biology Biotechnology",
+    "Biotech Lab",
+    "Biotechnology Methods"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zigoban.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2825c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zigoban.app",
+    "appleId": "6852329155"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zigoban.app"
+  },
+  "developer": "EqualInformation"
+}

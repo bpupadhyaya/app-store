@@ -1,0 +1,50 @@
+{
+  "slug": "atmospheric-circulation-prism",
+  "name": "Atmospheric Circulation: Prism",
+  "subtitle": "The global pattern of winds",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how heat and momentum are transported around the planet, producing the winds, storm tracks and climate zones we know.",
+  "longDescription": "Study how heat and momentum are transported around the planet, producing the winds, storm tracks and climate zones we know. The sequence takes in energy transport, the Hadley circulation, eddies, angular momentum and storm tracks.\n\nClassical view lays the material out the way a textbook would, with energy transport first and storm tracks later, and it checks your understanding with quizzes that explain each answer in detail. Prefer practice first? The Real-World view gives you jobs to do, such as how to work out how much heat the atmosphere must carry poleward.\n\nQuizzes along the way measure what you know about general circulation, then the app points you to the next topics and extra practice where you are weakest. The content is aimed at graduate level study of general circulation, from energy transport onward.",
+  "tags": [
+    "energy transport",
+    "the hadley circulation",
+    "eddies",
+    "angular momentum",
+    "storm tracks",
+    "general circulation",
+    "atmospheric circulation",
+    "climate zones",
+    "atmospheric science",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "atmospheric circulation",
+    "general circulation",
+    "climate zones",
+    "atmospheric science"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-daravol.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c55025",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.daravol.app",
+    "appleId": "6852349187"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.daravol.app"
+  },
+  "developer": "EqualInformation"
+}

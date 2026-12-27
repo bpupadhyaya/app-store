@@ -1,0 +1,50 @@
+{
+  "slug": "cognitive-science-lab-prism",
+  "name": "Cognitive Science Lab: Prism",
+  "subtitle": "Hands-on mind experiments",
+  "categories": [
+    "neuroscience",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to design, run and write up small experiments in cognitive science, with attention to measurement and clear reporting.",
+  "longDescription": "Learn to design, run and write up small experiments in cognitive science, with attention to measurement and clear reporting. You will meet experiment design, data collection, visualizing results, significance and effect size and writing reports.\n\nWork through the Classical view for a structured tour: experiment design, then data collection, then on to writing reports, with an explanation after every question you answer. The Real-World view frames the material around concrete tasks, among them: choose the control condition that makes a result interpretable.\n\nAn adaptive loop of quick quizzes and targeted follow-up keeps your study of cognitive science laboratory focused on what you have not yet mastered. Written for undergraduate level work in cognitive science laboratory, starting with experiment design.",
+  "tags": [
+    "experiment design",
+    "data collection",
+    "visualizing results",
+    "significance and effect size",
+    "writing reports",
+    "cognitive science laboratory",
+    "cognitive science methods",
+    "experimental psychology",
+    "lab methods",
+    "research design",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "cognitive science methods",
+    "experimental psychology",
+    "lab methods",
+    "research design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gekivil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c54e25",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gekivil.app",
+    "appleId": "6852334113"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gekivil.app"
+  },
+  "developer": "EqualInformation"
+}

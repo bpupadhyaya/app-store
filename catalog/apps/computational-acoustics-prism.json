@@ -1,0 +1,47 @@
+{
+  "slug": "computational-acoustics-prism",
+  "name": "Computational Acoustics: Prism",
+  "subtitle": "Simulating sound underwater",
+  "categories": [
+    "mechanical-engineering",
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Computational Acoustics: normal modes, ray tracing and parabolic equation, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "This app explores normal modes and what comes after it: parabolic equation, sound speed profiles and numerical solutions. It is written for undergraduate level study of computational acoustics.\n\nChoose your path through Computational Acoustics. Classical lays the topics out in syllabus order, from normal modes to sound speed profiles; Real-World presents them as situations you might meet in practice, such as a decision involving ray tracing.\n\nAfter each quiz the app adjusts what you see: more work on parabolic equation if that area is shaky, a move forward if it is solid. In Computational Acoustics, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "underwater acoustics",
+    "sonar",
+    "ray tracing",
+    "normal modes",
+    "numerical simulation",
+    "computational acoustics",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Ocean Acoustics Computation",
+    "Computational Ocean Acoustics",
+    "Underwater Sound Modeling"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kifolor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4825c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kifolor.app",
+    "appleId": "6852308744"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kifolor.app"
+  },
+  "developer": "EqualInformation"
+}

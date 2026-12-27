@@ -1,0 +1,49 @@
+{
+  "slug": "applied-game-theory-prism",
+  "name": "Applied Game Theory: Prism",
+  "subtitle": "Strategy in real situations",
+  "categories": [
+    "economics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how to model strategic situations like auctions, bargaining and competition, and use equilibrium to predict outcomes.",
+  "longDescription": "Learn how to model strategic situations like auctions, bargaining and competition, and use equilibrium to predict outcomes. You will meet Nash equilibrium, dominant strategies, repeated games, auctions and bargaining.\n\nWork through the Classical view for a structured tour: Nash equilibrium, then dominant strategies, then on to bargaining, with an explanation after every question you answer. The Real-World view frames the material around concrete tasks, among them: decide how to bid in an auction when you do not know others' values.\n\nAn adaptive loop of quick quizzes and targeted follow-up keeps your study of applied game theory focused on what you have not yet mastered. The content is aimed at undergraduate level study of applied game theory, from Nash equilibrium onward.",
+  "tags": [
+    "nash equilibrium",
+    "dominant strategies",
+    "repeated games",
+    "auctions",
+    "bargaining",
+    "applied game theory",
+    "game theory",
+    "strategic thinking",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "game theory",
+    "strategic thinking",
+    "nash equilibrium",
+    "auctions"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tavazol.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#36c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tavazol.app",
+    "appleId": "6852349982"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tavazol.app"
+  },
+  "developer": "EqualInformation"
+}

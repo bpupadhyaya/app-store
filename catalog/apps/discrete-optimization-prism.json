@@ -1,0 +1,46 @@
+{
+  "slug": "discrete-optimization-prism",
+  "name": "Discrete Optimization: Prism",
+  "subtitle": "Choosing the best from many",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "Solve combinatorial optimisation problems with linear programming, integer programming, network flows and approximation algorithms.",
+  "longDescription": "Solve combinatorial optimisation problems with linear programming, integer programming, network flows and approximation algorithms. Written for learners at both levels, the path through approximation algorithms in Discrete Optimization starts gently and goes as far as you want to take it.\n\nThe syllabus of ideas runs through linear programming, network flows, integer programming and approximation algorithms.\n\nTwo ways to study discrete optimization: a Classical sequence that mirrors how the subject is usually taught, and a Real-World sequence built around applied problems. Quizzes adapt to your answers, and detailed explanations show the reasoning behind network flows and the rest.",
+  "tags": [
+    "discrete optimization",
+    "linear programming",
+    "integer programming",
+    "network flow",
+    "combinatorial optimization",
+    "algorithms",
+    "operations research",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Combinatorial Optimization",
+    "Integer Programming",
+    "Network Optimization"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tirodu.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7bce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tirodu.app",
+    "appleId": "6852382531"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tirodu.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "computer-system-design-prism",
+  "name": "Computer System Design: Prism",
+  "subtitle": "Principles of computer systems",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the principles behind well-designed computer systems, with adaptive quizzes on modularity, naming and reliability.",
+  "longDescription": "Computer systems rely on layers, abstractions and careful trade-offs. You study modularity, virtualization, networks, performance and fault tolerance.\n\nTwo views, one subject: Classical lays out modularity, virtualization and fault tolerance like a good course, while Real-World frames them as problems from practice. As a systems designer you decide how to add a cache and what happens when it goes stale.\n\nQuizzes adapt as you answer: miss a question on virtualization and you get a clear explanation and more practice there before moving on from modularity. Computer System Design is pitched at undergraduate level.",
+  "tags": [
+    "computer systems",
+    "operating systems",
+    "networks",
+    "modularity",
+    "performance",
+    "reliability",
+    "virtualization",
+    "computer science"
+  ],
+  "aliases": [
+    "principles of computer system design",
+    "systems design",
+    "computer architecture systems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-remopur.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#288bd6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.remopur.app",
+    "appleId": "6852562458"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.remopur.app"
+  },
+  "developer": "EqualInformation"
+}

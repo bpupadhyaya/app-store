@@ -1,0 +1,49 @@
+{
+  "slug": "data-mining-prism",
+  "name": "Data Mining: Prism",
+  "subtitle": "Finding patterns in large data",
+  "categories": [
+    "artificial-intelligence",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn the methods for discovering patterns in data, including classification, clustering, association and prediction.",
+  "longDescription": "Learn the methods for discovering patterns in data, including classification, clustering, association and prediction. The path runs through classification, clustering, association rules, prediction models and evaluation.\n\nClassical view mirrors a standard syllabus, taking classification before evaluation, and each quiz you finish includes a step-by-step explanation of the answers. The Real-World view turns the same ideas into practical problems, such as when you group customers by behavior and check that the groups mean something.\n\nAdaptive quizzes on data mining watch your progress and recommend what to revisit and what to try next. Written for graduate level work in data mining, starting with classification.",
+  "tags": [
+    "classification",
+    "clustering",
+    "association rules",
+    "prediction models",
+    "evaluation",
+    "data mining",
+    "machine learning",
+    "predictive analytics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "data mining",
+    "machine learning",
+    "clustering",
+    "predictive analytics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vagebel.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c53425",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vagebel.app",
+    "appleId": "6852353805"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vagebel.app"
+  },
+  "developer": "EqualInformation"
+}

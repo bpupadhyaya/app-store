@@ -1,0 +1,47 @@
+{
+  "slug": "environmental-transport-prism",
+  "name": "Environmental Transport: Prism",
+  "subtitle": "How pollutants move",
+  "categories": [
+    "earth-environment",
+    "civil-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Environmental Transport: diffusion, advection and dispersion in rivers, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Environmental Transport follows the ideas that matter most in environmental transport at undergraduate level: diffusion, advection and dispersion in rivers, and later mass balances and air and water examples.\n\nEnvironmental Transport: two views, one subject. In Classical you study diffusion and advection unit by unit; in Real-World you tackle tasks that involve dispersion in rivers, starting with the areas where you are weakest.\n\nAdaptive quizzes follow your progress through advection and mass balances, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "transport phenomena",
+    "mass transfer",
+    "diffusion",
+    "pollutant fate",
+    "mass balance",
+    "environmental transport",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Transport Processes",
+    "Environmental Mass Transport",
+    "Pollutant Transport"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kunamel.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6125c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kunamel.app",
+    "appleId": "6852306007"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kunamel.app"
+  },
+  "developer": "EqualInformation"
+}

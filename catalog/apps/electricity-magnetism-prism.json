@@ -1,0 +1,46 @@
+{
+  "slug": "electricity-magnetism-prism",
+  "name": "Electricity Magnetism: Prism",
+  "subtitle": "Fields, circuits and waves",
+  "categories": [
+    "physics",
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Electricity and Magnetism: Coulomb's law, Gauss's law and circuits, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "This app explores Coulomb's law and what comes after it: circuits, Faraday induction and Maxwell's equations. It is written for undergraduate level study of electricity and magnetism.\n\nElectricity Magnetism: two views, one subject. In Classical you study Coulomb's law and Gauss's law unit by unit; in Real-World you tackle tasks that involve circuits, starting with the areas where you are weakest.\n\nShort adaptive quizzes notice where you are unsure, perhaps on Gauss's law, and steer you to the right material next. Every answer in Electricity Magnetism comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "electricity and magnetism",
+    "gauss's law",
+    "induction",
+    "circuits",
+    "maxwell",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Physics II",
+    "E&M",
+    "Electromagnetism"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tulufal.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#71c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tulufal.app",
+    "appleId": "6852329486"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tulufal.app"
+  },
+  "developer": "EqualInformation"
+}

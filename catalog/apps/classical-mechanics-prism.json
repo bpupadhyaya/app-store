@@ -1,0 +1,46 @@
+{
+  "slug": "classical-mechanics-prism",
+  "name": "Classical Mechanics: Prism",
+  "subtitle": "Newton's mechanics",
+  "categories": [
+    "history-humanities",
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Classical Mechanics: forces and motion, energy and momentum, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Learn classical mechanics by doing. In Classical Mechanics you move from forces and motion to energy, then take on momentum, rotation and oscillations.\n\nClassical Mechanics: two views, one subject. In Classical you study forces and motion and energy unit by unit; in Real-World you tackle tasks that involve momentum, starting with the areas where you are weakest.\n\nQuick quizzes and tests in Classical Mechanics tune the path for you. When you stumble on rotation, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "classical mechanics",
+    "newton's laws",
+    "energy",
+    "momentum",
+    "rotation",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Physics I",
+    "Mechanics",
+    "Newtonian Mechanics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kavegan.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c525a0",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kavegan.app",
+    "appleId": "6852329364"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kavegan.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "electric-machines-prism",
+  "name": "Electric Machines: Prism",
+  "subtitle": "Motors and generators",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Electric Machines: magnetic circuits, DC Machines and induction Machines, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "This app explores magnetic circuits and what comes after it: induction Machines, synchronous Machines and drives. It is written for graduate level study of electric Machines.\n\nClassical keeps things in clear teaching order, with magnetic circuits early and synchronous Machines later. Real-World reframes the same content as jobs and problems, so you meet induction Machines as it would arise on the ground.\n\nAdaptive quizzes follow your progress through DC Machines and synchronous Machines, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "electric machines",
+    "induction motor",
+    "synchronous machine",
+    "motor drives",
+    "magnetics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Motors and Generators",
+    "Electrical Machines",
+    "Machine Theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-radorol.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2573c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.radorol.app",
+    "appleId": "6852324301"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.radorol.app"
+  },
+  "developer": "EqualInformation"
+}

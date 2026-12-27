@@ -1,0 +1,46 @@
+{
+  "slug": "electric-power-systems-prism",
+  "name": "Electric Power Systems: Prism",
+  "subtitle": "Generation to the grid",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Electric Power Systems: three-phase power, transformers and transmission lines, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Electric Power Systems is a hands-on way to study electric power Systems at undergraduate level. You work through three-phase power, transformers and transmission lines, then build on that with power flow and machines.\n\nThe Classical view follows the usual textbook order, so three-phase power comes before transmission lines. The Real-World view turns the same material into practical problems in which transformers must be applied, not just recited.\n\nAdaptive quizzes follow your progress through transformers and power flow, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "electric power",
+    "three-phase",
+    "transformers",
+    "power grid",
+    "power flow",
+    "electric power systems",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Power Systems",
+    "Intro Electric Power",
+    "Power Grid Basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-digena.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7c25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.digena.app",
+    "appleId": "6852320918"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.digena.app"
+  },
+  "developer": "EqualInformation"
+}

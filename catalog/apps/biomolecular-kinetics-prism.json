@@ -1,0 +1,46 @@
+{
+  "slug": "biomolecular-kinetics-prism",
+  "name": "Biomolecular Kinetics: Prism",
+  "subtitle": "Reaction rates in living cells",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "shortDescription": "Model how molecules react and interact in cells with rate laws, enzyme mechanisms, binding and stochastic effects.",
+  "longDescription": "Model how molecules react and interact in cells with rate laws, enzyme mechanisms, binding and stochastic effects. Written for learners at both levels, the path through stochastic kinetics in Biomolecular Kinetics starts gently and goes as far as you want to take it.\n\nYou will practise rate laws early, and return to enzyme mechanisms, cooperativity and stochastic kinetics as your skills grow.\n\nLearn biochemical kinetics in the Classical view for clear structure, or in the Real-World view when you want to see how rate laws gets used outside the classroom. Frequent adaptive quizzes on enzyme mechanisms and stochastic kinetics, with full explanations, keep you moving forward.",
+  "tags": [
+    "kinetics",
+    "enzyme kinetics",
+    "biochemistry",
+    "binding",
+    "cooperativity",
+    "rate laws",
+    "molecular biology",
+    "modeling",
+    "biochemical kinetics",
+    "undergraduate and graduate"
+  ],
+  "aliases": [
+    "Enzyme Kinetics",
+    "Biomolecular Kinetics",
+    "Chemical Kinetics in Biology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gomodun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c630ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gomodun.app",
+    "appleId": "6852507852"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gomodun.app"
+  },
+  "developer": "EqualInformation"
+}

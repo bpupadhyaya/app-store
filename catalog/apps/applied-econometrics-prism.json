@@ -1,0 +1,49 @@
+{
+  "slug": "applied-econometrics-prism",
+  "name": "Applied Econometrics: Prism",
+  "subtitle": "Theory to empirical practice",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn the practice of empirical economics: designing studies, using natural experiments and writing up credible results.",
+  "longDescription": "Learn the practice of empirical economics: designing studies, using natural experiments and writing up credible results. Typical topics are natural experiments, difference-in-differences, regression discontinuity, design thinking and replication.\n\nChoose the Classical view if you like a conventional sequence; natural experiments and difference-in-differences are early stops, and every quiz item is followed by a worked explanation. Real-World problems in this view are set up as realistic tasks; one example is to choose a design that could credibly identify a policy's effect.\n\nYour results shape what comes next: weaker areas of applied econometrics return with new questions and explanations until they firm up. Written for graduate level work in applied econometrics, starting with natural experiments.",
+  "tags": [
+    "natural experiments",
+    "difference-in-differences",
+    "regression discontinuity",
+    "design thinking",
+    "replication",
+    "applied econometrics",
+    "difference in differences",
+    "empirical economics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "applied econometrics",
+    "difference in differences",
+    "regression discontinuity",
+    "empirical economics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rabonun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52579",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rabonun.app",
+    "appleId": "6852351497"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rabonun.app"
+  },
+  "developer": "EqualInformation"
+}

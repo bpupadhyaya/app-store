@@ -1,0 +1,46 @@
+{
+  "slug": "autonomy-and-decisions-prism",
+  "name": "Autonomy and Decisions: Prism",
+  "subtitle": "Machines that decide",
+  "categories": [
+    "artificial-intelligence",
+    "education"
+  ],
+  "shortDescription": "Compare how humans and algorithms plan, choose and share authority, from decision trees to automated aircraft and drones.",
+  "longDescription": "Compare how humans and algorithms plan, choose and share authority, from decision trees to automated aircraft and drones. Written for learners at both levels, the path through trust in Autonomy and Decisions starts gently and goes as far as you want to take it.\n\nTypical stops on the path: decision theory, planning under uncertainty, automation levels and trust.\n\nPractice is adaptive: get decision theory right and the app moves on, miss it and you get a clearer explanation and a fresh related question. You can study autonomous systems in Classical order or take on Real-World problems whenever you prefer.",
+  "tags": [
+    "autonomy",
+    "decision making",
+    "robotics",
+    "ai planning",
+    "automation",
+    "uncertainty",
+    "drones",
+    "autonomous systems",
+    "undergraduate and graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Autonomy",
+    "Automated Decision Making",
+    "Intelligent Agents"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sotezil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6530ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sotezil.app",
+    "appleId": "6852367135"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sotezil.app"
+  },
+  "developer": "EqualInformation"
+}

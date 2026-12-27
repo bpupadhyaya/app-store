@@ -1,0 +1,46 @@
+{
+  "slug": "classical-mechanics-ii-prism",
+  "name": "Classical Mechanics II: Prism",
+  "subtitle": "Mechanics beyond Newton",
+  "categories": [
+    "history-humanities",
+    "physics",
+    "education"
+  ],
+  "shortDescription": "Classical Mechanics II: rotating frames, rigid bodies and central forces, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "Classical Mechanics II is a hands-on way to study classical mechanics ii for learners at both undergraduate and graduate levels. You work through rotating frames, rigid bodies and central forces, then build on that with Lagrangian methods and oscillations.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on rigid bodies, central forces and Lagrangian methods.\n\nAfter each quiz the app adjusts what you see: more work on central forces if that area is shaky, a move forward if it is solid. In Classical Mechanics II, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "classical mechanics",
+    "rigid body",
+    "central forces",
+    "rotating frames",
+    "lagrangian",
+    "classical mechanics ii",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Intermediate Classical Mechanics",
+    "Mechanics II",
+    "Classical Dynamics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vapalul.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#92c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vapalul.app",
+    "appleId": "6852330108"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vapalul.app"
+  },
+  "developer": "EqualInformation"
+}

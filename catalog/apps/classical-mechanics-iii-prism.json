@@ -1,0 +1,47 @@
+{
+  "slug": "classical-mechanics-iii-prism",
+  "name": "Classical Mechanics III: Prism",
+  "subtitle": "Lagrange and Hamilton",
+  "categories": [
+    "history-humanities",
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Classical Mechanics III: variational principles, Lagrangians and Hamiltonians, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "If you want to really understand variational principles, Classical Mechanics III lets you practise it rather than just read about it. Along the way you meet canonical transformations and small oscillations.\n\nClassical keeps things in clear teaching order, with variational principles early and canonical transformations later. Real-World reframes the same content as jobs and problems, so you meet Hamiltonians as it would arise on the ground.\n\nAdaptive quizzes follow your progress through Lagrangians and canonical transformations, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "lagrangian mechanics",
+    "hamiltonian mechanics",
+    "canonical transformations",
+    "small oscillations",
+    "central forces",
+    "classical mechanics iii",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Analytical Mechanics",
+    "Advanced Classical Mechanics",
+    "Lagrange and Hamilton"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pobebun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3d25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pobebun.app",
+    "appleId": "6852329904"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pobebun.app"
+  },
+  "developer": "EqualInformation"
+}

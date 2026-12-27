@@ -1,0 +1,45 @@
+{
+  "slug": "database-systems-prism",
+  "name": "Database Systems: Prism",
+  "subtitle": "How databases work",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Database Systems: relational model, query processing and indexing, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "If you want to really understand relational model, Database Systems lets you practise it rather than just read about it. Along the way you meet transactions and recovery.\n\nPrefer theory first in Database Systems? The Classical view builds up from relational model. Prefer problems first in Database Systems? The Real-World view poses realistic tasks involving query processing and transactions and lets the theory follow.\n\nShort adaptive quizzes notice where you are unsure, perhaps on query processing, and steer you to the right material next. Every answer in Database Systems comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "database systems",
+    "sql",
+    "transactions",
+    "indexing",
+    "query optimization",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "DBMS",
+    "Database Internals",
+    "Database Design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nubukux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7ac525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nubukux.app",
+    "appleId": "6852323724"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nubukux.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "biology-lab-writing-prism",
+  "name": "Biology Lab Writing: Prism",
+  "subtitle": "Writing up experiments",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Biology Lab Writing: experiment design, data presentation and scientific writing, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Biology Lab Writing is a hands-on way to study biology lab writing at undergraduate level. You work through experiment design, data presentation and scientific writing, then build on that with peer review and revision.\n\nThe Classical view follows the usual textbook order, so experiment design comes before scientific writing. The Real-World view turns the same material into practical problems in which data presentation must be applied, not just recited.\n\nAfter each quiz the app adjusts what you see: more work on scientific writing if that area is shaky, a move forward if it is solid. In Biology Lab Writing, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "scientific writing",
+    "experimental biology",
+    "lab report",
+    "data presentation",
+    "peer review",
+    "biology lab writing",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Experimental Biology Communication",
+    "Biology Lab Report Writing",
+    "Science Communication Lab"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nolesux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7f25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nolesux.app",
+    "appleId": "6852328599"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nolesux.app"
+  },
+  "developer": "EqualInformation"
+}

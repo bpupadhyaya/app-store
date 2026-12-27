@@ -1,0 +1,45 @@
+{
+  "slug": "color-theory-prism",
+  "name": "Color Theory: Prism",
+  "subtitle": "The art of color",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how color works in art and design, with adaptive quizzes on hue, contrast and harmony.",
+  "longDescription": "Color shapes mood and meaning. You study the color wheel, value, saturation, harmony and how context changes how we see a color.\n\nIn the Classical view you take hue and value, harmony and contrast in a clear textbook order. The Real-World view recasts hue and value and contrast as practical problems. As a designer you choose a palette for a brand and test it for contrast and mood.\n\nEvery quiz item, from hue and value to contrast, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Color Theory is pitched at undergraduate level.",
+  "tags": [
+    "color theory",
+    "color wheel",
+    "hue",
+    "saturation",
+    "color harmony",
+    "design",
+    "art",
+    "painting"
+  ],
+  "aliases": [
+    "art of color",
+    "colour theory",
+    "color and design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mupamam.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d6285c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mupamam.app",
+    "appleId": "6852552834"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mupamam.app"
+  },
+  "developer": "EqualInformation"
+}

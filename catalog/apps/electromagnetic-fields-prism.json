@@ -1,0 +1,46 @@
+{
+  "slug": "electromagnetic-fields-prism",
+  "name": "Electromagnetic Fields: Prism",
+  "subtitle": "Fields, forces and motion",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Electromagnetic Forces: electric and magnetic forces, energy methods and electromechanical devices, with adaptive quizzes and full explanations.",
+  "longDescription": "If you want to really understand electric and magnetic forces, Electromagnetic Fields lets you practise it rather than just read about it. Along the way you meet quasi-statics and circuits from Fields.\n\nClassical keeps things in clear teaching order, with electric and magnetic forces early and quasi-statics later. Real-World reframes the same content as jobs and problems, so you meet electromechanical devices as it would arise on the ground.\n\nShort adaptive quizzes notice where you are unsure, perhaps on energy methods, and steer you to the right material next. Every answer in Electromagnetic Fields comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "electromechanics",
+    "magnetic forces",
+    "energy methods",
+    "quasi-statics",
+    "electromagnetic fields",
+    "electromagnetic forces",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Fields Forces and Motion",
+    "Electromechanical Dynamics",
+    "Electromagnetic Fields and Forces"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-renatul.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c58a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.renatul.app",
+    "appleId": "6852324086"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.renatul.app"
+  },
+  "developer": "EqualInformation"
+}

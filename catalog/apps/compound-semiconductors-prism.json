@@ -1,0 +1,45 @@
+{
+  "slug": "compound-semiconductors-prism",
+  "name": "Compound Semiconductors: Prism",
+  "subtitle": "Devices beyond silicon",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Compound Semiconductors: III-V materials, heterojunctions and HEMTs, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Compound Semiconductors is a hands-on way to study compound Semiconductors at graduate level. You work through III-V materials, heterojunctions and HEMTs, then build on that with laser diodes and LEDs.\n\nThe Classical view follows the usual textbook order, so III-V materials comes before HEMTs. The Real-World view turns the same material into practical problems in which heterojunctions must be applied, not just recited.\n\nQuick quizzes and tests in Compound Semiconductors tune the path for you. When you stumble on laser diodes, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "compound semiconductors",
+    "iii-v",
+    "heterojunction",
+    "hemt",
+    "laser diode",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Compound Semiconductor Devices",
+    "III-V Devices",
+    "Heterostructure Devices"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vibidum.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6cc525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vibidum.app",
+    "appleId": "6852324446"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vibidum.app"
+  },
+  "developer": "EqualInformation"
+}

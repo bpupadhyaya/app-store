@@ -1,0 +1,45 @@
+{
+  "slug": "digital-lab-techniques-prism",
+  "name": "Digital Lab Techniques: Prism",
+  "subtitle": "Lab methods with digital tools",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn core lab Techniques supported by digital tools, with adaptive quizzes on measurement, data and safety.",
+  "longDescription": "Modern labs combine hands-on technique with digital data capture. You study measurement, calibration, data logging and safe, reproducible practice.\n\nClassical view: a syllabus-style path through measurement, calibration and data logging. Real-World view: calibration and measurement as tasks you might face in practice. You act as a lab technician calibrating an instrument and recording a clean data set.\n\nQuizzes adapt as you answer: miss a question on calibration and you get a clear explanation and more practice there before moving on from measurement. Digital Lab Techniques is pitched at undergraduate level.",
+  "tags": [
+    "laboratory techniques",
+    "lab skills",
+    "measurement",
+    "calibration",
+    "data logging",
+    "lab safety",
+    "reproducibility",
+    "science"
+  ],
+  "aliases": [
+    "digital lab manual",
+    "lab methods",
+    "laboratory skills"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tiporum.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#bb28d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tiporum.app",
+    "appleId": "6852562336"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tiporum.app"
+  },
+  "developer": "EqualInformation"
+}

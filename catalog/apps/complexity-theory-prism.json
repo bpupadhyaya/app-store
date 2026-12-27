@@ -1,0 +1,46 @@
+{
+  "slug": "complexity-theory-prism",
+  "name": "Complexity Theory: Prism",
+  "subtitle": "How hard is hard",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "shortDescription": "Classify problems by the resources they need, with time and space classes, reductions, circuits and randomised algorithms.",
+  "longDescription": "Classify problems by the resources they need, with time and space classes, reductions, circuits and randomised algorithms. Written for learners at both levels, the path through circuit complexity in Complexity Theory starts gently and goes as far as you want to take it.\n\nAlong the way you will meet P vs NP, reductions, space complexity and circuit complexity.\n\nThe Classical view walks through computational complexity unit by unit, while the Real-World view starts from realistic situations and pulls in reductions when the problem demands it. Adaptive quizzes keep the pace right for you, with step-by-step explanations after every item on P vs NP.",
+  "tags": [
+    "computational complexity",
+    "p vs np",
+    "np-hard",
+    "reductions",
+    "complexity classes",
+    "algorithms",
+    "theory",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Complexity Theory",
+    "P versus NP",
+    "Complexity Classes"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-poforen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30cace",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.poforen.app",
+    "appleId": "6852382316"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.poforen.app"
+  },
+  "developer": "EqualInformation"
+}

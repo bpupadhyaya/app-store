@@ -1,0 +1,45 @@
+{
+  "slug": "algebra-ii-prism",
+  "name": "Algebra II: Prism",
+  "subtitle": "Extending algebra",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Extend your algebra with quadratics, polynomials, exponentials and logarithms, with adaptive practice and explained answers.",
+  "longDescription": "Algebra II builds on the basics with richer function families. You factor and solve quadratics, work with polynomials, exponentials and logarithms and analyze graphs.\n\nIn the Classical view you take quadratics, polynomials and logarithms in a clear textbook order. The Real-World view recasts quadratics and logarithms as practical problems. As a modeler you fit an exponential to compound-interest data and solve for when it doubles.\n\nThe app watches how you do on quadratics, polynomials and logarithms and adjusts the next questions, always explaining the answer in full. Algebra II is pitched at undergraduate level.",
+  "tags": [
+    "algebra",
+    "algebra 2",
+    "quadratics",
+    "polynomials",
+    "exponentials",
+    "logarithms",
+    "functions",
+    "mathematics"
+  ],
+  "aliases": [
+    "intermediate algebra",
+    "algebra two",
+    "advanced algebra"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-taluzo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#76d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.taluzo.app",
+    "appleId": "6852560885"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.taluzo.app"
+  },
+  "developer": "EqualInformation"
+}

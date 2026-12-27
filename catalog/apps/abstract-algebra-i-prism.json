@@ -1,0 +1,47 @@
+{
+  "slug": "abstract-algebra-i-prism",
+  "name": "Abstract Algebra I: Prism",
+  "subtitle": "Groups, rings and fields",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Begin the study of algebraic structures: groups, subgroups, homomorphisms and the symmetry they capture.",
+  "longDescription": "Begin the study of algebraic structures: groups, subgroups, homomorphisms and the symmetry they capture. Content sits at the graduate level, with prerequisites for Sylow theorems in Abstract Algebra I are revisited when you need them.\n\nThe syllabus of ideas runs through groups, subgroups, homomorphisms and Sylow theorems.\n\nQuizzes and checkpoints respond to what you know, so time goes to the parts of abstract algebra that need it, such as subgroups. Every answer is explained, and you can flip between Classical and Real-World views while working on groups.",
+  "tags": [
+    "abstract algebra",
+    "group theory",
+    "ring theory",
+    "homomorphism",
+    "symmetry",
+    "modern algebra",
+    "proofs",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Group Theory",
+    "Algebra I",
+    "Modern Algebra I"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nanabon.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce4830",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nanabon.app",
+    "appleId": "6852383040"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nanabon.app"
+  },
+  "developer": "EqualInformation"
+}

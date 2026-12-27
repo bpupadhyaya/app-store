@@ -1,0 +1,46 @@
+{
+  "slug": "ai-techniques-prism",
+  "name": "AI Techniques: Prism",
+  "subtitle": "Core AI methods",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "AI Techniques: search, planning and constraint propagation, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "AI Techniques follows the ideas that matter most in ai Techniques at graduate level: search, planning and constraint propagation, and later learning from examples and knowledge representation.\n\nAI Techniques: two views, one subject. In Classical you study search and planning unit by unit; in Real-World you tackle tasks that involve constraint propagation, starting with the areas where you are weakest.\n\nFrequent checks in AI Techniques keep you honest. If you need another pass at search, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "artificial intelligence",
+    "planning",
+    "search",
+    "knowledge representation",
+    "learning",
+    "ai techniques",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Techniques in Artificial Intelligence",
+    "AI Methods",
+    "Artificial Intelligence Techniques"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-firibul.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52530",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.firibul.app",
+    "appleId": "6852325553"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.firibul.app"
+  },
+  "developer": "EqualInformation"
+}

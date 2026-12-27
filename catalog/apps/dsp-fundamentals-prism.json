@@ -1,0 +1,45 @@
+{
+  "slug": "dsp-fundamentals-prism",
+  "name": "DSP Fundamentals: Prism",
+  "subtitle": "Signals and filters",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn digital signal processing, with adaptive quizzes on sampling, transforms and filters.",
+  "longDescription": "DSP is how audio, images and sensor data are analyzed by computers. You study sampling, the discrete Fourier transform, convolution and filter design.\n\nWork through sampling, Fourier transform and filters the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. You act as an engineer choosing a sampling rate to avoid aliasing and a filter to remove noise.\n\nEvery quiz item, from sampling to filters, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Digital Signal Processing is pitched at undergraduate level.",
+  "tags": [
+    "digital signal processing",
+    "dsp",
+    "sampling",
+    "fourier transform",
+    "filters",
+    "convolution",
+    "aliasing",
+    "electrical engineering"
+  ],
+  "aliases": [
+    "dsp",
+    "signal processing",
+    "digital filters"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-negize.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5d28d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.negize.app",
+    "appleId": "6852562593"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.negize.app"
+  },
+  "developer": "EqualInformation"
+}

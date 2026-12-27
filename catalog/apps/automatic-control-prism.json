@@ -1,0 +1,47 @@
+{
+  "slug": "automatic-control-prism",
+  "name": "Automatic Control: Prism",
+  "subtitle": "Feedback and stability",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how feedback keeps systems steady, from thermostats to autopilots, using transfer functions, poles and Bode plots.",
+  "longDescription": "Learn how feedback keeps systems steady, from thermostats to autopilots, using transfer functions, poles and Bode plots. Content sits at the undergraduate level, with prerequisites for Bode plots in Automatic Control are revisited when you need them.\n\nExpect to spend time on transfer functions and root locus, then move on to PID tuning and Bode plots.\n\nThe app learns from each answer you give in control systems, steering you to the next best question about transfer functions or root locus and explaining the reasoning in full. Classical view for the usual order of control systems (Bode plots included), Real-World view for applied problems; the choice is yours.",
+  "tags": [
+    "control systems",
+    "feedback",
+    "pid",
+    "stability",
+    "transfer function",
+    "automatic control",
+    "bode plot",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Feedback Control",
+    "Control Theory",
+    "Classical Control"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tadasa.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#adce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tadasa.app",
+    "appleId": "6852366373"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tadasa.app"
+  },
+  "developer": "EqualInformation"
+}

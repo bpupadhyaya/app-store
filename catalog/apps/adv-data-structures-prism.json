@@ -1,0 +1,46 @@
+{
+  "slug": "adv-data-structures-prism",
+  "name": "Adv Data Structures: Prism",
+  "subtitle": "Clever ways to store data",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Advanced Data Structures: balanced trees, persistence and succinct Structures, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Adv Data Structures follows the ideas that matter most in advanced data Structures at graduate level: balanced trees, persistence and succinct Structures, and later dynamic graphs and cache-oblivious design.\n\nClassical keeps things in clear teaching order, with balanced trees early and dynamic graphs later. Real-World reframes the same content as jobs and problems, so you meet succinct Structures as it would arise on the ground.\n\nFrequent checks in Adv Data Structures keep you honest. If you need another pass at balanced trees, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "data structures",
+    "persistence",
+    "balanced trees",
+    "succinct",
+    "cache-oblivious",
+    "advanced data structures",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Advanced Data Structure Design",
+    "Data Structure Theory",
+    "Data Structures II"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mobopin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2580c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mobopin.app",
+    "appleId": "6852326370"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mobopin.app"
+  },
+  "developer": "EqualInformation"
+}

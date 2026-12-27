@@ -1,0 +1,45 @@
+{
+  "slug": "business-learning-tools-prism",
+  "name": "Business Learning Tools: Prism",
+  "subtitle": "Practice core business ideas",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practice core business concepts with cases and Tools, with adaptive quizzes on strategy, finance and operations.",
+  "longDescription": "Business education uses cases and simple models. You work through examples in strategy, accounting, marketing and operations and learn to apply frameworks.\n\nTwo views, one subject: Classical lays out strategy, accounting and operations like a good course, while Real-World frames them as problems from practice. As a manager you evaluate whether a new product line makes sense using a few key numbers.\n\nEvery quiz item, from strategy to operations, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Business Learning Tools is pitched at undergraduate level.",
+  "tags": [
+    "business",
+    "management",
+    "case studies",
+    "strategy",
+    "accounting",
+    "marketing",
+    "operations",
+    "business school"
+  ],
+  "aliases": [
+    "business teaching resources",
+    "business concepts",
+    "business fundamentals"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kamumix.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8f28d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kamumix.app",
+    "appleId": "6852559612"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kamumix.app"
+  },
+  "developer": "EqualInformation"
+}

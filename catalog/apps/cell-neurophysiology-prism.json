@@ -1,0 +1,50 @@
+{
+  "slug": "cell-neurophysiology-prism",
+  "name": "Cell Neurophysiology: Prism",
+  "subtitle": "Membranes, currents, signals",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Work with the physics of nerve cells: membrane potential, the Hodgkin-Huxley picture, and how dendrites combine inputs.",
+  "longDescription": "Work with the physics of nerve cells: membrane potential, the Hodgkin-Huxley picture, and how dendrites combine inputs. Subjects covered include resting potential, Nernst and Goldman equations, action potential models, cable theory and dendritic integration.\n\nIn the Classical view you move unit by unit in the traditional order, starting from resting potential, reaching Nernst and Goldman equations, and finishing with dendritic integration; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to calculate how a change in extracellular potassium shifts a neuron's resting voltage.\n\nThe app adapts to you: short quizzes find the gaps in cellular neurophysiology and steer you to the material and problems that fill them. The content is aimed at undergraduate level study of cellular neurophysiology, from resting potential onward.",
+  "tags": [
+    "resting potential",
+    "nernst and goldman equations",
+    "action potential models",
+    "cable theory",
+    "dendritic integration",
+    "cellular neurophysiology",
+    "action potential",
+    "hodgkin-huxley",
+    "membrane potential",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "cellular neurophysiology",
+    "action potential",
+    "hodgkin-huxley",
+    "membrane potential"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tupebi.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c591",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tupebi.app",
+    "appleId": "6852332524"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tupebi.app"
+  },
+  "developer": "EqualInformation"
+}

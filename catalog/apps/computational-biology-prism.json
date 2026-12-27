@@ -1,0 +1,45 @@
+{
+  "slug": "computational-biology-prism",
+  "name": "Computational Biology: Prism",
+  "subtitle": "Algorithms for biology",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Computational Biology: sequence alignment, gene finding and phylogenetic trees, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "If you want to really understand sequence alignment, Computational Biology lets you practise it rather than just read about it. Along the way you meet motifs and genome analysis.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on gene finding, phylogenetic trees and motifs.\n\nQuestions get easier or harder depending on how you do on phylogenetic trees, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "computational biology",
+    "sequence alignment",
+    "genomics",
+    "phylogenetics",
+    "bioinformatics",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Comp Bio",
+    "Biological Sequence Analysis",
+    "Computational Genomics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-togomu.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#89c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.togomu.app",
+    "appleId": "6852320803"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.togomu.app"
+  },
+  "developer": "EqualInformation"
+}

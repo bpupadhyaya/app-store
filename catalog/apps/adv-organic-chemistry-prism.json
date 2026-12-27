@@ -1,0 +1,46 @@
+{
+  "slug": "adv-organic-chemistry-prism",
+  "name": "Adv Organic Chemistry: Prism",
+  "subtitle": "Mechanisms in depth",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Advanced Organic Chemistry: physical organic, reaction mechanisms and pericyclic reactions, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Adv Organic Chemistry is a hands-on way to study advanced organic chemistry at graduate level. You work through physical organic, reaction mechanisms and pericyclic reactions, then build on that with reactive intermediates and stereocontrol.\n\nThe Classical view follows the usual textbook order, so physical organic comes before pericyclic reactions. The Real-World view turns the same material into practical problems in which reaction mechanisms must be applied, not just recited.\n\nFrequent checks in Adv Organic Chemistry keep you honest. If you need another pass at physical organic, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "organic chemistry",
+    "reaction mechanisms",
+    "pericyclic",
+    "reactive intermediates",
+    "stereochemistry",
+    "advanced organic chemistry",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Physical Organic Chemistry",
+    "Organic Mechanisms",
+    "Advanced Orgo"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nofuton.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52b25",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nofuton.app",
+    "appleId": "6852319020"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nofuton.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "differential-analysis-prism",
+  "name": "Differential Analysis: Prism",
+  "subtitle": "Calculus on manifolds",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the analysis behind smooth spaces: submanifolds, differential forms and integration on curved domains.",
+  "longDescription": "Learn the analysis behind smooth spaces: submanifolds, differential forms and integration on curved domains. Work on de Rham cohomology in Differential Analysis is pitched at the undergraduate level.\n\nTypical stops on the path: submanifolds, differential forms, Stokes' theorem and de Rham cohomology.\n\nEach quiz question on submanifolds is followed by a worked explanation, and the app notices which ideas in differential analysis are still shaky so it can serve more of exactly those. Choose Classical for a steady syllabus order or Real-World for practical scenarios involving differential forms.",
+  "tags": [
+    "differential analysis",
+    "manifolds",
+    "differential forms",
+    "stokes theorem",
+    "smooth analysis",
+    "calculus on manifolds",
+    "geometry",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Analysis on Manifolds",
+    "Differential Forms",
+    "Smooth Analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nogelim.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#306fce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nogelim.app",
+    "appleId": "6852380186"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nogelim.app"
+  },
+  "developer": "EqualInformation"
+}

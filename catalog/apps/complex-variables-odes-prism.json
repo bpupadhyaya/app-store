@@ -1,0 +1,45 @@
+{
+  "slug": "complex-variables-odes-prism",
+  "name": "Complex Variables, ODEs: Prism",
+  "subtitle": "Further calculus topics",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn complex numbers, differential equations and related tools, with adaptive practice and explained answers.",
+  "longDescription": "Further calculus introduces complex numbers and the language of differential equations. You work with complex arithmetic, exponentials and first and second order equations.\n\nWork through complex numbers, first-order equations and second-order equations the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. You act as a physicist solving a damped oscillation equation and interpreting the roots.\n\nEvery quiz item, from complex numbers to second-order equations, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Complex Variables and ODEs is pitched at undergraduate level.",
+  "tags": [
+    "complex variables",
+    "ordinary differential equations",
+    "odes",
+    "complex numbers",
+    "calculus",
+    "mathematics",
+    "oscillations",
+    "eigenvalues"
+  ],
+  "aliases": [
+    "complex variables and differential equations",
+    "calculus revisited complex",
+    "differential equations intro"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pizezu.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d6d0",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pizezu.app",
+    "appleId": "6852560739"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pizezu.app"
+  },
+  "developer": "EqualInformation"
+}

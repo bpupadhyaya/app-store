@@ -1,0 +1,46 @@
+{
+  "slug": "basic-structural-design-prism",
+  "name": "Basic Structural Design: Prism",
+  "subtitle": "Structure for non-engineers",
+  "categories": [
+    "computer-science",
+    "civil-engineering",
+    "education"
+  ],
+  "shortDescription": "Basic Structural Design: forces and loads, beams and arches and trusses, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "If you want to really understand forces and loads, Basic Structural Design lets you practise it rather than just read about it. Along the way you meet intuition for scale and simple sizing.\n\nClassical keeps things in clear teaching order, with forces and loads early and intuition for scale later. Real-World reframes the same content as jobs and problems, so you meet trusses as it would arise on the ground.\n\nFrequent checks in Basic Structural Design keep you honest. If you need another pass at forces and loads, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "structural design",
+    "beams",
+    "trusses",
+    "arches",
+    "load paths",
+    "basic structural design",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Structures for Architects",
+    "Structural Basics",
+    "Structure and Form"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vadufe.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c587",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vadufe.app",
+    "appleId": "6852317101"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vadufe.app"
+  },
+  "developer": "EqualInformation"
+}

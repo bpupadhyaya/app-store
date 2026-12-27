@@ -1,0 +1,45 @@
+{
+  "slug": "clinical-data-science-prism",
+  "name": "Clinical Data Science: Prism",
+  "subtitle": "Health data science teams",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn data science for clinical data, with graduate-level adaptive quizzes on cohorts, features and ethics.",
+  "longDescription": "Clinical data are messy, biased and sensitive. You study cohort building, feature engineering, validation and responsible data sharing.\n\nTwo views, one subject: Classical lays out cohorts, features and validation like a good course, while Real-World frames them as problems from practice. As a data scientist you define a patient cohort and spot a data-leakage mistake before it spoils a model.\n\nThe app watches how you do on cohorts, features and validation and adjusts the next questions, always explaining the answer in full. Clinical Data Science is pitched at graduate level.",
+  "tags": [
+    "clinical data science",
+    "health data",
+    "machine learning",
+    "cohorts",
+    "data privacy",
+    "electronic records",
+    "statistics",
+    "graduate health"
+  ],
+  "aliases": [
+    "data science for medicine",
+    "health data science",
+    "clinical analytics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-guforer.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d628c7",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.guforer.app",
+    "appleId": "6852555636"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.guforer.app"
+  },
+  "developer": "EqualInformation"
+}

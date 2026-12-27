@@ -1,0 +1,46 @@
+{
+  "slug": "comm-system-design-prism",
+  "name": "Comm System Design: Prism",
+  "subtitle": "Designing communication links",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Communication System Design: link budgets, modulation choice and error-correcting codes, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Comm System Design is a hands-on way to study communication system design at graduate level. You work through link budgets, modulation choice and error-correcting codes, then build on that with bandwidth and power trade-offs and system testing.\n\nPrefer theory first in Comm System Design? The Classical view builds up from link budgets. Prefer problems first in Comm System Design? The Real-World view poses realistic tasks involving modulation choice and bandwidth and power trade-offs and lets the theory follow.\n\nShort adaptive quizzes notice where you are unsure, perhaps on modulation choice, and steer you to the right material next. Every answer in Comm System Design comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "communication systems",
+    "link budget",
+    "modulation",
+    "coding",
+    "system design",
+    "communication system design",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Communications System Design",
+    "Communication Link Design",
+    "Telecom System Design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gekuga.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52593",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gekuga.app",
+    "appleId": "6852328075"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gekuga.app"
+  },
+  "developer": "EqualInformation"
+}

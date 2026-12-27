@@ -1,0 +1,45 @@
+{
+  "slug": "digital-mockup-workshop-prism",
+  "name": "Digital Mockup Workshop: Prism",
+  "subtitle": "Prototyping with digital tools",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "shortDescription": "Digital Mockup: rapid mock-ups, scale models and assembly drawings, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "This app explores rapid mock-ups and what comes after it: assembly drawings, tolerance testing and iteration. It is written for for learners at both levels study of digital Mockup.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on scale models, assembly drawings and tolerance testing.\n\nQuick quizzes and tests in Digital Mockup Workshop tune the path for you. When you stumble on tolerance testing, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "prototyping",
+    "mock-up",
+    "digital fabrication",
+    "scale models",
+    "assembly",
+    "digital mockup",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Digital Mock-Up Workshop",
+    "Mockup Workshop",
+    "Digital Prototyping"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nasibi.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c5259e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nasibi.app",
+    "appleId": "6852317202"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nasibi.app"
+  },
+  "developer": "EqualInformation"
+}

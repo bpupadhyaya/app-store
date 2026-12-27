@@ -1,0 +1,46 @@
+{
+  "slug": "env-fluid-dynamics-prism",
+  "name": "Env Fluid Dynamics: Prism",
+  "subtitle": "Flows in rivers, lakes and air",
+  "categories": [
+    "earth-environment",
+    "civil-engineering",
+    "education"
+  ],
+  "shortDescription": "Environmental Fluid Dynamics: stratification, turbulent mixing and buoyant plumes, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "Env Fluid Dynamics follows the ideas that matter most in environmental fluid dynamics for learners at both undergraduate and graduate levels: stratification, turbulent mixing and buoyant plumes, and later internal waves and dispersion.\n\nChoose your path through Env Fluid Dynamics. Classical lays the topics out in syllabus order, from stratification to internal waves; Real-World presents them as situations you might meet in practice, such as a decision involving turbulent mixing.\n\nQuestions get easier or harder depending on how you do on buoyant plumes, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "environmental fluid mechanics",
+    "stratified flow",
+    "plumes",
+    "turbulence",
+    "mixing",
+    "environmental fluid dynamics",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Geophysical Fluid Dynamics",
+    "Environmental Flows",
+    "Advanced Environmental Fluids"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-malimor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b0c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.malimor.app",
+    "appleId": "6852307104"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.malimor.app"
+  },
+  "developer": "EqualInformation"
+}

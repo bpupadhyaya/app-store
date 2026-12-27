@@ -1,0 +1,50 @@
+{
+  "slug": "building-dynamic-models-prism",
+  "name": "Building Dynamic Models: Prism",
+  "subtitle": "Modeling workshop",
+  "categories": [
+    "civil-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A hands-on workshop for building system dynamics Models of real problems, with feedback on structure, tests and presentation.",
+  "longDescription": "A hands-on workshop for building system dynamics Models of real problems, with feedback on structure, tests and presentation. The path runs through model conceptualization, formulation, testing, experiments and presenting results.\n\nClassical view mirrors a standard syllabus, taking model conceptualization before presenting results, and each quiz you finish includes a step-by-step explanation of the answers. The Real-World view turns the same ideas into practical problems, such as when you turn a story about a recurring problem into a loop diagram and a model.\n\nAdaptive quizzes on building dynamic Models watch your progress and recommend what to revisit and what to try next. Suited to graduate level study of building dynamic Models, with explanations that start from first principles in model conceptualization.",
+  "tags": [
+    "model conceptualization",
+    "formulation",
+    "testing",
+    "experiments",
+    "presenting results",
+    "building dynamic models",
+    "dynamic modeling",
+    "system dynamics workshop",
+    "simulation",
+    "model building",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "dynamic modeling",
+    "system dynamics workshop",
+    "simulation",
+    "model building"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sefulor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#83c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sefulor.app",
+    "appleId": "6852363807"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sefulor.app"
+  },
+  "developer": "EqualInformation"
+}

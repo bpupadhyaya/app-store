@@ -1,0 +1,45 @@
+{
+  "slug": "american-literature-prism",
+  "name": "American Literature: Prism",
+  "subtitle": "American writing across time",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Survey American literature from early writing to modern voices, with adaptive quizzes on texts and themes.",
+  "longDescription": "American writers have wrestled with freedom, identity, nature and the meaning of the nation. You follow movements from early narratives through realism and modern experiment.\n\nTwo views, one subject: Classical lays out early American writing, realism and modern voices like a good course, while Real-World frames them as problems from practice. You act as a festival programmer choosing authors that tell a connected story of national themes.\n\nShort adaptive quizzes on early American writing and realism give a full explanation after every answer, then point you to what to study next. American Literature is pitched at undergraduate level.",
+  "tags": [
+    "american literature",
+    "us literature",
+    "transcendentalism",
+    "realism",
+    "modernism",
+    "literary history",
+    "novels",
+    "poetry"
+  ],
+  "aliases": [
+    "american writers",
+    "us literary history",
+    "literature of america"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zutuva.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2876d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zutuva.app",
+    "appleId": "6852532870"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zutuva.app"
+  },
+  "developer": "EqualInformation"
+}

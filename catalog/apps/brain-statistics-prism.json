@@ -1,0 +1,50 @@
+{
+  "slug": "brain-statistics-prism",
+  "name": "Brain Statistics: Prism",
+  "subtitle": "Stats for brain research",
+  "categories": [
+    "neuroscience",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to analyze behavioral and brain data responsibly: distributions, tests, regression and the pitfalls of multiple comparisons.",
+  "longDescription": "Learn to analyze behavioral and brain data responsibly: distributions, tests, regression and the pitfalls of multiple comparisons. Subjects covered include descriptive statistics, hypothesis testing, regression, effect sizes and multiple comparisons.\n\nIn the Classical view you move unit by unit in the traditional order, starting from descriptive statistics, reaching hypothesis testing, and finishing with multiple comparisons; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to decide which test fits an experiment with repeated measures from the same people.\n\nThe app adapts to you: short quizzes find the gaps in statistics for brain science and steer you to the material and problems that fill them. Written for undergraduate level work in statistics for brain science, starting with descriptive statistics.",
+  "tags": [
+    "descriptive statistics",
+    "hypothesis testing",
+    "regression",
+    "effect sizes",
+    "multiple comparisons",
+    "statistics for brain science",
+    "statistics for psychology",
+    "neuroscience statistics",
+    "data analysis",
+    "experimental design",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "statistics for psychology",
+    "neuroscience statistics",
+    "data analysis",
+    "experimental design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dusetor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c2c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dusetor.app",
+    "appleId": "6852332296"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dusetor.app"
+  },
+  "developer": "EqualInformation"
+}

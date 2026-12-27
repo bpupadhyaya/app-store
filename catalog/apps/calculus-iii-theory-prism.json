@@ -1,0 +1,47 @@
+{
+  "slug": "calculus-iii-theory-prism",
+  "name": "Calculus III Theory: Prism",
+  "subtitle": "Proofs for several variables",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Examine the reasoning behind multivariable calculus: differentiability, inverse functions, integration on regions and forms.",
+  "longDescription": "Examine the reasoning behind multivariable calculus: differentiability, inverse functions, integration on regions and forms. Content sits at the undergraduate level, with prerequisites for differential forms in Calculus III Theory are revisited when you need them.\n\nTopics include differentiability, inverse function theorem, Jacobians and differential forms.\n\nEach quiz question on differentiability is followed by a worked explanation, and the app notices which ideas in advanced calculus are still shaky so it can serve more of exactly those. Choose Classical for a steady syllabus order or Real-World for practical scenarios involving inverse function theorem.",
+  "tags": [
+    "advanced calculus",
+    "multivariable",
+    "analysis",
+    "proofs",
+    "differentiability",
+    "jacobian",
+    "inverse function theorem",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Theoretical Multivariable Calculus",
+    "Advanced Multivariable Calculus",
+    "Calculus on Manifolds"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dudovex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5430ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dudovex.app",
+    "appleId": "6852377125"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dudovex.app"
+  },
+  "developer": "EqualInformation"
+}

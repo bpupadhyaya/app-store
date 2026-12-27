@@ -1,0 +1,45 @@
+{
+  "slug": "building-tech-lab-prism",
+  "name": "Building Tech Lab: Prism",
+  "subtitle": "Building technology tests",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "shortDescription": "Building Tech Lab: mock-ups, thermal tests and structural models, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "This app explores mock-ups and what comes after it: structural models, measurement and reporting. It is written for for learners at both levels study of building tech lab.\n\nPrefer theory first in Building Tech Lab? The Classical view builds up from mock-ups. Prefer problems first in Building Tech Lab? The Real-World view poses realistic tasks involving thermal tests and measurement and lets the theory follow.\n\nQuick quizzes and tests in Building Tech Lab tune the path for you. When you stumble on measurement, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "building technology",
+    "mock-up",
+    "experiments",
+    "thermal performance",
+    "structure",
+    "building tech lab",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Building Technology Laboratory",
+    "Building Science Lab",
+    "Construction Lab"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-terazon.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4ec525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.terazon.app",
+    "appleId": "6852316721"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.terazon.app"
+  },
+  "developer": "EqualInformation"
+}

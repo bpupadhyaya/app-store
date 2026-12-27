@@ -1,0 +1,46 @@
+{
+  "slug": "coding-theory-prism",
+  "name": "Coding Theory: Prism",
+  "subtitle": "Theory of parallel computation",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Parallel Systems Theory: PRAM models, scheduling and lock-free methods, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "If you want to really understand PRAM models, Coding Theory lets you practise it rather than just read about it. Along the way you meet communication and lower bounds.\n\nChoose your path through Coding Theory. Classical lays the topics out in syllabus order, from PRAM models to communication; Real-World presents them as situations you might meet in practice, such as a decision involving scheduling.\n\nFrequent checks in Coding Theory keep you honest. If you need another pass at PRAM models, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "parallel computing",
+    "pram",
+    "scheduling",
+    "lock-free",
+    "algorithms",
+    "parallel systems theory",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Theory of Parallel Systems",
+    "Parallel Algorithms Theory",
+    "Parallel Computation Theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-midokar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c56425",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.midokar.app",
+    "appleId": "6852327271"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.midokar.app"
+  },
+  "developer": "EqualInformation"
+}

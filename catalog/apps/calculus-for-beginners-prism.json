@@ -1,0 +1,45 @@
+{
+  "slug": "calculus-for-beginners-prism",
+  "name": "Calculus for Beginners: Prism",
+  "subtitle": "A gentle start",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Start calculus gently with algebra review, slopes and rates, with adaptive practice and clear explanations.",
+  "longDescription": "This beginner-friendly route builds the algebra and graph intuition calculus needs. You move from slopes and rates of change to simple derivatives and areas.\n\nWork through rates of change, slopes and simple derivatives the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. As a student you estimate how fast a filling tank's level is rising from a table of readings.\n\nQuizzes adapt as you answer: miss a question on slopes and you get a clear explanation and more practice there before moving on from rates of change. Calculus Basics is pitched at undergraduate level.",
+  "tags": [
+    "calculus",
+    "beginner calculus",
+    "rates of change",
+    "slope",
+    "derivatives",
+    "algebra review",
+    "mathematics",
+    "precalculus"
+  ],
+  "aliases": [
+    "calculus for beginners",
+    "pre-calculus to calculus",
+    "calculus intro"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zenotor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d6284b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zenotor.app",
+    "appleId": "6852560272"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zenotor.app"
+  },
+  "developer": "EqualInformation"
+}

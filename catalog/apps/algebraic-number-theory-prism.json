@@ -1,0 +1,47 @@
+{
+  "slug": "algebraic-number-theory-prism",
+  "name": "Algebraic Number Theory: Prism",
+  "subtitle": "Number fields and ideals",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Extend arithmetic to number fields with rings of integers, unique factorisation of ideals, class groups and units.",
+  "longDescription": "Extend arithmetic to number fields with rings of integers, unique factorisation of ideals, class groups and units. Content sits at the graduate level, with prerequisites for ramification in Algebraic Number Theory are revisited when you need them.\n\nThe syllabus of ideas runs through rings of integers, class groups, Dirichlet's unit theorem and ramification.\n\nExpect plenty of short, adaptive questions on rings of integers and class groups, each explained in detail afterwards. The Classical view gives you the traditional order for algebraic number theory; the Real-World view gives you problems in the form they appear in practice.",
+  "tags": [
+    "algebraic number theory",
+    "number fields",
+    "class group",
+    "ideals",
+    "units",
+    "ramification",
+    "dedekind domains",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Number Fields",
+    "Class Field Basics",
+    "Dedekind Domains"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-modepux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a430ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.modepux.app",
+    "appleId": "6852384033"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.modepux.app"
+  },
+  "developer": "EqualInformation"
+}

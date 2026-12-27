@@ -1,0 +1,45 @@
+{
+  "slug": "computer-networks-prism",
+  "name": "Computer Networks: Prism",
+  "subtitle": "Networks end to end",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Computer Networks: TCP congestion control, routing and BGP, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Computer Networks is a hands-on way to study computer Networks at graduate level. You work through TCP congestion control, routing and BGP, then build on that with wireless and datacenter Networks.\n\nPrefer theory first in Computer Networks? The Classical view builds up from TCP congestion control. Prefer problems first in Computer Networks? The Real-World view poses realistic tasks involving routing and wireless and lets the theory follow.\n\nQuick quizzes and tests in Computer Networks tune the path for you. When you stumble on wireless, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "computer networks",
+    "tcp",
+    "bgp",
+    "routing",
+    "congestion control",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Networking",
+    "Internet Architecture",
+    "Network Protocols"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-golidel.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#87c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.golidel.app",
+    "appleId": "6852325953"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.golidel.app"
+  },
+  "developer": "EqualInformation"
+}

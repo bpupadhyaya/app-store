@@ -1,0 +1,45 @@
+{
+  "slug": "building-technology-iii-prism",
+  "name": "Building Technology III: Prism",
+  "subtitle": "Structural systems",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "shortDescription": "Building Technology III: frames, lateral loads and long spans, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "This app explores frames and what comes after it: long spans, foundations and system selection. It is written for for learners at both levels study of building technology iii.\n\nClassical keeps things in clear teaching order, with frames early and foundations later. Real-World reframes the same content as jobs and problems, so you meet long spans as it would arise on the ground.\n\nQuick quizzes and tests in Building Technology III tune the path for you. When you stumble on foundations, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "structural systems",
+    "lateral loads",
+    "long spans",
+    "foundations",
+    "tall buildings",
+    "building technology iii",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Building Structural Systems",
+    "Structural Systems",
+    "Building Structures III"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-badurum.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2576c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.badurum.app",
+    "appleId": "6852317186"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.badurum.app"
+  },
+  "developer": "EqualInformation"
+}

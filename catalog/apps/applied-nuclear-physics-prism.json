@@ -1,0 +1,47 @@
+{
+  "slug": "applied-nuclear-physics-prism",
+  "name": "Applied Nuclear Physics: Prism",
+  "subtitle": "Radiation and matter, applied",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Apply nuclear physics to detection, shielding, activation and measurement tasks in power, medicine and industry.",
+  "longDescription": "Apply nuclear physics to detection, shielding, activation and measurement tasks in power, medicine and industry. It is designed for the graduate level, and it quietly fills gaps in earlier material needed for counting statistics in Applied Nuclear Physics.\n\nAlong the way you will meet radiation detection, shielding, activation analysis and counting statistics.\n\nSwitch between the Classical view, which follows a textbook-style order through applied nuclear physics (radiation detection, counting statistics and more), and the Real-World view, which poses problems the way they turn up in practice. Short adaptive quizzes on radiation detection adjust what comes next, and every answer comes with a full explanation.",
+  "tags": [
+    "applied nuclear physics",
+    "radiation detection",
+    "shielding",
+    "activation",
+    "dosimetry",
+    "nuclear instrumentation",
+    "isotopes",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Nuclear Measurements",
+    "Radiation Applications",
+    "Radiation Detection"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kobotem.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ceac",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kobotem.app",
+    "appleId": "6852509095"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kobotem.app"
+  },
+  "developer": "EqualInformation"
+}

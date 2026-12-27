@@ -1,0 +1,47 @@
+{
+  "slug": "analysis-of-pdes-prism",
+  "name": "Analysis of PDEs: Prism",
+  "subtitle": "PDE theory with rigour",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study weak solutions, Sobolev spaces and regularity to understand when and how PDEs have meaningful answers.",
+  "longDescription": "Study weak solutions, Sobolev spaces and regularity to understand when and how PDEs have meaningful answers. Content sits at the undergraduate level, with prerequisites for maximum principle in Analysis of PDEs are revisited when you need them.\n\nExpect to spend time on Sobolev spaces and weak solutions, then move on to elliptic regularity and maximum principle.\n\nLearn pde analysis in the Classical view for clear structure, or in the Real-World view when you want to see how Sobolev spaces gets used outside the classroom. Frequent adaptive quizzes on weak solutions and maximum principle, with full explanations, keep you moving forward.",
+  "tags": [
+    "pde analysis",
+    "sobolev spaces",
+    "weak solutions",
+    "elliptic equations",
+    "regularity",
+    "functional analysis",
+    "partial differential equations",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Analysis of PDEs",
+    "Sobolev Theory",
+    "Elliptic PDEs"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vutaren.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3041",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vutaren.app",
+    "appleId": "6852380309"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vutaren.app"
+  },
+  "developer": "EqualInformation"
+}

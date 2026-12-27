@@ -1,0 +1,46 @@
+{
+  "slug": "american-food-history-prism",
+  "name": "American Food History: Prism",
+  "subtitle": "What America ate and why",
+  "categories": [
+    "agriculture-food",
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Trace American food history from farms and kitchens to supermarkets, with adaptive quizzes on agriculture, culture and trade.",
+  "longDescription": "Food ties together farming, immigration, industry and identity. You follow how crops, recipes, canning, supermarkets and nutrition ideas changed what Americans eat.\n\nIn the Classical view you take farming, immigrant cuisines and food industry in a clear textbook order. The Real-World view recasts farming and food industry as practical problems. As a food historian you read a menu or a cookbook and explain what it shows about its time and place.\n\nEvery quiz item, from farming to food industry, comes with a step-by-step explanation, and your results decide which topic appears next. Here, American Food History is pitched at undergraduate level.",
+  "tags": [
+    "food history",
+    "american history",
+    "agriculture",
+    "cuisine",
+    "immigration",
+    "nutrition",
+    "supermarkets",
+    "culture"
+  ],
+  "aliases": [
+    "history of american food",
+    "food and culture",
+    "culinary history"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tuderil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d663",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tuderil.app",
+    "appleId": "6852531775"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tuderil.app"
+  },
+  "developer": "EqualInformation"
+}

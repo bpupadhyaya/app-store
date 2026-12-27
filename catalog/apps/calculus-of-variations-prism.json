@@ -1,0 +1,45 @@
+{
+  "slug": "calculus-of-variations-prism",
+  "name": "Calculus of Variations: Prism",
+  "subtitle": "Optimizing over functions",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Calculus of Variations: Euler-Lagrange equation, constraints and Hamilton's principle, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "This app explores Euler-Lagrange equation and what comes after it: Hamilton's principle, eigenvalue problems and mechanical applications. It is written for undergraduate level study of calculus of Variations.\n\nThe Classical view follows the usual textbook order, so Euler-Lagrange equation comes before Hamilton's principle. In Calculus of Variations, the Real-World view turns the same material into practical problems in which constraints must be applied, not just recited.\n\nAfter each quiz the app adjusts what you see: more work on Hamilton's principle if that area is shaky, a move forward if it is solid. In Calculus of Variations, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "calculus of variations",
+    "euler-lagrange",
+    "optimization",
+    "hamilton's principle",
+    "applied math",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Variational Methods",
+    "Variational Calculus",
+    "Calculus of Variations for Engineers"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fubeti.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c570",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fubeti.app",
+    "appleId": "6852308159"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fubeti.app"
+  },
+  "developer": "EqualInformation"
+}

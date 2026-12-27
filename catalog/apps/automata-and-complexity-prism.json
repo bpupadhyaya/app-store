@@ -1,0 +1,46 @@
+{
+  "slug": "automata-and-complexity-prism",
+  "name": "Automata and Complexity: Prism",
+  "subtitle": "What computers can compute",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Automata and Complexity: finite automata, Turing machines and decidability, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Automata and Complexity is a hands-on way to study automata and complexity at undergraduate level. You work through finite automata, Turing machines and decidability, then build on that with P and NP and reductions.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on Turing machines, decidability and P and NP.\n\nFrequent checks in Automata and Complexity keep you honest. If you need another pass at finite automata, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "automata",
+    "turing machine",
+    "np-complete",
+    "decidability",
+    "complexity",
+    "automata and complexity",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Theory of Computation",
+    "Computability and Complexity",
+    "Automata Theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-muduzin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c5a3",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.muduzin.app",
+    "appleId": "6852320781"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.muduzin.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "english-lit-studies-prism",
+  "name": "English Lit Studies: Prism",
+  "subtitle": "Studying English literature",
+  "categories": [
+    "history-humanities",
+    "languages-linguistics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Survey English literature and learn how to read across periods, with adaptive quizzes.",
+  "longDescription": "English literature stretches from medieval verse to contemporary fiction. You learn how to place texts in their period and how critics have read them.\n\nTwo views, one subject: Classical lays out medieval verse, the novel and modern writing like a good course, while Real-World frames them as problems from practice. As a syllabus designer you choose five works that give a fair overview of a period.\n\nShort adaptive quizzes on medieval verse and the novel give a full explanation after every answer, then point you to what to study next. English Literature is pitched at undergraduate level.",
+  "tags": [
+    "english literature",
+    "literary studies",
+    "british literature",
+    "canon",
+    "poetry",
+    "novels",
+    "literary history",
+    "criticism"
+  ],
+  "aliases": [
+    "literary studies",
+    "english literary tradition",
+    "studying english"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kosozim.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4e28d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kosozim.app",
+    "appleId": "6852533670"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kosozim.app"
+  },
+  "developer": "EqualInformation"
+}

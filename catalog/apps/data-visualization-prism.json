@@ -1,0 +1,44 @@
+{
+  "slug": "data-visualization-prism",
+  "name": "Data Visualization: Prism",
+  "subtitle": "Charts and data stories",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "shortDescription": "Data Visualization: visual encoding, interactive charts and design critique, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "Data Visualization follows the ideas that matter most in data visualization for learners at both undergraduate and graduate levels: visual encoding, interactive charts and design critique, and later data ethics and web tools.\n\nPrefer theory first in Data Visualization? The Classical view builds up from visual encoding. Prefer problems first in Data Visualization? The Real-World view poses realistic tasks involving interactive charts and data ethics and lets the theory follow.\n\nAdaptive quizzes follow your progress through interactive charts and data ethics, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "data visualization",
+    "d3",
+    "charts",
+    "interactive",
+    "infographics",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Interactive Data Visualization",
+    "Information Visualization",
+    "Dataviz"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rifizo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c54325",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rifizo.app",
+    "appleId": "6852328164"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rifizo.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "aerodynamics-prism",
+  "name": "Aerodynamics: Prism",
+  "subtitle": "How air flows around wings",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Work through the physics of air moving over bodies, covering pressure, circulation, boundary layers and compressibility.",
+  "longDescription": "Work through the physics of air moving over bodies, covering pressure, circulation, boundary layers and compressibility. It is designed for the undergraduate level, and it quietly fills gaps in earlier material needed for shock waves in Aerodynamics.\n\nYou will practise Bernoulli flow early, and return to circulation, boundary layer and shock waves as your skills grow.\n\nTwo ways to study aerodynamics: a Classical sequence that mirrors how the subject is usually taught, and a Real-World sequence built around applied problems. Quizzes adapt to your answers, and detailed explanations show the reasoning behind circulation and the rest.",
+  "tags": [
+    "aerodynamics",
+    "fluid dynamics",
+    "airfoil",
+    "lift",
+    "drag",
+    "compressible flow",
+    "wind tunnel",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Fluid Mechanics of Flight",
+    "Airfoil Theory",
+    "Flight Aerodynamics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fepepen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#307fce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fepepen.app",
+    "appleId": "6852366090"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fepepen.app"
+  },
+  "developer": "EqualInformation"
+}

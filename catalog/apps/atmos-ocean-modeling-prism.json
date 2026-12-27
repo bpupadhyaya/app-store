@@ -1,0 +1,50 @@
+{
+  "slug": "atmos-ocean-modeling-prism",
+  "name": "Atmos Ocean Modeling: Prism",
+  "subtitle": "How climate models are built",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how numerical models of ocean and atmosphere are constructed, including grids, time-stepping and the representation of small-scale processes.",
+  "longDescription": "Study how numerical models of ocean and atmosphere are constructed, including grids, time-stepping and the representation of small-scale processes. Typical topics are numerical schemes, grids and resolution, parameterization, stability and model evaluation.\n\nChoose the Classical view if you like a conventional sequence; numerical schemes and grids and resolution are early stops, and every quiz item is followed by a worked explanation. Real-World problems in this view are set up as realistic tasks; one example is to choose a time step that keeps a simple wave model stable.\n\nYour results shape what comes next: weaker areas of atmosphere and ocean modeling return with new questions and explanations until they firm up. Suited to graduate level study of atmosphere and ocean modeling, with explanations that start from first principles in numerical schemes.",
+  "tags": [
+    "numerical schemes",
+    "grids and resolution",
+    "parameterization",
+    "stability",
+    "model evaluation",
+    "atmosphere and ocean modeling",
+    "climate modeling",
+    "numerical weather prediction",
+    "ocean models",
+    "atmospheric modeling",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "climate modeling",
+    "numerical weather prediction",
+    "ocean models",
+    "atmospheric modeling"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-madefe.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#78c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.madefe.app",
+    "appleId": "6852349429"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.madefe.app"
+  },
+  "developer": "EqualInformation"
+}

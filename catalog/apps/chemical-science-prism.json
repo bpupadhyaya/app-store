@@ -1,0 +1,46 @@
+{
+  "slug": "chemical-science-prism",
+  "name": "Chemical Science: Prism",
+  "subtitle": "A foundation in chemistry",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Chemical Science: atomic structure, bonding and thermodynamics, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Learn chemical science by doing. In Chemical Science you move from atomic structure to bonding, then take on thermodynamics, kinetics and acids and bases.\n\nClassical keeps things in clear teaching order, with atomic structure early and kinetics later. Real-World reframes the same content as jobs and problems, so you meet thermodynamics as it would arise on the ground.\n\nQuick quizzes and tests in Chemical Science tune the path for you. When you stumble on kinetics, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "general chemistry",
+    "bonding",
+    "thermodynamics",
+    "kinetics",
+    "acids and bases",
+    "chemical science",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "General Chemistry",
+    "Principles of Chemistry",
+    "Intro Chemistry"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fibokul.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52554",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fibokul.app",
+    "appleId": "6852318512"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fibokul.app"
+  },
+  "developer": "EqualInformation"
+}

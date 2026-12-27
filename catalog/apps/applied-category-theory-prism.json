@@ -1,0 +1,46 @@
+{
+  "slug": "applied-category-theory-prism",
+  "name": "Applied Category Theory: Prism",
+  "subtitle": "Structure shared across fields",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "Use categories, functors and diagrams as a language for engineering, networks and science, with concrete modelling examples.",
+  "longDescription": "Use categories, functors and diagrams as a language for engineering, networks and science, with concrete modelling examples. This app suits learners at both levels: newcomers can build up steadily toward compositionality in Applied Category Theory, while advanced learners can jump ahead.\n\nTypical stops on the path: functors, monoidal categories, string diagrams and compositionality.\n\nThe app learns from each answer you give in applied category theory, steering you to the next best question about functors or monoidal categories and explaining the reasoning in full. Classical view for the usual order of applied category theory (compositionality included), Real-World view for applied problems; the choice is yours.",
+  "tags": [
+    "applied category theory",
+    "category theory",
+    "functors",
+    "compositionality",
+    "string diagrams",
+    "systems modeling",
+    "networks",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Category Theory Applications",
+    "Compositional Systems",
+    "Applied Categories"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zevunom.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3b30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zevunom.app",
+    "appleId": "6852385060"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zevunom.app"
+  },
+  "developer": "EqualInformation"
+}

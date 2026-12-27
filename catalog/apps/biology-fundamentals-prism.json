@@ -1,0 +1,45 @@
+{
+  "slug": "biology-fundamentals-prism",
+  "name": "Biology Fundamentals: Prism",
+  "subtitle": "Getting up to speed",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Prepare for college biology with core ideas, with adaptive quizzes on cells, genes, metabolism and evolution.",
+  "longDescription": "This bridge subject refreshes the key concepts a biology course assumes. You review cell structure, DNA and proteins, energy and evolution.\n\nTwo views, one subject: Classical lays out cells, DNA and proteins and energy like a good course, while Real-World frames them as problems from practice. As a student you check your understanding by predicting what happens when a gene is mutated.\n\nThe app watches how you do on cells, DNA and proteins and energy and adjusts the next questions, always explaining the answer in full. Biology Prep is pitched at undergraduate level.",
+  "tags": [
+    "biology",
+    "cells",
+    "dna",
+    "proteins",
+    "metabolism",
+    "evolution",
+    "prep",
+    "life sciences"
+  ],
+  "aliases": [
+    "biology fundamentals",
+    "pre-biology",
+    "biology refresher"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lorubor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2851d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lorubor.app",
+    "appleId": "6852562950"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lorubor.app"
+  },
+  "developer": "EqualInformation"
+}

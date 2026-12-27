@@ -1,0 +1,50 @@
+{
+  "slug": "clinical-neurology-prism",
+  "name": "Clinical Neurology: Prism",
+  "subtitle": "The brain in illness",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "See how neurologists reason from symptoms to a diagnosis, covering stroke, epilepsy, dementia and other major conditions.",
+  "longDescription": "See how neurologists reason from symptoms to a diagnosis, covering stroke, epilepsy, dementia and other major conditions. Typical topics are stroke syndromes, epilepsy, dementia, neuromuscular disease and the neurological exam.\n\nChoose the Classical view if you like a conventional sequence; stroke syndromes and epilepsy are early stops, and every quiz item is followed by a worked explanation. Real-World problems in this view are set up as realistic tasks; one example is to narrow a list of possible lesions from a pattern of deficits.\n\nYour results shape what comes next: weaker areas of clinical neurology return with new questions and explanations until they firm up. Written for undergraduate level work in clinical neurology, starting with stroke syndromes.",
+  "tags": [
+    "stroke syndromes",
+    "epilepsy",
+    "dementia",
+    "neuromuscular disease",
+    "the neurological exam",
+    "clinical neurology",
+    "neurological disorders",
+    "stroke",
+    "neurology basics",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "clinical neurology",
+    "neurological disorders",
+    "stroke",
+    "neurology basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gedalul.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52573",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gedalul.app",
+    "appleId": "6852333110"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gedalul.app"
+  },
+  "developer": "EqualInformation"
+}

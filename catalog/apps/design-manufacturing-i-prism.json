@@ -1,0 +1,46 @@
+{
+  "slug": "design-manufacturing-i-prism",
+  "name": "Design Manufacturing I: Prism",
+  "subtitle": "Designing parts you can make",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Design and Manufacturing I: sketching, tolerances and machining, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Design Manufacturing I is a hands-on way to study design and Manufacturing i at undergraduate level. You work through sketching, tolerances and machining, then build on that with material selection and prototyping.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on tolerances, machining and material selection.\n\nAfter each quiz the app adjusts what you see: more work on machining if that area is shaky, a move forward if it is solid. In Design Manufacturing I, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "manufacturing",
+    "machining",
+    "tolerances",
+    "prototyping",
+    "cad",
+    "design and manufacturing i",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Design for Manufacturing",
+    "Intro Mechanical Design",
+    "Design and Making"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nozuzan.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9bc525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nozuzan.app",
+    "appleId": "6852307827"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nozuzan.app"
+  },
+  "developer": "EqualInformation"
+}

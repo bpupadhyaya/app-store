@@ -1,0 +1,46 @@
+{
+  "slug": "algorithmic-hardness-prism",
+  "name": "Algorithmic Hardness: Prism",
+  "subtitle": "Proving problems hard",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Algorithmic Hardness: NP-hardness reductions, puzzle and game hardness and gadgets, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Algorithmic Hardness is a hands-on way to study algorithmic hardness at graduate level. You work through NP-hardness reductions, puzzle and game hardness and gadgets, then build on that with inapproximability and fun examples.\n\nChoose your path through Algorithmic Hardness. Classical lays the topics out in syllabus order, from NP-hardness reductions to inapproximability; Real-World presents them as situations you might meet in practice, such as a decision involving puzzle and game hardness.\n\nShort adaptive quizzes notice where you are unsure, perhaps on puzzle and game hardness, and steer you to the right material next. Every answer in Algorithmic Hardness comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "np-hard",
+    "reductions",
+    "hardness proofs",
+    "puzzles",
+    "complexity",
+    "algorithmic hardness",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Algorithmic Lower Bounds",
+    "Hardness Proofs",
+    "NP-Hardness"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kokonax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#44c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kokonax.app",
+    "appleId": "6852327211"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kokonax.app"
+  },
+  "developer": "EqualInformation"
+}

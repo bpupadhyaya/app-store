@@ -1,0 +1,49 @@
+{
+  "slug": "development-economics-prism",
+  "name": "Development Economics: Prism",
+  "subtitle": "Graduate theory and evidence",
+  "categories": [
+    "economics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate-level course in development economics: poverty traps, credit, households, institutions and rigorous evaluation.",
+  "longDescription": "A graduate-level course in development economics: poverty traps, credit, households, institutions and rigorous evaluation. The path runs through poverty traps, credit and insurance, household models, institutions and program evaluation.\n\nClassical view mirrors a standard syllabus, taking poverty traps before program evaluation, and each quiz you finish includes a step-by-step explanation of the answers. The Real-World view turns the same ideas into practical problems, such as when you test whether a credit program raises incomes or only shifts spending.\n\nAdaptive quizzes on development economics watch your progress and recommend what to revisit and what to try next. The content is aimed at graduate level study of development economics, from poverty traps onward.",
+  "tags": [
+    "poverty traps",
+    "credit and insurance",
+    "household models",
+    "institutions",
+    "program evaluation",
+    "development economics",
+    "microfinance",
+    "economic development",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "development economics",
+    "poverty traps",
+    "microfinance",
+    "economic development"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-belamon.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#80c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.belamon.app",
+    "appleId": "6852352976"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.belamon.app"
+  },
+  "developer": "EqualInformation"
+}

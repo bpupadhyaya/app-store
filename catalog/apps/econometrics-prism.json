@@ -1,0 +1,48 @@
+{
+  "slug": "econometrics-prism",
+  "name": "Econometrics: Prism",
+  "subtitle": "Estimating relationships",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the core tools for estimating relationships from data, including regression, instrumental variables and causal inference basics.",
+  "longDescription": "Learn the core tools for estimating relationships from data, including regression, instrumental variables and causal inference basics. Subjects covered include ordinary least squares, hypothesis tests, omitted variables, instrumental variables and causal inference.\n\nIn the Classical view you move unit by unit in the traditional order, starting from ordinary least squares, reaching hypothesis tests, and finishing with causal inference; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to spot how an omitted factor could bias a regression coefficient.\n\nThe app adapts to you: short quizzes find the gaps in econometrics and steer you to the material and problems that fill them. The content is aimed at undergraduate level study of econometrics, from ordinary least squares onward.",
+  "tags": [
+    "ordinary least squares",
+    "hypothesis tests",
+    "omitted variables",
+    "instrumental variables",
+    "causal inference",
+    "econometrics",
+    "regression analysis",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "econometrics",
+    "regression analysis",
+    "instrumental variables",
+    "causal inference"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-somekex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c58b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.somekex.app",
+    "appleId": "6852351080"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.somekex.app"
+  },
+  "developer": "EqualInformation"
+}

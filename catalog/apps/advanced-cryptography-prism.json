@@ -1,0 +1,46 @@
+{
+  "slug": "advanced-cryptography-prism",
+  "name": "Advanced Cryptography: Prism",
+  "subtitle": "Modern cryptographic theory",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Advanced Cryptography: zero knowledge, secure computation and lattices, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Advanced Cryptography is a hands-on way to study advanced cryptography at graduate level. You work through zero knowledge, secure computation and lattices, then build on that with proof systems and security definitions.\n\nPrefer theory first in Advanced Cryptography? The Classical view builds up from zero knowledge. Prefer problems first in Advanced Cryptography? The Real-World view poses realistic tasks involving secure computation and proof systems and lets the theory follow.\n\nQuestions get easier or harder depending on how you do on lattices, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "cryptography",
+    "zero knowledge",
+    "secure multiparty computation",
+    "lattices",
+    "provable security",
+    "advanced cryptography",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Advanced Topics in Cryptography",
+    "Theory of Cryptography",
+    "Cryptographic Protocols"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-logasa.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c555",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.logasa.app",
+    "appleId": "6852323526"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.logasa.app"
+  },
+  "developer": "EqualInformation"
+}

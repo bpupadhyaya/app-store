@@ -1,0 +1,47 @@
+{
+  "slug": "applied-calculus-prism",
+  "name": "Applied Calculus: Prism",
+  "subtitle": "Calculus with real models",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Use derivatives and integrals to model growth, optimisation and accumulation in business, biology and the sciences.",
+  "longDescription": "Use derivatives and integrals to model growth, optimisation and accumulation in business, biology and the sciences. Work on marginal analysis in Applied Calculus is pitched at the undergraduate level.\n\nTypical stops on the path: optimisation, exponential growth, areas and totals and marginal analysis.\n\nExpect plenty of short, adaptive questions on optimisation and exponential growth, each explained in detail afterwards. The Classical view gives you the traditional order for applied calculus; the Real-World view gives you problems in the form they appear in practice.",
+  "tags": [
+    "applied calculus",
+    "optimization",
+    "modeling",
+    "business calculus",
+    "derivatives",
+    "integrals",
+    "rates of change",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Calculus for Life Sciences",
+    "Business Calculus",
+    "Calculus Applications"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dimozun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce305b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dimozun.app",
+    "appleId": "6852376496"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dimozun.app"
+  },
+  "developer": "EqualInformation"
+}

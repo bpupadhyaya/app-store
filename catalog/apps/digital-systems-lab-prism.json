@@ -1,0 +1,46 @@
+{
+  "slug": "digital-systems-lab-prism",
+  "name": "Digital Systems Lab: Prism",
+  "subtitle": "Building digital logic",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Digital Systems Lab: gates and flip-flops, counters and state machines, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "This app explores gates and flip-flops and what comes after it: state machines, FPGAs and debugging. It is written for undergraduate level study of digital Systems lab.\n\nChoose your path through Digital Systems Lab. Classical lays the topics out in syllabus order, from gates and flip-flops to FPGAs; Real-World presents them as situations you might meet in practice, such as a decision involving counters.\n\nFrequent checks in Digital Systems Lab keep you honest. If you need another pass at gates and flip-flops, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "digital logic",
+    "flip-flops",
+    "state machines",
+    "fpga",
+    "lab",
+    "digital systems lab",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Introductory Digital Systems",
+    "Digital Logic Lab",
+    "Digital Design Lab"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sosuvu.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c5254c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sosuvu.app",
+    "appleId": "6852321624"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sosuvu.app"
+  },
+  "developer": "EqualInformation"
+}

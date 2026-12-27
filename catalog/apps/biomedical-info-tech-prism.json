@@ -1,0 +1,47 @@
+{
+  "slug": "biomedical-info-tech-prism",
+  "name": "Biomedical Info Tech: Prism",
+  "subtitle": "Technology for health data",
+  "categories": [
+    "biomedical-engineering",
+    "computer-science",
+    "education"
+  ],
+  "shortDescription": "See how data, records, decision support and imaging pipelines help clinicians and researchers work with health information.",
+  "longDescription": "See how data, records, decision support and imaging pipelines help clinicians and researchers work with health information. This app suits learners at both levels: newcomers can build up steadily toward privacy in Biomedical Info Tech, while advanced learners can jump ahead.\n\nYou will practise electronic health records early, and return to clinical decision support, data standards and privacy as your skills grow.\n\nTwo ways to study Biomedical informatics: a Classical sequence that mirrors how the subject is usually taught, and a Real-World sequence built around applied problems. Quizzes adapt to your answers, and detailed explanations show the reasoning behind clinical decision support and the rest.",
+  "tags": [
+    "biomedical informatics",
+    "health informatics",
+    "ehr",
+    "clinical decision support",
+    "medical data",
+    "healthcare technology",
+    "data standards",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Health Informatics",
+    "Medical Informatics",
+    "Clinical Informatics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nimisor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3059",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nimisor.app",
+    "appleId": "6852508197"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nimisor.app"
+  },
+  "developer": "EqualInformation"
+}

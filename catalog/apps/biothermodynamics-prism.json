@@ -1,0 +1,48 @@
+{
+  "slug": "biothermodynamics-prism",
+  "name": "Biothermodynamics: Prism",
+  "subtitle": "Energy and life processes",
+  "categories": [
+    "biology",
+    "chemistry",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Apply thermodynamics to living systems: free energy, binding, membranes and the energetics of molecular machines.",
+  "longDescription": "Apply thermodynamics to living systems: free energy, binding, membranes and the energetics of molecular machines. Work on membrane transport in Biothermodynamics is pitched at the undergraduate level.\n\nTypical stops on the path: free energy, binding equilibria, chemical potential and membrane transport.\n\nEach quiz question on free energy is followed by a worked explanation, and the app notices which ideas in Biothermodynamics are still shaky so it can serve more of exactly those. Choose Classical for a steady syllabus order or Real-World for practical scenarios involving binding equilibria.",
+  "tags": [
+    "biothermodynamics",
+    "free energy",
+    "biophysics",
+    "binding",
+    "thermodynamics",
+    "molecular biology",
+    "bioenergetics",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Biological Thermodynamics",
+    "Bioenergetics",
+    "Thermodynamics of Life"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-didunu.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce8a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.didunu.app",
+    "appleId": "6852507080"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.didunu.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "computer-organization-prism",
+  "name": "Computer Organization: Prism",
+  "subtitle": "How computers compute",
+  "categories": [
+    "computer-science",
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Computer Organization: logic gates, assembly and pipelines, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "If you want to really understand logic gates, Computer Organization lets you practise it rather than just read about it. Along the way you meet caches and virtual memory.\n\nComputer Organization: two views, one subject. In Classical you study logic gates and assembly unit by unit; in Real-World you tackle tasks that involve pipelines, starting with the areas where you are weakest.\n\nQuestions get easier or harder depending on how you do on pipelines, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "computer organization",
+    "assembly",
+    "pipelining",
+    "cache",
+    "logic design",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Computation Structures",
+    "Computer Architecture Basics",
+    "Digital Computer Design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fevunir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c539",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fevunir.app",
+    "appleId": "6852319661"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fevunir.app"
+  },
+  "developer": "EqualInformation"
+}

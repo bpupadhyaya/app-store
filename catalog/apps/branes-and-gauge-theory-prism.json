@@ -1,0 +1,50 @@
+{
+  "slug": "branes-and-gauge-theory-prism",
+  "name": "Branes and Gauge Theory: Prism",
+  "subtitle": "D-branes and gauge theory",
+  "categories": [
+    "mathematics",
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "An advanced tour of extended objects in string theory and their relationship to gauge theories and holography.",
+  "longDescription": "An advanced tour of extended objects in string theory and their relationship to gauge theories and holography. Core ideas include D-Branes, open and closed strings, supersymmetric gauge theory, dualities and the AdS/CFT idea.\n\nThe Classical view follows a syllabus-style order, so D-Branes comes before open and closed strings, and each unit ends with quiz questions that explain every answer. Switch to the Real-World view and the concepts show up as situations to solve, one of which asks you to follow how a stack of Branes encodes the dynamics of a gauge theory.\n\nPractice questions on string theory adjust to your performance, so time goes where it helps most. Written for graduate level work in string theory, starting with D-Branes.",
+  "tags": [
+    "d-branes",
+    "open and closed strings",
+    "supersymmetric gauge theory",
+    "dualities",
+    "the ads/cft idea",
+    "string theory",
+    "ads/cft",
+    "supersymmetry",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "string theory",
+    "d-branes",
+    "ads/cft",
+    "supersymmetry"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gefapal.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#86c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gefapal.app",
+    "appleId": "6852331346"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gefapal.app"
+  },
+  "developer": "EqualInformation"
+}

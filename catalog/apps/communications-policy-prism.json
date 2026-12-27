@@ -1,0 +1,45 @@
+{
+  "slug": "communications-policy-prism",
+  "name": "Communications Policy: Prism",
+  "subtitle": "Information and telecom policy",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study Communications and information policy, with graduate-level adaptive quizzes on regulation and markets.",
+  "longDescription": "Communications policy covers spectrum, competition, privacy and content rules. You analyze how regulators balance innovation and public interest.\n\nWork through spectrum, competition and privacy the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. As a regulator you evaluate a merger proposal and its effect on consumers.\n\nEvery quiz item, from spectrum to privacy, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Communications Policy is pitched at graduate level.",
+  "tags": [
+    "communications policy",
+    "telecommunications",
+    "regulation",
+    "information policy",
+    "spectrum",
+    "competition",
+    "privacy",
+    "graduate policy"
+  ],
+  "aliases": [
+    "information policy",
+    "telecom policy",
+    "communications and information policy"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nabibul.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d6cd",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nabibul.app",
+    "appleId": "6852550395"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nabibul.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "bioengineering-seminar-prism",
+  "name": "Bioengineering Seminar: Prism",
+  "subtitle": "Frontiers of bioengineering",
+  "categories": [
+    "biomedical-engineering",
+    "education"
+  ],
+  "shortDescription": "Sample current directions in biomedical engineering through a rotating set of topics on devices, tissues and measurement.",
+  "longDescription": "Sample current directions in biomedical engineering through a rotating set of topics on devices, tissues and measurement. This app suits learners at both levels: newcomers can build up steadily toward translational research in Bioengineering Seminar, while advanced learners can jump ahead.\n\nExpect to spend time on medical devices and tissue engineering, then move on to biosensors and translational research.\n\nEach quiz question on medical devices is followed by a worked explanation, and the app notices which ideas in Bioengineering are still shaky so it can serve more of exactly those. Choose Classical for a steady syllabus order or Real-World for practical scenarios involving tissue engineering.",
+  "tags": [
+    "bioengineering",
+    "biomedical engineering",
+    "medical devices",
+    "biosensors",
+    "tissue engineering",
+    "research",
+    "seminar",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Biomedical Engineering Topics",
+    "Bioengineering Topics",
+    "Biomedical Frontiers"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-muvupin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30ba",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.muvupin.app",
+    "appleId": "6852367575"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.muvupin.app"
+  },
+  "developer": "EqualInformation"
+}

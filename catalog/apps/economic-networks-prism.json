@@ -1,0 +1,49 @@
+{
+  "slug": "economic-networks-prism",
+  "name": "Economic Networks: Prism",
+  "subtitle": "Connections and markets",
+  "categories": [
+    "economics",
+    "education"
+  ],
+  "shortDescription": "Study how network structure affects markets, information spread, trade and the incentives people have to link up.",
+  "longDescription": "Study how network structure affects markets, information spread, trade and the incentives people have to link up. Subjects covered include network measures, diffusion, strategic network formation, markets on Networks and contagion.\n\nIn the Classical view you move unit by unit in the traditional order, starting from network measures, reaching diffusion, and finishing with contagion; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to decide which person in a network would be most useful to inform first.\n\nThe app adapts to you: short quizzes find the gaps in Networks and economics and steer you to the material and problems that fill them. It suits learners at both undergraduate and graduate level of Networks and economics, so you can start where you are comfortable.",
+  "tags": [
+    "network measures",
+    "diffusion",
+    "strategic network formation",
+    "markets on networks",
+    "contagion",
+    "networks and economics",
+    "economic networks",
+    "network economics",
+    "social networks",
+    "graph theory",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "economic networks",
+    "network economics",
+    "social networks",
+    "graph theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lefutul.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c5c1",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lefutul.app",
+    "appleId": "6852350442"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lefutul.app"
+  },
+  "developer": "EqualInformation"
+}

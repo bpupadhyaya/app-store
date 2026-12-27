@@ -1,0 +1,47 @@
+{
+  "slug": "air-transport-systems-prism",
+  "name": "Air Transport Systems: Prism",
+  "subtitle": "Air travel as a network",
+  "categories": [
+    "civil-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Model airlines, airports and air-traffic flows as a connected system, and study delay, capacity and policy choices.",
+  "longDescription": "Model airlines, airports and air-traffic flows as a connected system, and study delay, capacity and policy choices. Content sits at the graduate level, with prerequisites for demand forecasting in Air Transport Systems are revisited when you need them.\n\nThe syllabus of ideas runs through airport capacity, delay propagation, hub networks and demand forecasting.\n\nExpect plenty of short, adaptive questions on airport capacity and delay propagation, each explained in detail afterwards. The Classical view gives you the traditional order for air transportation; the Real-World view gives you problems in the form they appear in practice.",
+  "tags": [
+    "air transportation",
+    "airports",
+    "aviation systems",
+    "capacity",
+    "delays",
+    "network design",
+    "operations research",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Aviation Systems",
+    "Air Transport",
+    "Airport Planning"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pamomor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#85ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pamomor.app",
+    "appleId": "6852369050"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pamomor.app"
+  },
+  "developer": "EqualInformation"
+}

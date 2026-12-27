@@ -1,0 +1,50 @@
+{
+  "slug": "complex-problem-solving-prism",
+  "name": "Complex Problem Solving: Prism",
+  "subtitle": "Systems thinking for Earth",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn a structured way to tackle messy, multi-part scientific problems, from framing a question to modeling and checking results.",
+  "longDescription": "Learn a structured way to tackle messy, multi-part scientific problems, from framing a question to modeling and checking results. Subjects covered include problem framing, estimation, systems diagrams, simple models and checking assumptions.\n\nIn the Classical view you move unit by unit in the traditional order, starting from problem framing, reaching estimation, and finishing with checking assumptions; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to break a vague question about regional air quality into parts you can estimate.\n\nThe app adapts to you: short quizzes find the gaps in complex problem Solving and steer you to the material and problems that fill them. The content is aimed at undergraduate level study of complex problem Solving, from problem framing onward.",
+  "tags": [
+    "problem framing",
+    "estimation",
+    "systems diagrams",
+    "simple models",
+    "checking assumptions",
+    "complex problem solving",
+    "problem solving",
+    "systems thinking",
+    "quantitative reasoning",
+    "earth science methods",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "problem solving",
+    "systems thinking",
+    "quantitative reasoning",
+    "earth science methods"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gudilun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#91c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gudilun.app",
+    "appleId": "6852345557"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gudilun.app"
+  },
+  "developer": "EqualInformation"
+}

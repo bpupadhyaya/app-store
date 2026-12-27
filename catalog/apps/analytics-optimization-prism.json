@@ -1,0 +1,50 @@
+{
+  "slug": "analytics-optimization-prism",
+  "name": "Analytics Optimization: Prism",
+  "subtitle": "Decisions from data and models",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Combine data analysis with optimization to make better decisions, from forecasting demand to allocating scarce resources.",
+  "longDescription": "Combine data analysis with optimization to make better decisions, from forecasting demand to allocating scarce resources. Subjects covered include forecasting, linear and integer programs, resource allocation, scenario analysis and implementation.\n\nIn the Classical view you move unit by unit in the traditional order, starting from forecasting, reaching linear and integer programs, and finishing with implementation; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to use a forecast to decide how many items to stock under a budget.\n\nThe app adapts to you: short quizzes find the gaps in analytics and optimization and steer you to the material and problems that fill them. Written for undergraduate level work in analytics and optimization, starting with forecasting.",
+  "tags": [
+    "forecasting",
+    "linear and integer programs",
+    "resource allocation",
+    "scenario analysis",
+    "implementation",
+    "analytics and optimization",
+    "business analytics",
+    "optimization",
+    "decision analytics",
+    "operations research",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "business analytics",
+    "optimization",
+    "decision analytics",
+    "operations research"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bozetol.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5fc525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bozetol.app",
+    "appleId": "6852353494"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bozetol.app"
+  },
+  "developer": "EqualInformation"
+}

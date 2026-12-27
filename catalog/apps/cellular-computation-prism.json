@@ -1,0 +1,49 @@
+{
+  "slug": "cellular-computation-prism",
+  "name": "Cellular Computation: Prism",
+  "subtitle": "Computing inside neurons",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Examine how dendrites, channels and biochemical networks let single cells perform surprisingly rich computations.",
+  "longDescription": "Examine how dendrites, channels and biochemical networks let single cells perform surprisingly rich computations. Core ideas include dendritic spikes, channel dynamics, calcium signaling, synaptic integration and biophysical modeling.\n\nThe Classical view follows a syllabus-style order, so dendritic spikes comes before channel dynamics, and each unit ends with quiz questions that explain every answer. Switch to the Real-World view and the concepts show up as situations to solve, one of which asks you to build a compartment model that distinguishes two input patterns.\n\nPractice questions on cellular computation adjust to your performance, so time goes where it helps most. Suited to graduate level study of cellular computation, with explanations that start from first principles in dendritic spikes.",
+  "tags": [
+    "dendritic spikes",
+    "channel dynamics",
+    "calcium signaling",
+    "synaptic integration",
+    "biophysical modeling",
+    "cellular computation",
+    "dendritic computation",
+    "neuronal dynamics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "cellular computation",
+    "dendritic computation",
+    "biophysical modeling",
+    "neuronal dynamics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-baveror.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52552",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.baveror.app",
+    "appleId": "6852333743"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.baveror.app"
+  },
+  "developer": "EqualInformation"
+}

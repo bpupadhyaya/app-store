@@ -1,0 +1,46 @@
+{
+  "slug": "cognitive-robotics-prism",
+  "name": "Cognitive Robotics: Prism",
+  "subtitle": "Robots that think and act",
+  "categories": [
+    "artificial-intelligence",
+    "education"
+  ],
+  "shortDescription": "Build the ideas behind robots that sense, reason and collaborate: perception, task planning, learning and human interaction.",
+  "longDescription": "Build the ideas behind robots that sense, reason and collaborate: perception, task planning, learning and human interaction. This app suits learners at both levels: newcomers can build up steadily toward human-robot teaming in Cognitive Robotics, while advanced learners can jump ahead.\n\nYou will practise task planning early, and return to perception, SLAM and human-robot teaming as your skills grow.\n\nThe app learns from each answer you give in cognitive Robotics, steering you to the next best question about task planning or perception and explaining the reasoning in full. Classical view for the usual order of cognitive Robotics (human-robot teaming included), Real-World view for applied problems; the choice is yours.",
+  "tags": [
+    "robotics",
+    "cognitive robotics",
+    "ai",
+    "planning",
+    "perception",
+    "slam",
+    "machine learning",
+    "human-robot interaction",
+    "undergraduate and graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Robot Cognition",
+    "Intelligent Robotics",
+    "Autonomous Robots"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sipaver.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9fce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sipaver.app",
+    "appleId": "6852367336"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sipaver.app"
+  },
+  "developer": "EqualInformation"
+}

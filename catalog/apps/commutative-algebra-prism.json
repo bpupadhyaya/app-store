@@ -1,0 +1,47 @@
+{
+  "slug": "commutative-algebra-prism",
+  "name": "Commutative Algebra: Prism",
+  "subtitle": "Rings with geometry in mind",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn the theory of commutative rings and modules, including localisation, primary decomposition and dimension.",
+  "longDescription": "Learn the theory of commutative rings and modules, including localisation, primary decomposition and dimension. It is designed for the graduate level, and it quietly fills gaps in earlier material needed for dimension theory in Commutative Algebra.\n\nYou will practise localisation early, and return to Noetherian rings, primary decomposition and dimension theory as your skills grow.\n\nExpect plenty of short, adaptive questions on localisation and Noetherian rings, each explained in detail afterwards. The Classical view gives you the traditional order for commutative algebra; the Real-World view gives you problems in the form they appear in practice.",
+  "tags": [
+    "commutative algebra",
+    "noetherian rings",
+    "localization",
+    "ideals",
+    "modules",
+    "dimension",
+    "algebraic geometry",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Ring Theory",
+    "Commutative Rings",
+    "Algebra of Ideals"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kalobol.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9730ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kalobol.app",
+    "appleId": "6852383441"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kalobol.app"
+  },
+  "developer": "EqualInformation"
+}

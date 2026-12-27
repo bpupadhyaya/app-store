@@ -1,0 +1,49 @@
+{
+  "slug": "environmental-modeling-prism",
+  "name": "Environmental Modeling: Prism",
+  "subtitle": "Computer models of nature",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Build simple mathematical models of environmental systems, such as pollutant transport and population dynamics, and learn to test them.",
+  "longDescription": "Build simple mathematical models of environmental systems, such as pollutant transport and population dynamics, and learn to test them. Core ideas include box models, differential equations, diffusion and advection, model calibration and sensitivity analysis.\n\nThe Classical view follows a syllabus-style order, so box models comes before differential equations, and each unit ends with quiz questions that explain every answer. Switch to the Real-World view and the concepts show up as situations to solve, one of which asks you to model how a pollutant spreads through a lake and how long it lingers.\n\nPractice questions on environmental modeling adjust to your performance, so time goes where it helps most. The content is aimed at undergraduate level study of environmental modeling, from box models onward.",
+  "tags": [
+    "box models",
+    "differential equations",
+    "diffusion and advection",
+    "model calibration",
+    "sensitivity analysis",
+    "environmental modeling",
+    "mathematical modeling",
+    "earth system models",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "environmental modeling",
+    "box models",
+    "mathematical modeling",
+    "earth system models"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zugasox.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#bc25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zugasox.app",
+    "appleId": "6852346444"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zugasox.app"
+  },
+  "developer": "EqualInformation"
+}

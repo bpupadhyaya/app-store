@@ -1,0 +1,44 @@
+{
+  "slug": "convex-analysis-prism",
+  "name": "Convex Analysis: Prism",
+  "subtitle": "Theory of convexity",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "Convex Analysis: convex sets, separation theorems and conjugate functions, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "If you want to really understand convex sets, Convex Analysis lets you practise it rather than just read about it. Along the way you meet duality and algorithms.\n\nClassical keeps things in clear teaching order, with convex sets early and duality later. Real-World reframes the same content as jobs and problems, so you meet conjugate functions as it would arise on the ground.\n\nQuick quizzes and tests in Convex Analysis tune the path for you. When you stumble on duality, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "convex analysis",
+    "duality",
+    "optimization",
+    "separation theorem",
+    "conjugate",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Convex Analysis and Optimization",
+    "Convexity Theory",
+    "Convex Optimization Theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pufuzal.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3a25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pufuzal.app",
+    "appleId": "6852322109"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pufuzal.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "avionics-prototyping-prism",
+  "name": "Avionics Prototyping: Prism",
+  "subtitle": "Prototype your avionics",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Plan and prototype flight electronics, from sensors and microcontrollers to data buses and software verification.",
+  "longDescription": "Plan and prototype flight electronics, from sensors and microcontrollers to data buses and software verification. Content sits at the graduate level, with prerequisites for hardware testing in Avionics Prototyping are revisited when you need them.\n\nTopics include sensor integration, data buses, embedded software and hardware testing.\n\nSwitch between the Classical view, which follows a textbook-style order through Avionics (sensor integration, hardware testing and more), and the Real-World view, which poses problems the way they turn up in practice. Short adaptive quizzes on sensor integration adjust what comes next, and every answer comes with a full explanation.",
+  "tags": [
+    "avionics",
+    "embedded systems",
+    "prototyping",
+    "sensors",
+    "microcontrollers",
+    "flight software",
+    "electronics",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Avionics Engineering",
+    "Flight Electronics",
+    "Embedded Avionics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sunodax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3036",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sunodax.app",
+    "appleId": "6852368291"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sunodax.app"
+  },
+  "developer": "EqualInformation"
+}

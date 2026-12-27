@@ -1,0 +1,45 @@
+{
+  "slug": "computational-geometry-prism",
+  "name": "Computational Geometry: Prism",
+  "subtitle": "Geometric algorithms",
+  "categories": [
+    "mechanical-engineering",
+    "computer-science",
+    "education"
+  ],
+  "shortDescription": "Computational Geometry: convex hulls, triangulation and Voronoi diagrams, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "This app explores convex hulls and what comes after it: Voronoi diagrams, range searching and robustness. It is written for for learners at both levels study of computational geometry.\n\nPrefer theory first in Computational Geometry? The Classical view builds up from convex hulls. Prefer problems first in Computational Geometry? The Real-World view poses realistic tasks involving triangulation and range searching and lets the theory follow.\n\nAfter each quiz the app adjusts what you see: more work on Voronoi diagrams if that area is shaky, a move forward if it is solid. In Computational Geometry, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "computational geometry",
+    "convex hull",
+    "voronoi",
+    "triangulation",
+    "algorithms",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Geometric Algorithms",
+    "Computational Geometry Algorithms",
+    "Geometry for Computing"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sizison.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#52c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sizison.app",
+    "appleId": "6852311001"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sizison.app"
+  },
+  "developer": "EqualInformation"
+}

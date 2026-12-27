@@ -1,0 +1,45 @@
+{
+  "slug": "cryptocurrency-design-prism",
+  "name": "Cryptocurrency Design: Prism",
+  "subtitle": "Blockchains and digital money",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how cryptocurrencies and blockchains are engineered, with graduate-level adaptive quizzes on cryptography, consensus and design.",
+  "longDescription": "Cryptocurrencies combine cryptography, networking and incentives. You study hashing, signatures, consensus protocols, transaction design and security.\n\nIn the Classical view you take hashing, consensus and security in a clear textbook order. The Real-World view recasts hashing and security as practical problems. You act as a protocol engineer evaluating whether a design resists double spending.\n\nShort adaptive quizzes on hashing and consensus give a full explanation after every answer, then point you to what to study next. Cryptocurrency Engineering is pitched at graduate level.",
+  "tags": [
+    "cryptocurrency",
+    "blockchain",
+    "cryptography",
+    "consensus",
+    "hashing",
+    "digital signatures",
+    "distributed systems",
+    "graduate computing"
+  ],
+  "aliases": [
+    "cryptocurrency engineering and design",
+    "blockchain engineering",
+    "digital currency design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dudezir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d6a4",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dudezir.app",
+    "appleId": "6852557570"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dudezir.app"
+  },
+  "developer": "EqualInformation"
+}

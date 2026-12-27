@@ -1,0 +1,46 @@
+{
+  "slug": "design-for-development-prism",
+  "name": "Design for Development: Prism",
+  "subtitle": "Design process in practice",
+  "categories": [
+    "social-sciences",
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the design process for development projects, from field research to prototypes, with adaptive quizzes.",
+  "longDescription": "Design for development uses interviews, observation and rapid prototypes in the field. You study how to iterate with users and measure outcomes.\n\nIn the Classical view you take field research, prototypes and iteration in a clear textbook order. The Real-World view recasts field research and iteration as practical problems. As a design researcher you interview a farmer, then redesign a tool based on what you hear.\n\nQuizzes adapt as you answer: miss a question on prototypes and you get a clear explanation and more practice there before moving on from field research. Design for Development is pitched at undergraduate level.",
+  "tags": [
+    "design for development",
+    "user research",
+    "prototyping",
+    "field research",
+    "human-centered design",
+    "engineering",
+    "community",
+    "innovation"
+  ],
+  "aliases": [
+    "development design",
+    "human-centered design for development",
+    "design thinking in development"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nilugu.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d68428",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nilugu.app",
+    "appleId": "6852548445"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nilugu.app"
+  },
+  "developer": "EqualInformation"
+}

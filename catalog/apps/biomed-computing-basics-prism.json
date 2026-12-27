@@ -1,0 +1,45 @@
+{
+  "slug": "biomed-computing-basics-prism",
+  "name": "Biomed Computing Basics: Prism",
+  "subtitle": "Coding for biomedical science",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn Computing Basics for biomedical research, with graduate-level adaptive quizzes on scripts, data and reproducibility.",
+  "longDescription": "Biomedical scientists need to wrangle data and automate analysis. You practice scripting, working with tables and writing reproducible workflows.\n\nWork through scripting, data tables and reproducibility the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. You act as a lab scientist turning a manual spreadsheet routine into a script anyone can rerun.\n\nThe app watches how you do on scripting, data tables and reproducibility and adjusts the next questions, always explaining the answer in full. Biomedical Computing Basics is pitched at graduate level.",
+  "tags": [
+    "biomedical computing",
+    "programming",
+    "python",
+    "data analysis",
+    "reproducibility",
+    "bioinformatics",
+    "scripting",
+    "graduate biology"
+  ],
+  "aliases": [
+    "computing for biomedical scientists",
+    "programming for biology",
+    "biomedical coding basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bonotul.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d6b2",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bonotul.app",
+    "appleId": "6852555677"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bonotul.app"
+  },
+  "developer": "EqualInformation"
+}

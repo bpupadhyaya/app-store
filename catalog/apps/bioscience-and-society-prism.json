@@ -1,0 +1,45 @@
+{
+  "slug": "bioscience-and-society-prism",
+  "name": "Bioscience and Society: Prism",
+  "subtitle": "Social studies of biology",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study biology and its social context, with graduate-level adaptive quizzes on ethics, policy and public debate.",
+  "longDescription": "Biological advances raise ethical and social questions. You examine debates over genetic technologies, biobanks and how society decides what research to allow.\n\nWork through ethics, policy and public debate the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. You act as an ethicist weighing arguments about a new reproductive technology.\n\nQuizzes adapt as you answer: miss a question on policy and you get a clear explanation and more practice there before moving on from ethics. Bioscience and Society is pitched at graduate level.",
+  "tags": [
+    "bioethics",
+    "science and society",
+    "biotechnology policy",
+    "social studies of science",
+    "biology",
+    "ethics",
+    "regulation",
+    "graduate seminar"
+  ],
+  "aliases": [
+    "social studies of bioscience",
+    "bioscience and society",
+    "biotech ethics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tifema.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d678",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tifema.app",
+    "appleId": "6852555136"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tifema.app"
+  },
+  "developer": "EqualInformation"
+}

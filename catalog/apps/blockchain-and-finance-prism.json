@@ -1,0 +1,50 @@
+{
+  "slug": "blockchain-and-finance-prism",
+  "name": "Blockchain and Finance: Prism",
+  "subtitle": "Digital ledgers and markets",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how Blockchain technology works and how it intersects with money, payments, contracts and financial markets.",
+  "longDescription": "Study how Blockchain technology works and how it intersects with money, payments, contracts and financial markets. Along the way the material covers distributed ledgers, consensus, cryptocurrencies, smart contracts and regulation and risk.\n\nThe Classical view is the ordered route, so distributed ledgers is where you begin and regulation and risk is where you end up, with explained quiz answers throughout. With the Real-World view you learn by doing, for instance when you explain why a payment on a Blockchain cannot easily be reversed.\n\nAs you answer questions on Blockchain and finance, the app notes where you slip and shapes your next steps around those weak spots. Written for graduate level work in Blockchain and finance, starting with distributed ledgers.",
+  "tags": [
+    "distributed ledgers",
+    "consensus",
+    "cryptocurrencies",
+    "smart contracts",
+    "regulation and risk",
+    "blockchain and finance",
+    "blockchain",
+    "cryptocurrency",
+    "fintech",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "blockchain",
+    "cryptocurrency",
+    "fintech",
+    "smart contracts"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fegufer.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a025c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fegufer.app",
+    "appleId": "6852350263"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fegufer.app"
+  },
+  "developer": "EqualInformation"
+}

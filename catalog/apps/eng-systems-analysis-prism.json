@@ -1,0 +1,46 @@
+{
+  "slug": "eng-systems-analysis-prism",
+  "name": "Eng Systems Analysis: Prism",
+  "subtitle": "Analysis for design",
+  "categories": [
+    "engineering-practice",
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn analytic methods to design engineering Systems, with graduate-level adaptive quizzes on modeling and optimization.",
+  "longDescription": "Systems analysis blends modeling, optimization and uncertainty. You build models, explore trade-offs and choose designs under constraints.\n\nClassical view: a syllabus-style path through modeling, optimization and uncertainty. Real-World view: optimization and modeling as tasks you might face in practice. You act as an analyst picking a design that performs well under several possible futures.\n\nThe app watches how you do on modeling, optimization and uncertainty and adjusts the next questions, always explaining the answer in full. Engineering Systems Analysis is pitched at graduate level.",
+  "tags": [
+    "systems analysis",
+    "optimization",
+    "modeling",
+    "uncertainty",
+    "engineering design",
+    "decision analysis",
+    "graduate engineering",
+    "operations research"
+  ],
+  "aliases": [
+    "engineering systems analysis for design",
+    "systems analysis",
+    "analysis for engineering design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-regabox.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2847d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.regabox.app",
+    "appleId": "6852550575"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.regabox.app"
+  },
+  "developer": "EqualInformation"
+}

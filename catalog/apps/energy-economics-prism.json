@@ -1,0 +1,49 @@
+{
+  "slug": "energy-economics-prism",
+  "name": "Energy Economics: Prism",
+  "subtitle": "Markets and policy for energy",
+  "categories": [
+    "economics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the economics of energy supply and demand, from oil and electricity markets to renewables and climate policy.",
+  "longDescription": "Learn the economics of energy supply and demand, from oil and electricity markets to renewables and climate policy. The sequence takes in energy demand, resource pricing, electricity markets, renewables and carbon policy.\n\nClassical view lays the material out the way a textbook would, with energy demand first and carbon policy later, and it checks your understanding with quizzes that explain each answer in detail. Prefer practice first? The Real-World view gives you jobs to do, such as how to explain why electricity prices change over the day.\n\nQuizzes along the way measure what you know about energy economics, then the app points you to the next topics and extra practice where you are weakest. Written for undergraduate level work in energy economics, starting with energy demand.",
+  "tags": [
+    "energy demand",
+    "resource pricing",
+    "electricity markets",
+    "renewables",
+    "carbon policy",
+    "energy economics",
+    "oil markets",
+    "energy policy",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "energy economics",
+    "electricity markets",
+    "oil markets",
+    "energy policy"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zofapi.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8525c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zofapi.app",
+    "appleId": "6852351328"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zofapi.app"
+  },
+  "developer": "EqualInformation"
+}

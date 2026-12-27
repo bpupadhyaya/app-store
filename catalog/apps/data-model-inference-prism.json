@@ -1,0 +1,49 @@
+{
+  "slug": "data-model-inference-prism",
+  "name": "Data Model Inference: Prism",
+  "subtitle": "Inference for Earth science",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how to combine observations with models to estimate unknowns, from least squares and Bayesian updating to data assimilation.",
+  "longDescription": "Learn how to combine observations with models to estimate unknowns, from least squares and Bayesian updating to data assimilation. The path runs through least squares, Bayesian inference, Kalman filtering, data assimilation and error estimates.\n\nClassical view mirrors a standard syllabus, taking least squares before error estimates, and each quiz you finish includes a step-by-step explanation of the answers. The Real-World view turns the same ideas into practical problems, such as when you combine a model forecast with a noisy measurement to get a better estimate.\n\nAdaptive quizzes on data and models together watch your progress and recommend what to revisit and what to try next. Written for graduate level work in data and models together, starting with least squares.",
+  "tags": [
+    "least squares",
+    "bayesian inference",
+    "kalman filtering",
+    "data assimilation",
+    "error estimates",
+    "data and models together",
+    "inverse problems",
+    "earth science statistics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "data assimilation",
+    "inverse problems",
+    "bayesian inference",
+    "earth science statistics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zifurir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25b4c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zifurir.app",
+    "appleId": "6852349183"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zifurir.app"
+  },
+  "developer": "EqualInformation"
+}

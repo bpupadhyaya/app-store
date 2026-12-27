@@ -1,0 +1,47 @@
+{
+  "slug": "computational-algebra-prism",
+  "name": "Computational Algebra: Prism",
+  "subtitle": "Algebra by algorithm",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Compute with polynomials and algebraic objects using Groebner bases, elimination and symbolic algorithms.",
+  "longDescription": "Compute with polynomials and algebraic objects using Groebner bases, elimination and symbolic algorithms. Content sits at the graduate level, with prerequisites for symbolic computation in Computational Algebra are revisited when you need them.\n\nExpect to spend time on Groebner bases and elimination, then move on to polynomial systems and symbolic computation.\n\nThe Classical view walks through computational algebra unit by unit, while the Real-World view starts from realistic situations and pulls in elimination when the problem demands it. Adaptive quizzes keep the pace right for you, with step-by-step explanations after every item on Groebner bases.",
+  "tags": [
+    "computational algebra",
+    "groebner bases",
+    "computer algebra",
+    "symbolic computation",
+    "polynomial systems",
+    "algebraic geometry",
+    "graduate",
+    "adaptive learning",
+    "study app",
+    "quiz practice"
+  ],
+  "aliases": [
+    "Computer Algebra",
+    "Groebner Basis Methods",
+    "Symbolic Algebra"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vogurur.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce69",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vogurur.app",
+    "appleId": "6852383214"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vogurur.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "biology-resources-prism",
+  "name": "Biology Resources: Prism",
+  "subtitle": "Online study tools",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Review biology with online-style Resources, with adaptive quizzes on topics from cells to ecosystems.",
+  "longDescription": "Biology study works best with clear summaries and practice. You review topics across cells, genetics, physiology and ecology with targeted questions.\n\nClassical view: a syllabus-style path through cells, genetics and ecology. Real-World view: genetics and cells as tasks you might face in practice. As a student you build a review sheet for a unit and test yourself until the weak areas are clear.\n\nShort adaptive quizzes on cells and genetics give a full explanation after every answer, then point you to what to study next. Biology Resources is pitched at undergraduate level.",
+  "tags": [
+    "biology",
+    "study guide",
+    "cell biology",
+    "genetics",
+    "physiology",
+    "ecology",
+    "review",
+    "life sciences"
+  ],
+  "aliases": [
+    "biology study resources",
+    "biology review",
+    "online biology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-morubin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d665",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.morubin.app",
+    "appleId": "6852563249"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.morubin.app"
+  },
+  "developer": "EqualInformation"
+}

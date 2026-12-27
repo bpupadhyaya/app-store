@@ -1,0 +1,45 @@
+{
+  "slug": "energy-for-development-prism",
+  "name": "Energy for Development: Prism",
+  "subtitle": "Powering communities",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study how energy technologies serve communities with limited grids, with adaptive quizzes on design and cost.",
+  "longDescription": "Access to energy shapes health, learning and income. You compare solar, biomass and small hydro options and the community factors that determine success.\n\nIn the Classical view you take solar, biomass and microgrids in a clear textbook order. The Real-World view recasts solar and microgrids as practical problems. As an energy planner you size a small solar system for a school and a clinic.\n\nShort adaptive quizzes on solar and biomass give a full explanation after every answer, then point you to what to study next. Energy for Development is pitched at undergraduate level.",
+  "tags": [
+    "rural energy",
+    "off-grid",
+    "solar power",
+    "development",
+    "renewable energy",
+    "microgrids",
+    "cooking fuel",
+    "engineering"
+  ],
+  "aliases": [
+    "energy and development",
+    "off-grid energy",
+    "development energy systems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sazezu.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2897d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sazezu.app",
+    "appleId": "6852548115"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sazezu.app"
+  },
+  "developer": "EqualInformation"
+}

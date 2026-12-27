@@ -1,0 +1,50 @@
+{
+  "slug": "atmospheric-chem-lab-prism",
+  "name": "Atmospheric Chem Lab: Prism",
+  "subtitle": "Measuring the air we breathe",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn the techniques used to measure trace gases and particles in the atmosphere, and how to interpret the results.",
+  "longDescription": "Learn the techniques used to measure trace gases and particles in the atmosphere, and how to interpret the results. Typical topics are sampling methods, spectroscopy, ozone and oxidants, aerosols and calibration.\n\nChoose the Classical view if you like a conventional sequence; sampling methods and spectroscopy are early stops, and every quiz item is followed by a worked explanation. Real-World problems in this view are set up as realistic tasks; one example is to decide how to tell a pollution plume from natural background levels.\n\nYour results shape what comes next: weaker areas of atmospheric chemistry laboratory return with new questions and explanations until they firm up. Written for graduate level work in atmospheric chemistry laboratory, starting with sampling methods.",
+  "tags": [
+    "sampling methods",
+    "spectroscopy",
+    "ozone and oxidants",
+    "aerosols",
+    "calibration",
+    "atmospheric chemistry laboratory",
+    "atmospheric chemistry",
+    "air quality",
+    "trace gases",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "atmospheric chemistry",
+    "air quality",
+    "trace gases",
+    "aerosols"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kenazox.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c572",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kenazox.app",
+    "appleId": "6852347237"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kenazox.app"
+  },
+  "developer": "EqualInformation"
+}

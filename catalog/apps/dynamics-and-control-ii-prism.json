@@ -1,0 +1,46 @@
+{
+  "slug": "dynamics-and-control-ii-prism",
+  "name": "Dynamics and Control II: Prism",
+  "subtitle": "Feedback design in practice",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Dynamics and Control II: root locus, frequency response and compensator design, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "This app explores root locus and what comes after it: compensator design, state space and simulation. It is written for undergraduate level study of dynamics and control ii.\n\nClassical keeps things in clear teaching order, with root locus early and state space later. Real-World reframes the same content as jobs and problems, so you meet compensator design as it would arise on the ground.\n\nShort adaptive quizzes notice where you are unsure, perhaps on frequency response, and steer you to the right material next. Every answer in Dynamics and Control II comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "control systems",
+    "root locus",
+    "bode plot",
+    "state space",
+    "pid",
+    "dynamics and control ii",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Systems and Control II",
+    "Feedback Control Design",
+    "Intermediate Control"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fezomor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#bf25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fezomor.app",
+    "appleId": "6852307603"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fezomor.app"
+  },
+  "developer": "EqualInformation"
+}

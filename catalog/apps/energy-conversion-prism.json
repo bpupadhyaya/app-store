@@ -1,0 +1,46 @@
+{
+  "slug": "energy-conversion-prism",
+  "name": "Energy Conversion: Prism",
+  "subtitle": "Advanced ways to make power",
+  "categories": [
+    "mechanical-engineering",
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Energy Conversion: thermodynamic cycles, fuel cells and thermoelectrics, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Energy Conversion is a hands-on way to study energy conversion at graduate level. You work through thermodynamic cycles, fuel cells and thermoelectrics, then build on that with combustion and efficiency limits.\n\nChoose your path through Energy Conversion. Classical lays the topics out in syllabus order, from thermodynamic cycles to combustion; Real-World presents them as situations you might meet in practice, such as a decision involving fuel cells.\n\nAdaptive quizzes follow your progress through fuel cells and combustion, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "energy conversion",
+    "fuel cells",
+    "thermoelectric",
+    "power cycles",
+    "efficiency",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Advanced Energy Conversion",
+    "Power Generation",
+    "Energy Systems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fakifum.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#259ac5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fakifum.app",
+    "appleId": "6852311899"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fakifum.app"
+  },
+  "developer": "EqualInformation"
+}

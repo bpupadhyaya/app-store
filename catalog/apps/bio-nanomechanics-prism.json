@@ -1,0 +1,46 @@
+{
+  "slug": "bio-nanomechanics-prism",
+  "name": "Bio Nanomechanics: Prism",
+  "subtitle": "Mechanics of biomolecules",
+  "categories": [
+    "materials-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Bio Nanomechanics: atomic force microscopy, single-molecule tests and collagen, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Start with atomic force microscopy and keep going until you are comfortable with bone. Bio Nanomechanics covers Bio Nanomechanics at undergraduate level, one practical step at a time.\n\nPrefer theory first in Bio Nanomechanics? The Classical view builds up from atomic force microscopy. Prefer problems first in Bio Nanomechanics? The Real-World view poses realistic tasks involving single-molecule tests and bone and lets the theory follow.\n\nQuick quizzes and tests in Bio Nanomechanics tune the path for you. When you stumble on bone, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "nanomechanics",
+    "afm",
+    "biomaterials",
+    "nanoindentation",
+    "biomechanics",
+    "bio nanomechanics",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Nanomechanics of Biomaterials",
+    "Biological Nanomechanics",
+    "Bio-Nanomaterials"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fotepir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6bc525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fotepir.app",
+    "appleId": "6852313669"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fotepir.app"
+  },
+  "developer": "EqualInformation"
+}

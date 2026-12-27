@@ -1,0 +1,47 @@
+{
+  "slug": "differential-geometry-prism",
+  "name": "Differential Geometry: Prism",
+  "subtitle": "Curved spaces and calculus",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study curves, surfaces and Riemannian manifolds: curvature, geodesics and the geometry of Gauss and Riemann.",
+  "longDescription": "Study curves, surfaces and Riemannian manifolds: curvature, geodesics and the geometry of Gauss and Riemann. Content sits at the graduate level, with prerequisites for Gauss-Bonnet in Differential Geometry are revisited when you need them.\n\nThe syllabus of ideas runs through curvature, geodesics, Riemannian metrics and Gauss-Bonnet.\n\nThe app learns from each answer you give in differential geometry, steering you to the next best question about curvature or geodesics and explaining the reasoning in full. Classical view for the usual order of differential geometry (Gauss-Bonnet included), Real-World view for applied problems; the choice is yours.",
+  "tags": [
+    "differential geometry",
+    "riemannian geometry",
+    "curvature",
+    "geodesics",
+    "manifolds",
+    "surfaces",
+    "gauss bonnet",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Riemannian Geometry",
+    "Geometry of Surfaces",
+    "Curves and Surfaces"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rogusum.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3530ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rogusum.app",
+    "appleId": "6852384574"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rogusum.app"
+  },
+  "developer": "EqualInformation"
+}

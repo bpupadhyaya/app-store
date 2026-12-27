@@ -1,0 +1,45 @@
+{
+  "slug": "animals-in-history-prism",
+  "name": "Animals in History: Prism",
+  "subtitle": "Humans and other species",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Explore how people and Animals have lived, worked and fought together through history, with adaptive quizzes.",
+  "longDescription": "Horses pulled armies, dogs became companions and cities reshaped wild habitats. You see history through the Animals that shaped it and the laws and beliefs that governed them.\n\nClassical view: a syllabus-style path through domestication, working Animals and animal welfare. Real-World view: working Animals and domestication as tasks you might face in practice. You act as a historian reading farm records and diaries to show how an animal changed a community's life.\n\nThe app watches how you do on domestication, working Animals and animal welfare and adjusts the next questions, always explaining the answer in full. Animals in History is pitched at undergraduate level.",
+  "tags": [
+    "animal history",
+    "human-animal studies",
+    "domestication",
+    "environmental history",
+    "social history",
+    "farming",
+    "pets",
+    "history"
+  ],
+  "aliases": [
+    "animals and people",
+    "human animal history",
+    "history of animals"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vakura.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d67828",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vakura.app",
+    "appleId": "6852529809"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vakura.app"
+  },
+  "developer": "EqualInformation"
+}

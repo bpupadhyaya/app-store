@@ -1,0 +1,45 @@
+{
+  "slug": "engineering-ethics-prism",
+  "name": "Engineering Ethics: Prism",
+  "subtitle": "Ethics in organizations",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study ethics, organizations and policy in technology, with graduate-level adaptive quizzes and case studies.",
+  "longDescription": "Engineers work within organizations whose structures influence ethical outcomes. You study case studies of failure, whistleblowing and responsible design.\n\nIn the Classical view you take case studies, whistleblowing and responsibility in a clear textbook order. The Real-World view recasts case studies and responsibility as practical problems. As an engineer you decide how to raise a safety concern inside a company and what to do if ignored.\n\nShort adaptive quizzes on case studies and whistleblowing give a full explanation after every answer, then point you to what to study next. Engineering Ethics and Policy is pitched at graduate level.",
+  "tags": [
+    "engineering ethics",
+    "technology policy",
+    "responsible engineering",
+    "organizations",
+    "safety",
+    "case studies",
+    "professional ethics",
+    "graduate engineering"
+  ],
+  "aliases": [
+    "technology policy organizations",
+    "ethics in engineering",
+    "responsible technology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mezulax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a228d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mezulax.app",
+    "appleId": "6852550785"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mezulax.app"
+  },
+  "developer": "EqualInformation"
+}

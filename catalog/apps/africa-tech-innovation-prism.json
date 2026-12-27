@@ -1,0 +1,45 @@
+{
+  "slug": "africa-tech-innovation-prism",
+  "name": "Africa Tech Innovation: Prism",
+  "subtitle": "Technology and development",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study technology and innovation in Africa, with adaptive quizzes on mobile, energy, health and entrepreneurship.",
+  "longDescription": "Innovators across Africa are solving local problems with mobile money, off-grid energy and health technology. You study ecosystems, constraints and success stories.\n\nClassical view: a syllabus-style path through mobile money, off-grid energy and entrepreneurship. Real-World view: off-grid energy and mobile money as tasks you might face in practice. As an analyst you explain why a mobile payment service spread faster in one country than another.\n\nEvery quiz item, from mobile money to entrepreneurship, comes with a step-by-step explanation, and your results decide which topic appears next. Here, African Innovation is pitched at undergraduate level.",
+  "tags": [
+    "african innovation",
+    "technology",
+    "development",
+    "mobile money",
+    "entrepreneurship",
+    "off-grid energy",
+    "health technology",
+    "africa"
+  ],
+  "aliases": [
+    "technology and innovation in africa",
+    "innovation in africa",
+    "african tech"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gelanun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2c28d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gelanun.app",
+    "appleId": "6852566155"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gelanun.app"
+  },
+  "developer": "EqualInformation"
+}

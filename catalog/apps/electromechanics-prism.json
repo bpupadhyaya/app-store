@@ -1,0 +1,46 @@
+{
+  "slug": "electromechanics-prism",
+  "name": "Electromechanics: Prism",
+  "subtitle": "Fields, forces and motion",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Continuum Electromechanics: electrohydrodynamics, magnetohydrodynamics and waves, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Electromechanics follows the ideas that matter most in continuum electromechanics at graduate level: electrohydrodynamics, magnetohydrodynamics and waves, and later instability and devices.\n\nClassical keeps things in clear teaching order, with electrohydrodynamics early and instability later. Real-World reframes the same content as jobs and problems, so you meet waves as it would arise on the ground.\n\nAfter each quiz the app adjusts what you see: more work on waves if that area is shaky, a move forward if it is solid. In Electromechanics, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "electromechanics",
+    "magnetohydrodynamics",
+    "electrohydrodynamics",
+    "continuum mechanics",
+    "plasma",
+    "continuum electromechanics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Electromechanics of Continua",
+    "Coupled Field Theory",
+    "Magnetohydrodynamics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rigoten.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b925c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rigoten.app",
+    "appleId": "6852324110"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rigoten.app"
+  },
+  "developer": "EqualInformation"
+}

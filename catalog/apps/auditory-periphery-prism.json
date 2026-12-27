@@ -1,0 +1,45 @@
+{
+  "slug": "auditory-periphery-prism",
+  "name": "Auditory Periphery: Prism",
+  "subtitle": "The outer auditory system",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study the peripheral auditory system in detail, with graduate-level adaptive quizzes on mechanics and coding.",
+  "longDescription": "The auditory periphery turns pressure waves into spikes in the auditory nerve. You study basilar membrane motion, frequency tuning and nerve responses.\n\nTwo views, one subject: Classical lays out basilar membrane, tuning and auditory nerve like a good course, while Real-World frames them as problems from practice. As a researcher you predict how damage to hair cells would change frequency selectivity.\n\nThe app watches how you do on basilar membrane, tuning and auditory nerve and adjusts the next questions, always explaining the answer in full. Auditory Periphery is pitched at graduate level.",
+  "tags": [
+    "auditory periphery",
+    "hearing",
+    "basilar membrane",
+    "auditory nerve",
+    "frequency tuning",
+    "cochlea",
+    "neuroscience",
+    "graduate neuroscience"
+  ],
+  "aliases": [
+    "peripheral auditory system",
+    "auditory nerve coding",
+    "hearing mechanics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nadiban.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7028d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nadiban.app",
+    "appleId": "6852554774"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nadiban.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "algebraic-combinatorics-prism",
+  "name": "Algebraic Combinatorics: Prism",
+  "subtitle": "Algebra meets counting",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "Use symmetric functions, partitions and tableaux to count objects with the help of group and representation theory.",
+  "longDescription": "Use symmetric functions, partitions and tableaux to count objects with the help of group and representation theory. Written for learners at both levels, the path through generating series in Algebraic Combinatorics starts gently and goes as far as you want to take it.\n\nTopics include partitions, Young tableaux, symmetric functions and generating series.\n\nTwo ways to study algebraic Combinatorics: a Classical sequence that mirrors how the subject is usually taught, and a Real-World sequence built around applied problems. Quizzes adapt to your answers, and detailed explanations show the reasoning behind Young tableaux and the rest.",
+  "tags": [
+    "algebraic combinatorics",
+    "partitions",
+    "young tableaux",
+    "symmetric functions",
+    "representation theory",
+    "combinatorics",
+    "enumeration",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Combinatorial Representation Theory",
+    "Symmetric Functions",
+    "Enumerative Algebra"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-redogex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce40",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.redogex.app",
+    "appleId": "6852380517"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.redogex.app"
+  },
+  "developer": "EqualInformation"
+}

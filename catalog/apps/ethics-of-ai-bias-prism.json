@@ -1,0 +1,44 @@
+{
+  "slug": "ethics-of-ai-bias-prism",
+  "name": "Ethics of AI Bias: Prism",
+  "subtitle": "Fairness in algorithms",
+  "categories": [
+    "artificial-intelligence",
+    "education"
+  ],
+  "shortDescription": "Study how bias arises in AI and how to reduce it, with adaptive quizzes at both levels.",
+  "longDescription": "AI systems can reflect and amplify biases in data and design. You study fairness definitions, auditing, transparency and accountability.\n\nTwo views, one subject: Classical lays out data bias, fairness metrics and accountability like a good course, while Real-World frames them as problems from practice. You act as an auditor checking whether a hiring model treats groups differently.\n\nThe app watches how you do on data bias, fairness metrics and accountability and adjusts the next questions, always explaining the answer in full. AI Ethics and Bias is suited to learners at both undergraduate and graduate levels.",
+  "tags": [
+    "ai ethics",
+    "algorithmic bias",
+    "fairness",
+    "machine learning",
+    "accountability",
+    "transparency",
+    "responsible ai",
+    "ethics"
+  ],
+  "aliases": [
+    "ethics of ai bias",
+    "fair machine learning",
+    "responsible artificial intelligence"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bovolin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#44d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bovolin.app",
+    "appleId": "6852558461"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bovolin.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "adv-system-architecture-prism",
+  "name": "Adv System Architecture: Prism",
+  "subtitle": "Networks in system design",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Use network representations to study complex engineered systems, with graduate-level adaptive quizzes.",
+  "longDescription": "Networks provide a language for describing dependencies in large systems. You study nodes, links, centrality and how structure affects robustness.\n\nTwo views, one subject: Classical lays out network structure, centrality and robustness like a good course, while Real-World frames them as problems from practice. You act as an analyst finding the single node whose failure would hurt a power grid most.\n\nQuizzes adapt as you answer: miss a question on centrality and you get a clear explanation and more practice there before moving on from network structure. Complex Networks is pitched at graduate level.",
+  "tags": [
+    "network science",
+    "complex systems",
+    "architecture",
+    "graph theory",
+    "systems engineering",
+    "robustness",
+    "graduate engineering",
+    "modeling"
+  ],
+  "aliases": [
+    "network representations of complex systems",
+    "advanced system architecture",
+    "complex networks"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-verume.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d635",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.verume.app",
+    "appleId": "6852550020"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.verume.app"
+  },
+  "developer": "EqualInformation"
+}

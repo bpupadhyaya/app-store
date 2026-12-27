@@ -1,0 +1,47 @@
+{
+  "slug": "computational-science-i-prism",
+  "name": "Computational Science I: Prism",
+  "subtitle": "Computing for scientists",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to code simulations and data analysis in a scientific setting, from algorithms to numerical error and visualisation.",
+  "longDescription": "Learn to code simulations and data analysis in a scientific setting, from algorithms to numerical error and visualisation. Content sits at the undergraduate level, with prerequisites for algorithm basics in Computational Science I are revisited when you need them.\n\nTopics include numerical error, simulation loops, data plots and algorithm basics.\n\nThe Classical view walks through computational science unit by unit, while the Real-World view starts from realistic situations and pulls in simulation loops when the problem demands it. Adaptive quizzes keep the pace right for you, with step-by-step explanations after every item on numerical error.",
+  "tags": [
+    "computational science",
+    "programming",
+    "python",
+    "numerical computing",
+    "simulation",
+    "data analysis",
+    "scientific computing",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Scientific Programming",
+    "Computing for Science",
+    "Computational Thinking"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mosuzu.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#307cce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mosuzu.app",
+    "appleId": "6852378302"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mosuzu.app"
+  },
+  "developer": "EqualInformation"
+}

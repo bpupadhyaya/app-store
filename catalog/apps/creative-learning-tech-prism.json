@@ -1,0 +1,45 @@
+{
+  "slug": "creative-learning-tech-prism",
+  "name": "Creative Learning Tech: Prism",
+  "subtitle": "Tools for creativity",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study technologies that support creative learning, with graduate-level adaptive quizzes on design and evaluation.",
+  "longDescription": "Tools for creative learning help people make, share and iterate. You study construction kits, programming environments and how to evaluate creativity support.\n\nWork through making, sharing and iteration the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. You act as a toolmaker designing a kit that invites young learners to try, fail and try again.\n\nShort adaptive quizzes on making and sharing give a full explanation after every answer, then point you to what to study next. Creative Learning Technology is pitched at graduate level.",
+  "tags": [
+    "creative learning",
+    "learning technology",
+    "constructionism",
+    "making",
+    "programming environments",
+    "education research",
+    "design",
+    "graduate learning"
+  ],
+  "aliases": [
+    "technologies for creative learning",
+    "tools for creativity",
+    "creative computing education"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pinukan.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#94d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pinukan.app",
+    "appleId": "6852556798"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pinukan.app"
+  },
+  "developer": "EqualInformation"
+}

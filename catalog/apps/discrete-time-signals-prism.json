@@ -1,0 +1,45 @@
+{
+  "slug": "discrete-time-signals-prism",
+  "name": "Discrete-Time Signals: Prism",
+  "subtitle": "Digital signal processing",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "shortDescription": "Discrete-Time Signals: sampling, DFT and FFT and filter design, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "Discrete-Time Signals is a hands-on way to study discrete-time Signals for learners at both undergraduate and graduate levels. You work through sampling, DFT and FFT and filter design, then build on that with multirate and spectral estimation.\n\nThe Classical view follows the usual textbook order, so sampling comes before filter design. The Real-World view turns the same material into practical problems in which DFT and FFT must be applied, not just recited.\n\nQuestions get easier or harder depending on how you do on filter design, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "dsp",
+    "fft",
+    "filter design",
+    "sampling",
+    "discrete-time",
+    "discrete-time signals",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Discrete-Time Signal Processing",
+    "Digital Signal Processing",
+    "DSP"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dasimi.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25bdc5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dasimi.app",
+    "appleId": "6852322263"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dasimi.app"
+  },
+  "developer": "EqualInformation"
+}

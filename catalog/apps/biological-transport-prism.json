@@ -1,0 +1,47 @@
+{
+  "slug": "biological-transport-prism",
+  "name": "Biological Transport: Prism",
+  "subtitle": "Moving matter in biology",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Model movement of mass, heat and momentum in living systems: diffusion, convection, blood flow and drug delivery.",
+  "longDescription": "Model movement of mass, heat and momentum in living systems: diffusion, convection, blood flow and drug delivery. Work on mass transfer in Biological Transport is pitched at the undergraduate level.\n\nAlong the way you will meet diffusion, convection, blood flow and mass transfer.\n\nSwitch between the Classical view, which follows a textbook-style order through biotransport (diffusion, mass transfer and more), and the Real-World view, which poses problems the way they turn up in practice. Short adaptive quizzes on diffusion adjust what comes next, and every answer comes with a full explanation.",
+  "tags": [
+    "biotransport",
+    "mass transfer",
+    "diffusion",
+    "blood flow",
+    "drug delivery",
+    "fluid mechanics",
+    "biomedical engineering",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Biological Transport Phenomena",
+    "Transport in Biology",
+    "Bioheat and Mass Transfer"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nepuror.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#308ece",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nepuror.app",
+    "appleId": "6852507451"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nepuror.app"
+  },
+  "developer": "EqualInformation"
+}

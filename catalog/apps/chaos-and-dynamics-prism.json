@@ -1,0 +1,46 @@
+{
+  "slug": "chaos-and-dynamics-prism",
+  "name": "Chaos and Dynamics: Prism",
+  "subtitle": "Order hiding in disorder",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "Understand sensitive dependence on initial conditions, strange attractors and how deterministic rules can look random.",
+  "longDescription": "Understand sensitive dependence on initial conditions, strange attractors and how deterministic rules can look random. Written for learners at both levels, the path through fractal dimension in Chaos and Dynamics starts gently and goes as far as you want to take it.\n\nExpect to spend time on sensitive dependence and logistic map, then move on to strange attractors and fractal dimension.\n\nSwitch between the Classical view, which follows a textbook-style order through chaos theory (sensitive dependence, fractal dimension and more), and the Real-World view, which poses problems the way they turn up in practice. Short adaptive quizzes on sensitive dependence adjust what comes next, and every answer comes with a full explanation.",
+  "tags": [
+    "chaos theory",
+    "dynamical systems",
+    "fractals",
+    "logistic map",
+    "lorenz",
+    "attractors",
+    "nonlinear dynamics",
+    "complex systems",
+    "undergraduate and graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Chaos and Dynamics",
+    "Chaotic Systems",
+    "Fractals and Chaos"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pavivem.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3054ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pavivem.app",
+    "appleId": "6852382216"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pavivem.app"
+  },
+  "developer": "EqualInformation"
+}

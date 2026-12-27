@@ -1,0 +1,51 @@
+{
+  "slug": "computational-neuro-prism",
+  "name": "Computational Neuro: Prism",
+  "subtitle": "Modeling neurons and networks",
+  "categories": [
+    "computer-science",
+    "neuroscience",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to write and read mathematical models of neurons and circuits, from integrate-and-fire to learning rules.",
+  "longDescription": "Learn to write and read mathematical models of neurons and circuits, from integrate-and-fire to learning rules. You will meet integrate-and-fire neurons, firing rate models, Hebbian learning, population dynamics and information theory in neurons.\n\nWork through the Classical view for a structured tour: integrate-and-fire neurons, then firing rate models, then on to information theory in neurons, with an explanation after every question you answer. The Real-World view frames the material around concrete tasks, among them: simulate how adding inhibition changes a small network's rhythm.\n\nAn adaptive loop of quick quizzes and targeted follow-up keeps your study of computational neuroscience focused on what you have not yet mastered. The content is aimed at undergraduate level study of computational neuroscience, from integrate-and-fire neurons onward.",
+  "tags": [
+    "integrate-and-fire neurons",
+    "firing rate models",
+    "hebbian learning",
+    "population dynamics",
+    "information theory in neurons",
+    "computational neuroscience",
+    "neural modeling",
+    "neural networks",
+    "brain models",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "computational neuroscience",
+    "neural modeling",
+    "neural networks",
+    "brain models"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tagenul.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#66c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tagenul.app",
+    "appleId": "6852333322"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tagenul.app"
+  },
+  "developer": "EqualInformation"
+}

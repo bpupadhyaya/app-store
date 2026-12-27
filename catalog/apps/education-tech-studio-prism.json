@@ -1,0 +1,44 @@
+{
+  "slug": "education-tech-studio-prism",
+  "name": "Education Tech Studio: Prism",
+  "subtitle": "Designing learning tools",
+  "categories": [
+    "education-teaching",
+    "education"
+  ],
+  "shortDescription": "Learn to design educational technology, from learner research to prototypes, with adaptive quizzes at both levels.",
+  "longDescription": "Educational tools succeed when they fit how people learn. You study learner research, prototyping, evaluation and ethics of learning technology.\n\nIn the Classical view you take learner research, prototyping and evaluation in a clear textbook order. The Real-World view recasts learner research and evaluation as practical problems. As a learning designer you test a prototype with a few learners and revise based on what confused them.\n\nThe app watches how you do on learner research, prototyping and evaluation and adjusts the next questions, always explaining the answer in full. Education Technology Studio is suited to learners at both undergraduate and graduate levels.",
+  "tags": [
+    "educational technology",
+    "edtech",
+    "learning design",
+    "prototyping",
+    "user research",
+    "instructional design",
+    "learning",
+    "studio"
+  ],
+  "aliases": [
+    "ed tech studio",
+    "education technology design",
+    "learning technology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rizufam.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d6287a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rizufam.app",
+    "appleId": "6852546735"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rizufam.app"
+  },
+  "developer": "EqualInformation"
+}

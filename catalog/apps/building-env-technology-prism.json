@@ -1,0 +1,44 @@
+{
+  "slug": "building-env-technology-prism",
+  "name": "Building Env Technology: Prism",
+  "subtitle": "How buildings are built",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "shortDescription": "Building Technology: structure, envelope and materials, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "Building Env Technology follows the ideas that matter most in building technology for learners at both undergraduate and graduate levels: structure, envelope and materials, and later assemblies and building codes.\n\nPrefer theory first in Building Env Technology? The Classical view builds up from structure. Prefer problems first in Building Env Technology? The Real-World view poses realistic tasks involving envelope and assemblies and lets the theory follow.\n\nAdaptive quizzes follow your progress through envelope and assemblies, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "building technology",
+    "construction",
+    "building envelope",
+    "structure",
+    "materials",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Intro to Building Technology",
+    "Building Construction",
+    "Building Science Basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pabanel.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25acc5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pabanel.app",
+    "appleId": "6852316973"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pabanel.app"
+  },
+  "developer": "EqualInformation"
+}

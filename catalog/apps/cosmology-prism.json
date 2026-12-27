@@ -1,0 +1,50 @@
+{
+  "slug": "cosmology-prism",
+  "name": "Cosmology: Prism",
+  "subtitle": "The universe as physics",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how the expanding universe is modeled, from the Friedmann equations to the structure of galaxies and the microwave background.",
+  "longDescription": "Learn how the expanding universe is modeled, from the Friedmann equations to the structure of galaxies and the microwave background. Typical topics are the Friedmann equations, dark matter and dark energy, the cosmic microwave background, structure formation and redshift and distance.\n\nChoose the Classical view if you like a conventional sequence; the Friedmann equations and dark matter and dark energy are early stops, and every quiz item is followed by a worked explanation. Real-World problems in this view are set up as realistic tasks; one example is to compute how old the universe would be under a different matter content.\n\nYour results shape what comes next: weaker areas of cosmology return with new questions and explanations until they firm up. Written for graduate level work in cosmology, starting with the Friedmann equations.",
+  "tags": [
+    "the friedmann equations",
+    "dark matter and dark energy",
+    "the cosmic microwave background",
+    "structure formation",
+    "redshift and distance",
+    "cosmology",
+    "big bang",
+    "dark energy",
+    "expanding universe",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "cosmology",
+    "big bang",
+    "dark energy",
+    "expanding universe"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tazural.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c57725",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tazural.app",
+    "appleId": "6852331634"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tazural.app"
+  },
+  "developer": "EqualInformation"
+}

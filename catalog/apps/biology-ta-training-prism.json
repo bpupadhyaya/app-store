@@ -1,0 +1,45 @@
+{
+  "slug": "biology-ta-training-prism",
+  "name": "Biology TA Training: Prism",
+  "subtitle": "Training for assistants",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how to teach biology as an assistant, with graduate-level adaptive quizzes on explaining, questioning and feedback.",
+  "longDescription": "Teaching biology means explaining difficult ideas clearly. You study common misconceptions, active-learning methods and how to support diverse learners.\n\nWork through misconceptions, active learning and feedback the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. As a teaching assistant you plan a short activity to fix a misconception about how genes work.\n\nShort adaptive quizzes on misconceptions and active learning give a full explanation after every answer, then point you to what to study next. Biology Teaching Skills is pitched at undergraduate level.",
+  "tags": [
+    "biology teaching",
+    "teaching assistant",
+    "pedagogy",
+    "active learning",
+    "misconceptions",
+    "science education",
+    "feedback",
+    "training"
+  ],
+  "aliases": [
+    "biology ta training",
+    "teaching biology",
+    "science teaching skills"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ligozel.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9728d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ligozel.app",
+    "appleId": "6852563215"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ligozel.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "blockchain-and-money-prism",
+  "name": "Blockchain and Money: Prism",
+  "subtitle": "Ledgers, tokens and money",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Follow how distributed ledgers record value without a central bank, from hashing and consensus to tokens, wallets and smart contracts.",
+  "longDescription": "Follow how distributed ledgers record value without a central bank, from hashing and consensus to tokens, wallets and smart contracts. Content sits at the undergraduate level, with prerequisites for stablecoins in Blockchain and Money are revisited when you need them.\n\nTopics include hash functions, proof of work, smart contracts and stablecoins.\n\nQuizzes and checkpoints respond to what you know, so time goes to the parts of Blockchain that need it, such as proof of work. Every answer is explained, and you can flip between Classical and Real-World views while working on hash functions.",
+  "tags": [
+    "blockchain",
+    "cryptocurrency",
+    "bitcoin",
+    "ethereum",
+    "distributed ledger",
+    "smart contracts",
+    "crypto economics",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Cryptocurrency Basics",
+    "Distributed Ledgers",
+    "Crypto Economics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sogulex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3086ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sogulex.app",
+    "appleId": "6852365717"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sogulex.app"
+  },
+  "developer": "EqualInformation"
+}

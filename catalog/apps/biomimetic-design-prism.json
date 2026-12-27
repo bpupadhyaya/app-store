@@ -1,0 +1,46 @@
+{
+  "slug": "biomimetic-design-prism",
+  "name": "Biomimetic Design: Prism",
+  "subtitle": "Learning from nature",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Biomimetic Design: structure and function, gecko adhesion and lightweight forms, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Learn Biomimetic design by doing. In Biomimetic Design you move from structure and function to gecko adhesion, then take on lightweight forms, transferring principles and design workflow.\n\nThe Classical view follows the usual textbook order, so structure and function comes before lightweight forms. The Real-World view turns the same material into practical problems in which gecko adhesion must be applied, not just recited.\n\nFrequent checks in Biomimetic Design keep you honest. If you need another pass at structure and function, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "biomimicry",
+    "bio-inspired design",
+    "nature",
+    "adhesion",
+    "materials",
+    "biomimetic design",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Biomimetics",
+    "Bio-Inspired Design",
+    "Biomimetic Principles"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-setuba.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25a7c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.setuba.app",
+    "appleId": "6852313253"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.setuba.app"
+  },
+  "developer": "EqualInformation"
+}

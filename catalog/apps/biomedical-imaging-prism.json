@@ -1,0 +1,48 @@
+{
+  "slug": "biomedical-imaging-prism",
+  "name": "Biomedical Imaging: Prism",
+  "subtitle": "Imaging the body and tissue",
+  "categories": [
+    "biomedical-engineering",
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study Imaging modalities from MRI and ultrasound to optical and nuclear methods, plus the maths of image formation.",
+  "longDescription": "Study Imaging modalities from MRI and ultrasound to optical and nuclear methods, plus the maths of image formation. It is designed for the graduate level, and it quietly fills gaps in earlier material needed for optical Imaging in Biomedical Imaging.\n\nTypical stops on the path: MRI, ultrasound, tomographic reconstruction and optical Imaging.\n\nQuizzes and checkpoints respond to what you know, so time goes to the parts of Biomedical Imaging that need it, such as ultrasound. Every answer is explained, and you can flip between Classical and Real-World views while working on MRI.",
+  "tags": [
+    "biomedical imaging",
+    "mri",
+    "ultrasound",
+    "tomography",
+    "medical imaging",
+    "optical imaging",
+    "image reconstruction",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Medical Imaging Physics",
+    "Imaging Science",
+    "Tomography"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-genodun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30b4",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.genodun.app",
+    "appleId": "6852509844"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.genodun.app"
+  },
+  "developer": "EqualInformation"
+}

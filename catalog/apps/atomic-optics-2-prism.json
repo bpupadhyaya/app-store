@@ -1,0 +1,50 @@
+{
+  "slug": "atomic-optics-2-prism",
+  "name": "Atomic Optics 2: Prism",
+  "subtitle": "Cold atoms and quantum light",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Move into the physics of ultracold atoms, trapped ions and nonclassical light, where individual quanta can be controlled.",
+  "longDescription": "Move into the physics of ultracold atoms, trapped ions and nonclassical light, where individual quanta can be controlled. Subjects covered include optical lattices, Bose-Einstein condensation, trapped ions, squeezed light and photon statistics.\n\nIn the Classical view you move unit by unit in the traditional order, starting from optical lattices, reaching Bose-Einstein condensation, and finishing with photon statistics; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to estimate the temperature that a laser-cooled gas can reach.\n\nThe app adapts to you: short quizzes find the gaps in atomic and optical physics and steer you to the material and problems that fill them. Written for graduate level work in atomic and optical physics, starting with optical lattices.",
+  "tags": [
+    "optical lattices",
+    "bose-einstein condensation",
+    "trapped ions",
+    "squeezed light",
+    "photon statistics",
+    "atomic and optical physics",
+    "ultracold atoms",
+    "bose-einstein condensate",
+    "quantum optics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "ultracold atoms",
+    "bose-einstein condensate",
+    "quantum optics",
+    "trapped ions"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mozedun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ba25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mozedun.app",
+    "appleId": "6852330787"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mozedun.app"
+  },
+  "developer": "EqualInformation"
+}

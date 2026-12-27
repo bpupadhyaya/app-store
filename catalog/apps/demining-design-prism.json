@@ -1,0 +1,45 @@
+{
+  "slug": "demining-design-prism",
+  "name": "Demining Design: Prism",
+  "subtitle": "From idea to a real product",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how a prototype becomes a product, with adaptive quizzes on design, testing and manufacturing.",
+  "longDescription": "Turning a prototype into a product involves redesign for cost, reliability and production. You study iteration, testing and basic manufacturing choices.\n\nClassical view: a syllabus-style path through testing, manufacturability and cost. Real-World view: manufacturability and testing as tasks you might face in practice. You act as a product engineer reviewing a prototype and listing what must change before production.\n\nEvery quiz item, from testing to cost, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Prototypes to Products is pitched at undergraduate level.",
+  "tags": [
+    "product development",
+    "prototyping",
+    "manufacturing",
+    "engineering design",
+    "testing",
+    "design for manufacture",
+    "innovation",
+    "humanitarian"
+  ],
+  "aliases": [
+    "prototype to product",
+    "product design process",
+    "design to manufacture"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kusudur.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d6282a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kusudur.app",
+    "appleId": "6852548554"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kusudur.app"
+  },
+  "developer": "EqualInformation"
+}

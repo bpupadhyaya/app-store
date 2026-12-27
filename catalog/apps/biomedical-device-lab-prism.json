@@ -1,0 +1,46 @@
+{
+  "slug": "biomedical-device-lab-prism",
+  "name": "Biomedical Device Lab: Prism",
+  "subtitle": "Hands-on device prototyping",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Biomedical Device Lab: sensor circuits, signal conditioning and mechanical fixtures, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "If you want to really understand sensor circuits, Biomedical Device Lab lets you practise it rather than just read about it. Along the way you meet bench testing and documentation.\n\nThe Classical view follows the usual textbook order, so sensor circuits comes before mechanical fixtures. The Real-World view turns the same material into practical problems in which signal conditioning must be applied, not just recited.\n\nShort adaptive quizzes notice where you are unsure, perhaps on signal conditioning, and steer you to the right material next. Every answer in Biomedical Device Lab comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "medical device",
+    "prototyping",
+    "sensors",
+    "bench testing",
+    "biomedical",
+    "biomedical device lab",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Medical Device Lab",
+    "Device Prototyping Lab",
+    "Biomedical Lab"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pepezim.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8525c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pepezim.app",
+    "appleId": "6852313144"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pepezim.app"
+  },
+  "developer": "EqualInformation"
+}

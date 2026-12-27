@@ -1,0 +1,45 @@
+{
+  "slug": "educational-videos-prism",
+  "name": "Educational Videos: Prism",
+  "subtitle": "Making videos that teach",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to plan, shoot and edit educational Videos, with adaptive quizzes and production exercises.",
+  "longDescription": "Good educational video respects attention and focuses on one idea at a time. You study scripting, visuals, narration and simple editing.\n\nClassical view: a syllabus-style path through scripting, visuals and editing. Real-World view: visuals and scripting as tasks you might face in practice. You act as a video producer cutting a ten-minute lecture into a three-minute lesson.\n\nEvery quiz item, from scripting to editing, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Educational Videos is pitched at undergraduate level.",
+  "tags": [
+    "educational videos",
+    "video production",
+    "instructional design",
+    "scripting",
+    "editing",
+    "teaching",
+    "media",
+    "communication"
+  ],
+  "aliases": [
+    "producing educational videos",
+    "teaching with video",
+    "video lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-setelix.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#29d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.setelix.app",
+    "appleId": "6852552936"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.setelix.app"
+  },
+  "developer": "EqualInformation"
+}

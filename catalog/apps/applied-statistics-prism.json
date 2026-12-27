@@ -1,0 +1,46 @@
+{
+  "slug": "applied-statistics-prism",
+  "name": "Applied Statistics: Prism",
+  "subtitle": "Statistics for real datasets",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "shortDescription": "Fit and interpret models on real data: regression, ANOVA, categorical analysis, diagnostics and honest uncertainty.",
+  "longDescription": "Fit and interpret models on real data: regression, ANOVA, categorical analysis, diagnostics and honest uncertainty. This app suits learners at both levels: newcomers can build up steadily toward model diagnostics in Applied Statistics, while advanced learners can jump ahead.\n\nExpect to spend time on regression and ANOVA, then move on to logistic models and model diagnostics.\n\nEach quiz question on regression is followed by a worked explanation, and the app notices which ideas in applied statistics are still shaky so it can serve more of exactly those. Choose Classical for a steady syllabus order or Real-World for practical scenarios involving ANOVA.",
+  "tags": [
+    "applied statistics",
+    "regression",
+    "anova",
+    "logistic regression",
+    "data analysis",
+    "statistical modeling",
+    "r",
+    "diagnostics",
+    "undergraduate and graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Statistical Modeling",
+    "Applied Data Analysis",
+    "Regression Analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-letiva.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30c4ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.letiva.app",
+    "appleId": "6852382818"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.letiva.app"
+  },
+  "developer": "EqualInformation"
+}

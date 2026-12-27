@@ -1,0 +1,46 @@
+{
+  "slug": "advanced-nlp-prism",
+  "name": "Advanced NLP: Prism",
+  "subtitle": "Modern language processing",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Advanced NLP: neural language models, parsing and information extraction, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Advanced NLP follows the ideas that matter most in advanced nlp at graduate level: neural language models, parsing and information extraction, and later machine translation and evaluation.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on parsing, information extraction and machine translation.\n\nFrequent checks in Advanced NLP keep you honest. If you need another pass at neural language models, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "nlp",
+    "language models",
+    "machine translation",
+    "information extraction",
+    "transformers",
+    "advanced nlp",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Natural Language Processing",
+    "Advanced Natural Language Processing",
+    "NLP Research"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-begopex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c525a7",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.begopex.app",
+    "appleId": "6852326713"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.begopex.app"
+  },
+  "developer": "EqualInformation"
+}

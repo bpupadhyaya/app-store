@@ -1,0 +1,45 @@
+{
+  "slug": "computational-genomics-prism",
+  "name": "Computational Genomics: Prism",
+  "subtitle": "Quantitative genome analysis",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn quantitative methods for analyzing genomes, with graduate-level adaptive quizzes on alignment, variants and statistics.",
+  "longDescription": "Genomics produces huge data sets that need careful statistics. You study sequence alignment, variant calling, gene expression and multiple-testing issues.\n\nWork through alignment, variant calling and statistics the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. As a bioinformatician you decide whether a set of variant calls is trustworthy enough to report.\n\nQuizzes adapt as you answer: miss a question on variant calling and you get a clear explanation and more practice there before moving on from alignment. Computational Genomics is pitched at graduate level.",
+  "tags": [
+    "genomics",
+    "bioinformatics",
+    "sequence alignment",
+    "variant calling",
+    "gene expression",
+    "statistics",
+    "computational biology",
+    "graduate biology"
+  ],
+  "aliases": [
+    "quantitative genomics",
+    "computational genomics",
+    "genome analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ganude.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4dd628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ganude.app",
+    "appleId": "6852554126"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ganude.app"
+  },
+  "developer": "EqualInformation"
+}

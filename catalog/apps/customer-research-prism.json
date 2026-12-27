@@ -1,0 +1,48 @@
+{
+  "slug": "customer-research-prism",
+  "name": "Customer Research: Prism",
+  "subtitle": "Learning what buyers want",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn the methods for understanding customers: surveys, interviews, experiments and conjoint analysis, and how to use the results.",
+  "longDescription": "Learn the methods for understanding customers: surveys, interviews, experiments and conjoint analysis, and how to use the results. The path runs through survey design, interviews, experiments, conjoint analysis and sampling.\n\nClassical view mirrors a standard syllabus, taking survey design before sampling, and each quiz you finish includes a step-by-step explanation of the answers. The Real-World view turns the same ideas into practical problems, such as when you write survey questions that don't push respondents toward an answer.\n\nAdaptive quizzes on customer research watch your progress and recommend what to revisit and what to try next. The content is aimed at graduate level study of customer research, from survey design onward.",
+  "tags": [
+    "survey design",
+    "interviews",
+    "experiments",
+    "conjoint analysis",
+    "sampling",
+    "customer research",
+    "market research",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "market research",
+    "customer research",
+    "survey design",
+    "conjoint analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pumadax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4dc525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pumadax.app",
+    "appleId": "6852363520"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pumadax.app"
+  },
+  "developer": "EqualInformation"
+}

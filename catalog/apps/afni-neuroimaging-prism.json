@@ -1,0 +1,45 @@
+{
+  "slug": "afni-neuroimaging-prism",
+  "name": "AFNI Neuroimaging: Prism",
+  "subtitle": "Brain imaging software skills",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how Neuroimaging analysis software is used, with graduate-level adaptive quizzes on pipelines and statistics.",
+  "longDescription": "Imaging studies rely on software pipelines for cleaning and analyzing data. You study preprocessing, registration, statistical maps and quality checks.\n\nClassical view: a syllabus-style path through preprocessing, registration and quality checks. Real-World view: registration and preprocessing as tasks you might face in practice. As an analyst you spot a motion artifact in a scan and decide whether to exclude the run.\n\nThe app watches how you do on preprocessing, registration and quality checks and adjusts the next questions, always explaining the answer in full. Neuroimaging Software is pitched at graduate level.",
+  "tags": [
+    "neuroimaging",
+    "fmri",
+    "afni",
+    "data analysis",
+    "preprocessing",
+    "brain imaging",
+    "statistics",
+    "graduate neuroscience"
+  ],
+  "aliases": [
+    "afni training",
+    "fmri analysis software",
+    "neuroimaging pipelines"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-teborex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d62842",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.teborex.app",
+    "appleId": "6852564001"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.teborex.app"
+  },
+  "developer": "EqualInformation"
+}

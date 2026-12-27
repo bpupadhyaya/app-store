@@ -1,0 +1,45 @@
+{
+  "slug": "atmospheric-chemistry-prism",
+  "name": "Atmospheric Chemistry: Prism",
+  "subtitle": "Chemistry of the air",
+  "categories": [
+    "earth-environment",
+    "civil-engineering",
+    "education"
+  ],
+  "shortDescription": "Atmospheric Chemistry: ozone, photochemical smog and aerosols, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "This app explores ozone and what comes after it: aerosols, radicals and greenhouse gases. It is written for for learners at both levels study of atmospheric chemistry.\n\nAtmospheric Chemistry: two views, one subject. In Classical you study ozone and photochemical smog unit by unit; in Real-World you tackle tasks that involve aerosols, starting with the areas where you are weakest.\n\nShort adaptive quizzes notice where you are unsure, perhaps on photochemical smog, and steer you to the right material next. Every answer in Atmospheric Chemistry comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "atmospheric chemistry",
+    "ozone",
+    "aerosols",
+    "smog",
+    "air pollution",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Air Chemistry",
+    "Chemistry of the Atmosphere",
+    "Atmospheric Science Chemistry"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lavove.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7ac525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lavove.app",
+    "appleId": "6852307389"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lavove.app"
+  },
+  "developer": "EqualInformation"
+}

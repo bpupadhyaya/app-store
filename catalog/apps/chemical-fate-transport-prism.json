@@ -1,0 +1,47 @@
+{
+  "slug": "chemical-fate-transport-prism",
+  "name": "Chemical Fate Transport: Prism",
+  "subtitle": "Where chemicals go in nature",
+  "categories": [
+    "earth-environment",
+    "civil-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Chemical Fate: partitioning, sorption and volatilization, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "This app explores partitioning and what comes after it: volatilization, degradation and multimedia models. It is written for graduate level study of chemical fate.\n\nChoose your path through Chemical Fate Transport. Classical lays the topics out in syllabus order, from partitioning to degradation; Real-World presents them as situations you might meet in practice, such as a decision involving sorption.\n\nShort adaptive quizzes notice where you are unsure, perhaps on sorption, and steer you to the right material next. Every answer in Chemical Fate Transport comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "environmental chemistry",
+    "fate and transport",
+    "sorption",
+    "partitioning",
+    "toxicology",
+    "chemical fate",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Chemicals in the Environment",
+    "Contaminant Fate",
+    "Environmental Fate and Transport"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nasabor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52553",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nasabor.app",
+    "appleId": "6852307113"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nasabor.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "computer-vision-prism",
+  "name": "Computer Vision: Prism",
+  "subtitle": "Advances in vision",
+  "categories": [
+    "artificial-intelligence",
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Computer Vision: feature learning, 3D reconstruction and detection, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Start with feature learning and keep going until you are comfortable with segmentation. Computer Vision covers computer vision at graduate level, one practical step at a time.\n\nPrefer theory first in Computer Vision? The Classical view builds up from feature learning. Prefer problems first in Computer Vision? The Real-World view poses realistic tasks involving 3D reconstruction and segmentation and lets the theory follow.\n\nShort adaptive quizzes notice where you are unsure, perhaps on 3D reconstruction, and steer you to the right material next. Every answer in Computer Vision comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "computer vision",
+    "object detection",
+    "segmentation",
+    "3d reconstruction",
+    "deep learning",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Advances in Computer Vision",
+    "Vision Research",
+    "Visual Recognition"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bodafel.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25b5c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bodafel.app",
+    "appleId": "6852326041"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bodafel.app"
+  },
+  "developer": "EqualInformation"
+}

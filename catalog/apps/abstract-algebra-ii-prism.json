@@ -1,0 +1,47 @@
+{
+  "slug": "abstract-algebra-ii-prism",
+  "name": "Abstract Algebra II: Prism",
+  "subtitle": "Rings, fields, Galois theory",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Continue with ring and module theory, field extensions and the Galois correspondence that explains polynomial solvability.",
+  "longDescription": "Continue with ring and module theory, field extensions and the Galois correspondence that explains polynomial solvability. It is designed for the graduate level, and it quietly fills gaps in earlier material needed for Galois groups in Abstract Algebra II.\n\nAlong the way you will meet ideals, modules, field extensions and Galois groups.\n\nEach quiz question on ideals is followed by a worked explanation, and the app notices which ideas in abstract algebra are still shaky so it can serve more of exactly those. Choose Classical for a steady syllabus order or Real-World for practical scenarios involving modules.",
+  "tags": [
+    "abstract algebra",
+    "ring theory",
+    "field theory",
+    "galois theory",
+    "modules",
+    "polynomials",
+    "algebra",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Galois Theory",
+    "Algebra II",
+    "Ring and Field Theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nizinex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30bdce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nizinex.app",
+    "appleId": "6852383260"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nizinex.app"
+  },
+  "developer": "EqualInformation"
+}

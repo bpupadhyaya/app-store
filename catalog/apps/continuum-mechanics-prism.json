@@ -1,0 +1,49 @@
+{
+  "slug": "continuum-mechanics-prism",
+  "name": "Continuum Mechanics: Prism",
+  "subtitle": "Stress, strain, Earth flow",
+  "categories": [
+    "vocational-skills",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the mathematics of deformable materials, applied to rocks, ice and fluids inside and on the Earth.",
+  "longDescription": "Learn the mathematics of deformable materials, applied to rocks, ice and fluids inside and on the Earth. Typical topics are stress and strain tensors, elasticity, viscous flow, conservation laws and constitutive laws.\n\nChoose the Classical view if you like a conventional sequence; stress and strain tensors and elasticity are early stops, and every quiz item is followed by a worked explanation. Real-World problems in this view are set up as realistic tasks; one example is to calculate how a rock layer bends under a load.\n\nYour results shape what comes next: weaker areas of continuum mechanics return with new questions and explanations until they firm up. Written for undergraduate level work in continuum mechanics, starting with stress and strain tensors.",
+  "tags": [
+    "stress and strain tensors",
+    "elasticity",
+    "viscous flow",
+    "conservation laws",
+    "constitutive laws",
+    "continuum mechanics",
+    "stress and strain",
+    "geodynamics",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "continuum mechanics",
+    "stress and strain",
+    "elasticity",
+    "geodynamics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pasegul.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2577c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pasegul.app",
+    "appleId": "6852345981"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pasegul.app"
+  },
+  "developer": "EqualInformation"
+}

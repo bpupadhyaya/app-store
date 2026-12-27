@@ -1,0 +1,47 @@
+{
+  "slug": "analytic-number-theory-prism",
+  "name": "Analytic Number Theory: Prism",
+  "subtitle": "Primes and analysis together",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Use tools from analysis to understand primes: zeta functions, the prime number theorem and character sums.",
+  "longDescription": "Use tools from analysis to understand primes: zeta functions, the prime number theorem and character sums. Content sits at the undergraduate level, with prerequisites for sieves in Analytic Number Theory are revisited when you need them.\n\nTopics include prime number theorem, zeta function, Dirichlet characters and sieves.\n\nPractice is adaptive: get prime number theorem right and the app moves on, miss it and you get a clearer explanation and a fresh related question. You can study number theory in Classical order or take on Real-World problems whenever you prefer.",
+  "tags": [
+    "analytic number theory",
+    "primes",
+    "zeta function",
+    "prime number theorem",
+    "dirichlet",
+    "sieve methods",
+    "number theory",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Analytic Number Theory",
+    "Prime Number Theory",
+    "Zeta Functions"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lerekum.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ceb0",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lerekum.app",
+    "appleId": "6852379779"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lerekum.app"
+  },
+  "developer": "EqualInformation"
+}

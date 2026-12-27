@@ -1,0 +1,50 @@
+{
+  "slug": "environmental-seminar-prism",
+  "name": "Environmental Seminar: Prism",
+  "subtitle": "Earth and environment themes",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Explore research themes that connect geology, atmosphere, oceans and society, and practice reading and discussing the literature.",
+  "longDescription": "Explore research themes that connect geology, atmosphere, oceans and society, and practice reading and discussing the literature. Subjects covered include reading papers, climate and society, resource questions, research communication and interdisciplinary links.\n\nIn the Classical view you move unit by unit in the traditional order, starting from reading papers, reaching climate and society, and finishing with interdisciplinary links; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to summarize a scientific paper's claim and its weakest link.\n\nThe app adapts to you: short quizzes find the gaps in environmental seminar and steer you to the material and problems that fill them. Suited to undergraduate level study of environmental seminar, with explanations that start from first principles in reading papers.",
+  "tags": [
+    "reading papers",
+    "climate and society",
+    "resource questions",
+    "research communication",
+    "interdisciplinary links",
+    "environmental seminar",
+    "environmental science seminar",
+    "earth systems",
+    "research literature",
+    "environmental studies",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "environmental science seminar",
+    "earth systems",
+    "research literature",
+    "environmental studies"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-naguvox.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c55825",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.naguvox.app",
+    "appleId": "6852346199"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.naguvox.app"
+  },
+  "developer": "EqualInformation"
+}

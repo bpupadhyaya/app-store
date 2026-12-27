@@ -1,0 +1,47 @@
+{
+  "slug": "arithmetic-geometry-prism",
+  "name": "Arithmetic Geometry: Prism",
+  "subtitle": "Equations over number systems",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study solutions to polynomial equations over the rationals and other fields, using curves, heights and rational points.",
+  "longDescription": "Study solutions to polynomial equations over the rationals and other fields, using curves, heights and rational points. Content sits at the graduate level, with prerequisites for Diophantine geometry in Arithmetic Geometry are revisited when you need them.\n\nTopics include rational points, heights, Mordell conjecture and Diophantine geometry.\n\nEach quiz question on rational points is followed by a worked explanation, and the app notices which ideas in arithmetic geometry are still shaky so it can serve more of exactly those. Choose Classical for a steady syllabus order or Real-World for practical scenarios involving heights.",
+  "tags": [
+    "arithmetic geometry",
+    "rational points",
+    "diophantine geometry",
+    "heights",
+    "algebraic curves",
+    "number theory",
+    "algebraic geometry",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Diophantine Geometry",
+    "Arithmetic Algebraic Geometry",
+    "Rational Points"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kanube.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30afce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kanube.app",
+    "appleId": "6852383861"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kanube.app"
+  },
+  "developer": "EqualInformation"
+}

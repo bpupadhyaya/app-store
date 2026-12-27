@@ -1,0 +1,49 @@
+{
+  "slug": "advanced-strategy-prism",
+  "name": "Advanced Strategy: Prism",
+  "subtitle": "Frontier topics",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate seminar on current strategy research: competition, capabilities, networks and the limits of existing frameworks.",
+  "longDescription": "A graduate seminar on current strategy research: competition, capabilities, networks and the limits of existing frameworks. Subjects covered include dynamic capabilities, networks, competitive dynamics, firm heterogeneity and research design.\n\nIn the Classical view you move unit by unit in the traditional order, starting from dynamic capabilities, reaching networks, and finishing with research design; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to question whether a popular framework holds up against a counterexample.\n\nThe app adapts to you: short quizzes find the gaps in advanced strategy and steer you to the material and problems that fill them. Written for graduate level work in advanced strategy, starting with dynamic capabilities.",
+  "tags": [
+    "dynamic capabilities",
+    "networks",
+    "competitive dynamics",
+    "firm heterogeneity",
+    "research design",
+    "advanced strategy",
+    "strategic management research",
+    "strategy theory",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "advanced strategy",
+    "strategic management research",
+    "competitive dynamics",
+    "strategy theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-poginul.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2cc525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.poginul.app",
+    "appleId": "6852364326"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.poginul.app"
+  },
+  "developer": "EqualInformation"
+}

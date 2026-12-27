@@ -1,0 +1,46 @@
+{
+  "slug": "engineering-health-prism",
+  "name": "Engineering Health: Prism",
+  "subtitle": "Technology for healthier lives",
+  "categories": [
+    "health-medicine",
+    "engineering-practice",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how engineering can improve health outcomes, with graduate-level adaptive quizzes on sensing, devices and systems.",
+  "longDescription": "Engineering for health spans wearable sensing, diagnostics and health systems. You study how to define a health problem and evaluate whether a technology helps.\n\nClassical view: a syllabus-style path through wearables, diagnostics and evaluation. Real-World view: diagnostics and wearables as tasks you might face in practice. As an engineer you plan a pilot to test whether a wearable changes patient outcomes.\n\nShort adaptive quizzes on wearables and diagnostics give a full explanation after every answer, then point you to what to study next. Engineering Health is pitched at graduate level.",
+  "tags": [
+    "health engineering",
+    "wearables",
+    "diagnostics",
+    "digital health",
+    "biomedical engineering",
+    "medical devices",
+    "health technology",
+    "graduate engineering"
+  ],
+  "aliases": [
+    "engineering health",
+    "health technology engineering",
+    "engineering for health outcomes"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rulobol.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d628d5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rulobol.app",
+    "appleId": "6852557469"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rulobol.app"
+  },
+  "developer": "EqualInformation"
+}

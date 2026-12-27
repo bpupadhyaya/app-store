@@ -1,0 +1,45 @@
+{
+  "slug": "computer-security-prism",
+  "name": "Computer Security: Prism",
+  "subtitle": "Securing systems",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Computer Security: threat models, memory safety and authentication, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Start with threat models and keep going until you are comfortable with web security. Computer Security covers computer security at graduate level, one practical step at a time.\n\nPrefer theory first in Computer Security? The Classical view builds up from threat models. Prefer problems first in Computer Security? The Real-World view poses realistic tasks involving memory safety and web security and lets the theory follow.\n\nQuick quizzes and tests in Computer Security tune the path for you. When you stumble on web security, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "computer security",
+    "threat model",
+    "authentication",
+    "web security",
+    "sandboxing",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Systems Security",
+    "Computer Systems Security",
+    "Security Engineering"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-samepe.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8425c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.samepe.app",
+    "appleId": "6852323428"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.samepe.app"
+  },
+  "developer": "EqualInformation"
+}

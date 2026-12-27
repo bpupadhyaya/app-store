@@ -1,0 +1,47 @@
+{
+  "slug": "electrochemical-process-prism",
+  "name": "Electrochemical Process: Prism",
+  "subtitle": "Electrochemistry for materials",
+  "categories": [
+    "materials-science",
+    "chemistry",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Electrochemical Processing: electrode kinetics, electroplating and corrosion, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "This app explores electrode kinetics and what comes after it: corrosion, batteries and electrolysis. It is written for graduate level study of electrochemical processing.\n\nThe Classical view follows the usual textbook order, so electrode kinetics comes before corrosion. The Real-World view turns the same material into practical problems in which electroplating must be applied, not just recited.\n\nIn Electrochemical Process, questions get easier or harder depending on how you do on corrosion, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "electrochemistry",
+    "electroplating",
+    "corrosion",
+    "batteries",
+    "electrolysis",
+    "electrochemical processing",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Electrochemical Engineering",
+    "Electroprocessing",
+    "Electrochemistry of Materials"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zatonil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2528c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zatonil.app",
+    "appleId": "6852314675"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zatonil.app"
+  },
+  "developer": "EqualInformation"
+}

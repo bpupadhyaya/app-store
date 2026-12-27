@@ -1,0 +1,46 @@
+{
+  "slug": "biomolecular-feedback-prism",
+  "name": "Biomolecular Feedback: Prism",
+  "subtitle": "Feedback in living cells",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Biomolecular Feedback: gene circuits, transcription regulation and oscillators, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Biomolecular Feedback follows the ideas that matter most in Biomolecular feedback at undergraduate level: gene circuits, transcription regulation and oscillators, and later noise and synthetic biology.\n\nClassical keeps things in clear teaching order, with gene circuits early and noise later. Real-World reframes the same content as jobs and problems, so you meet oscillators as it would arise on the ground.\n\nQuick quizzes and tests in Biomolecular Feedback tune the path for you. When you stumble on noise, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "synthetic biology",
+    "gene regulation",
+    "feedback",
+    "systems biology",
+    "biocircuits",
+    "biomolecular feedback",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Biomolecular Feedback Systems",
+    "Gene Circuit Control",
+    "Control in Cells"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sapugun.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b325c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sapugun.app",
+    "appleId": "6852311307"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sapugun.app"
+  },
+  "developer": "EqualInformation"
+}

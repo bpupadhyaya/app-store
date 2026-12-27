@@ -1,0 +1,47 @@
+{
+  "slug": "database-integration-prism",
+  "name": "Database Integration: Prism",
+  "subtitle": "Data systems for engineering",
+  "categories": [
+    "earth-environment",
+    "civil-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Database Integration: relational models, sql and web services, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "This app explores relational models and what comes after it: web services, data integration and information architecture. It is written for graduate level study of Database integration.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on sql, web services and data integration.\n\nQuick quizzes and tests in Database Integration tune the path for you. When you stumble on data integration, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "database",
+    "sql",
+    "data integration",
+    "web services",
+    "information systems",
+    "database integration",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Database and Internet Technologies",
+    "Systems Integration",
+    "Engineering Databases"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dumofil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c547",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dumofil.app",
+    "appleId": "6852306733"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dumofil.app"
+  },
+  "developer": "EqualInformation"
+}

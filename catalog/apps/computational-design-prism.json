@@ -1,0 +1,44 @@
+{
+  "slug": "computational-design-prism",
+  "name": "Computational Design: Prism",
+  "subtitle": "Design with algorithms",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "shortDescription": "Computational Design: rule systems, parametric variation and simulation-driven form, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "Computational Design is a hands-on way to study computational design for learners at both undergraduate and graduate levels. You work through rule systems, parametric variation and simulation-driven form, then build on that with search and applications.\n\nThe Classical view follows the usual textbook order, so rule systems comes before simulation-driven form. The Real-World view turns the same material into practical problems in which parametric variation must be applied, not just recited.\n\nAfter each quiz the app adjusts what you see: more work on simulation-driven form if that area is shaky, a move forward if it is solid. In Computational Design, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "computational design",
+    "parametric",
+    "generative design",
+    "algorithms",
+    "simulation",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Computational Design I",
+    "Algorithmic Design",
+    "Generative Design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vatalil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6fc525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vatalil.app",
+    "appleId": "6852317548"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vatalil.app"
+  },
+  "developer": "EqualInformation"
+}

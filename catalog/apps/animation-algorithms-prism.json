@@ -1,0 +1,46 @@
+{
+  "slug": "animation-algorithms-prism",
+  "name": "Animation Algorithms: Prism",
+  "subtitle": "Algorithms for movement",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Animation Algorithms: keyframing, skeletons and physics-based simulation, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "This app explores keyframing and what comes after it: physics-based simulation, cloth and fluids and motion capture. It is written for graduate level study of animation Algorithms.\n\nPrefer theory first in Animation Algorithms? The Classical view builds up from keyframing. Prefer problems first in Animation Algorithms? The Real-World view poses realistic tasks involving skeletons and cloth and fluids and lets the theory follow.\n\nQuestions get easier or harder depending on how you do on physics-based simulation, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "computer animation",
+    "skeletal animation",
+    "physics simulation",
+    "motion capture",
+    "cloth simulation",
+    "animation algorithms",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Computer Animation",
+    "Physical Animation",
+    "Character Animation Computing"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bozezum.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c54f25",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bozezum.app",
+    "appleId": "6852326082"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bozezum.app"
+  },
+  "developer": "EqualInformation"
+}

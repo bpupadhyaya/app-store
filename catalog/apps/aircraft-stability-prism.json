@@ -1,0 +1,47 @@
+{
+  "slug": "aircraft-stability-prism",
+  "name": "Aircraft Stability: Prism",
+  "subtitle": "Handling qualities in flight",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Model how an aircraft pitches, rolls and yaws, and why some designs settle gracefully while others oscillate or diverge.",
+  "longDescription": "Model how an aircraft pitches, rolls and yaws, and why some designs settle gracefully while others oscillate or diverge. Content sits at the undergraduate level, with prerequisites for trim in Aircraft Stability are revisited when you need them.\n\nExpect to spend time on stability derivatives and phugoid mode, then move on to dutch roll and trim.\n\nSwitch between the Classical view, which follows a textbook-style order through flight dynamics (stability derivatives, trim and more), and the Real-World view, which poses problems the way they turn up in practice. Short adaptive quizzes on stability derivatives adjust what comes next, and every answer comes with a full explanation.",
+  "tags": [
+    "flight dynamics",
+    "aircraft stability",
+    "stability derivatives",
+    "phugoid",
+    "dutch roll",
+    "handling qualities",
+    "flight mechanics",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Aircraft Dynamics",
+    "Flight Mechanics",
+    "Stability and Control"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-foketor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce304a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.foketor.app",
+    "appleId": "6852366840"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.foketor.app"
+  },
+  "developer": "EqualInformation"
+}

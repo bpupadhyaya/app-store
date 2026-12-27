@@ -1,0 +1,47 @@
+{
+  "slug": "aerospace-dynamics-prism",
+  "name": "Aerospace Dynamics: Prism",
+  "subtitle": "Motion of vehicles and bodies",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Apply Newton and energy methods to rigid bodies, from rotating spacecraft to vibrating structures.",
+  "longDescription": "Apply Newton and energy methods to rigid bodies, from rotating spacecraft to vibrating structures. It is designed for the undergraduate level, and it quietly fills gaps in earlier material needed for Lagrangian methods in Aerospace Dynamics.\n\nAlong the way you will meet rigid body rotation, Euler equations, vibrations and Lagrangian methods.\n\nEach quiz question on rigid body rotation is followed by a worked explanation, and the app notices which ideas in dynamics are still shaky so it can serve more of exactly those. Choose Classical for a steady syllabus order or Real-World for practical scenarios involving Euler equations.",
+  "tags": [
+    "dynamics",
+    "rigid body",
+    "vibrations",
+    "lagrangian mechanics",
+    "rotational motion",
+    "kinematics",
+    "mechanics",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Engineering Dynamics",
+    "Rigid Body Dynamics",
+    "Vehicle Dynamics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zeruzor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30b3",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zeruzor.app",
+    "appleId": "6852367954"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zeruzor.app"
+  },
+  "developer": "EqualInformation"
+}

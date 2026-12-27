@@ -1,0 +1,50 @@
+{
+  "slug": "business-law-prism",
+  "name": "Business Law: Prism",
+  "subtitle": "Legal basics for managers",
+  "categories": [
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the legal rules that shape business: contracts, business forms, liability, employment and intellectual property.",
+  "longDescription": "Learn the legal rules that shape business: contracts, business forms, liability, employment and intellectual property. Expect to spend time on contracts, business forms, liability, employment law and intellectual property.\n\nTake the Classical view to follow the field in its usual teaching order, from contracts through business forms, with explanations after each quiz answer. In the Real-World view you apply the ideas to tasks that look like real work: spot the clause in a contract that creates the most risk for you.\n\nStudy of business law here is personalised: the app reads your quiz answers and chooses follow-up material to match. Suited to undergraduate level study of business law, with explanations that start from first principles in contracts.",
+  "tags": [
+    "contracts",
+    "business forms",
+    "liability",
+    "employment law",
+    "intellectual property",
+    "business law",
+    "contract law",
+    "commercial law",
+    "legal environment of business",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "business law",
+    "contract law",
+    "commercial law",
+    "legal environment of business"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bigofen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c525be",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bigofen.app",
+    "appleId": "6852361006"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bigofen.app"
+  },
+  "developer": "EqualInformation"
+}

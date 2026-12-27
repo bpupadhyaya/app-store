@@ -1,0 +1,46 @@
+{
+  "slug": "discrete-applied-math-prism",
+  "name": "Discrete Applied Math: Prism",
+  "subtitle": "Counting, graphs and logic",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "Apply discrete tools to real problems: counting, recurrences, graphs, generating functions and algorithms.",
+  "longDescription": "Apply discrete tools to real problems: counting, recurrences, graphs, generating functions and algorithms. This app suits learners at both levels: newcomers can build up steadily toward graph models in Discrete Applied Math, while advanced learners can jump ahead.\n\nAlong the way you will meet counting principles, recurrence relations, generating functions and graph models.\n\nThe app learns from each answer you give in discrete mathematics, steering you to the next best question about counting principles or recurrence relations and explaining the reasoning in full. Classical view for the usual order of discrete mathematics (graph models included), Real-World view for applied problems; the choice is yours.",
+  "tags": [
+    "discrete mathematics",
+    "combinatorics",
+    "graph theory",
+    "recurrences",
+    "generating functions",
+    "counting",
+    "proofs",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Discrete Math",
+    "Applied Discrete Mathematics",
+    "Combinatorial Methods"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tuguran.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30b7",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tuguran.app",
+    "appleId": "6852380430"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tuguran.app"
+  },
+  "developer": "EqualInformation"
+}

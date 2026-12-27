@@ -1,0 +1,45 @@
+{
+  "slug": "computation-and-design-prism",
+  "name": "Computation and Design: Prism",
+  "subtitle": "Why computation matters",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "shortDescription": "Computation and Design: models of design, search and representation, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "If you want to really understand models of design, Computation and Design lets you practise it rather than just read about it. Along the way you meet creativity and critique.\n\nThe Classical view follows the usual textbook order, so models of design comes before representation. The Real-World view turns the same material into practical problems in which search must be applied, not just recited.\n\nAdaptive quizzes follow your progress through search and creativity, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "computational design",
+    "design theory",
+    "representation",
+    "creativity",
+    "algorithms",
+    "computation and design",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Inquiry into Computation",
+    "Computation Theory for Design",
+    "Design Computing Theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bamitax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c53825",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bamitax.app",
+    "appleId": "6852317501"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bamitax.app"
+  },
+  "developer": "EqualInformation"
+}

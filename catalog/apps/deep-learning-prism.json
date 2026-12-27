@@ -1,0 +1,46 @@
+{
+  "slug": "deep-learning-prism",
+  "name": "Deep Learning: Prism",
+  "subtitle": "Neural networks in depth",
+  "categories": [
+    "artificial-intelligence",
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Deep Learning: backpropagation, convolutional networks and sequence models, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Deep Learning is a hands-on way to study deep learning at graduate level. You work through backpropagation, convolutional networks and sequence models, then build on that with optimization and regularization.\n\nChoose your path through Deep Learning. Classical lays the topics out in syllabus order, from backpropagation to optimization; Real-World presents them as situations you might meet in practice, such as a decision involving convolutional networks.\n\nQuick quizzes and tests in Deep Learning tune the path for you. When you stumble on optimization, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "deep learning",
+    "neural networks",
+    "backpropagation",
+    "cnn",
+    "optimization",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Neural Network Deep Learning",
+    "Deep Neural Networks",
+    "DL"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mopotul.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2594c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mopotul.app",
+    "appleId": "6852325048"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mopotul.app"
+  },
+  "developer": "EqualInformation"
+}

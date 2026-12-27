@@ -1,0 +1,47 @@
+{
+  "slug": "algebraic-surfaces-prism",
+  "name": "Algebraic Surfaces: Prism",
+  "subtitle": "Geometry of algebraic surfaces",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Classify algebraic Surfaces with divisors, intersection theory and birational geometry, with famous examples along the way.",
+  "longDescription": "Classify algebraic Surfaces with divisors, intersection theory and birational geometry, with famous examples along the way. Work on rational Surfaces in Algebraic Surfaces is pitched at the graduate level.\n\nYou will practise intersection theory early, and return to birational maps, Kodaira dimension and rational Surfaces as your skills grow.\n\nEach quiz question on intersection theory is followed by a worked explanation, and the app notices which ideas in algebraic Surfaces are still shaky so it can serve more of exactly those. Choose Classical for a steady syllabus order or Real-World for practical scenarios involving birational maps.",
+  "tags": [
+    "algebraic surfaces",
+    "algebraic geometry",
+    "birational geometry",
+    "intersection theory",
+    "classification",
+    "divisors",
+    "graduate",
+    "adaptive learning",
+    "study app",
+    "quiz practice"
+  ],
+  "aliases": [
+    "Surface Classification",
+    "Birational Geometry",
+    "Algebraic Geometry II"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dafulor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30b6ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dafulor.app",
+    "appleId": "6852383507"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dafulor.app"
+  },
+  "developer": "EqualInformation"
+}

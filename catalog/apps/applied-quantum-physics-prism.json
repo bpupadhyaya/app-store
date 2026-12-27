@@ -1,0 +1,47 @@
+{
+  "slug": "applied-quantum-physics-prism",
+  "name": "Applied Quantum Physics: Prism",
+  "subtitle": "Quantum for devices",
+  "categories": [
+    "electrical-engineering",
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Applied Quantum Physics: quantum states, band theory and statistical distributions, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Applied Quantum Physics follows the ideas that matter most in applied quantum physics at graduate level: quantum states, band theory and statistical distributions, and later electron transport and optical processes.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on band theory, statistical distributions and electron transport.\n\nAfter each quiz the app adjusts what you see: more work on statistical distributions if that area is shaky, a move forward if it is solid. In Applied Quantum Physics, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "quantum physics",
+    "statistical physics",
+    "band theory",
+    "electron transport",
+    "devices",
+    "applied quantum physics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Applied Quantum and Statistical Physics",
+    "Quantum Physics for Engineers",
+    "Device Quantum Physics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lugober.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9bc525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lugober.app",
+    "appleId": "6852324531"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lugober.app"
+  },
+  "developer": "EqualInformation"
+}

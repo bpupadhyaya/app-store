@@ -1,0 +1,47 @@
+{
+  "slug": "electromagnetic-waves-prism",
+  "name": "Electromagnetic Waves: Prism",
+  "subtitle": "Wave solutions and radiation",
+  "categories": [
+    "electrical-engineering",
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Electromagnetic Wave Theory: Green's functions, scattering and radiation, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "This app explores Green's functions and what comes after it: radiation, layered media and resonators. It is written for graduate level study of electromagnetic wave theory.\n\nPrefer theory first in Electromagnetic Waves? The Classical view builds up from Green's functions. Prefer problems first in Electromagnetic Waves? The Real-World view poses realistic tasks involving scattering and layered media and lets the theory follow.\n\nAdaptive quizzes follow your progress through scattering and layered media, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "electromagnetic waves",
+    "green's function",
+    "scattering",
+    "radiation",
+    "resonators",
+    "electromagnetic wave theory",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "EM Wave Theory",
+    "Wave Theory of Electromagnetics",
+    "Applied Electromagnetic Waves"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-suvarol.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4bc525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.suvarol.app",
+    "appleId": "6852323930"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.suvarol.app"
+  },
+  "developer": "EqualInformation"
+}

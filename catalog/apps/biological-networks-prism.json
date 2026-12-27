@@ -1,0 +1,46 @@
+{
+  "slug": "biological-networks-prism",
+  "name": "Biological Networks: Prism",
+  "subtitle": "Networks of genes and proteins",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "shortDescription": "Represent cells as Networks and analyse them: regulatory circuits, motifs, robustness and the flow of information.",
+  "longDescription": "Represent cells as Networks and analyse them: regulatory circuits, motifs, robustness and the flow of information. This app suits learners at both levels: newcomers can build up steadily toward signal transduction in Biological Networks, while advanced learners can jump ahead.\n\nThe syllabus of ideas runs through regulatory Networks, network motifs, robustness and signal transduction.\n\nThe Classical view walks through network biology unit by unit, while the Real-World view starts from realistic situations and pulls in network motifs when the problem demands it. Adaptive quizzes keep the pace right for you, with step-by-step explanations after every item on regulatory Networks.",
+  "tags": [
+    "network biology",
+    "gene regulatory networks",
+    "systems biology",
+    "motifs",
+    "signal transduction",
+    "graph theory",
+    "bioinformatics",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Biological Networks",
+    "Systems Biology Networks",
+    "Cell Signaling Networks"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sunibir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3fce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sunibir.app",
+    "appleId": "6852507876"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sunibir.app"
+  },
+  "developer": "EqualInformation"
+}

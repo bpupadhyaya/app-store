@@ -1,0 +1,47 @@
+{
+  "slug": "atomistic-modeling-prism",
+  "name": "Atomistic Modeling: Prism",
+  "subtitle": "From atoms to materials",
+  "categories": [
+    "earth-environment",
+    "civil-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Atomistic Modeling: interatomic potentials, molecular dynamics and statistical averaging, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Learn atomistic modeling by doing. In Atomistic Modeling you move from interatomic potentials to molecular dynamics, then take on statistical averaging, energy minimization and scale bridging.\n\nPrefer theory first in Atomistic Modeling? The Classical view builds up from interatomic potentials. Prefer problems first in Atomistic Modeling? The Real-World view poses realistic tasks involving molecular dynamics and energy minimization and lets the theory follow.\n\nQuick quizzes and tests in Atomistic Modeling tune the path for you. When you stumble on energy minimization, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "molecular dynamics",
+    "atomistic simulation",
+    "computational materials",
+    "multiscale",
+    "nanoscale",
+    "atomistic modeling",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Molecular Simulation",
+    "Nano to Macro Modeling",
+    "Atomistic Simulation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sunorim.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#74c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sunorim.app",
+    "appleId": "6852307470"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sunorim.app"
+  },
+  "developer": "EqualInformation"
+}

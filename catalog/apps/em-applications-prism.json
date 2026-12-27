@@ -1,0 +1,46 @@
+{
+  "slug": "em-applications-prism",
+  "name": "EM Applications: Prism",
+  "subtitle": "Fields at work",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Electromagnetics Applications: transmission lines, waves and antennas, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "If you want to really understand transmission lines, EM Applications lets you practise it rather than just read about it. Along the way you meet waveguides and wireless links.\n\nPrefer theory first in EM Applications? The Classical view builds up from transmission lines. Prefer problems first in EM Applications? The Real-World view poses realistic tasks involving waves and waveguides and lets the theory follow.\n\nQuestions get easier or harder depending on how you do on antennas, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "electromagnetics",
+    "antennas",
+    "waveguides",
+    "transmission lines",
+    "rf",
+    "electromagnetics applications",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Applied Electromagnetics",
+    "Fields and Waves",
+    "Applied EM"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sukedo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2539c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sukedo.app",
+    "appleId": "6852320019"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sukedo.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "digital-humanities-prism",
+  "name": "Digital Humanities: Prism",
+  "subtitle": "Humanities with computation",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Explore how computation helps study texts, images and culture, with graduate-level adaptive quizzes.",
+  "longDescription": "Digital Humanities uses tools like text mining and mapping to ask new questions of old materials. You study methods, limits and critiques.\n\nTwo views, one subject: Classical lays out text mining, mapping and critique like a good course, while Real-World frames them as problems from practice. As a researcher you decide whether counting words in a corpus can answer a literary question.\n\nShort adaptive quizzes on text mining and mapping give a full explanation after every answer, then point you to what to study next. Digital Humanities is pitched at graduate level.",
+  "tags": [
+    "digital humanities",
+    "text mining",
+    "computational humanities",
+    "corpus",
+    "mapping",
+    "digital archives",
+    "humanities",
+    "graduate seminar"
+  ],
+  "aliases": [
+    "dh",
+    "humanities computing",
+    "computational literary studies"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zufoken.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2873d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zufoken.app",
+    "appleId": "6852547241"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zufoken.app"
+  },
+  "developer": "EqualInformation"
+}

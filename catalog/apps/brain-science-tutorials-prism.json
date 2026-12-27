@@ -1,0 +1,45 @@
+{
+  "slug": "brain-science-tutorials-prism",
+  "name": "Brain Science Tutorials: Prism",
+  "subtitle": "Methods and concepts",
+  "categories": [
+    "neuroscience",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Work through Tutorials on brain and cognitive science methods, with graduate-level adaptive quizzes.",
+  "longDescription": "Cognitive science relies on diverse methods and statistics. You review experimental design, data analysis, modeling and how to read papers critically.\n\nTwo views, one subject: Classical lays out experiment design, analysis and modeling like a good course, while Real-World frames them as problems from practice. As a researcher you design a simple experiment and choose the right statistical test.\n\nThe app watches how you do on experiment design, analysis and modeling and adjusts the next questions, always explaining the answer in full. Brain Science Tutorials is pitched at graduate level.",
+  "tags": [
+    "brain and cognitive science",
+    "research methods",
+    "statistics",
+    "modeling",
+    "experimental design",
+    "tutorials",
+    "cognition",
+    "graduate neuroscience"
+  ],
+  "aliases": [
+    "cognitive science tutorials",
+    "brain science methods",
+    "cognitive science research skills"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fifebin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7428d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fifebin.app",
+    "appleId": "6852564091"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fifebin.app"
+  },
+  "developer": "EqualInformation"
+}

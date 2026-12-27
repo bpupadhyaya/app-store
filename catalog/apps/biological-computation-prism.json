@@ -1,0 +1,47 @@
+{
+  "slug": "biological-computation-prism",
+  "name": "Biological Computation: Prism",
+  "subtitle": "Computing in living systems",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Explore how biological processes compute and how computers model them, from gene circuits to genome analysis.",
+  "longDescription": "Explore how biological processes compute and how computers model them, from gene circuits to genome analysis. Content sits at the undergraduate level, with prerequisites for stochastic simulation in Biological Computation are revisited when you need them.\n\nThe syllabus of ideas runs through gene circuits, sequence alignment, network models and stochastic simulation.\n\nEach quiz question on gene circuits is followed by a worked explanation, and the app notices which ideas in computational biology are still shaky so it can serve more of exactly those. Choose Classical for a steady syllabus order or Real-World for practical scenarios involving sequence alignment.",
+  "tags": [
+    "computational biology",
+    "gene regulation",
+    "sequence alignment",
+    "systems biology",
+    "synthetic biology",
+    "modeling",
+    "genomics",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Biological Computation",
+    "Synthetic Biology Models",
+    "Genomic Computing"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mosodel.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce91",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mosodel.app",
+    "appleId": "6852507210"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mosodel.app"
+  },
+  "developer": "EqualInformation"
+}

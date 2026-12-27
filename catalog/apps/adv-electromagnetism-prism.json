@@ -1,0 +1,46 @@
+{
+  "slug": "adv-electromagnetism-prism",
+  "name": "Adv Electromagnetism: Prism",
+  "subtitle": "Electrodynamics in depth",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Advanced Electromagnetism: potentials, gauge and radiation reaction, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Adv Electromagnetism is a hands-on way to study advanced electromagnetism at graduate level. You work through potentials, gauge and radiation reaction, then build on that with relativistic fields and media.\n\nClassical keeps things in clear teaching order, with potentials early and relativistic fields later. Real-World reframes the same content as jobs and problems, so you meet radiation reaction as it would arise on the ground.\n\nQuestions get easier or harder depending on how you do on radiation reaction, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "electromagnetism",
+    "gauge",
+    "radiation",
+    "relativistic electrodynamics",
+    "potentials",
+    "advanced electromagnetism",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Advanced Electrodynamics",
+    "Classical Electrodynamics",
+    "Advanced EM Theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nizapir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2d25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nizapir.app",
+    "appleId": "6852323974"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nizapir.app"
+  },
+  "developer": "EqualInformation"
+}

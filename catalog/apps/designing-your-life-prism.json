@@ -1,0 +1,45 @@
+{
+  "slug": "designing-your-life-prism",
+  "name": "Designing Your Life: Prism",
+  "subtitle": "Plan a fulfilling path",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Use design thinking to explore career and life choices, with adaptive reflection exercises and quizzes.",
+  "longDescription": "Design thinking can help with life decisions as well as products. You map what energizes you, brainstorm options and run small experiments before choosing.\n\nIn the Classical view you take reframing, prototyping and reflection in a clear textbook order. The Real-World view recasts reframing and reflection as practical problems. As a life designer you create three different five-year plans and test the riskiest assumption in each.\n\nQuizzes adapt as you answer: miss a question on prototyping and you get a clear explanation and more practice there before moving on from reframing. Designing Your Life is pitched at undergraduate level.",
+  "tags": [
+    "life design",
+    "career planning",
+    "design thinking",
+    "reflection",
+    "decision making",
+    "personal development",
+    "goals",
+    "career"
+  ],
+  "aliases": [
+    "design your life",
+    "career design",
+    "life planning"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-polezi.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d6283d",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.polezi.app",
+    "appleId": "6852557676"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.polezi.app"
+  },
+  "developer": "EqualInformation"
+}

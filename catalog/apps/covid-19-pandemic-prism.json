@@ -1,0 +1,46 @@
+{
+  "slug": "covid-19-pandemic-prism",
+  "name": "COVID-19 Pandemic: Prism",
+  "subtitle": "The science of a pandemic",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "COVID-19 Science: virus structure, immune response and testing, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "If you want to really understand virus structure, COVID-19 Pandemic lets you practise it rather than just read about it. Along the way you meet vaccines and epidemic modelling.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on immune response, testing and vaccines.\n\nFrequent checks in COVID-19 Pandemic keep you honest. If you need another pass at virus structure, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "covid-19",
+    "sars-cov-2",
+    "virology",
+    "vaccines",
+    "epidemiology",
+    "covid-19 science",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "COVID-19 and SARS-CoV-2",
+    "Pandemic Biology",
+    "Coronavirus Science"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zimeru.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#86c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zimeru.app",
+    "appleId": "6852328624"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zimeru.app"
+  },
+  "developer": "EqualInformation"
+}

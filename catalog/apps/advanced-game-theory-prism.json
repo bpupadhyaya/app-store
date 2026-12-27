@@ -1,0 +1,49 @@
+{
+  "slug": "advanced-game-theory-prism",
+  "name": "Advanced Game Theory: Prism",
+  "subtitle": "Advanced topics",
+  "categories": [
+    "economics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A deeper graduate course on games: repeated interaction, reputation, evolutionary dynamics and learning in games.",
+  "longDescription": "A deeper graduate course on games: repeated interaction, reputation, evolutionary dynamics and learning in games. The sequence takes in repeated games, folk theorem, reputation, evolutionary games and learning.\n\nClassical view lays the material out the way a textbook would, with repeated games first and learning later, and it checks your understanding with quizzes that explain each answer in detail. Prefer practice first? The Real-World view gives you jobs to do, such as how to explain how repetition can sustain cooperation that a one-shot game cannot.\n\nQuizzes along the way measure what you know about game theory, then the app points you to the next topics and extra practice where you are weakest. The content is aimed at graduate level study of game theory, from repeated games onward.",
+  "tags": [
+    "repeated games",
+    "folk theorem",
+    "reputation",
+    "evolutionary games",
+    "learning",
+    "game theory",
+    "advanced game theory",
+    "evolutionary game theory",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "advanced game theory",
+    "repeated games",
+    "evolutionary game theory",
+    "reputation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kazeve.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c5259a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kazeve.app",
+    "appleId": "6852350608"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kazeve.app"
+  },
+  "developer": "EqualInformation"
+}

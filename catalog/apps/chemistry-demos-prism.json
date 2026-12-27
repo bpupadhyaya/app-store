@@ -1,0 +1,45 @@
+{
+  "slug": "chemistry-demos-prism",
+  "name": "Chemistry Demos: Prism",
+  "subtitle": "Teaching chemistry with demos",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn classic chemistry demonstrations and the ideas they illustrate, with adaptive quizzes.",
+  "longDescription": "Demonstrations make chemistry visible. You study reactions, gases, acids and bases, and how to explain what happens at the particle level.\n\nClassical view: a syllabus-style path through reactions, gases and acids and bases. Real-World view: gases and reactions as tasks you might face in practice. You act as a science teacher planning a demonstration and explaining its safety steps and chemistry.\n\nThe app watches how you do on reactions, gases and acids and bases and adjusts the next questions, always explaining the answer in full. Chemistry Demonstrations is pitched at undergraduate level.",
+  "tags": [
+    "chemistry demonstrations",
+    "chemistry teaching",
+    "reactions",
+    "gases",
+    "acids and bases",
+    "lab safety",
+    "science education",
+    "chemistry"
+  ],
+  "aliases": [
+    "teaching chemistry with demos",
+    "chemistry experiments",
+    "classroom chemistry"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zovesi.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d680",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zovesi.app",
+    "appleId": "6852558562"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zovesi.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "biochemical-separations-prism",
+  "name": "Biochemical Separations: Prism",
+  "subtitle": "Purifying biological products",
+  "categories": [
+    "chemical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study how proteins and other biological products are recovered and purified, from filtration to chromatography.",
+  "longDescription": "Study how proteins and other biological products are recovered and purified, from filtration to chromatography. Typical topics are centrifugation and filtration, chromatography, precipitation, membrane processes and process scale-up.\n\nChoose the Classical view if you like a conventional sequence; centrifugation and filtration and chromatography are early stops, and every quiz item is followed by a worked explanation. Real-World problems in this view are set up as realistic tasks; one example is to design a purification train for a protein that is sensitive to heat.\n\nYour results shape what comes next: weaker areas of bioseparations return with new questions and explanations until they firm up. Written for undergraduate level work in bioseparations, starting with centrifugation and filtration.",
+  "tags": [
+    "centrifugation and filtration",
+    "chromatography",
+    "precipitation",
+    "membrane processes",
+    "process scale-up",
+    "bioseparations",
+    "downstream processing",
+    "protein purification",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "bioseparations",
+    "downstream processing",
+    "chromatography",
+    "protein purification"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-numumi.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2574c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.numumi.app",
+    "appleId": "6852335854"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.numumi.app"
+  },
+  "developer": "EqualInformation"
+}

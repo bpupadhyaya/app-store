@@ -1,0 +1,45 @@
+{
+  "slug": "electromagnetics-prism",
+  "name": "Electromagnetics: Prism",
+  "subtitle": "Fields and waves",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Electromagnetics: Maxwell's equations, static fields and plane waves, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Learn electromagnetics by doing. In Electromagnetics you move from Maxwell's equations to static fields, then take on plane waves, boundary conditions and guided waves.\n\nPrefer theory first in Electromagnetics? The Classical view builds up from Maxwell's equations. Prefer problems first in Electromagnetics? The Real-World view poses realistic tasks involving static fields and boundary conditions and lets the theory follow.\n\nFrequent checks in Electromagnetics keep you honest. In Electromagnetics, if you need another pass at Maxwell's equations, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "electromagnetics",
+    "maxwell",
+    "plane waves",
+    "boundary conditions",
+    "waveguides",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "EM Theory",
+    "Electromagnetic Fields and Waves",
+    "Graduate Electromagnetics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vuzevil.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c5257a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vuzevil.app",
+    "appleId": "6852323838"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vuzevil.app"
+  },
+  "developer": "EqualInformation"
+}

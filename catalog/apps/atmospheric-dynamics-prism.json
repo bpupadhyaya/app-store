@@ -1,0 +1,50 @@
+{
+  "slug": "atmospheric-dynamics-prism",
+  "name": "Atmospheric Dynamics: Prism",
+  "subtitle": "The physics of weather systems",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn the equations and ideas that explain winds, storms and jets, from the basic balance of forces to wave and eddy behavior.",
+  "longDescription": "Learn the equations and ideas that explain winds, storms and jets, from the basic balance of forces to wave and eddy behavior. Along the way the material covers momentum equations, vorticity, thermal wind, baroclinic waves and jet streams.\n\nThe Classical view is the ordered route, so momentum equations is where you begin and jet streams is where you end up, with explained quiz answers throughout. With the Real-World view you learn by doing, for instance when you show how a north-south temperature contrast produces a westerly wind aloft.\n\nAs you answer questions on atmospheric dynamics, the app notes where you slip and shapes your next steps around those weak spots. Written for graduate level work in atmospheric dynamics, starting with momentum equations.",
+  "tags": [
+    "momentum equations",
+    "vorticity",
+    "thermal wind",
+    "baroclinic waves",
+    "jet streams",
+    "atmospheric dynamics",
+    "dynamic meteorology",
+    "weather systems",
+    "jet stream",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "atmospheric dynamics",
+    "dynamic meteorology",
+    "weather systems",
+    "jet stream"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kemitol.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ad25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kemitol.app",
+    "appleId": "6852348987"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kemitol.app"
+  },
+  "developer": "EqualInformation"
+}

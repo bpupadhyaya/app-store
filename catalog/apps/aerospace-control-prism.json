@@ -1,0 +1,47 @@
+{
+  "slug": "aerospace-control-prism",
+  "name": "Aerospace Control: Prism",
+  "subtitle": "Guidance and autopilot basics",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Apply feedback design to aircraft and spacecraft, shaping responses with state-space models, compensators and simulation.",
+  "longDescription": "Apply feedback design to aircraft and spacecraft, shaping responses with state-space models, compensators and simulation. Content sits at the undergraduate level, with prerequisites for attitude control in Aerospace Control are revisited when you need them.\n\nThe syllabus of ideas runs through state-space, lead-lag design, gain margin and attitude control.\n\nPractice is adaptive: get state-space right and the app moves on, miss it and you get a clearer explanation and a fresh related question. You can study flight control in Classical order or take on Real-World problems whenever you prefer.",
+  "tags": [
+    "flight control",
+    "autopilot",
+    "state space",
+    "guidance",
+    "stability",
+    "compensators",
+    "aerospace control",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Autopilot Design",
+    "Vehicle Control",
+    "Aerospace Controls"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dalumem.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5e30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dalumem.app",
+    "appleId": "6852366886"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dalumem.app"
+  },
+  "developer": "EqualInformation"
+}

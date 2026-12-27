@@ -1,0 +1,46 @@
+{
+  "slug": "cell-matrix-mechanics-prism",
+  "name": "Cell Matrix Mechanics: Prism",
+  "subtitle": "Forces on cells",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Cell-Matrix Mechanics: cell adhesion, extracellular matrix and mechanotransduction, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "This app explores cell adhesion and what comes after it: mechanotransduction, stiffness sensing and migration. It is written for graduate level study of cell-matrix mechanics.\n\nPrefer theory first in Cell Matrix Mechanics? The Classical view builds up from cell adhesion. Prefer problems first in Cell Matrix Mechanics? The Real-World view poses realistic tasks involving extracellular matrix and stiffness sensing and lets the theory follow.\n\nFrequent checks in Cell Matrix Mechanics keep you honest. If you need another pass at cell adhesion, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "mechanobiology",
+    "extracellular matrix",
+    "cell adhesion",
+    "mechanotransduction",
+    "biomechanics",
+    "cell-matrix mechanics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Cell Mechanics",
+    "Mechanobiology",
+    "Cell and Matrix Mechanics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vupokul.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c54925",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vupokul.app",
+    "appleId": "6852312334"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vupokul.app"
+  },
+  "developer": "EqualInformation"
+}

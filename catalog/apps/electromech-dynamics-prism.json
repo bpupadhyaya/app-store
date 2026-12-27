@@ -1,0 +1,45 @@
+{
+  "slug": "electromech-dynamics-prism",
+  "name": "Electromech Dynamics: Prism",
+  "subtitle": "Machines and fields",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study the dynamics of electromechanical systems, with graduate-level adaptive quizzes on fields, forces and energy.",
+  "longDescription": "Electromechanical systems convert between electrical and mechanical energy. You study electromagnetic forces, motors, generators and dynamic behavior.\n\nWork through electromagnetic forces, motors and generators and energy methods the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. As an engineer you model a small motor and predict its speed under load.\n\nQuizzes adapt as you answer: miss a question on motors and generators and you get a clear explanation and more practice there before moving on from electromagnetic forces. Electromechanical Dynamics is pitched at graduate level.",
+  "tags": [
+    "electromechanics",
+    "electric machines",
+    "motors",
+    "generators",
+    "electromagnetism",
+    "dynamics",
+    "energy methods",
+    "graduate electrical engineering"
+  ],
+  "aliases": [
+    "electromechanical systems",
+    "electric machines dynamics",
+    "electromechanics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-donetan.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3bd628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.donetan.app",
+    "appleId": "6852562428"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.donetan.app"
+  },
+  "developer": "EqualInformation"
+}

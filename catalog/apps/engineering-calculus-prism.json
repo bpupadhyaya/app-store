@@ -1,0 +1,47 @@
+{
+  "slug": "engineering-calculus-prism",
+  "name": "Engineering Calculus: Prism",
+  "subtitle": "Calculus for engineers",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise the calculus that engineering relies on, with emphasis on setting up models, units and checking answers for sense.",
+  "longDescription": "Practise the calculus that engineering relies on, with emphasis on setting up models, units and checking answers for sense. Work on approximation in Engineering Calculus is pitched at the undergraduate level.\n\nAlong the way you will meet units and scaling, Taylor series, integrals in physics and approximation.\n\nLearn engineering calculus in the Classical view for clear structure, or in the Real-World view when you want to see how units and scaling gets used outside the classroom. Frequent adaptive quizzes on Taylor series and approximation, with full explanations, keep you moving forward.",
+  "tags": [
+    "engineering mathematics",
+    "calculus",
+    "taylor series",
+    "modeling",
+    "approximation",
+    "units",
+    "applied math",
+    "engineering calculus",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Calculus for Engineers",
+    "Engineering Mathematics",
+    "Technical Calculus"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nizulol.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#aace30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nizulol.app",
+    "appleId": "6852378260"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nizulol.app"
+  },
+  "developer": "EqualInformation"
+}

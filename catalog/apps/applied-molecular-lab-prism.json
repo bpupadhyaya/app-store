@@ -1,0 +1,46 @@
+{
+  "slug": "applied-molecular-lab-prism",
+  "name": "Applied Molecular Lab: Prism",
+  "subtitle": "Applied biology experiments",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Applied Molecular Lab: plasmids, transformation and protein expression, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Learn applied molecular lab by doing. In Applied Molecular Lab you move from plasmids to transformation, then take on protein expression, assays and troubleshooting.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on transformation, protein expression and assays.\n\nQuestions get easier or harder depending on how you do on protein expression, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "molecular biology",
+    "plasmid",
+    "transformation",
+    "protein expression",
+    "assays",
+    "applied molecular lab",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Applied Molecular Biology Lab",
+    "Molecular Biology Applications",
+    "Lab Molecular Techniques"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-giregux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52528",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.giregux.app",
+    "appleId": "6852328764"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.giregux.app"
+  },
+  "developer": "EqualInformation"
+}

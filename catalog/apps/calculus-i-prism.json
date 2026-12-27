@@ -1,0 +1,47 @@
+{
+  "slug": "calculus-i-prism",
+  "name": "Calculus I: Prism",
+  "subtitle": "Limits, derivatives, integrals",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Build the core ideas of single-variable calculus: how quantities change, accumulate and settle toward limits.",
+  "longDescription": "Build the core ideas of single-variable calculus: how quantities change, accumulate and settle toward limits. It is designed for the undergraduate level, and it quietly fills gaps in earlier material needed for related rates in Calculus I.\n\nAlong the way you will meet limits, derivative rules, integration techniques and related rates.\n\nThe Classical view walks through calculus unit by unit, while the Real-World view starts from realistic situations and pulls in derivative rules when the problem demands it. Adaptive quizzes keep the pace right for you, with step-by-step explanations after every item on limits.",
+  "tags": [
+    "calculus",
+    "derivatives",
+    "integrals",
+    "limits",
+    "single variable",
+    "differentiation",
+    "antiderivatives",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Calculus 1",
+    "Single-Variable Calculus",
+    "Differential and Integral Calculus"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pobeful.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#308ace",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pobeful.app",
+    "appleId": "6852376660"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pobeful.app"
+  },
+  "developer": "EqualInformation"
+}

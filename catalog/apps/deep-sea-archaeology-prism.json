@@ -1,0 +1,45 @@
+{
+  "slug": "deep-sea-archaeology-prism",
+  "name": "Deep Sea Archaeology: Prism",
+  "subtitle": "Underwater research",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study archaeology of the deep sea, with graduate-level adaptive quizzes on survey, recovery and interpretation.",
+  "longDescription": "Shipwrecks and submerged sites preserve evidence of past voyages. You study survey methods, robotics, preservation and how to interpret what lies on the seabed.\n\nClassical view: a syllabus-style path through survey, robotics and preservation. Real-World view: robotics and survey as tasks you might face in practice. You act as a project lead planning a robotic survey of a wreck while protecting the site.\n\nQuizzes adapt as you answer: miss a question on robotics and you get a clear explanation and more practice there before moving on from survey. Deep Sea Archaeology is pitched at graduate level.",
+  "tags": [
+    "underwater archaeology",
+    "maritime archaeology",
+    "shipwrecks",
+    "deep sea",
+    "robotics",
+    "preservation",
+    "history",
+    "graduate seminar"
+  ],
+  "aliases": [
+    "research seminar in deep sea archaeology",
+    "maritime archaeology",
+    "shipwreck research"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-manelum.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7bd628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.manelum.app",
+    "appleId": "6852566673"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.manelum.app"
+  },
+  "developer": "EqualInformation"
+}

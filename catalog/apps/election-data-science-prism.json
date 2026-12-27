@@ -1,0 +1,44 @@
+{
+  "slug": "election-data-science-prism",
+  "name": "Election Data Science: Prism",
+  "subtitle": "Data and elections",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "shortDescription": "Study how data science is used to understand elections, with adaptive quizzes on data, methods and limits at both levels.",
+  "longDescription": "Election data reveal turnout, results and trends but need careful handling. You study data sources, statistical methods, forecasting and common pitfalls.\n\nWork through turnout, forecasting and data quality the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. You act as an analyst deciding whether a polling result differs from last time by more than chance.\n\nShort adaptive quizzes on turnout and forecasting give a full explanation after every answer, then point you to what to study next. Election Data Science is suited to learners at both undergraduate and graduate levels.",
+  "tags": [
+    "election data",
+    "political science",
+    "data science",
+    "statistics",
+    "polling",
+    "forecasting",
+    "voting",
+    "civic data"
+  ],
+  "aliases": [
+    "election data and science",
+    "electoral analysis",
+    "voting data analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-faseval.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d696",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.faseval.app",
+    "appleId": "6852559925"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.faseval.app"
+  },
+  "developer": "EqualInformation"
+}

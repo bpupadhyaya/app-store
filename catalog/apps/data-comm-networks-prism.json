@@ -1,0 +1,44 @@
+{
+  "slug": "data-comm-networks-prism",
+  "name": "Data Comm Networks: Prism",
+  "subtitle": "How data networks work",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "shortDescription": "Data Networks: layering, routing and congestion control, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "This app explores layering and what comes after it: congestion control, queueing delay and wireless access. It is written for for learners at both levels study of data Networks.\n\nClassical keeps things in clear teaching order, with layering early and queueing delay later. Real-World reframes the same content as jobs and problems, so you meet congestion control as it would arise on the ground.\n\nFrequent checks in Data Comm Networks keep you honest. If you need another pass at layering, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "data networks",
+    "routing",
+    "congestion control",
+    "tcp",
+    "queueing",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Data Communication Networks",
+    "Computer Networking",
+    "Network Fundamentals"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-livoda.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c525c4",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.livoda.app",
+    "appleId": "6852322055"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.livoda.app"
+  },
+  "developer": "EqualInformation"
+}

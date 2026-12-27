@@ -1,0 +1,45 @@
+{
+  "slug": "chemistry-of-sports-prism",
+  "name": "Chemistry of Sports: Prism",
+  "subtitle": "The science behind sport",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Explore the chemistry of sports, from energy and muscle fuel to equipment materials, with adaptive quizzes.",
+  "longDescription": "Chemistry explains how muscles use energy, how drinks hydrate and why equipment materials perform as they do. You study metabolism, polymers and the chemistry of surfaces and injuries.\n\nIn the Classical view you take energy and metabolism, polymers and hydration in a clear textbook order. The Real-World view recasts energy and metabolism and hydration as practical problems. As a sports scientist you evaluate a hydration claim by looking at what the chemistry actually predicts.\n\nQuizzes adapt as you answer: miss a question on polymers and you get a clear explanation and more practice there before moving on from energy and metabolism. Sports Chemistry is pitched at undergraduate level.",
+  "tags": [
+    "sports chemistry",
+    "biochemistry",
+    "polymers",
+    "metabolism",
+    "sports science",
+    "materials",
+    "hydration",
+    "chemistry"
+  ],
+  "aliases": [
+    "chemistry of sports",
+    "science of sport",
+    "athletic chemistry"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vozaga.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3fd628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vozaga.app",
+    "appleId": "6852551007"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vozaga.app"
+  },
+  "developer": "EqualInformation"
+}

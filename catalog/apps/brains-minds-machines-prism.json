@@ -1,0 +1,45 @@
+{
+  "slug": "brains-minds-machines-prism",
+  "name": "Brains Minds Machines: Prism",
+  "subtitle": "Intelligence: brains, machines",
+  "categories": [
+    "neuroscience",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Explore how brains and Machines learn and think, with graduate-level adaptive quizzes on neural computation and cognition.",
+  "longDescription": "This subject compares biological and artificial intelligence. You study vision, learning, memory and the models that try to explain them.\n\nTwo views, one subject: Classical lays out vision, learning and memory like a good course, while Real-World frames them as problems from practice. As a researcher you compare how a child and a neural network learn to recognize objects.\n\nEvery quiz item, from vision to memory, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Brains Minds Machines is pitched at graduate level.",
+  "tags": [
+    "neuroscience",
+    "artificial intelligence",
+    "cognitive science",
+    "neural networks",
+    "vision",
+    "learning",
+    "computation",
+    "graduate neuroscience"
+  ],
+  "aliases": [
+    "brains minds and machines",
+    "cognitive science and ai",
+    "neural computation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-patemon.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a7d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.patemon.app",
+    "appleId": "6852563847"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.patemon.app"
+  },
+  "developer": "EqualInformation"
+}

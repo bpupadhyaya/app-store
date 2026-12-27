@@ -1,0 +1,47 @@
+{
+  "slug": "carrier-systems-prism",
+  "name": "Carrier Systems: Prism",
+  "subtitle": "How carriers run networks",
+  "categories": [
+    "earth-environment",
+    "civil-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Carrier Systems: hub-and-spoke, fleet planning and costs, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "This app explores hub-and-spoke and what comes after it: costs, service design and competition. It is written for graduate level study of carrier Systems.\n\nClassical keeps things in clear teaching order, with hub-and-spoke early and service design later. Real-World reframes the same content as jobs and problems, so you meet costs as it would arise on the ground.\n\nQuick quizzes and tests in Carrier Systems tune the path for you. When you stumble on service design, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "carriers",
+    "freight",
+    "airlines",
+    "network design",
+    "logistics",
+    "carrier systems",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Carrier Operations",
+    "Transport Carriers",
+    "Carrier Network Management"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vogusan.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c56f25",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vogusan.app",
+    "appleId": "6852306623"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vogusan.app"
+  },
+  "developer": "EqualInformation"
+}

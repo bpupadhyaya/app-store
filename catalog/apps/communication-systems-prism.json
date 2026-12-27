@@ -1,0 +1,48 @@
+{
+  "slug": "communication-systems-prism",
+  "name": "Communication Systems: Prism",
+  "subtitle": "Signals, links and noise",
+  "categories": [
+    "electrical-engineering",
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study how information travels across radio and optical links, with modulation, coding, bandwidth and noise limits.",
+  "longDescription": "Study how information travels across radio and optical links, with modulation, coding, bandwidth and noise limits. Work on error coding in Communication Systems is pitched at the undergraduate level.\n\nAlong the way you will meet modulation, link budgets, channel capacity and error coding.\n\nThe Classical view walks through communications engineering unit by unit, while the Real-World view starts from realistic situations and pulls in link budgets when the problem demands it. Adaptive quizzes keep the pace right for you, with step-by-step explanations after every item on modulation.",
+  "tags": [
+    "communication systems",
+    "modulation",
+    "information theory",
+    "signals",
+    "noise",
+    "radio",
+    "telecommunications",
+    "communications engineering",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Digital Communications",
+    "Telecom Engineering",
+    "Communication Theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-miraba.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30c0",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.miraba.app",
+    "appleId": "6852367100"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.miraba.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "climate-thermodynamics-prism",
+  "name": "Climate Thermodynamics: Prism",
+  "subtitle": "Heat, energy and climate",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the thermodynamics behind climate, with adaptive quizzes on energy balance, greenhouse effect and heat transfer.",
+  "longDescription": "The climate is a heat engine driven by sunlight. You study energy balance, radiation, the greenhouse effect and simple climate models.\n\nIn the Classical view you take energy balance, radiation and greenhouse effect in a clear textbook order. The Real-World view recasts energy balance and greenhouse effect as practical problems. You act as a climate scientist estimating Earth's temperature from incoming sunlight and reflectivity.\n\nShort adaptive quizzes on energy balance and radiation give a full explanation after every answer, then point you to what to study next. Climate Thermodynamics is pitched at undergraduate level.",
+  "tags": [
+    "climate",
+    "thermodynamics",
+    "energy balance",
+    "greenhouse effect",
+    "radiation",
+    "heat transfer",
+    "earth science",
+    "physics"
+  ],
+  "aliases": [
+    "thermodynamics and climate change",
+    "climate physics",
+    "heat and climate"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nunimin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a528d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nunimin.app",
+    "appleId": "6852561084"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nunimin.app"
+  },
+  "developer": "EqualInformation"
+}

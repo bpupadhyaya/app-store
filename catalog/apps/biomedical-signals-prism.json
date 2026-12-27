@@ -1,0 +1,45 @@
+{
+  "slug": "biomedical-signals-prism",
+  "name": "Biomedical Signals: Prism",
+  "subtitle": "Signal and image processing",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn signal and image processing methods used in medicine, with graduate-level adaptive quizzes and calculations.",
+  "longDescription": "Biomedical Signals such as ECG and images such as MRI must be filtered and interpreted. You study sampling, filtering, spectra and feature extraction.\n\nWork through sampling, filtering and spectral analysis the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. As a signal engineer you design a filter to remove baseline drift from an ECG without distorting the beats.\n\nEvery quiz item, from sampling to spectral analysis, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Biomedical Signals is pitched at graduate level.",
+  "tags": [
+    "biomedical signal processing",
+    "ecg",
+    "eeg",
+    "image processing",
+    "filtering",
+    "fourier transform",
+    "medical imaging",
+    "graduate engineering"
+  ],
+  "aliases": [
+    "signal and image processing in medicine",
+    "biosignals",
+    "medical signal analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-likuti.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce28d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.likuti.app",
+    "appleId": "6852554349"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.likuti.app"
+  },
+  "developer": "EqualInformation"
+}

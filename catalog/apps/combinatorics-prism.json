@@ -1,0 +1,46 @@
+{
+  "slug": "combinatorics-prism",
+  "name": "Combinatorics: Prism",
+  "subtitle": "The art of counting",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "Count configurations cleverly using bijections, inclusion-exclusion, generating functions and partitions.",
+  "longDescription": "Count configurations cleverly using bijections, inclusion-exclusion, generating functions and partitions. This app suits learners at both levels: newcomers can build up steadily toward generating functions in Combinatorics, while advanced learners can jump ahead.\n\nYou will practise bijections early, and return to inclusion-exclusion, partitions and generating functions as your skills grow.\n\nLearn Combinatorics in the Classical view for clear structure, or in the Real-World view when you want to see how bijections gets used outside the classroom. Frequent adaptive quizzes on inclusion-exclusion and generating functions, with full explanations, keep you moving forward.",
+  "tags": [
+    "combinatorics",
+    "enumeration",
+    "counting",
+    "generating functions",
+    "inclusion exclusion",
+    "partitions",
+    "bijections",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Enumerative Combinatorics",
+    "Counting Methods",
+    "Combinatorial Analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gakovex.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3033",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gakovex.app",
+    "appleId": "6852381499"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gakovex.app"
+  },
+  "developer": "EqualInformation"
+}

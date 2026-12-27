@@ -1,0 +1,50 @@
+{
+  "slug": "astrophysics-i-prism",
+  "name": "Astrophysics I: Prism",
+  "subtitle": "Stars, light and the galaxy",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how astronomers turn light into physics: stellar structure, radiative transfer and the dynamics of our galaxy.",
+  "longDescription": "Learn how astronomers turn light into physics: stellar structure, radiative transfer and the dynamics of our galaxy. Expect to spend time on stellar structure equations, radiative transfer, stellar evolution, the interstellar medium and galactic rotation.\n\nTake the Classical view to follow the field in its usual teaching order, from stellar structure equations through radiative transfer, with explanations after each quiz answer. In the Real-World view you apply the ideas to tasks that look like real work: estimate a star's lifetime from its mass and luminosity.\n\nStudy of astrophysics here is personalised: the app reads your quiz answers and chooses follow-up material to match. Suited to graduate level study of astrophysics, with explanations that start from first principles in stellar structure equations.",
+  "tags": [
+    "stellar structure equations",
+    "radiative transfer",
+    "stellar evolution",
+    "the interstellar medium",
+    "galactic rotation",
+    "astrophysics",
+    "stellar astrophysics",
+    "stellar structure",
+    "galactic astronomy",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "astrophysics",
+    "stellar astrophysics",
+    "stellar structure",
+    "galactic astronomy"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nagadux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c525b5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nagadux.app",
+    "appleId": "6852331516"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nagadux.app"
+  },
+  "developer": "EqualInformation"
+}

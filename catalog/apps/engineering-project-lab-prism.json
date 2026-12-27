@@ -1,0 +1,46 @@
+{
+  "slug": "engineering-project-lab-prism",
+  "name": "Engineering Project Lab: Prism",
+  "subtitle": "Build and test a project",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Engineering Project Lab: project scoping, instrumentation and prototypes, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "This app explores project scoping and what comes after it: prototypes, experiments and team reports. It is written for graduate level study of engineering project lab.\n\nChoose your path through Engineering Project Lab. Classical lays the topics out in syllabus order, from project scoping to experiments; Real-World presents them as situations you might meet in practice, such as a decision involving instrumentation.\n\nFrequent checks in Engineering Project Lab keep you honest. If you need another pass at project scoping, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "project lab",
+    "instrumentation",
+    "prototype",
+    "experiments",
+    "teamwork",
+    "engineering project lab",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Project Laboratory",
+    "Engineering Lab Project",
+    "Hands-On Engineering Project"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zalotol.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c599",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zalotol.app",
+    "appleId": "6852311951"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zalotol.app"
+  },
+  "developer": "EqualInformation"
+}

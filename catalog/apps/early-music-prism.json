@@ -1,0 +1,45 @@
+{
+  "slug": "early-music-prism",
+  "name": "Early Music: Prism",
+  "subtitle": "Medieval and Renaissance sound",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Explore music from the Middle Ages and Renaissance, with adaptive listening quizzes on style and notation.",
+  "longDescription": "Early music includes chant, troubadour songs, polyphonic masses and madrigals. You learn how the notation, instruments and tuning of the period shaped its sound.\n\nIn the Classical view you take chant, polyphony and madrigals in a clear textbook order. The Real-World view recasts chant and madrigals as practical problems. You act as a performer deciding which instruments and tempo to use for a piece with sparse markings.\n\nShort adaptive quizzes on chant and polyphony give a full explanation after every answer, then point you to what to study next. Early Music is pitched at undergraduate level.",
+  "tags": [
+    "early music",
+    "medieval music",
+    "renaissance music",
+    "chant",
+    "polyphony",
+    "madrigal",
+    "music history",
+    "listening"
+  ],
+  "aliases": [
+    "medieval and renaissance music",
+    "early western music",
+    "historical music"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gubobal.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d62899",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gubobal.app",
+    "appleId": "6852536478"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gubobal.app"
+  },
+  "developer": "EqualInformation"
+}

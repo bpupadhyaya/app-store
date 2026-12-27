@@ -1,0 +1,46 @@
+{
+  "slug": "comm-control-signals-prism",
+  "name": "Comm, Control, Signals: Prism",
+  "subtitle": "Signals, systems and inference",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Communication and Control: probability for Signals, detection and estimation, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Comm, Control, Signals is a hands-on way to study communication and control at undergraduate level. You work through probability for Signals, detection and estimation, then build on that with filtering and communication and control.\n\nPrefer theory first in Comm, Control, Signals? The Classical view builds up from probability for Signals. Prefer problems first in Comm, Control, Signals? The Real-World view poses realistic tasks involving detection and filtering and lets the theory follow.\n\nFrequent checks in Comm, Control, Signals keep you honest. If you need another pass at probability for Signals, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "signal processing",
+    "estimation",
+    "detection",
+    "communication",
+    "control",
+    "communication and control",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Signals Systems Inference",
+    "Communication Control Signals",
+    "Statistical Signal Processing"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lefaki.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52596",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lefaki.app",
+    "appleId": "6852319888"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lefaki.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "em-interactions-prism",
+  "name": "EM Interactions: Prism",
+  "subtitle": "Light, charge and atoms",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how electromagnetic radiation interacts with charged particles and matter, with quantum-mechanical foundations.",
+  "longDescription": "Study how electromagnetic radiation interacts with charged particles and matter, with quantum-mechanical foundations. Content sits at the graduate level, with prerequisites for quantisation of fields in EM Interactions are revisited when you need them.\n\nExpect to spend time on photon absorption and scattering, then move on to radiative transitions and quantisation of fields.\n\nEach quiz question on photon absorption is followed by a worked explanation, and the app notices which ideas in electromagnetic Interactions are still shaky so it can serve more of exactly those. Choose Classical for a steady syllabus order or Real-World for practical scenarios involving scattering.",
+  "tags": [
+    "electromagnetic interactions",
+    "quantum mechanics",
+    "photons",
+    "scattering",
+    "radiation",
+    "atomic physics",
+    "nuclear science",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Radiation and Matter",
+    "Photon Interactions",
+    "Quantum Electrodynamics Basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-domomol.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce36",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.domomol.app",
+    "appleId": "6852509244"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.domomol.app"
+  },
+  "developer": "EqualInformation"
+}

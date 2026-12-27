@@ -1,0 +1,47 @@
+{
+  "slug": "bioinformatics-prism",
+  "name": "Bioinformatics: Prism",
+  "subtitle": "Java for software projects",
+  "categories": [
+    "computer-science",
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Java Programming: classes and objects, interfaces and collections, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "If you want to really understand classes and objects, Bioinformatics lets you practise it rather than just read about it. Along the way you meet exceptions and unit design.\n\nChoose your path through Bioinformatics. Classical lays the topics out in syllabus order, from classes and objects to exceptions; Real-World presents them as situations you might meet in practice, such as a decision involving interfaces.\n\nQuick quizzes and tests in Bioinformatics tune the path for you. When you stumble on exceptions, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "java",
+    "object oriented",
+    "collections",
+    "exceptions",
+    "interfaces",
+    "java programming",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Java Preparation",
+    "Java Basics",
+    "Intro Java"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ladizem.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b125c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ladizem.app",
+    "appleId": "6852321559"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ladizem.app"
+  },
+  "developer": "EqualInformation"
+}

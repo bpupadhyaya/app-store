@@ -1,0 +1,45 @@
+{
+  "slug": "biotech-and-society-prism",
+  "name": "Biotech and Society: Prism",
+  "subtitle": "Choices about new biology",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study new biotechnologies and the choices society faces, with adaptive quizzes on genetics, ethics and policy.",
+  "longDescription": "Powerful tools like gene editing and genetic testing raise ethical and policy questions. You learn the science and weigh arguments about use and regulation.\n\nIn the Classical view you take gene editing, genetic testing and regulation in a clear textbook order. The Real-World view recasts gene editing and regulation as practical problems. You act as an ethics panel member deciding which uses of gene editing should be allowed.\n\nShort adaptive quizzes on gene editing and genetic testing give a full explanation after every answer, then point you to what to study next. Biotechnology and Society is pitched at undergraduate level.",
+  "tags": [
+    "biotechnology",
+    "gene editing",
+    "crispr",
+    "bioethics",
+    "genetics",
+    "policy",
+    "society",
+    "biology"
+  ],
+  "aliases": [
+    "brave new planet",
+    "biotech ethics",
+    "science and society biotechnology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pizitem.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d63228",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pizitem.app",
+    "appleId": "6852563239"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pizitem.app"
+  },
+  "developer": "EqualInformation"
+}

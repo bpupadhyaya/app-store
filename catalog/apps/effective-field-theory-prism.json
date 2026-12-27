@@ -1,0 +1,50 @@
+{
+  "slug": "effective-field-theory-prism",
+  "name": "Effective Field Theory: Prism",
+  "subtitle": "Physics at the right scale",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn why we can describe nature at one energy scale while ignoring another, and how to build theories that make that systematic.",
+  "longDescription": "Learn why we can describe nature at one energy scale while ignoring another, and how to build theories that make that systematic. Subjects covered include power counting, matching and running, integrating out heavy fields, chiral perturbation theory and Fermi theory.\n\nIn the Classical view you move unit by unit in the traditional order, starting from power counting, reaching matching and running, and finishing with Fermi theory; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to replace a heavy particle with a contact interaction and check the error you introduced.\n\nThe app adapts to you: short quizzes find the gaps in effective field theory and steer you to the material and problems that fill them. The content is aimed at graduate level study of effective field theory, from power counting onward.",
+  "tags": [
+    "power counting",
+    "matching and running",
+    "integrating out heavy fields",
+    "chiral perturbation theory",
+    "fermi theory",
+    "effective field theory",
+    "eft",
+    "effective theories",
+    "renormalization",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "eft",
+    "effective theories",
+    "chiral perturbation theory",
+    "renormalization"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sovorel.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8525c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sovorel.app",
+    "appleId": "6852331300"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sovorel.app"
+  },
+  "developer": "EqualInformation"
+}

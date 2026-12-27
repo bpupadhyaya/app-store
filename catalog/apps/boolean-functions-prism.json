@@ -1,0 +1,46 @@
+{
+  "slug": "boolean-functions-prism",
+  "name": "Boolean Functions: Prism",
+  "subtitle": "Functions of true and false",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "Analyse Boolean Functions with Fourier methods and see links to voting, learning, complexity and noise sensitivity.",
+  "longDescription": "Analyse Boolean Functions with Fourier methods and see links to voting, learning, complexity and noise sensitivity. This app suits learners at both levels: newcomers can build up steadily toward threshold Functions in Boolean Functions, while advanced learners can jump ahead.\n\nTypical stops on the path: Fourier on the cube, influence, noise stability and threshold Functions.\n\nSwitch between the Classical view, which follows a textbook-style order through Boolean Functions (Fourier on the cube, threshold Functions and more), and the Real-World view, which poses problems the way they turn up in practice. Short adaptive quizzes on Fourier on the cube adjust what comes next, and every answer comes with a full explanation.",
+  "tags": [
+    "boolean functions",
+    "fourier analysis",
+    "discrete mathematics",
+    "theoretical computer science",
+    "influence",
+    "voting",
+    "complexity",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Analysis of Boolean Functions",
+    "Boolean Analysis",
+    "Discrete Fourier Analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kolozam.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6f30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kolozam.app",
+    "appleId": "6852380646"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kolozam.app"
+  },
+  "developer": "EqualInformation"
+}

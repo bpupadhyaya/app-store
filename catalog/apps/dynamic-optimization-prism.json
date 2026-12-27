@@ -1,0 +1,47 @@
+{
+  "slug": "dynamic-optimization-prism",
+  "name": "Dynamic Optimization: Prism",
+  "subtitle": "Decisions over time",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn the mathematics of optimal choice over time, including dynamic programming, optimal control and applications in economics.",
+  "longDescription": "Learn the mathematics of optimal choice over time, including dynamic programming, optimal control and applications in economics. Typical topics are dynamic programming, Bellman equation, optimal control, Euler equations and stochastic problems.\n\nChoose the Classical view if you like a conventional sequence; dynamic programming and Bellman equation are early stops, and every quiz item is followed by a worked explanation. Real-World problems in this view are set up as realistic tasks; one example is to solve for how much to save each year when income is uncertain.\n\nYour results shape what comes next: weaker areas of dynamic optimization return with new questions and explanations until they firm up. The content is aimed at graduate level study of dynamic optimization, from dynamic programming onward.",
+  "tags": [
+    "dynamic programming",
+    "bellman equation",
+    "optimal control",
+    "euler equations",
+    "stochastic problems",
+    "dynamic optimization",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "dynamic optimization",
+    "dynamic programming",
+    "optimal control",
+    "bellman equation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fevelon.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c53c25",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fevelon.app",
+    "appleId": "6852350400"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fevelon.app"
+  },
+  "developer": "EqualInformation"
+}

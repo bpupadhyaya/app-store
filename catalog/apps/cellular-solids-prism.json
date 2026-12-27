@@ -1,0 +1,45 @@
+{
+  "slug": "cellular-solids-prism",
+  "name": "Cellular Solids: Prism",
+  "subtitle": "Foams, honeycombs and lattices",
+  "categories": [
+    "materials-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Cellular Solids: relative density, foam modulus and crushing, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "If you want to really understand relative density, Cellular Solids lets you practise it rather than just read about it. Along the way you meet insulation and natural cellular materials.\n\nPrefer theory first in Cellular Solids? The Classical view builds up from relative density. Prefer problems first in Cellular Solids? The Real-World view poses realistic tasks involving foam modulus and insulation and lets the theory follow.\n\nShort adaptive quizzes notice where you are unsure, perhaps on foam modulus, and steer you to the right material next. Every answer in Cellular Solids comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "cellular solids",
+    "foams",
+    "honeycomb",
+    "lattice materials",
+    "porous materials",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Foam Mechanics",
+    "Cellular Materials",
+    "Cellular Solids Structure and Properties"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sivifar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#253cc5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sivifar.app",
+    "appleId": "6852313754"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sivifar.app"
+  },
+  "developer": "EqualInformation"
+}

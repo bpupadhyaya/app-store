@@ -1,0 +1,45 @@
+{
+  "slug": "context-aware-computing-prism",
+  "name": "Context-Aware Computing: Prism",
+  "subtitle": "Tools that know the situation",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn how Computing systems use context such as location and activity, with graduate-level adaptive quizzes.",
+  "longDescription": "Context-aware systems adapt to where you are and what you are doing. You study sensing, inference, personalization and how to avoid surprising users.\n\nIn the Classical view you take location, activity and personalization in a clear textbook order. The Real-World view recasts location and personalization as practical problems. You act as a developer deciding which context signals your app really needs.\n\nThe app watches how you do on location, activity and personalization and adjusts the next questions, always explaining the answer in full. Context-Aware Computing is pitched at graduate level.",
+  "tags": [
+    "context-aware computing",
+    "ubiquitous computing",
+    "mobile",
+    "sensing",
+    "personalization",
+    "human-computer interaction",
+    "machine learning",
+    "graduate computing"
+  ],
+  "aliases": [
+    "technological tools for context",
+    "ubiquitous computing",
+    "mobile context sensing"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zogemir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d62877",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zogemir.app",
+    "appleId": "6852557258"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zogemir.app"
+  },
+  "developer": "EqualInformation"
+}

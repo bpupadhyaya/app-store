@@ -1,0 +1,45 @@
+{
+  "slug": "ethnography-prism",
+  "name": "Ethnography: Prism",
+  "subtitle": "Studying people in place",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn ethnographic methods at graduate level, with adaptive quizzes on fieldwork, notes, interviews and ethics.",
+  "longDescription": "Ethnography studies people through sustained fieldwork. You learn observation, field notes, interviews, analysis and ethical responsibilities.\n\nClassical view: a syllabus-style path through fieldwork, field notes and interviews. Real-World view: field notes and fieldwork as tasks you might face in practice. You act as a fieldworker writing up notes after a day of observation and deciding what to ask next.\n\nThe app watches how you do on fieldwork, field notes and interviews and adjusts the next questions, always explaining the answer in full. Ethnography is pitched at graduate level.",
+  "tags": [
+    "ethnography",
+    "fieldwork",
+    "qualitative research",
+    "anthropology",
+    "interviews",
+    "field notes",
+    "research ethics",
+    "graduate methods"
+  ],
+  "aliases": [
+    "ethnographic methods",
+    "fieldwork methods",
+    "qualitative fieldwork"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nasuzor.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b5d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nasuzor.app",
+    "appleId": "6852566286"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nasuzor.app"
+  },
+  "developer": "EqualInformation"
+}

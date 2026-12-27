@@ -1,0 +1,47 @@
+{
+  "slug": "bio-instrumentation-prism",
+  "name": "Bio Instrumentation: Prism",
+  "subtitle": "Sensors and body signals",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how instruments measure biological signals: transducers, amplifiers, noise and the design of reliable medical measurements.",
+  "longDescription": "Learn how instruments measure biological signals: transducers, amplifiers, noise and the design of reliable medical measurements. Work on noise reduction in Bio Instrumentation is pitched at the undergraduate level.\n\nTypical stops on the path: transducers, amplifiers, ECG signals and noise reduction.\n\nThe Classical view walks through biomedical instrumentation unit by unit, while the Real-World view starts from realistic situations and pulls in amplifiers when the problem demands it. Adaptive quizzes keep the pace right for you, with step-by-step explanations after every item on transducers.",
+  "tags": [
+    "biomedical instrumentation",
+    "sensors",
+    "ecg",
+    "signal conditioning",
+    "medical devices",
+    "transducers",
+    "electronics",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Medical Instrumentation",
+    "Bioinstrumentation",
+    "Biosensors"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vagofen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#45ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vagofen.app",
+    "appleId": "6852507154"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vagofen.app"
+  },
+  "developer": "EqualInformation"
+}

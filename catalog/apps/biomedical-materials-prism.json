@@ -1,0 +1,46 @@
+{
+  "slug": "biomedical-materials-prism",
+  "name": "Biomedical Materials: Prism",
+  "subtitle": "Materials for the body",
+  "categories": [
+    "materials-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Biomedical Materials: metals and ceramics in implants, polymers and corrosion, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Biomedical Materials is a hands-on way to study Biomedical Materials at undergraduate level. You work through metals and ceramics in implants, polymers and corrosion, then build on that with sterilization and regulatory paths.\n\nPrefer theory first in Biomedical Materials? The Classical view builds up from metals and ceramics in implants. Prefer problems first in Biomedical Materials? The Real-World view poses realistic tasks involving polymers and sterilization and lets the theory follow.\n\nIn Biomedical Materials, questions get easier or harder depending on how you do on corrosion, and every one is followed by a thorough explanation you can reread any time.",
+  "tags": [
+    "biomaterials",
+    "implants",
+    "biomedical",
+    "biocompatibility",
+    "medical devices",
+    "biomedical materials",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Materials for Biomedical Applications",
+    "Implant Materials",
+    "Biomedical Engineering Materials"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pedoten.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52599",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pedoten.app",
+    "appleId": "6852313666"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pedoten.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "creating-video-games-prism",
+  "name": "Creating Video Games: Prism",
+  "subtitle": "Building games",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "shortDescription": "Learn how to create video Games, from concept to playable build, with adaptive quizzes at both levels.",
+  "longDescription": "Making a game requires design, art, code and testing. You cover game loops, assets, scope management and shipping a small project.\n\nTwo views, one subject: Classical lays out game loop, assets and scope like a good course, while Real-World frames them as problems from practice. As a small team lead you cut features to finish a playable build on time.\n\nThe app watches how you do on game loop, assets and scope and adjusts the next questions, always explaining the answer in full. Video Game Creation is suited to learners at both undergraduate and graduate levels.",
+  "tags": [
+    "video game development",
+    "game creation",
+    "game design",
+    "programming",
+    "assets",
+    "prototyping",
+    "indie games",
+    "production"
+  ],
+  "aliases": [
+    "creating video games",
+    "making games",
+    "game development basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ponunem.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d66e28",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ponunem.app",
+    "appleId": "6852547003"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ponunem.app"
+  },
+  "developer": "EqualInformation"
+}

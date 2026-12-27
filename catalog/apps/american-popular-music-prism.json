@@ -1,0 +1,45 @@
+{
+  "slug": "american-popular-music-prism",
+  "name": "American Popular Music: Prism",
+  "subtitle": "From blues to hip hop",
+  "categories": [
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Trace American popular music from folk and blues to rock, soul and hip hop, with adaptive listening quizzes.",
+  "longDescription": "American popular music grew from many communities and technologies. You follow blues, jazz, country, rock and hip hop and how recording and radio shaped each.\n\nIn the Classical view you take blues and jazz, rock and roll and hip hop in a clear textbook order. The Real-World view recasts blues and jazz and hip hop as practical problems. As a music journalist you explain the roots of a modern genre by tracing its sources.\n\nThe app watches how you do on blues and jazz, rock and roll and hip hop and adjusts the next questions, always explaining the answer in full. American Popular Music is pitched at undergraduate level.",
+  "tags": [
+    "american popular music",
+    "blues",
+    "jazz",
+    "rock",
+    "hip hop",
+    "country",
+    "soul",
+    "music history"
+  ],
+  "aliases": [
+    "us popular music",
+    "history of pop music",
+    "american music genres"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vezulon.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d6bc",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vezulon.app",
+    "appleId": "6852537594"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vezulon.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "classical-mechanics-sim-prism",
+  "name": "Classical Mechanics Sim: Prism",
+  "subtitle": "Mechanics through computing",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Use numerical simulation to solve classical mechanics problems, from orbits to coupled oscillators, and to explore chaos.",
+  "longDescription": "Use numerical simulation to solve classical mechanics problems, from orbits to coupled oscillators, and to explore chaos. Subjects covered include equations of motion, numerical integrators, orbital dynamics, oscillators and chaos.\n\nIn the Classical view you move unit by unit in the traditional order, starting from equations of motion, reaching numerical integrators, and finishing with chaos; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to simulate a planet's orbit and check that energy stays conserved.\n\nThe app adapts to you: short quizzes find the gaps in simulating classical mechanics and steer you to the material and problems that fill them. The content is aimed at graduate level study of simulating classical mechanics, from equations of motion onward.",
+  "tags": [
+    "equations of motion",
+    "numerical integrators",
+    "orbital dynamics",
+    "oscillators",
+    "chaos",
+    "simulating classical mechanics",
+    "classical mechanics",
+    "computational physics",
+    "numerical simulation",
+    "orbital mechanics",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "classical mechanics",
+    "computational physics",
+    "numerical simulation",
+    "orbital mechanics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zakosum.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8c25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zakosum.app",
+    "appleId": "6852347939"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zakosum.app"
+  },
+  "developer": "EqualInformation"
+}

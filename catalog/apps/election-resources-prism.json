@@ -1,0 +1,44 @@
+{
+  "slug": "election-resources-prism",
+  "name": "Election Resources: Prism",
+  "subtitle": "How elections are run",
+  "categories": [
+    "law-policy",
+    "education"
+  ],
+  "shortDescription": "Learn how elections are administered, with adaptive quizzes on registration, ballots, security and access at both levels.",
+  "longDescription": "Running an election involves rolls, polling places, ballots and counting. You study registration systems, accessibility, auditing and security measures.\n\nIn the Classical view you take registration, ballots and auditing in a clear textbook order. The Real-World view recasts registration and auditing as practical problems. You act as an election official planning polling places to keep wait times short.\n\nQuizzes adapt as you answer: miss a question on ballots and you get a clear explanation and more practice there before moving on from registration. Election Administration is suited to learners at both undergraduate and graduate levels.",
+  "tags": [
+    "election administration",
+    "voting",
+    "ballots",
+    "voter registration",
+    "election security",
+    "civics",
+    "public administration",
+    "political science"
+  ],
+  "aliases": [
+    "election resource hub",
+    "how elections work",
+    "voting systems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-buzebul.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b0d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.buzebul.app",
+    "appleId": "6852560175"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.buzebul.app"
+  },
+  "developer": "EqualInformation"
+}

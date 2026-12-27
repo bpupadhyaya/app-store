@@ -1,0 +1,47 @@
+{
+  "slug": "diy-geiger-counters-prism",
+  "name": "DIY Geiger Counters: Prism",
+  "subtitle": "Build a radiation detector",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how Geiger-Mueller detectors work and how to build, calibrate and use them to measure background radiation safely.",
+  "longDescription": "Learn how Geiger-Mueller detectors work and how to build, calibrate and use them to measure background radiation safely. Content sits at the undergraduate level, with prerequisites for safe handling in DIY Geiger Counters are revisited when you need them.\n\nThe syllabus of ideas runs through Geiger Counters, counting statistics, background radiation and safe handling.\n\nExpect plenty of short, adaptive questions on Geiger Counters and counting statistics, each explained in detail afterwards. The Classical view gives you the traditional order for radiation detection; the Real-World view gives you problems in the form they appear in practice.",
+  "tags": [
+    "geiger counter",
+    "radiation detection",
+    "radioactivity",
+    "diy electronics",
+    "nuclear physics",
+    "measurement",
+    "counting statistics",
+    "undergraduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Geiger-Mueller Counters",
+    "DIY Radiation Detector",
+    "Radiation Measurement"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-luzopi.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#305ece",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.luzopi.app",
+    "appleId": "6852510418"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.luzopi.app"
+  },
+  "developer": "EqualInformation"
+}

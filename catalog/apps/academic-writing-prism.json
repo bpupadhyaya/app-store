@@ -1,0 +1,45 @@
+{
+  "slug": "academic-writing-prism",
+  "name": "Academic Writing: Prism",
+  "subtitle": "Angles on argument",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn the fundamentals of academic writing, with adaptive exercises on thesis, evidence and revision.",
+  "longDescription": "Academic writing makes a claim and supports it with evidence. You practice developing a thesis, structuring paragraphs, citing sources and revising.\n\nTwo views, one subject: Classical lays out thesis, evidence and citation like a good course, while Real-World frames them as problems from practice. You act as a student turning a vague topic into a sharp, arguable thesis.\n\nThe app watches how you do on thesis, evidence and citation and adjusts the next questions, always explaining the answer in full. Academic Writing is pitched at undergraduate level.",
+  "tags": [
+    "academic writing",
+    "essay writing",
+    "thesis statement",
+    "citation",
+    "argument",
+    "composition",
+    "research writing",
+    "college writing"
+  ],
+  "aliases": [
+    "college writing",
+    "writing essays",
+    "academic essays"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gumiser.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28c5d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gumiser.app",
+    "appleId": "6852562094"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gumiser.app"
+  },
+  "developer": "EqualInformation"
+}

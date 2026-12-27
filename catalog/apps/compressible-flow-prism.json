@@ -1,0 +1,45 @@
+{
+  "slug": "compressible-flow-prism",
+  "name": "Compressible Flow: Prism",
+  "subtitle": "Gas dynamics at speed",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Compressible Flow: isentropic flow, shocks and nozzles, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Compressible Flow follows the ideas that matter most in compressible flow at graduate level: isentropic flow, shocks and nozzles, and later Prandtl-Meyer expansion and unsteady waves.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on shocks, nozzles and Prandtl-Meyer expansion.\n\nQuick quizzes and tests in Compressible Flow tune the path for you. When you stumble on Prandtl-Meyer expansion, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "compressible flow",
+    "gas dynamics",
+    "shock waves",
+    "nozzles",
+    "mach number",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Gas Dynamics",
+    "Compressible Fluid Dynamics",
+    "High Speed Flow"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bemofam.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a1c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bemofam.app",
+    "appleId": "6852311199"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bemofam.app"
+  },
+  "developer": "EqualInformation"
+}

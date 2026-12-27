@@ -1,0 +1,47 @@
+{
+  "slug": "civil-materials-lab-prism",
+  "name": "Civil Materials Lab: Prism",
+  "subtitle": "Testing what we build with",
+  "categories": [
+    "earth-environment",
+    "civil-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Civil Materials Laboratory: concrete mixes, steel tension tests and asphalt behaviour, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "This app explores concrete mixes and what comes after it: asphalt behaviour, measurement error and lab reports. It is written for undergraduate level study of civil Materials laboratory.\n\nCivil Materials Lab: two views, one subject. In Classical you study concrete mixes and steel tension tests unit by unit; in Real-World you tackle tasks that involve asphalt behaviour, starting with the areas where you are weakest.\n\nQuick quizzes and tests in Civil Materials Lab tune the path for you. When you stumble on measurement error, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "materials testing",
+    "concrete",
+    "asphalt",
+    "tensile test",
+    "laboratory",
+    "civil materials laboratory",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Construction Materials Lab",
+    "Civil Engineering Materials",
+    "Materials Testing Lab"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vudugon.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c5be",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vudugon.app",
+    "appleId": "6852306013"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vudugon.app"
+  },
+  "developer": "EqualInformation"
+}

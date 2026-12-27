@@ -1,0 +1,45 @@
+{
+  "slug": "community-health-eng-prism",
+  "name": "Community Health Eng: Prism",
+  "subtitle": "Engineering for public health",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how engineering supports public health in communities, with adaptive quizzes on design and impact.",
+  "longDescription": "Engineers contribute to health through water, housing, air quality and devices. You study how to define a need, design a solution and measure its effect.\n\nTwo views, one subject: Classical lays out water and air, housing and measurement like a good course, while Real-World frames them as problems from practice. As a public-health engineer you pick one low-cost change that would reduce illness in a neighborhood.\n\nEvery quiz item, from water and air to measurement, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Community Health Engineering is pitched at undergraduate level.",
+  "tags": [
+    "community health",
+    "public health engineering",
+    "global health",
+    "design",
+    "sanitation",
+    "indoor air",
+    "development",
+    "engineering"
+  ],
+  "aliases": [
+    "health engineering",
+    "engineering for health",
+    "community health technology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fisever.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8c28d6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fisever.app",
+    "appleId": "6852548991"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fisever.app"
+  },
+  "developer": "EqualInformation"
+}

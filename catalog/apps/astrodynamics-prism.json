@@ -1,0 +1,47 @@
+{
+  "slug": "astrodynamics-prism",
+  "name": "Astrodynamics: Prism",
+  "subtitle": "Orbits and transfers",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Calculate how satellites and probes move under gravity, plan transfers between orbits and design interplanetary routes.",
+  "longDescription": "Calculate how satellites and probes move under gravity, plan transfers between orbits and design interplanetary routes. It is designed for the undergraduate level, and it quietly fills gaps in earlier material needed for gravity assists in Astrodynamics.\n\nYou will practise Kepler's laws early, and return to Hohmann transfer, delta-v budgets and gravity assists as your skills grow.\n\nQuizzes and checkpoints respond to what you know, so time goes to the parts of orbital mechanics that need it, such as Hohmann transfer. Every answer is explained, and you can flip between Classical and Real-World views while working on Kepler's laws.",
+  "tags": [
+    "orbital mechanics",
+    "astrodynamics",
+    "kepler",
+    "orbit",
+    "satellites",
+    "delta-v",
+    "space flight",
+    "trajectory",
+    "undergraduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Orbital Dynamics",
+    "Space Flight Mechanics",
+    "Celestial Mechanics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mivuda.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30cead",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mivuda.app",
+    "appleId": "6852367183"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mivuda.app"
+  },
+  "developer": "EqualInformation"
+}

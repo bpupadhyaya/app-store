@@ -1,0 +1,50 @@
+{
+  "slug": "development-policy-prism",
+  "name": "Development Policy: Prism",
+  "subtitle": "Strategies for poorer nations",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study the policy choices facing developing countries, from trade and industrial policy to health, education and governance.",
+  "longDescription": "Study the policy choices facing developing countries, from trade and industrial policy to health, education and governance. Subjects covered include growth strategies, trade policy, health and education, governance and aid.\n\nIn the Classical view you move unit by unit in the traditional order, starting from growth strategies, reaching trade policy, and finishing with aid; every quiz answer comes with a full explanation. Real-World view poses problems as they would appear outside a classroom; a typical one is to compare two countries' policy mixes and their growth results.\n\nThe app adapts to you: short quizzes find the gaps in development policy and steer you to the material and problems that fill them. The content is aimed at undergraduate level study of development policy, from growth strategies onward.",
+  "tags": [
+    "growth strategies",
+    "trade policy",
+    "health and education",
+    "governance",
+    "aid",
+    "development policy",
+    "developing economies",
+    "economic development",
+    "poverty reduction",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "development policy",
+    "developing economies",
+    "economic development",
+    "poverty reduction"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sefodix.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5fc525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sefodix.app",
+    "appleId": "6852352508"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sefodix.app"
+  },
+  "developer": "EqualInformation"
+}

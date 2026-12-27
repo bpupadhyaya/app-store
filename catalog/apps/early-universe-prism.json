@@ -1,0 +1,46 @@
+{
+  "slug": "early-universe-prism",
+  "name": "Early Universe: Prism",
+  "subtitle": "Cosmology from the Big Bang",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Early Universe: expansion, cosmic microwave background and nucleosynthesis, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "This app explores expansion and what comes after it: nucleosynthesis, inflation and dark matter. It is written for undergraduate level study of early universe.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on cosmic microwave background, nucleosynthesis and inflation.\n\nShort adaptive quizzes notice where you are unsure, perhaps on cosmic microwave background, and steer you to the right material next. Every answer in Early Universe comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "cosmology",
+    "big bang",
+    "cmb",
+    "inflation",
+    "dark matter",
+    "early universe",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "The Early Universe",
+    "Big Bang Cosmology",
+    "Cosmology"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tikizar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8bc525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tikizar.app",
+    "appleId": "6852330495"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tikizar.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "chemical-thermodynamics-prism",
+  "name": "Chemical Thermodynamics: Prism",
+  "subtitle": "Equilibrium and phase behavior",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate treatment of thermodynamics for chemical systems: fugacity, activity models, phase equilibrium and reaction equilibrium.",
+  "longDescription": "A graduate treatment of thermodynamics for chemical systems: fugacity, activity models, phase equilibrium and reaction equilibrium. Expect to spend time on fugacity and activity, equations of state, vapor-liquid equilibrium, chemical equilibrium and solution models.\n\nTake the Classical view to follow the field in its usual teaching order, from fugacity and activity through equations of state, with explanations after each quiz answer. In the Real-World view you apply the ideas to tasks that look like real work: predict whether a mixture will split into two liquid phases.\n\nStudy of chemical thermodynamics here is personalised: the app reads your quiz answers and chooses follow-up material to match. Suited to graduate level study of chemical thermodynamics, with explanations that start from first principles in fugacity and activity.",
+  "tags": [
+    "fugacity and activity",
+    "equations of state",
+    "vapor-liquid equilibrium",
+    "chemical equilibrium",
+    "solution models",
+    "chemical thermodynamics",
+    "phase equilibrium",
+    "thermodynamics",
+    "fugacity",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "chemical thermodynamics",
+    "phase equilibrium",
+    "thermodynamics",
+    "fugacity"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-roledar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c533",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.roledar.app",
+    "appleId": "6852335558"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.roledar.app"
+  },
+  "developer": "EqualInformation"
+}

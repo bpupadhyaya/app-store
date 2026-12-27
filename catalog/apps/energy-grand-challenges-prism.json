@@ -1,0 +1,44 @@
+{
+  "slug": "energy-grand-challenges-prism",
+  "name": "Energy Grand Challenges: Prism",
+  "subtitle": "Solving big energy problems",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "shortDescription": "Tackle grand energy Challenges with systems thinking, with adaptive quizzes at both levels.",
+  "longDescription": "Large energy problems require technical, economic and political answers. You analyze competing options for cleaner, cheaper and more reliable energy.\n\nWork through decarbonization, storage and feasibility the classical way, topic by topic, or switch to the Real-World view, where each idea is a problem to solve. As a prize judge you compare proposals on cost, impact and feasibility.\n\nShort adaptive quizzes on decarbonization and storage give a full explanation after every answer, then point you to what to study next. Energy Grand Challenges is suited to learners at both undergraduate and graduate levels.",
+  "tags": [
+    "energy",
+    "grand challenges",
+    "decarbonization",
+    "energy storage",
+    "renewables",
+    "innovation",
+    "systems thinking",
+    "sustainability"
+  ],
+  "aliases": [
+    "energy challenges",
+    "solving energy problems",
+    "energy innovation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lomorer.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28d693",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lomorer.app",
+    "appleId": "6852549725"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lomorer.app"
+  },
+  "developer": "EqualInformation"
+}

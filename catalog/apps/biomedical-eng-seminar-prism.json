@@ -1,0 +1,45 @@
+{
+  "slug": "biomedical-eng-seminar-prism",
+  "name": "Biomedical Eng Seminar: Prism",
+  "subtitle": "Frontiers in biomedical eng.",
+  "categories": [
+    "biomedical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Explore current topics in Biomedical engineering with graduate-level adaptive quizzes on research and technology.",
+  "longDescription": "Biomedical engineering applies engineering to medicine and biology. This seminar-style subject covers devices, imaging, biomaterials and how new research moves into care.\n\nClassical view: a syllabus-style path through devices, biomaterials and translation. Real-World view: biomaterials and devices as tasks you might face in practice. You act as a researcher critiquing a new device paper and asking what evidence is missing.\n\nThe app watches how you do on devices, biomaterials and translation and adjusts the next questions, always explaining the answer in full. Biomedical Engineering Seminar is pitched at graduate level.",
+  "tags": [
+    "biomedical engineering",
+    "medical devices",
+    "biomaterials",
+    "imaging",
+    "research seminar",
+    "translational research",
+    "bioengineering",
+    "graduate engineering"
+  ],
+  "aliases": [
+    "bme seminar",
+    "bioengineering research topics",
+    "biomedical research seminar"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-punarar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d62845",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.punarar.app",
+    "appleId": "6852554683"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.punarar.app"
+  },
+  "developer": "EqualInformation"
+}

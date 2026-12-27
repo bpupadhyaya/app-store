@@ -1,0 +1,46 @@
+{
+  "slug": "biomaterials-structure-prism",
+  "name": "Biomaterials Structure: Prism",
+  "subtitle": "How structure sets properties",
+  "categories": [
+    "biomedical-engineering",
+    "education"
+  ],
+  "shortDescription": "Link molecular and microscopic structure of polymers, ceramics and metals to properties relevant to medical use.",
+  "longDescription": "Link molecular and microscopic structure of polymers, ceramics and metals to properties relevant to medical use. This app suits learners at both levels: newcomers can build up steadily toward mechanical testing in Biomaterials Structure, while advanced learners can jump ahead.\n\nTypical stops on the path: polymer structure, crystal structure, surface properties and mechanical testing.\n\nPractice is adaptive: get polymer structure right and the app moves on, miss it and you get a clearer explanation and a fresh related question. You can study Biomaterials science in Classical order or take on Real-World problems whenever you prefer.",
+  "tags": [
+    "biomaterials",
+    "materials science",
+    "polymers",
+    "ceramics",
+    "surface chemistry",
+    "mechanical properties",
+    "biomedical",
+    "biomaterials science",
+    "undergraduate and graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Structure and Properties of Biomaterials",
+    "Materials for Medicine",
+    "Biomedical Polymers"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rizesom.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce7e30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rizesom.app",
+    "appleId": "6852507954"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rizesom.app"
+  },
+  "developer": "EqualInformation"
+}

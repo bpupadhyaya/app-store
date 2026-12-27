@@ -1,0 +1,46 @@
+{
+  "slug": "digital-comm-i-prism",
+  "name": "Digital Comm I: Prism",
+  "subtitle": "Modulation and detection",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Digital Communications I: signal spaces, modulation and optimal detection, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Digital Comm I follows the ideas that matter most in digital communications i at graduate level: signal spaces, modulation and optimal detection, and later AWGN channels and bandwidth.\n\nChoose your path through Digital Comm I. Classical lays the topics out in syllabus order, from signal spaces to AWGN channels; Real-World presents them as situations you might meet in practice, such as a decision involving modulation.\n\nAfter each quiz the app adjusts what you see: more work on optimal detection if that area is shaky, a move forward if it is solid. In Digital Comm I, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "digital communications",
+    "modulation",
+    "awgn",
+    "detection",
+    "signal space",
+    "digital communications i",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Principles of Digital Communication I",
+    "Communication Systems I",
+    "Communication Theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kulopir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52559",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kulopir.app",
+    "appleId": "6852322770"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kulopir.app"
+  },
+  "developer": "EqualInformation"
+}

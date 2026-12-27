@@ -1,0 +1,46 @@
+{
+  "slug": "analytic-methods-prism",
+  "name": "Analytic Methods: Prism",
+  "subtitle": "Approximating hard problems",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "Learn techniques for approximating hard problems: asymptotic series, steepest descent, perturbation and boundary layers.",
+  "longDescription": "Learn techniques for approximating hard problems: asymptotic series, steepest descent, perturbation and boundary layers. This app suits learners at both levels: newcomers can build up steadily toward WKB in Analytic Methods, while advanced learners can jump ahead.\n\nYou will practise asymptotic series early, and return to steepest descent, perturbation Methods and WKB as your skills grow.\n\nPractice is adaptive: get asymptotic series right and the app moves on, miss it and you get a clearer explanation and a fresh related question. You can study asymptotic Methods in Classical order or take on Real-World problems whenever you prefer.",
+  "tags": [
+    "asymptotic methods",
+    "perturbation theory",
+    "wkb",
+    "steepest descent",
+    "applied mathematics",
+    "boundary layers",
+    "approximation",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Perturbation Methods",
+    "Asymptotics",
+    "Applied Analysis Methods"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sodiler.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce47",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sodiler.app",
+    "appleId": "6852381095"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sodiler.app"
+  },
+  "developer": "EqualInformation"
+}

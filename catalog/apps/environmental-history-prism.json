@@ -1,0 +1,46 @@
+{
+  "slug": "environmental-history-prism",
+  "name": "Environmental History: Prism",
+  "subtitle": "People and the natural world",
+  "categories": [
+    "earth-environment",
+    "history-humanities",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn how human societies have changed landscapes and been changed by them, with adaptive quizzes and cases.",
+  "longDescription": "Environmental history looks at forests, rivers, farms, cities and climate as part of the human story. You study resource use, disasters and the rise of conservation.\n\nClassical view: a syllabus-style path through land use, resource extraction and conservation. Real-World view: resource extraction and land use as tasks you might face in practice. As a land-use consultant you evaluate how past decisions about a river or forest shaped the choices available today.\n\nQuizzes adapt as you answer: miss a question on resource extraction and you get a clear explanation and more practice there before moving on from land use. Environmental History is pitched at undergraduate level.",
+  "tags": [
+    "environmental history",
+    "conservation",
+    "land use",
+    "natural resources",
+    "climate history",
+    "ecology",
+    "sustainability",
+    "history"
+  ],
+  "aliases": [
+    "history of the environment",
+    "nature and society",
+    "ecological history"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-naginim.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#77d628",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.naginim.app",
+    "appleId": "6852530371"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.naginim.app"
+  },
+  "developer": "EqualInformation"
+}

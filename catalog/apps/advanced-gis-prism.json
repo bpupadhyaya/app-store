@@ -1,0 +1,49 @@
+{
+  "slug": "advanced-gis-prism",
+  "name": "Advanced GIS: Prism",
+  "subtitle": "Spatial modeling and analysis",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Go further in GIS with raster analysis, networks, geostatistics and automating workflows for larger projects.",
+  "longDescription": "Go further in GIS with raster analysis, networks, geostatistics and automating workflows for larger projects. You will meet raster analysis, network analysis, interpolation, spatial statistics and scripting workflows.\n\nWork through the Classical view for a structured tour: raster analysis, then network analysis, then on to scripting workflows, with an explanation after every question you answer. The Real-World view frames the material around concrete tasks, among them: find the service area reached within a ten-minute drive of a clinic.\n\nAn adaptive loop of quick quizzes and targeted follow-up keeps your study of advanced gis focused on what you have not yet mastered. Suited to graduate level study of advanced gis, with explanations that start from first principles in raster analysis.",
+  "tags": [
+    "raster analysis",
+    "network analysis",
+    "interpolation",
+    "spatial statistics",
+    "scripting workflows",
+    "advanced gis",
+    "spatial analysis",
+    "geostatistics",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "advanced gis",
+    "spatial analysis",
+    "geostatistics",
+    "network analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-detogux.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c58125",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.detogux.app",
+    "appleId": "6852343494"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.detogux.app"
+  },
+  "developer": "EqualInformation"
+}

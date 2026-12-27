@@ -1,0 +1,49 @@
+{
+  "slug": "accounting-fundamentals-prism",
+  "name": "Accounting Fundamentals: Prism",
+  "subtitle": "Reading financial statements",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "shortDescription": "Learn how businesses record and report their activity, and how to read the balance sheet, income statement and cash flow statement.",
+  "longDescription": "Learn how businesses record and report their activity, and how to read the balance sheet, income statement and cash flow statement. The path runs through the accounting equation, double-entry, revenue recognition, balance sheet and cash flow.\n\nClassical view mirrors a standard syllabus, taking the accounting equation before cash flow, and each quiz you finish includes a step-by-step explanation of the answers. The Real-World view turns the same ideas into practical problems, such as when you record a handful of business transactions and see how each changes the statements.\n\nAdaptive quizzes on accounting watch your progress and recommend what to revisit and what to try next. The accounting material works for learners at both undergraduate and graduate level, with room to go deeper.",
+  "tags": [
+    "the accounting equation",
+    "double-entry",
+    "revenue recognition",
+    "balance sheet",
+    "cash flow",
+    "accounting",
+    "financial accounting basics",
+    "financial statements",
+    "bookkeeping",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "accounting",
+    "financial accounting basics",
+    "financial statements",
+    "bookkeeping"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pepifax.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2582c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pepifax.app",
+    "appleId": "6852359230"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pepifax.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "chip-manufacturing-prism",
+  "name": "Chip Manufacturing: Prism",
+  "subtitle": "Making semiconductors at scale",
+  "categories": [
+    "electrical-engineering",
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Chip Manufacturing: process flow, yield and contamination control, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Learn chip Manufacturing by doing. In Chip Manufacturing you move from process flow to yield, then take on contamination control, metrology and process variation.\n\nThe Classical view follows the usual textbook order, so process flow comes before contamination control. The Real-World view turns the same material into practical problems in which yield must be applied, not just recited.\n\nAdaptive quizzes follow your progress through yield and metrology, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "semiconductor manufacturing",
+    "yield",
+    "process flow",
+    "metrology",
+    "cleanroom",
+    "chip manufacturing",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Semiconductor Manufacturing",
+    "Fab Operations",
+    "IC Manufacturing"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sitapin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9825c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sitapin.app",
+    "appleId": "6852324667"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sitapin.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "dynamic-systems-control-prism",
+  "name": "Dynamic Systems Control: Prism",
+  "subtitle": "Modelling and control",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "Dynamic Systems Control: state space, stability and controllability, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "Learn dynamic Systems control by doing. In Dynamic Systems Control you move from state space to stability, then take on controllability, observers and optimal control.\n\nPrefer theory first in Dynamic Systems Control? The Classical view builds up from state space. Prefer problems first in Dynamic Systems Control? The Real-World view poses realistic tasks involving stability and observers and lets the theory follow.\n\nAfter each quiz the app adjusts what you see: more work on controllability if that area is shaky, a move forward if it is solid. In Dynamic Systems Control, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "control theory",
+    "state space",
+    "observer",
+    "controllability",
+    "lqr",
+    "dynamic systems control",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Dynamic Systems and Control",
+    "Control Theory",
+    "Systems Control"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-belodo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6dc525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.belodo.app",
+    "appleId": "6852322015"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.belodo.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "energy-mechanics-prism",
+  "name": "Energy Mechanics: Prism",
+  "subtitle": "Mechanics via energy methods",
+  "categories": [
+    "earth-environment",
+    "civil-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Energy Mechanics: work and strain energy, virtual work and stability, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Energy Mechanics follows the ideas that matter most in energy mechanics at undergraduate level: work and strain energy, virtual work and stability, and later energy minimization and truss and beam examples.\n\nChoose your path through Energy Mechanics. Classical lays the topics out in syllabus order, from work and strain energy to energy minimization; Real-World presents them as situations you might meet in practice, such as a decision involving virtual work.\n\nAdaptive quizzes follow your progress through virtual work and energy minimization, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "strain energy",
+    "virtual work",
+    "structural mechanics",
+    "stability",
+    "solid mechanics",
+    "energy mechanics",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Energy Methods in Mechanics",
+    "Mechanics of Structures",
+    "Structural Energy Methods"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lokifen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c589",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lokifen.app",
+    "appleId": "6852305876"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lokifen.app"
+  },
+  "developer": "EqualInformation"
+}

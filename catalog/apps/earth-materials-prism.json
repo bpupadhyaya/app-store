@@ -1,0 +1,50 @@
+{
+  "slug": "earth-materials-prism",
+  "name": "Earth Materials: Prism",
+  "subtitle": "Minerals and rocks up close",
+  "categories": [
+    "materials-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to identify and understand minerals and rocks, from crystal structure to how conditions inside the Earth create them.",
+  "longDescription": "Learn to identify and understand minerals and rocks, from crystal structure to how conditions inside the Earth create them. The sequence takes in crystal structure, mineral identification, igneous rocks, metamorphic rocks and phase diagrams.\n\nClassical view lays the material out the way a textbook would, with crystal structure first and phase diagrams later, and it checks your understanding with quizzes that explain each answer in detail. Prefer practice first? The Real-World view gives you jobs to do, such as how to identify a mineral from its properties using a simple key.\n\nQuizzes along the way measure what you know about earth Materials, then the app points you to the next topics and extra practice where you are weakest. The content is aimed at undergraduate level study of earth Materials, from crystal structure onward.",
+  "tags": [
+    "crystal structure",
+    "mineral identification",
+    "igneous rocks",
+    "metamorphic rocks",
+    "phase diagrams",
+    "earth materials",
+    "mineralogy",
+    "rocks and minerals",
+    "crystallography",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "mineralogy",
+    "earth materials",
+    "rocks and minerals",
+    "crystallography"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kafisin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c551",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kafisin.app",
+    "appleId": "6852346616"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kafisin.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "common-sense-reasoning-prism",
+  "name": "Common Sense Reasoning: Prism",
+  "subtitle": "Knowledge for machines",
+  "categories": [
+    "artificial-intelligence",
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how computers can represent and reason about everyday knowledge, with graduate-level adaptive quizzes.",
+  "longDescription": "Commonsense knowledge is vast and hard to capture. You study knowledge bases, analogy and reasoning methods that try to make machines more sensible.\n\nTwo views, one subject: Classical lays out knowledge bases, analogy and reasoning like a good course, while Real-World frames them as problems from practice. As a researcher you test whether a system understands a short story by asking the right questions.\n\nEvery quiz item, from knowledge bases to reasoning, comes with a step-by-step explanation, and your results decide which topic appears next. Here, Commonsense Reasoning is pitched at graduate level.",
+  "tags": [
+    "commonsense reasoning",
+    "artificial intelligence",
+    "knowledge representation",
+    "reasoning",
+    "analogy",
+    "natural language",
+    "cognitive science",
+    "graduate computing"
+  ],
+  "aliases": [
+    "common sense reasoning",
+    "machine commonsense",
+    "ai knowledge representation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sugopir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#28aad6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sugopir.app",
+    "appleId": "6852557289"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sugopir.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "engineering-concepts-prism",
+  "name": "Engineering Concepts: Prism",
+  "subtitle": "Introduction to engineering",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Get a first look at engineering Concepts, with adaptive quizzes on design, forces, circuits and problem solving.",
+  "longDescription": "Engineers turn needs into designs. You explore the design process, simple structures, electricity and how to test and improve a solution.\n\nIn the Classical view you take design process, forces and simple circuits in a clear textbook order. The Real-World view recasts design process and simple circuits as practical problems. As a young engineer you build a bridge model and predict how much load it can hold.\n\nThe app watches how you do on design process, forces and simple circuits and adjusts the next questions, always explaining the answer in full. Engineering Concepts is pitched at undergraduate level.",
+  "tags": [
+    "engineering",
+    "introduction to engineering",
+    "design process",
+    "structures",
+    "circuits",
+    "problem solving",
+    "stem",
+    "teaching"
+  ],
+  "aliases": [
+    "intro to engineering",
+    "engineering basics",
+    "engineering concepts"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kololem.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d64e28",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kololem.app",
+    "appleId": "6852558312"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kololem.app"
+  },
+  "developer": "EqualInformation"
+}

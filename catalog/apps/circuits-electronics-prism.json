@@ -1,0 +1,46 @@
+{
+  "slug": "circuits-electronics-prism",
+  "name": "Circuits & Electronics: Prism",
+  "subtitle": "Analog circuit fundamentals",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Circuits and Electronics: Kirchhoff's laws, op-amps and diodes, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Circuits & Electronics is a hands-on way to study Circuits and electronics at undergraduate level. You work through Kirchhoff's laws, op-amps and diodes, then build on that with transistors and RC Circuits.\n\nCircuits & Electronics: two views, one subject. In Classical you study Kirchhoff's laws and op-amps unit by unit; in Real-World you tackle tasks that involve diodes, starting with the areas where you are weakest.\n\nFrequent checks in Circuits & Electronics keep you honest. If you need another pass at Kirchhoff's laws, the app brings it back with a fresh question and a complete explanation of the reasoning.",
+  "tags": [
+    "circuits",
+    "op amp",
+    "transistor",
+    "kirchhoff",
+    "electronics",
+    "circuits and electronics",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Intro Circuits",
+    "Circuit Analysis",
+    "Electronics Basics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nofadal.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#256ec5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nofadal.app",
+    "appleId": "6852319765"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nofadal.app"
+  },
+  "developer": "EqualInformation"
+}

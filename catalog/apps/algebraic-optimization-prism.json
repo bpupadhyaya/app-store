@@ -1,0 +1,46 @@
+{
+  "slug": "algebraic-optimization-prism",
+  "name": "Algebraic Optimization: Prism",
+  "subtitle": "Algebra meets optimization",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Algebraic Optimization: polynomial optimization, sums of squares and semidefinite programs, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "This app explores polynomial optimization and what comes after it: semidefinite programs, relaxations and applications. It is written for graduate level study of algebraic optimization.\n\nAlgebraic Optimization: two views, one subject. In Classical you study polynomial optimization and sums of squares unit by unit; in Real-World you tackle tasks that involve semidefinite programs, starting with the areas where you are weakest.\n\nQuick quizzes and tests in Algebraic Optimization tune the path for you. When you stumble on relaxations, the app explains it in detail and offers more practice before you continue.",
+  "tags": [
+    "semidefinite programming",
+    "sum of squares",
+    "polynomial optimization",
+    "relaxation",
+    "algebraic geometry",
+    "algebraic optimization",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Semidefinite Optimization",
+    "Sum of Squares",
+    "Algebraic Techniques"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pibalan.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c2c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pibalan.app",
+    "appleId": "6852327949"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pibalan.app"
+  },
+  "developer": "EqualInformation"
+}

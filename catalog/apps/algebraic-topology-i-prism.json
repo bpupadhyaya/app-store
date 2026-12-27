@@ -1,0 +1,47 @@
+{
+  "slug": "algebraic-topology-i-prism",
+  "name": "Algebraic Topology I: Prism",
+  "subtitle": "Holes, loops and groups",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Use the fundamental group, covering spaces and homology to tell shapes apart by algebraic invariants.",
+  "longDescription": "Use the fundamental group, covering spaces and homology to tell shapes apart by algebraic invariants. Work on Mayer-Vietoris in Algebraic Topology I is pitched at the graduate level.\n\nAlong the way you will meet fundamental group, covering spaces, simplicial homology and Mayer-Vietoris.\n\nLearn algebraic topology in the Classical view for clear structure, or in the Real-World view when you want to see how fundamental group gets used outside the classroom. Frequent adaptive quizzes on covering spaces and Mayer-Vietoris, with full explanations, keep you moving forward.",
+  "tags": [
+    "algebraic topology",
+    "fundamental group",
+    "homology",
+    "covering spaces",
+    "homotopy",
+    "cell complexes",
+    "topology",
+    "graduate",
+    "adaptive learning",
+    "study app"
+  ],
+  "aliases": [
+    "Homology Theory",
+    "Fundamental Groups",
+    "Algebraic Topology 1"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-puvetix.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce307a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.puvetix.app",
+    "appleId": "6852384470"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.puvetix.app"
+  },
+  "developer": "EqualInformation"
+}

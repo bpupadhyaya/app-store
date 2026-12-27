@@ -1,0 +1,47 @@
+{
+  "slug": "applied-probability-prism",
+  "name": "Applied Probability: Prism",
+  "subtitle": "Probability for systems",
+  "categories": [
+    "mathematics",
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Applied Probability: random variables, Bayes' rule and limit theorems, with adaptive quizzes and full explanations, undergraduate level.",
+  "longDescription": "Learn applied probability by doing. In Applied Probability you move from random variables to Bayes' rule, then take on limit theorems, Markov chains and estimation.\n\nClassical keeps things in clear teaching order, with random variables early and Markov chains later. Real-World reframes the same content as jobs and problems, so you meet limit theorems as it would arise on the ground.\n\nShort adaptive quizzes notice where you are unsure, perhaps on Bayes' rule, and steer you to the right material next. Every answer in Applied Probability comes with a full explanation, step by step where it helps.",
+  "tags": [
+    "probability",
+    "bayes",
+    "markov chains",
+    "random variables",
+    "limit theorems",
+    "applied probability",
+    "undergraduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Probabilistic Systems Analysis",
+    "Probability and Statistics for EECS",
+    "Applied Probability Theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gofimam.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4625c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gofimam.app",
+    "appleId": "6852320690"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gofimam.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "correlated-matter-prism",
+  "name": "Correlated Matter: Prism",
+  "subtitle": "Where simple band theory fails",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study materials in which electron interactions dominate: Mott insulators, heavy fermions and unconventional superconductors.",
+  "longDescription": "Study materials in which electron interactions dominate: Mott insulators, heavy fermions and unconventional superconductors. Typical topics are the Hubbard model, Mott transition, Kondo effect, high-temperature superconductors and spin liquids.\n\nChoose the Classical view if you like a conventional sequence; the Hubbard model and Mott transition are early stops, and every quiz item is followed by a worked explanation. Real-World problems in this view are set up as realistic tasks; one example is to explain why a material that band theory calls a metal behaves as an insulator.\n\nYour results shape what comes next: weaker areas of strongly correlated matter return with new questions and explanations until they firm up. Suited to graduate level study of strongly correlated matter, with explanations that start from first principles in the Hubbard model.",
+  "tags": [
+    "the hubbard model",
+    "mott transition",
+    "kondo effect",
+    "high-temperature superconductors",
+    "spin liquids",
+    "strongly correlated matter",
+    "strongly correlated electrons",
+    "hubbard model",
+    "mott insulator",
+    "condensed matter theory",
+    "graduate",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "strongly correlated electrons",
+    "hubbard model",
+    "mott insulator",
+    "condensed matter theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sisotar.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#72c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sisotar.app",
+    "appleId": "6852331125"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sisotar.app"
+  },
+  "developer": "EqualInformation"
+}

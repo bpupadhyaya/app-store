@@ -1,0 +1,45 @@
+{
+  "slug": "arch-computation-prism",
+  "name": "Arch Computation: Prism",
+  "subtitle": "Construction meets code",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "shortDescription": "Architectural Computation: geometry in code, fabrication data and optimization, with adaptive quizzes and full explanations, for both levels.",
+  "longDescription": "Arch Computation follows the ideas that matter most in architectural computation for learners at both undergraduate and graduate levels: geometry in code, fabrication data and optimization, and later digital assembly and prototyping.\n\nYou can read the topic list like a syllabus in Classical, or step into Real-World and work through realistic cases built on fabrication data, optimization and digital assembly.\n\nAdaptive quizzes follow your progress through fabrication data and digital assembly, and each result comes with a clear explanation so a mistake turns into understanding.",
+  "tags": [
+    "computational design",
+    "digital fabrication",
+    "geometry",
+    "optimization",
+    "architecture",
+    "architectural computation",
+    "undergraduate and graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Architectural Construction and Computation",
+    "Computation for Architecture",
+    "Computational Construction"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gikasox.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9ec525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gikasox.app",
+    "appleId": "6852317539"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gikasox.app"
+  },
+  "developer": "EqualInformation"
+}

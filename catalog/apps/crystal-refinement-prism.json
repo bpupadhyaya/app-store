@@ -1,0 +1,46 @@
+{
+  "slug": "crystal-refinement-prism",
+  "name": "Crystal Refinement: Prism",
+  "subtitle": "Refining crystal structures",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Crystal Refinement: diffraction data, least-squares refinement and disorder, with adaptive quizzes and full explanations, graduate level.",
+  "longDescription": "Crystal Refinement is a hands-on way to study crystal refinement at graduate level. You work through diffraction data, least-squares refinement and disorder, then build on that with R-factors and validation.\n\nClassical keeps things in clear teaching order, with diffraction data early and R-factors later. Real-World reframes the same content as jobs and problems, so you meet disorder as it would arise on the ground.\n\nAfter each quiz the app adjusts what you see: more work on disorder if that area is shaky, a move forward if it is solid. In Crystal Refinement, wrong answers are explained in full rather than just marked.",
+  "tags": [
+    "crystallography",
+    "refinement",
+    "x-ray diffraction",
+    "data analysis",
+    "structure validation",
+    "crystal refinement",
+    "graduate",
+    "adaptive learning",
+    "quiz"
+  ],
+  "aliases": [
+    "Crystal Structure Refinement",
+    "Structure Refinement",
+    "Crystallographic Refinement"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-defipom.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c57b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.defipom.app",
+    "appleId": "6852318412"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.defipom.app"
+  },
+  "developer": "EqualInformation"
+}
