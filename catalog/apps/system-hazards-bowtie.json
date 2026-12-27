@@ -1,0 +1,47 @@
+{
+  "slug": "system-hazards-bowtie",
+  "name": "System Hazards: Bowtie",
+  "subtitle": "Failure analysis and risk",
+  "categories": [
+    "law-policy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study how systems fail. Failure analysis, risk and more.",
+  "longDescription": "Study how systems fail.\n\nEach unit starts from a concrete problem about failure analysis, then widens to risk, controls and lessons.\n\nClassical view gives a structured path through system Hazards. Real-World view poses realistic problems, weakest topics first, perhaps failure analysis before risk. Quizzes and explanations adjust to what you already know about system Hazards.",
+  "tags": [
+    "system hazards",
+    "system",
+    "hazards",
+    "failure analysis",
+    "risk",
+    "controls",
+    "lessons",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "System Hazards",
+    "System Hazards course",
+    "System Hazards study",
+    "System Hazards lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-emer-safety-engineering-principles.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5526d8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-emer-safety-engineering-principles.app",
+    "appleId": "6843764860"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-emer-safety-engineering-principles.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "quantum-chemistry-slaterin",
+  "name": "Quantum Chemistry: Slaterin",
+  "subtitle": "Quantum Chemistry quizzes",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn quantum chemistry: molecular orbitals, perturbation theory and electron correlation.",
+  "longDescription": "Learn quantum chemistry: molecular orbitals, perturbation theory and electron correlation. You build a molecular-orbital diagram.\n\nExpect lessons on molecular orbitals and perturbation theory, then electron correlation. Two views let you take Quantum Chemistry as a syllabus-style path or as problems framed the way they arise in practice.\n\nThe adaptive engine tracks which quantum chemistry ideas are secure, repeats the shaky ones and explains each answer thoroughly. Quantum Chemistry is pitched at the graduate level.",
+  "tags": [
+    "quantum chemistry",
+    "chemistry",
+    "graduate course",
+    "study guide",
+    "practice quiz",
+    "molecular orbitals",
+    "perturbation theory",
+    "electron correlation",
+    "quantum chemistry quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Quantum Chemistry",
+    "Quantum Chemistry course",
+    "Quantum Chemistry study app",
+    "Quantum Chemistry review"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-chem-grad-quantum-chemistry.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5dbe2c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-chem-grad-quantum-chemistry.app",
+    "appleId": "6842758592"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-chem-grad-quantum-chemistry.app"
+  },
+  "developer": "EqualInformation"
+}

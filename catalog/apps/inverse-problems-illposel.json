@@ -1,0 +1,50 @@
+{
+  "slug": "inverse-problems-illposel",
+  "name": "Inverse Problems: Illposel",
+  "subtitle": "Inverse Problems practice",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study inverse Problems: why they are ill-posed, how regularization stabilizes them and imaging applications.",
+  "longDescription": "Study inverse Problems: why they are ill-posed, how regularization stabilizes them and imaging applications. You choose a regularization strength and justify it.\n\nCoverage runs from ill-posed Problems through regularization to imaging applications, in a Classical syllabus view of Inverse Problems and a Real-World problem view.\n\nShort adaptive quizzes find what you have not yet mastered in Inverse Problems and steer you to the next lesson, and every answer comes with a full explanation. Inverse Problems is pitched at the graduate level.",
+  "tags": [
+    "inverse problems",
+    "mathematics",
+    "graduate course",
+    "study guide",
+    "practice quiz",
+    "ill-posed problems",
+    "regularization",
+    "imaging applications",
+    "inverse problems quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Inverse Problems",
+    "Inverse Problems course",
+    "Inverse Problems study app",
+    "Mathematics Inverse Problems"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-math-grad-inverse-problems.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9d2cbe",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-math-grad-inverse-problems.app",
+    "appleId": "6842761202"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-math-grad-inverse-problems.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "ts-econometrics-cointegro",
+  "name": "TS Econometrics: Cointegro",
+  "subtitle": "Stationarity and ARIMA",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to model data over time. Stationarity, ARIMA and more.",
+  "longDescription": "Learn to model data over time.\n\nExpect questions on stationarity and ARIMA early, then harder mixed problems that pull in cointegration and forecasting.\n\nIn Classical view ts econometrics follows a standard teaching sequence; in Real-World view the same skills appear as practical jobs, starting where you are weakest, such as stationarity. Every answer on ARIMA comes with a full explanation. A graduate introduction to ts econometrics that adapts to what you answer, with step-by-step explanations after every item.",
+  "tags": [
+    "ts econometrics",
+    "econometrics",
+    "stationarity",
+    "arima",
+    "cointegration",
+    "forecasting",
+    "graduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "TS Econometrics",
+    "TS Econometrics course",
+    "TS Econometrics study",
+    "TS Econometrics lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-eco-grad-time-series-econometrics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3063",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-eco-grad-time-series-econometrics.app",
+    "appleId": "6843090987"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-eco-grad-time-series-econometrics.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "computer-networking-pakmoor",
+  "name": "Computer Networking: Pakmoor",
+  "subtitle": "Computer Networking study",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn protocol layers alongside TCP; adaptive questions in Computer Networking find your weak spots and revisit them.",
+  "longDescription": "Made for undergraduate-level students, this app covers protocol layers, TCP, routing and DNS.\n\nLessons on protocol layers and TCP are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on routing turns into something you can learn from.\n\nTwo ways to study TCP: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to the web if that is where you need it.",
+  "tags": [
+    "computer networking",
+    "computer science",
+    "protocol layers",
+    "tcp",
+    "routing",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Computer Networking course",
+    "Computer Science Computer Networking",
+    "Computer Networking for beginners",
+    "Computer Networking revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-computer-networks.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#56ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-computer-networks.app",
+    "appleId": "6842242494"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-computer-networks.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "graduate-algebra-modulane",
+  "name": "Graduate Algebra: Modulane",
+  "subtitle": "Group actions",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate-level course on graduate algebra: group actions, field extensions and Galois theory, with adaptive quizzes.",
+  "longDescription": "This app teaches graduate algebra at graduate-level depth. Topics in graduate algebra include group actions, field extensions and Galois theory. Compute a Galois group.\n\nSwitch between the Classical view, which follows graduate algebra in its usual topic order, and the Real-World view, which poses the same ideas as practical problems. Adaptive quizzes track what you have mastered in graduate algebra, then steer the next questions towards your weakest area, such as field extensions.\n\nThis graduate algebra app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "graduate algebra",
+    "group actions",
+    "field extensions",
+    "galois theory",
+    "course",
+    "study",
+    "quiz",
+    "graduate algebra course",
+    "graduate algebra practice",
+    "learn graduate algebra",
+    "study graduate algebra",
+    "graduate algebra quiz"
+  ],
+  "aliases": [
+    "Graduate Algebra",
+    "Graduate algebra",
+    "Galois theory"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-math-graduate-algebra.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#1a4fcc",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-math-graduate-algebra.app",
+    "appleId": "6842252371"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-math-graduate-algebra.app"
+  },
+  "developer": "EqualInformation"
+}

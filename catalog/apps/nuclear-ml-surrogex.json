@@ -1,0 +1,51 @@
+{
+  "slug": "nuclear-ml-surrogex",
+  "name": "Nuclear ML: Surrogex",
+  "subtitle": "Graduate: Nuclear ML",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Practise Nuclear ML at graduate level: machine learning for nuclear data, uncertainty and more, with Classical and Real-World views.",
+  "longDescription": "Surrogex teaches Nuclear ML at graduate level. The material covers machine learning for nuclear data, surrogate models, anomaly detection, and uncertainty.\n\nClassical view walks through Nuclear ML in textbook order. Real-World view turns the same material into situations such as training a surrogate for a core model.\n\nShort adaptive quizzes check each idea, and every answer, right or wrong, is followed by a full explanation. When uncertainty proves tricky, more practice on it comes back until it is secure.\n\nWatch for Surrogex: free to begin, with optional monthly Plus for those who want more.",
+  "tags": [
+    "nuclear ml",
+    "nuclear ml course",
+    "nuclear ml practice",
+    "nuclear ml quiz",
+    "nuclear engineering",
+    "graduate nuclear ml",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "surrogate models",
+    "anomaly detection",
+    "uncertainty"
+  ],
+  "aliases": [
+    "Nuclear ML",
+    "Nuclear ML course",
+    "Nuclear ML graduate",
+    "graduate Nuclear ML",
+    "Nuclear ML study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nuc-grad-nuclear-ml.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7425c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nuc-grad-nuclear-ml.app",
+    "appleId": "6842666719"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nuc-grad-nuclear-ml.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "microeconometrics-heckmyn",
+  "name": "Microeconometrics: Heckmyn",
+  "subtitle": "Panel data",
+  "categories": [
+    "economics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn to estimate causal effects from individual-level data. Panel data, instrumental variables and more.",
+  "longDescription": "Learn to estimate causal effects from individual-level data.\n\nYou will meet panel data, instrumental variables, treatment effects and discrete choice as short lessons followed by checks, so gaps show up before they grow.\n\nTwo views, one subject: Classical for ordered study of Microeconometrics, Real-World for applied problems on panel data. Quizzes adapt to your results on instrumental variables, and each explanation opens in full so you can follow the reasoning.",
+  "tags": [
+    "microeconometrics",
+    "panel data",
+    "instrumental variables",
+    "treatment effects",
+    "discrete choice",
+    "graduate course",
+    "adaptive learning",
+    "practice quizzes"
+  ],
+  "aliases": [
+    "Microeconometrics",
+    "Microeconometrics course",
+    "Microeconometrics study",
+    "Microeconometrics lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-eco-grad-microeconometrics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2cd826",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-eco-grad-microeconometrics.app",
+    "appleId": "6843091053"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-eco-grad-microeconometrics.app"
+  },
+  "developer": "EqualInformation"
+}

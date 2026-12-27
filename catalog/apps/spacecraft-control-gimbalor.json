@@ -1,0 +1,51 @@
+{
+  "slug": "spacecraft-control-gimbalor",
+  "name": "Spacecraft Control: Gimbalor",
+  "subtitle": "Graduate: Spacecraft Control",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Spacecraft Control at graduate level: attitude dynamics and control, reaction wheels, thrusters, and stability. Adaptive quizzes with full explanations.",
+  "longDescription": "Gimbalor is a study app on Spacecraft Control, at graduate level. Core themes: attitude dynamics and control, reaction wheels, thrusters, and stability.\n\nTwo views, one subject. Classical lays Spacecraft Control out in conventional order; Real-World drops you into tasks such as designing a pointing controller.\n\nQuestions adapt to your results, so time goes to the topics that need it, and each answer carries a worked explanation.\n\nNot yet released: Gimbalor will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "spacecraft control",
+    "spacecraft control course",
+    "spacecraft control practice",
+    "spacecraft control quiz",
+    "aerospace engineering",
+    "graduate spacecraft control",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "attitude dynamics and control",
+    "reaction wheels",
+    "thrusters"
+  ],
+  "aliases": [
+    "Spacecraft Control",
+    "Spacecraft Control course",
+    "Spacecraft Control graduate",
+    "graduate Spacecraft Control",
+    "Spacecraft Control study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-aero-advanced-spacecraft-control.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5025c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-aero-advanced-spacecraft-control.app",
+    "appleId": "6842239323"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-aero-advanced-spacecraft-control.app"
+  },
+  "developer": "EqualInformation"
+}

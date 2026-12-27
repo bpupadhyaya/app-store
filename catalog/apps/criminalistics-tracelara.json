@@ -1,0 +1,47 @@
+{
+  "slug": "criminalistics-tracelara",
+  "name": "Criminalistics: Tracelara",
+  "subtitle": "Criminalistics · Undergraduate",
+  "categories": [
+    "law-policy",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn fingerprints alongside trace evidence; adaptive questions in Criminalistics find your weak spots and revisit them.",
+  "longDescription": "Made for undergraduate-level students, this app covers fingerprints, trace evidence, DNA and ballistics.\n\nLessons on fingerprints and trace evidence are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on DNA turns into something you can learn from.\n\nTwo ways to study trace evidence: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to laboratory reports if that is where you need it.",
+  "tags": [
+    "criminalistics",
+    "criminology",
+    "fingerprints",
+    "trace evidence",
+    "dna",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Criminalistics course",
+    "Criminology Criminalistics",
+    "Criminalistics for beginners",
+    "Criminalistics revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-crj-criminalistics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7f30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-crj-criminalistics.app",
+    "appleId": "6843541672"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-crj-criminalistics.app"
+  },
+  "developer": "EqualInformation"
+}

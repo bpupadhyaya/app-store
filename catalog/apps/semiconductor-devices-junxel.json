@@ -1,0 +1,49 @@
+{
+  "slug": "semiconductor-devices-junxel",
+  "name": "Semiconductor Devices: Junxel",
+  "subtitle": "PN junctions",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Adaptive undergraduate-level study of semiconductor Devices, covering PN junctions, bipolar transistors and MOSFETs.",
+  "longDescription": "A focused undergraduate-level study of semiconductor Devices: PN junctions, bipolar transistors and MOSFETs. Plot a characteristic.\n\nIn the Classical view semiconductor Devices is taught in standard syllabus order; the Real-World view starts from realistic situations involving PN junctions and works back to the ideas. Short adaptive quizzes notice where you slip on PN junctions in semiconductor Devices and send you to the matching lesson before moving on.\n\nThis semiconductor Devices app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "semiconductor devices",
+    "pn junctions",
+    "bipolar transistors",
+    "mosfets",
+    "course",
+    "study",
+    "quiz",
+    "semiconductor devices course",
+    "semiconductor devices practice",
+    "learn semiconductor devices",
+    "study semiconductor devices",
+    "semiconductor devices quiz"
+  ],
+  "aliases": [
+    "Semiconductor Devices",
+    "Semiconductor devices",
+    "MOSFETs"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-eng-semiconductor-devices.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#183dbd",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-eng-semiconductor-devices.app",
+    "appleId": "6842247083"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-eng-semiconductor-devices.app"
+  },
+  "developer": "EqualInformation"
+}

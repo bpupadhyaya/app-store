@@ -1,0 +1,49 @@
+{
+  "slug": "em-wave-theory-helmora",
+  "name": "EM Wave Theory: Helmora",
+  "subtitle": "Maxwell's equations",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Adaptive graduate-level study of electromagnetic wave theory, covering Maxwell's equations, guided waves and radiation.",
+  "longDescription": "A focused graduate-level study of electromagnetic wave theory: Maxwell's equations, guided waves and radiation. Solve a waveguide mode.\n\nIn the Classical view electromagnetic wave theory is taught in standard syllabus order; the Real-World view starts from realistic situations involving Maxwell's equations and works back to the ideas. Adaptive quizzes track what you have mastered in electromagnetic wave theory, then steer the next questions towards your weakest area, such as guided waves.\n\nThis electromagnetic wave theory app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "electromagnetic wave theory",
+    "em wave theory",
+    "maxwell's equations",
+    "guided waves",
+    "radiation",
+    "course",
+    "study",
+    "quiz",
+    "em wave theory course",
+    "em wave theory practice",
+    "learn em wave theory",
+    "study em wave theory"
+  ],
+  "aliases": [
+    "EM Wave Theory",
+    "Electromagnetic wave theory",
+    "radiation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ee-advanced-electromagnetics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b59820",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ee-advanced-electromagnetics.app",
+    "appleId": "6842248775"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ee-advanced-electromagnetics.app"
+  },
+  "developer": "EqualInformation"
+}

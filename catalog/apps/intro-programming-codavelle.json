@@ -1,0 +1,49 @@
+{
+  "slug": "intro-programming-codavelle",
+  "name": "Intro Programming: Codavelle",
+  "subtitle": "Intro Programming study",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise variables and control flow with adaptive quizzes and full explanations in Intro Programming.",
+  "longDescription": "Intro Programming is a study app for undergraduate-level students. You practise variables, control flow and functions, with questions that become harder or easier as the app learns where you are strong and where you slip.\n\nIn the Classical view the material follows a familiar syllabus order, so the syllabus order puts variables ahead of debugging. The Real-World view instead sets problems the way they turn up outside the classroom, such as a task built around control flow.\n\nAfter each answer on variables or control flow, a full explanation shows why it works. Weak areas such as first programs are brought back in later quizzes until they stick.",
+  "tags": [
+    "intro programming",
+    "computer science",
+    "introduction to programming",
+    "variables",
+    "control flow",
+    "functions",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Introduction To Programming",
+    "Introduction to Programming course",
+    "Computer Science Intro Programming",
+    "Introduction to Programming for beginners",
+    "Introduction to Programming revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-intro-programming.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce7a30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-intro-programming.app",
+    "appleId": "6842242140"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-intro-programming.app"
+  },
+  "developer": "EqualInformation"
+}

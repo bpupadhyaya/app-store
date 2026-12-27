@@ -1,0 +1,52 @@
+{
+  "slug": "nuclear-materials-zircane",
+  "name": "Nuclear Materials: Zircane",
+  "subtitle": "Nuclear Materials",
+  "categories": [
+    "materials-science",
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn Nuclear Materials at undergraduate level with adaptive quizzes and explained answers: choosing cladding.",
+  "longDescription": "A typical task: choosing cladding. That is the sort of problem Zircane builds Nuclear Materials skills with, at undergraduate level.\n\nAlongside it, the Classical view gives a textbook-ordered path through Materials in reactors: steels, zirconium, graphite, corrosion, and irradiation effects.\n\nAdaptive quizzes return to irradiation effects and other weak spots until they are secure, and explanations after every answer show the steps.\n\nNot yet released: Zircane will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "nuclear materials",
+    "nuclear materials course",
+    "nuclear materials practice",
+    "nuclear materials quiz",
+    "nuclear engineering",
+    "undergraduate nuclear materials",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "steels",
+    "zirconium",
+    "graphite"
+  ],
+  "aliases": [
+    "Nuclear Materials",
+    "Nuclear Materials course",
+    "Nuclear Materials undergraduate",
+    "undergraduate Nuclear Materials",
+    "Nuclear Materials study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nuc-nuclear-materials.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#90c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nuc-nuclear-materials.app",
+    "appleId": "6842664266"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nuc-nuclear-materials.app"
+  },
+  "developer": "EqualInformation"
+}

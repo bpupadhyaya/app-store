@@ -1,0 +1,47 @@
+{
+  "slug": "design-verification-assertia",
+  "name": "Design Verification: Assertia",
+  "subtitle": "Design Verification · Graduate",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Practise testbenches and coverage with adaptive quizzes and full explanations in Design Verification.",
+  "longDescription": "Design Verification is a study app for graduate-level students. You practise testbenches, coverage and assertions, with questions that become harder or easier as the app learns where you are strong and where you slip.\n\nIn the Classical view the material follows a familiar syllabus order, so the syllabus order puts testbenches ahead of formal methods for chip verification. The Real-World view instead sets problems the way they turn up outside the classroom, such as a task built around coverage.\n\nAfter each answer on testbenches or coverage, a full explanation shows why it works. Weak areas such as testbenches are brought back in later quizzes until they stick.",
+  "tags": [
+    "design verification",
+    "computer engineering",
+    "testbenches",
+    "coverage",
+    "assertions",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Design Verification course",
+    "Computer Engineering Design Verification",
+    "Design Verification for beginners",
+    "Design Verification revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ce-design-verification.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce45",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ce-design-verification.app",
+    "appleId": "6842242163"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ce-design-verification.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "smooth-manifolds-atlasyn",
+  "name": "Smooth Manifolds: Atlasyn",
+  "subtitle": "Charts, tangent bundles",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Adaptive graduate-level study of smooth Manifolds, covering charts, tangent bundles and differential forms.",
+  "longDescription": "A focused graduate-level study of smooth Manifolds: charts, tangent bundles and differential forms. Compute a form.\n\nIn the Classical view smooth Manifolds is taught in standard syllabus order; the Real-World view starts from realistic situations involving charts and works back to the ideas. Short adaptive quizzes notice where you slip on charts in smooth Manifolds and send you to the matching lesson before moving on.\n\nThis smooth Manifolds app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "smooth manifolds",
+    "charts",
+    "tangent bundles",
+    "differential forms",
+    "course",
+    "study",
+    "quiz",
+    "smooth manifolds course",
+    "smooth manifolds practice",
+    "learn smooth manifolds",
+    "study smooth manifolds",
+    "smooth manifolds quiz"
+  ],
+  "aliases": [
+    "Smooth Manifolds",
+    "Smooth manifolds",
+    "differential forms"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-math-smooth-manifolds.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#42bd18",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-math-smooth-manifolds.app",
+    "appleId": "6842252726"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-math-smooth-manifolds.app"
+  },
+  "developer": "EqualInformation"
+}

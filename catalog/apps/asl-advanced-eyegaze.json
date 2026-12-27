@@ -1,0 +1,46 @@
+{
+  "slug": "asl-advanced-eyegaze",
+  "name": "ASL Advanced: Eyegaze",
+  "subtitle": "Advanced signing and discourse",
+  "categories": [
+    "languages-linguistics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Build advanced ASL: storytelling, role shift, complex grammar, interpretation basics and fluent conversation.",
+  "longDescription": "Advanced ASL develops fluency beyond the basics. Learners practise narrative and storytelling, role shift, complex classifier use, conditional and relative clauses, register and register shifts, fingerspelling speed, comprehension of fast signing, cultural norms and basic interpreting skills.\n\nIn Classical view, lessons follow the usual textbook progression. In Real-World view, the starting point is a practical situation instead. A typical scenario: you retell a story with role shift and classifiers so that two characters can be followed in space.\n\nLearners voice English structure and underuse space, facial grammar and role shift. To help, quizzes adapt as you go, each wrong answer links to targeted review, and explanations show the reasoning rather than just the result.",
+  "tags": [
+    "advanced asl",
+    "american sign language",
+    "deaf culture",
+    "role shift",
+    "classifiers",
+    "storytelling",
+    "fluency",
+    "interpreting",
+    "undergraduate"
+  ],
+  "aliases": [
+    "asl iii",
+    "fluent asl",
+    "advanced sign language"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-dsd-asl-advanced.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3087",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-dsd-asl-advanced.app",
+    "appleId": "6843773255"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-dsd-asl-advanced.app"
+  },
+  "developer": "EqualInformation"
+}

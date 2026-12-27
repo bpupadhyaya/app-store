@@ -1,0 +1,50 @@
+{
+  "slug": "survival-analysis-censorvo",
+  "name": "Survival Analysis: Censorvo",
+  "subtitle": "Survival Analysis",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn survival analysis: censoring, Kaplan-Meier estimates and hazard models.",
+  "longDescription": "Learn survival analysis: censoring, Kaplan-Meier estimates and hazard models. You read a survival curve and a hazard ratio.\n\nStart with censoring, move through Kaplan-Meier estimates, and finish with hazard models. Study Survival Analysis in the Classical order or switch to Real-World problems at any point.\n\nYour quiz results drive the order of Survival Analysis material: weak spots come back sooner, strong ones are spaced out, and every answer is explained. Survival Analysis is pitched at the undergraduate level.",
+  "tags": [
+    "survival analysis",
+    "mathematics",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "censoring",
+    "kaplan-meier estimates",
+    "hazard models",
+    "survival analysis quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Survival Analysis",
+    "Survival Analysis course",
+    "Survival Analysis study app",
+    "Mathematics Survival Analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-math-survival-analysis.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#be2c2e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-math-survival-analysis.app",
+    "appleId": "6842758594"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-math-survival-analysis.app"
+  },
+  "developer": "EqualInformation"
+}

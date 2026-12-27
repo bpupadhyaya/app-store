@@ -1,0 +1,49 @@
+{
+  "slug": "elliptic-curves-weierly",
+  "name": "Elliptic Curves: Weierly",
+  "subtitle": "Group law, rational points",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate-level course on elliptic Curves: group law, rational points and reduction, with adaptive quizzes.",
+  "longDescription": "This app teaches elliptic Curves at graduate-level depth. Topics in elliptic Curves include group law, rational points and reduction. Add points.\n\nSwitch between the Classical view, which follows elliptic Curves in its usual topic order, and the Real-World view, which poses the same ideas as practical problems. Every answer about rational points in elliptic Curves opens a full explanation, and the quiz adapts so repeated mistakes on group law get extra practice.\n\nThis elliptic Curves app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "elliptic curves",
+    "group law",
+    "rational points",
+    "reduction",
+    "course",
+    "study",
+    "quiz",
+    "elliptic curves course",
+    "elliptic curves practice",
+    "learn elliptic curves",
+    "study elliptic curves",
+    "elliptic curves quiz"
+  ],
+  "aliases": [
+    "Elliptic Curves",
+    "Elliptic curves",
+    "reduction"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-math-elliptic-curves.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c41cdb",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-math-elliptic-curves.app",
+    "appleId": "6842252933"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-math-elliptic-curves.app"
+  },
+  "developer": "EqualInformation"
+}

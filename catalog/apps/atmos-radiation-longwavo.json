@@ -1,0 +1,49 @@
+{
+  "slug": "atmos-radiation-longwavo",
+  "name": "Atmos Radiation: Longwavo",
+  "subtitle": "Absorption and emission",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate-level course on atmospheric radiation: absorption and emission, radiative transfer and greenhouse effect, with adaptive quizzes.",
+  "longDescription": "This app teaches atmospheric radiation at graduate-level depth. Topics in atmospheric radiation include absorption and emission, radiative transfer and greenhouse effect. Compute radiative equilibrium temperature.\n\nIn the Classical view atmospheric radiation is taught in standard syllabus order; the Real-World view starts from realistic situations involving absorption and emission and works back to the ideas. Quizzes adjust to your level in atmospheric radiation, and each explanation walks through the reasoning rather than just the result.\n\nThis atmospheric radiation app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "atmospheric radiation",
+    "atmos radiation",
+    "absorption and emission",
+    "radiative transfer",
+    "greenhouse effect",
+    "course",
+    "study",
+    "quiz",
+    "atmos radiation course",
+    "atmos radiation practice",
+    "learn atmos radiation",
+    "study atmos radiation"
+  ],
+  "aliases": [
+    "Atmos Radiation",
+    "Atmospheric radiation",
+    "greenhouse effect"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ear-grad-atmospheric-radiation-convection.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d22576",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ear-grad-atmospheric-radiation-convection.app",
+    "appleId": "6842833756"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ear-grad-atmospheric-radiation-convection.app"
+  },
+  "developer": "EqualInformation"
+}

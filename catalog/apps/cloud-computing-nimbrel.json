@@ -1,0 +1,47 @@
+{
+  "slug": "cloud-computing-nimbrel",
+  "name": "Cloud Computing: Nimbrel",
+  "subtitle": "Cloud Computing study",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Virtual machines, containers and more: Cloud Computing adapts its questions to you and explains every answer.",
+  "longDescription": "This app gives undergraduate-level students a focused place to study virtual machines, containers and elastic scaling.\n\nQuestions are matched to your level and adjusted after each answer on virtual machines. Detailed explanations walk through the reasoning behind every result, including the trickier points on cloud storage and services.\n\nUse Classical when you want the syllabus in order, with virtual machines early on. Use Real-World when you would rather meet virtual machines inside practical problems.",
+  "tags": [
+    "cloud computing",
+    "computer science",
+    "virtual machines",
+    "containers",
+    "elastic scaling",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Cloud Computing course",
+    "Computer Science Cloud Computing",
+    "Cloud Computing for beginners",
+    "Cloud Computing revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-cloud-computing.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3130",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-cloud-computing.app",
+    "appleId": "6842245159"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-cloud-computing.app"
+  },
+  "developer": "EqualInformation"
+}

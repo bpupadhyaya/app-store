@@ -1,0 +1,46 @@
+{
+  "slug": "asl-intermediate-signflow",
+  "name": "ASL Intermediate: Signflow",
+  "subtitle": "Signing in sentences",
+  "categories": [
+    "languages-linguistics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Build ASL fluency: grammar, facial expression, classifiers, fingerspelling and conversation.",
+  "longDescription": "ASL Intermediate extends signing skill. You practise grammar and word order, facial expression, classifiers, fingerspelling, numbers, storytelling, and Deaf cultural norms.\n\nClassical view follows structured units. Real-World view might ask you to plan a short conversation.\n\nExpression and spatial grammar are hard, so quizzes target them. Remediation revisits it, and explanations describe.",
+  "tags": [
+    "asl",
+    "sign language",
+    "deaf studies",
+    "fingerspelling",
+    "classifiers",
+    "american sign language",
+    "language learning",
+    "communication",
+    "undergraduate"
+  ],
+  "aliases": [
+    "American Sign Language",
+    "ASL II",
+    "Sign Language Intermediate"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-dsd-asl-intermediate.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3093",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-dsd-asl-intermediate.app",
+    "appleId": "6843773545"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-dsd-asl-intermediate.app"
+  },
+  "developer": "EqualInformation"
+}

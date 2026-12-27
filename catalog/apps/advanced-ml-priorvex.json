@@ -1,0 +1,49 @@
+{
+  "slug": "advanced-ml-priorvex",
+  "name": "Advanced ML: Priorvex",
+  "subtitle": "Advanced ML · Graduate",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Build skill in kernel methods, then ensembles; short quizzes with detailed explanations steer you to what needs work.",
+  "longDescription": "Struggling with ensembles? Curious about kernel methods? Advanced ML lets graduate-level students practise both, along with optimisation and advanced supervised learning.\n\nAdaptive quizzes pay attention to your mistakes in kernel methods, optimisation and the rest. Miss a question on kernel methods and you will see an explanation, a related example and another try later on.\n\nSwitch between Classical, which follows the standard order from kernel methods onward, and Real-World, which sets tasks around advanced supervised learning the way they appear in daily life or work.",
+  "tags": [
+    "advanced ml",
+    "computer science",
+    "advanced machine learning",
+    "kernel methods",
+    "ensembles",
+    "optimisation",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Advanced Machine Learning",
+    "Advanced machine learning course",
+    "Computer Science Advanced ML",
+    "Advanced machine learning for beginners",
+    "Advanced machine learning revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-advanced-machine-learning.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6ace30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-advanced-machine-learning.app",
+    "appleId": "6842245881"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-advanced-machine-learning.app"
+  },
+  "developer": "EqualInformation"
+}

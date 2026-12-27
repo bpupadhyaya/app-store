@@ -1,0 +1,47 @@
+{
+  "slug": "advanced-algorithms-amortiva",
+  "name": "Advanced Algorithms: Amortiva",
+  "subtitle": "Advanced Algorithms · Graduate",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Build skill in network flow, then linear programming; short quizzes with detailed explanations steer you to what needs work.",
+  "longDescription": "Struggling with linear programming? Curious about network flow? Advanced Algorithms lets graduate-level students practise both, along with approximation and amortised analysis.\n\nAdaptive quizzes pay attention to your mistakes in network flow, approximation and the rest. Miss a question on network flow and you will see an explanation, a related example and another try later on.\n\nSwitch between Classical, which follows the standard order from network flow onward, and Real-World, which sets tasks around amortised analysis the way they appear in daily life or work.",
+  "tags": [
+    "advanced algorithms",
+    "computer science",
+    "network flow",
+    "linear programming",
+    "approximation",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Advanced Algorithms course",
+    "Computer Science Advanced Algorithms",
+    "Advanced Algorithms for beginners",
+    "Advanced Algorithms revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-advanced-algorithms.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#305dce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-advanced-algorithms.app",
+    "appleId": "6842244914"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-advanced-algorithms.app"
+  },
+  "developer": "EqualInformation"
+}

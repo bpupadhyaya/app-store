@@ -1,0 +1,49 @@
+{
+  "slug": "antennas-dipolyn",
+  "name": "Antennas: Dipolyn",
+  "subtitle": "Radiation patterns, dipoles",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A undergraduate-level course on antenna engineering: radiation patterns, dipoles and arrays, with adaptive quizzes.",
+  "longDescription": "This app teaches antenna engineering at undergraduate-level depth. Topics in antenna engineering include radiation patterns, dipoles and arrays. Compute array gain.\n\nTwo ways in to antenna engineering: a Classical view that follows the subject in its usual order, and a Real-World view built around practical problems in radiation patterns. Adaptive quizzes track what you have mastered in antenna engineering, then steer the next questions towards your weakest area, such as dipoles.\n\nThis antenna engineering app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "antenna engineering",
+    "antennas",
+    "radiation patterns",
+    "dipoles",
+    "arrays",
+    "course",
+    "study",
+    "quiz",
+    "antennas course",
+    "antennas practice",
+    "learn antennas",
+    "study antennas"
+  ],
+  "aliases": [
+    "Antennas",
+    "Antenna engineering",
+    "arrays"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ee-antennas.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#38d03a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ee-antennas.app",
+    "appleId": "6842247561"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ee-antennas.app"
+  },
+  "developer": "EqualInformation"
+}

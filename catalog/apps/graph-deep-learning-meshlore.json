@@ -1,0 +1,48 @@
+{
+  "slug": "graph-deep-learning-meshlore",
+  "name": "Graph Deep Learning: Meshlore",
+  "subtitle": "Graph Deep Learning · Graduate",
+  "categories": [
+    "artificial-intelligence",
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A study companion for graduate-level students: message passing, graph convolutions, embeddings, and quizzes that adapt to what you know.",
+  "longDescription": "Start with message passing. Move on to graph convolutions, then message passing. Return to embeddings once the basics feel steady. That is the rhythm of Graph Deep Learning, a practice app for graduate-level students.\n\nEvery quiz item on message passing or graph convolutions comes with an explanation, and the app notes which ideas you handle well. If learning on networks is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving graph convolutions. Both views use the same adaptive engine, so your progress on message passing counts either way.",
+  "tags": [
+    "graph deep learning",
+    "computer science",
+    "message passing",
+    "graph convolutions",
+    "embeddings",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Graph Deep Learning course",
+    "Computer Science Graph Deep Learning",
+    "Graph Deep Learning for beginners",
+    "Graph Deep Learning revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-graph-ml.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30cd",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-graph-ml.app",
+    "appleId": "6842246709"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-graph-ml.app"
+  },
+  "developer": "EqualInformation"
+}

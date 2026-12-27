@@ -1,0 +1,51 @@
+{
+  "slug": "education-basics-paideomi",
+  "name": "Education Basics: Paideomi",
+  "subtitle": "Education Basics",
+  "categories": [
+    "education-teaching",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Paideomi: study Education Basics at undergraduate level through tasks such as writing a teaching philosophy, or in classical syllabus order, with adaptive.",
+  "longDescription": "A typical task: writing a teaching philosophy. That is the sort of problem Paideomi builds Education Basics skills with, at undergraduate level.\n\nAlongside it, the Classical view gives a textbook-ordered path through foundations of teaching: purposes of schooling, learners, curriculum, and professional ethics.\n\nAdaptive quizzes return to professional ethics and other weak spots until they are secure, and explanations after every answer show the steps.\n\nNot yet released: Paideomi will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "education basics",
+    "education basics course",
+    "education basics practice",
+    "education basics quiz",
+    "education",
+    "undergraduate education basics",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "purposes of schooling",
+    "learners",
+    "curriculum"
+  ],
+  "aliases": [
+    "Education Basics",
+    "Education Basics course",
+    "Education Basics undergraduate",
+    "undergraduate Education Basics",
+    "Education Basics study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-edu-foundations-education.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#256cc5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-edu-foundations-education.app",
+    "appleId": "6843546156"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-edu-foundations-education.app"
+  },
+  "developer": "EqualInformation"
+}

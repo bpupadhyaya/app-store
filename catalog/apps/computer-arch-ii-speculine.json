@@ -1,0 +1,47 @@
+{
+  "slug": "computer-arch-ii-speculine",
+  "name": "Computer Arch II: Speculine",
+  "subtitle": "Computer Arch II · Graduate",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Computer Arch II: work through out-of-order execution, prediction and caches, with every answer explained step by step.",
+  "longDescription": "What do you actually do in Computer Arch II? You work through out-of-order execution, prediction and caches, one short quiz at a time, and see exactly how each correct answer is reached.\n\nClassical view keeps to textbook sequence, so out-of-order execution and prediction come in their usual places. Real-World view starts from a situation, for example one that needs performance trade-offs, and asks what you would do.\n\nQuizzes in Computer Arch II adapt: a miss on prediction sends you to a short refresher before the next set, and later questions return to out-of-order execution so it is not forgotten.",
+  "tags": [
+    "computer arch ii",
+    "computer engineering",
+    "out-of-order execution",
+    "prediction",
+    "caches",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Computer Arch II course",
+    "Computer Engineering Computer Arch II",
+    "Computer Arch II for beginners",
+    "Computer Arch II revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ce-advanced-computer-architecture.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce7a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ce-advanced-computer-architecture.app",
+    "appleId": "6842241070"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ce-advanced-computer-architecture.app"
+  },
+  "developer": "EqualInformation"
+}

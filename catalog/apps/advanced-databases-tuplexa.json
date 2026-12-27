@@ -1,0 +1,47 @@
+{
+  "slug": "advanced-databases-tuplexa",
+  "name": "Advanced Databases: Tuplexa",
+  "subtitle": "Advanced Databases · Graduate",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Advanced Databases: work through query optimisation, transactions and indexing, with every answer explained step by step.",
+  "longDescription": "What do you actually do in Advanced Databases? You work through query optimisation, transactions and indexing, one short quiz at a time, and see exactly how each correct answer is reached.\n\nClassical view keeps to textbook sequence, so query optimisation and transactions come in their usual places. Real-World view starts from a situation, for example one that needs distributed data storage, and asks what you would do.\n\nQuizzes in Advanced Databases adapt: a miss on transactions sends you to a short refresher before the next set, and later questions return to query optimisation so it is not forgotten.",
+  "tags": [
+    "advanced databases",
+    "computer science",
+    "query optimisation",
+    "transactions",
+    "indexing",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Advanced Databases course",
+    "Computer Science Advanced Databases",
+    "Advanced Databases for beginners",
+    "Advanced Databases revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-advanced-databases.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce80",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-advanced-databases.app",
+    "appleId": "6842245676"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-advanced-databases.app"
+  },
+  "developer": "EqualInformation"
+}

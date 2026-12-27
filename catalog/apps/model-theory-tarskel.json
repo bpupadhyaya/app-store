@@ -1,0 +1,49 @@
+{
+  "slug": "model-theory-tarskel",
+  "name": "Model Theory: Tarskel",
+  "subtitle": "Structures, compactness",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate-level course on model theory: structures, compactness and quantifier elimination, with adaptive quizzes.",
+  "longDescription": "This app teaches model theory at graduate-level depth. Topics in model theory include structures, compactness and quantifier elimination. Apply compactness.\n\nStudy model theory in its conventional order in the Classical view, or take on realistic tasks around compactness in the Real-World view. Every answer about compactness in model theory opens a full explanation, and the quiz adapts so repeated mistakes on structures get extra practice.\n\nThis model theory app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "model theory",
+    "structures",
+    "compactness",
+    "quantifier elimination",
+    "course",
+    "study",
+    "quiz",
+    "model theory course",
+    "model theory practice",
+    "learn model theory",
+    "study model theory",
+    "model theory quiz"
+  ],
+  "aliases": [
+    "Model Theory",
+    "Model theory",
+    "quantifier elimination"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-math-model-theory.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#18bd6f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-math-model-theory.app",
+    "appleId": "6842253267"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-math-model-theory.app"
+  },
+  "developer": "EqualInformation"
+}

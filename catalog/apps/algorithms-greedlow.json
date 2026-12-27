@@ -1,0 +1,47 @@
+{
+  "slug": "algorithms-greedlow",
+  "name": "Algorithms: Greedlow",
+  "subtitle": "Algorithms · Undergraduate",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A study companion for undergraduate-level students: sorting, graph Algorithms, dynamic programming, and quizzes that adapt to what you know.",
+  "longDescription": "Start with sorting. Move on to graph Algorithms, then sorting. Return to dynamic programming once the basics feel steady. That is the rhythm of Algorithms, a practice app for undergraduate-level students.\n\nEvery quiz item on sorting or graph Algorithms comes with an explanation, and the app notes which ideas you handle well. If complexity analysis is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving graph Algorithms. Both views use the same adaptive engine, so your progress on sorting counts either way.",
+  "tags": [
+    "algorithms",
+    "computer science",
+    "sorting",
+    "graph algorithms",
+    "dynamic programming",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Algorithms course",
+    "Computer Science Algorithms",
+    "Algorithms for beginners",
+    "Algorithms revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-algorithms.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30a5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-algorithms.app",
+    "appleId": "6842242468"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-algorithms.app"
+  },
+  "developer": "EqualInformation"
+}

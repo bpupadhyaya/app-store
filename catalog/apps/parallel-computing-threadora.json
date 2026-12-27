@@ -1,0 +1,47 @@
+{
+  "slug": "parallel-computing-threadora",
+  "name": "Parallel Computing: Threadora",
+  "subtitle": "Parallel Computing study",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Threads, speedup and more: Parallel Computing adapts its questions to you and explains every answer.",
+  "longDescription": "This app gives undergraduate-level students a focused place to study threads, speedup and GPUs.\n\nQuestions are matched to your level and adjusted after each answer on threads. Detailed explanations walk through the reasoning behind every result, including the trickier points on synchronisation.\n\nUse Classical when you want the syllabus in order, with threads early on. Use Real-World when you would rather meet concurrent programming patterns inside practical problems.",
+  "tags": [
+    "parallel computing",
+    "computer science",
+    "threads",
+    "speedup",
+    "gpus",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Parallel Computing course",
+    "Computer Science Parallel Computing",
+    "Parallel Computing for beginners",
+    "Parallel Computing revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-parallel-computing.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce3f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-parallel-computing.app",
+    "appleId": "6842243212"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-parallel-computing.app"
+  },
+  "developer": "EqualInformation"
+}

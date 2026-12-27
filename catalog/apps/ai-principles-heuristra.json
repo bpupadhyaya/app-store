@@ -1,0 +1,47 @@
+{
+  "slug": "ai-principles-heuristra",
+  "name": "AI Principles: Heuristra",
+  "subtitle": "AI Principles · Undergraduate",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Search, knowledge and more: AI Principles adapts its questions to you and explains every answer.",
+  "longDescription": "This app gives undergraduate-level students a focused place to study search, knowledge and learning agents.\n\nQuestions are matched to your level and adjusted after each answer on search. Detailed explanations walk through the reasoning behind every result, including the trickier points on probability.\n\nUse Classical when you want the syllabus in order, with search early on. Use Real-World when you would rather meet intelligent system design inside practical problems.",
+  "tags": [
+    "ai principles",
+    "computer science",
+    "search",
+    "knowledge",
+    "learning agents",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "AI Principles course",
+    "Computer Science AI Principles",
+    "AI Principles for beginners",
+    "AI Principles revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-artificial-intelligence.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3830ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-artificial-intelligence.app",
+    "appleId": "6842243870"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-artificial-intelligence.app"
+  },
+  "developer": "EqualInformation"
+}

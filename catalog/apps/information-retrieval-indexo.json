@@ -1,0 +1,47 @@
+{
+  "slug": "information-retrieval-indexo",
+  "name": "Information Retrieval: Indexo",
+  "subtitle": "Information Retrieval study",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A study companion for undergraduate-level students: indexing, ranking, search evaluation, and quizzes that adapt to what you know.",
+  "longDescription": "Start with indexing. Move on to ranking, then indexing. Return to search evaluation once the basics feel steady. That is the rhythm of Information Retrieval, a practice app for undergraduate-level students.\n\nEvery quiz item on indexing or ranking comes with an explanation, and the app notes which ideas you handle well. If web retrieval and relevance is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving ranking. Both views use the same adaptive engine, so your progress on indexing counts either way.",
+  "tags": [
+    "information retrieval",
+    "computer science",
+    "indexing",
+    "ranking",
+    "search evaluation",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Information Retrieval course",
+    "Computer Science Information Retrieval",
+    "Information Retrieval for beginners",
+    "Information Retrieval revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-information-retrieval.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30b9",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-information-retrieval.app",
+    "appleId": "6842245000"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-information-retrieval.app"
+  },
+  "developer": "EqualInformation"
+}

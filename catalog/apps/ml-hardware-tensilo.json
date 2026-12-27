@@ -1,0 +1,49 @@
+{
+  "slug": "ml-hardware-tensilo",
+  "name": "ML Hardware: Tensilo",
+  "subtitle": "ML Hardware · Graduate",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn accelerators for neural networks alongside dataflow; adaptive questions in ML Hardware find your weak spots and revisit them.",
+  "longDescription": "Made for graduate-level students, this app covers accelerators for neural networks, dataflow, quantisation and energy efficiency.\n\nLessons on accelerators for neural networks and dataflow are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on quantisation turns into something you can learn from.\n\nTwo ways to study dataflow: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to accelerators for neural networks if that is where you need it.",
+  "tags": [
+    "ml hardware",
+    "computer engineering",
+    "machine learning hardware",
+    "accelerators for neural",
+    "dataflow",
+    "quantisation",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Machine Learning Hardware",
+    "Machine learning Hardware course",
+    "Computer Engineering ML Hardware",
+    "Machine learning Hardware for beginners",
+    "Machine learning Hardware revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ce-ml-hardware-accelerators.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#84ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ce-ml-hardware-accelerators.app",
+    "appleId": "6842241396"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ce-ml-hardware-accelerators.app"
+  },
+  "developer": "EqualInformation"
+}

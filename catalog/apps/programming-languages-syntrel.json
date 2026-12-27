@@ -1,0 +1,47 @@
+{
+  "slug": "programming-languages-syntrel",
+  "name": "Programming Languages: Syntrel",
+  "subtitle": "Programming Languages study",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Build skill in syntax and semantics, then scoping; short quizzes with detailed explanations steer you to what needs work.",
+  "longDescription": "Struggling with scoping? Curious about syntax and semantics? Programming Languages lets undergraduate-level students practise both, along with paradigms and interpreters.\n\nAdaptive quizzes pay attention to your mistakes in syntax and semantics, paradigms and the rest. Miss a question on language design and you will see an explanation, a related example and another try later on.\n\nSwitch between Classical, which follows the standard order from syntax and semantics onward, and Real-World, which sets tasks around interpreters the way they appear in daily life or work.",
+  "tags": [
+    "programming languages",
+    "computer science",
+    "syntax and semantics",
+    "scoping",
+    "paradigms",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Programming Languages course",
+    "Computer Science Programming Languages",
+    "Programming Languages for beginners",
+    "Programming Languages revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-programming-languages.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#42ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-programming-languages.app",
+    "appleId": "6842242931"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-programming-languages.app"
+  },
+  "developer": "EqualInformation"
+}

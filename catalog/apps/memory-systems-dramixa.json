@@ -1,0 +1,47 @@
+{
+  "slug": "memory-systems-dramixa",
+  "name": "Memory Systems: Dramixa",
+  "subtitle": "Memory Systems · Graduate",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Memory Systems: work through DRAM and flash, caches and memory controllers, with every answer explained step by step.",
+  "longDescription": "What do you actually do in Memory Systems? You work through DRAM and flash, caches and memory controllers, one short quiz at a time, and see exactly how each correct answer is reached.\n\nClassical view keeps to textbook sequence, so DRAM and flash and caches come in their usual places. Real-World view starts from a situation, for example one that needs new non-volatile technologies, and asks what you would do.\n\nQuizzes in Memory Systems adapt: a miss on caches sends you to a short refresher before the next set, and later questions return to DRAM and flash so it is not forgotten.",
+  "tags": [
+    "memory systems",
+    "computer engineering",
+    "dram and flash",
+    "caches",
+    "memory controllers",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Memory Systems course",
+    "Computer Engineering Memory Systems",
+    "Memory Systems for beginners",
+    "Memory Systems revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ce-memory-systems.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7330ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ce-memory-systems.app",
+    "appleId": "6842241935"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ce-memory-systems.app"
+  },
+  "developer": "EqualInformation"
+}

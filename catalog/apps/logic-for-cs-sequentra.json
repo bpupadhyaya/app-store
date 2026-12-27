@@ -1,0 +1,49 @@
+{
+  "slug": "logic-for-cs-sequentra",
+  "name": "Logic for CS: Sequentra",
+  "subtitle": "Logic for CS · Undergraduate",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Logic for CS: work through propositional and predicate logic, proof methods and formal reasoning, with every answer explained step by step.",
+  "longDescription": "What do you actually do in Logic for CS? You work through propositional and predicate logic, proof methods and formal reasoning, one short quiz at a time, and see exactly how each correct answer is reached.\n\nClassical view keeps to textbook sequence, so propositional and predicate logic and proof methods come in their usual places. Real-World view starts from a situation, for example one that needs propositional and predicate logic, and asks what you would do.\n\nQuizzes in Logic for CS adapt: a miss on proof methods sends you to a short refresher before the next set, and later questions return to proof methods so it is not forgotten.",
+  "tags": [
+    "logic for cs",
+    "computer science",
+    "logic for computer science",
+    "propositional and predicate",
+    "proof methods",
+    "formal reasoning",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Logic For Computer Science",
+    "Logic for computer science course",
+    "Computer Science Logic for CS",
+    "Logic for computer science for beginners",
+    "Logic for computer science revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-logic.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8ace30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-logic.app",
+    "appleId": "6842242923"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-logic.app"
+  },
+  "developer": "EqualInformation"
+}

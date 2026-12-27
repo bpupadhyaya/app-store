@@ -1,0 +1,47 @@
+{
+  "slug": "software-engineering-sprintel",
+  "name": "Software Engineering: Sprintel",
+  "subtitle": "Software Engineering study",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "From requirements to testing: structured practice for undergraduate-level students, in a Classical syllabus view or a Real-World view.",
+  "longDescription": "Software Engineering helps undergraduate-level students build confidence in requirements and design. Topics also include testing, teamwork and maintaining large code bases.\n\nA placement-style first quiz on design and testing estimates your starting point. From there the app picks questions that stretch you without overwhelming you, and explains each answer in plain steps, whether it concerns teamwork or maintaining large code bases.\n\nThe Classical view mirrors a standard teaching sequence for requirements. The Real-World view turns the same material into practical problems, such as applying testing to a realistic situation.",
+  "tags": [
+    "software engineering",
+    "computer science",
+    "requirements",
+    "design",
+    "testing",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Software Engineering course",
+    "Computer Science Software Engineering",
+    "Software Engineering for beginners",
+    "Software Engineering revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-software-engineering.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#307dce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-software-engineering.app",
+    "appleId": "6842243144"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-software-engineering.app"
+  },
+  "developer": "EqualInformation"
+}

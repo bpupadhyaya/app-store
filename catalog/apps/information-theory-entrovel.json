@@ -1,0 +1,49 @@
+{
+  "slug": "information-theory-entrovel",
+  "name": "Information Theory: Entrovel",
+  "subtitle": "Entropy, channel capacity",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Adaptive graduate-level study of information theory, covering entropy, channel capacity and source coding.",
+  "longDescription": "A focused graduate-level study of information theory: entropy, channel capacity and source coding. Compute entropy.\n\nIn the Classical view information theory is taught in standard syllabus order; the Real-World view starts from realistic situations involving entropy and works back to the ideas. Every answer about channel capacity in information theory opens a full explanation, and the quiz adapts so repeated mistakes on entropy get extra practice.\n\nThis information theory app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "information theory",
+    "entropy",
+    "channel capacity",
+    "source coding",
+    "course",
+    "study",
+    "quiz",
+    "information theory course",
+    "information theory practice",
+    "learn information theory",
+    "study information theory",
+    "information theory quiz"
+  ],
+  "aliases": [
+    "Information Theory",
+    "Information theory",
+    "source coding"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ee-information-theory.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#59e226",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ee-information-theory.app",
+    "appleId": "6842248472"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ee-information-theory.app"
+  },
+  "developer": "EqualInformation"
+}

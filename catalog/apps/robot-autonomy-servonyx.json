@@ -1,0 +1,48 @@
+{
+  "slug": "robot-autonomy-servonyx",
+  "name": "Robot Autonomy: Servonyx",
+  "subtitle": "Robot Autonomy · Undergraduate",
+  "categories": [
+    "artificial-intelligence",
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Build skill in localisation, then mapping; short quizzes with detailed explanations steer you to what needs work.",
+  "longDescription": "Struggling with mapping? Curious about localisation? Robot Autonomy lets undergraduate-level students practise both, along with motion planning and autonomous vehicles and drones.\n\nAdaptive quizzes pay attention to your mistakes in localisation, motion planning and the rest. Miss a question on localisation and you will see an explanation, a related example and another try later on.\n\nSwitch between Classical, which follows the standard order from localisation onward, and Real-World, which sets tasks around autonomous vehicles and drones the way they appear in daily life or work.",
+  "tags": [
+    "robot autonomy",
+    "computer science",
+    "localisation",
+    "mapping",
+    "motion planning",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Robot Autonomy course",
+    "Computer Science Robot Autonomy",
+    "Robot Autonomy for beginners",
+    "Robot Autonomy revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-robotics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#56ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-robotics.app",
+    "appleId": "6842243967"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-robotics.app"
+  },
+  "developer": "EqualInformation"
+}

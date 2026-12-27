@@ -1,0 +1,50 @@
+{
+  "slug": "computational-chem-hartrevo",
+  "name": "Computational Chem: Hartrevo",
+  "subtitle": "Computational Chem study",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn computational chemistry: molecular mechanics, energy minimization and dynamics.",
+  "longDescription": "Learn computational chemistry: molecular mechanics, energy minimization and dynamics. You choose a method for a molecule's size.\n\nThe material spans molecular mechanics; energy minimization; and dynamics simulations. Each Computational Chem topic is offered both as a structured Classical lesson and as a Real-World scenario.\n\nFrequent Computational Chem quizzes decide what you see next, and explanations after each item show the reasoning rather than only the answer. Computational Chem is pitched at the undergraduate level.",
+  "tags": [
+    "computational chem",
+    "chemistry",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "molecular mechanics",
+    "energy minimization",
+    "dynamics simulations",
+    "computational chem quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Computational Chem",
+    "Computational Chem course",
+    "Computational Chem study app",
+    "Chemistry Computational Chem"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-chem-computational-chemistry.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#b72cbe",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-chem-computational-chemistry.app",
+    "appleId": "6842761336"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-chem-computational-chemistry.app"
+  },
+  "developer": "EqualInformation"
+}

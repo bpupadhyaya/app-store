@@ -1,0 +1,47 @@
+{
+  "slug": "advanced-os-hypervane",
+  "name": "Advanced OS: Hypervane",
+  "subtitle": "Advanced OS · Graduate",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A study companion for graduate-level students: virtualisation, file systems, scheduling, and quizzes that adapt to what you know.",
+  "longDescription": "Start with virtualisation. Move on to file systems, then virtualisation. Return to scheduling once the basics feel steady. That is the rhythm of Advanced OS, a practice app for graduate-level students.\n\nEvery quiz item on virtualisation or file systems comes with an explanation, and the app notes which ideas you handle well. If kernel design and concurrency is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving file systems. Both views use the same adaptive engine, so your progress on virtualisation counts either way.",
+  "tags": [
+    "advanced os",
+    "computer science",
+    "virtualisation",
+    "file systems",
+    "scheduling",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Advanced OS course",
+    "Computer Science Advanced OS",
+    "Advanced OS for beginners",
+    "Advanced OS revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-advanced-operating-systems.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#49ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-advanced-operating-systems.app",
+    "appleId": "6842245540"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-advanced-operating-systems.app"
+  },
+  "developer": "EqualInformation"
+}

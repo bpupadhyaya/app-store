@@ -1,0 +1,51 @@
+{
+  "slug": "additive-mfg-layerix",
+  "name": "Additive Mfg: Layerix",
+  "subtitle": "Undergraduate: Additive Mfg",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Layerix: study Additive Mfg at undergraduate level through tasks such as selecting a process for a part, or in classical syllabus order, with adaptive quizzes.",
+  "longDescription": "Layerix is a study app on Additive Mfg, at undergraduate level. Core themes: 3D printing processes, design for additive, materials, defects, and post-processing.\n\nTwo views, one subject. Classical lays Additive Mfg out in conventional order; Real-World drops you into tasks such as selecting a process for a part.\n\nQuestions adapt to your results, so time goes to the topics that need it, and each answer carries a worked explanation.\n\nNot yet released: Layerix will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "additive mfg",
+    "additive mfg course",
+    "additive mfg practice",
+    "additive mfg quiz",
+    "mechanical engineering",
+    "undergraduate additive mfg",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "3d printing processes",
+    "design for additive",
+    "materials"
+  ],
+  "aliases": [
+    "Additive Mfg",
+    "Additive Mfg course",
+    "Additive Mfg undergraduate",
+    "undergraduate Additive Mfg",
+    "Additive Mfg study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-me-additive-manufacturing.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4725c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-me-additive-manufacturing.app",
+    "appleId": "6842674558"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-me-additive-manufacturing.app"
+  },
+  "developer": "EqualInformation"
+}

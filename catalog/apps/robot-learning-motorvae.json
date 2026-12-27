@@ -1,0 +1,48 @@
+{
+  "slug": "robot-learning-motorvae",
+  "name": "Robot Learning: Motorvae",
+  "subtitle": "Robot Learning · Graduate",
+  "categories": [
+    "artificial-intelligence",
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn learning to control robots alongside imitation; adaptive questions in Robot Learning find your weak spots and revisit them.",
+  "longDescription": "Made for graduate-level students, this app covers learning to control robots, imitation, policy learning and sim-to-real transfer.\n\nLessons on learning to control robots and imitation are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on policy learning turns into something you can learn from.\n\nTwo ways to study imitation: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to learning to control robots if that is where you need it.",
+  "tags": [
+    "robot learning",
+    "computer science",
+    "learning to control",
+    "imitation",
+    "policy learning",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Robot Learning course",
+    "Computer Science Robot Learning",
+    "Robot Learning for beginners",
+    "Robot Learning revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-robot-learning.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30cea1",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-robot-learning.app",
+    "appleId": "6842246663"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-robot-learning.app"
+  },
+  "developer": "EqualInformation"
+}

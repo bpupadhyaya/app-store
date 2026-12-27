@@ -1,0 +1,47 @@
+{
+  "slug": "computing-ethics-civitrel",
+  "name": "Computing Ethics: Civitrel",
+  "subtitle": "Computing Ethics study",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise privacy and fairness with adaptive quizzes and full explanations in Computing Ethics.",
+  "longDescription": "Computing Ethics is a study app for undergraduate-level students. You practise privacy, fairness and responsibility, with questions that become harder or easier as the app learns where you are strong and where you slip.\n\nIn the Classical view the material follows a familiar syllabus order, so the syllabus order puts privacy ahead of social impact of technology. The Real-World view instead sets problems the way they turn up outside the classroom, such as a task built around fairness.\n\nAfter each answer on privacy or fairness, a full explanation shows why it works. Weak areas such as privacy are brought back in later quizzes until they stick.",
+  "tags": [
+    "computing ethics",
+    "computer science",
+    "privacy",
+    "fairness",
+    "responsibility",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Computing Ethics course",
+    "Computer Science Computing Ethics",
+    "Computing Ethics for beginners",
+    "Computing Ethics revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-computing-ethics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce74",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-computing-ethics.app",
+    "appleId": "6842242683"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-computing-ethics.app"
+  },
+  "developer": "EqualInformation"
+}

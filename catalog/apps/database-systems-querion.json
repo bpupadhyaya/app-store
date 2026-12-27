@@ -1,0 +1,47 @@
+{
+  "slug": "database-systems-querion",
+  "name": "Database Systems: Querion",
+  "subtitle": "Database Systems study",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Database Systems: work through relational model, SQL and schema design, with every answer explained step by step.",
+  "longDescription": "What do you actually do in Database Systems? You work through relational model, SQL and schema design, one short quiz at a time, and see exactly how each correct answer is reached.\n\nClassical view keeps to textbook sequence, so relational model and SQL come in their usual places. Real-World view starts from a situation, for example one that needs indexes, and asks what you would do.\n\nQuizzes in Database Systems adapt: a miss on SQL sends you to a short refresher before the next set, and later questions return to transactions so it is not forgotten.",
+  "tags": [
+    "database systems",
+    "computer science",
+    "relational model",
+    "sql",
+    "schema design",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Database Systems course",
+    "Computer Science Database Systems",
+    "Database Systems for beginners",
+    "Database Systems revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-databases.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a230ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-databases.app",
+    "appleId": "6842242503"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-databases.app"
+  },
+  "developer": "EqualInformation"
+}

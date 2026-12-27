@@ -1,0 +1,52 @@
+{
+  "slug": "materials-ml-descripta",
+  "name": "Materials ML: Descripta",
+  "subtitle": "Graduate: Materials ML",
+  "categories": [
+    "earth-environment",
+    "materials-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn Materials ML at graduate level with adaptive quizzes and explained answers: predicting a property from composition.",
+  "longDescription": "Descripta is a study app on Materials ML, at graduate level. Core themes: machine learning for Materials, descriptors, property prediction, and data pitfalls.\n\nTwo views, one subject. Classical lays Materials ML out in conventional order; Real-World drops you into tasks such as predicting a property from composition.\n\nQuestions adapt to your results, so time goes to the topics that need it, and each answer carries a worked explanation.\n\nNot yet released: Descripta will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "materials ml",
+    "materials ml course",
+    "materials ml practice",
+    "materials ml quiz",
+    "civil, environmental and materials engineering",
+    "graduate materials ml",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "machine learning for materials",
+    "descriptors",
+    "property prediction"
+  ],
+  "aliases": [
+    "Materials ML",
+    "Materials ML course",
+    "Materials ML graduate",
+    "graduate Materials ML",
+    "Materials ML study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-civ-grad-materials-informatics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25abc5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-civ-grad-materials-informatics.app",
+    "appleId": "6842833972"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-civ-grad-materials-informatics.app"
+  },
+  "developer": "EqualInformation"
+}

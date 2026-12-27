@@ -1,0 +1,50 @@
+{
+  "slug": "nonlinear-fem-newtonwick",
+  "name": "Nonlinear FEM: Newtonwick",
+  "subtitle": "Graduate: Nonlinear FEM",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Newtonwick: study Nonlinear FEM at graduate level through tasks such as solving a large-deflection beam, or in classical syllabus order, with adaptive quizzes.",
+  "longDescription": "Studying Nonlinear FEM at graduate level? Newtonwick works through finite element methods for nonlinear problems, Newton iteration, contact and large deformation.\n\nUse the Classical view when you want the topics in their conventional order, and the Real-World view when you would rather learn through tasks such as solving a large-deflection beam.\n\nFrequent checks keep the app honest about what you know. Missed questions lead to targeted practice, and explanations follow each answer so contact and large deformation and the rest make sense.\n\nNewtonwick is coming soon. The core will be free to use, with an optional monthly Plus subscription adding more.",
+  "tags": [
+    "nonlinear fem",
+    "nonlinear fem course",
+    "nonlinear fem practice",
+    "nonlinear fem quiz",
+    "mechanical engineering",
+    "graduate nonlinear fem",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "newton iteration",
+    "contact and large deformation"
+  ],
+  "aliases": [
+    "Nonlinear FEM",
+    "Nonlinear FEM course",
+    "Nonlinear FEM graduate",
+    "graduate Nonlinear FEM",
+    "Nonlinear FEM study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-me-grad-nonlinear-fem.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c54e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-me-grad-nonlinear-fem.app",
+    "appleId": "6842675503"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-me-grad-nonlinear-fem.app"
+  },
+  "developer": "EqualInformation"
+}

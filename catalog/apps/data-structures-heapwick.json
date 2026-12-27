@@ -1,0 +1,47 @@
+{
+  "slug": "data-structures-heapwick",
+  "name": "Data Structures: Heapwick",
+  "subtitle": "Data Structures study",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Arrays, lists and more: Data Structures adapts its questions to you and explains every answer.",
+  "longDescription": "This app gives undergraduate-level students a focused place to study arrays, lists and trees.\n\nQuestions are matched to your level and adjusted after each answer on arrays. Detailed explanations walk through the reasoning behind every result, including the trickier points on hashing.\n\nUse Classical when you want the syllabus in order, with arrays early on. Use Real-World when you would rather meet heaps inside practical problems.",
+  "tags": [
+    "data structures",
+    "computer science",
+    "arrays",
+    "lists",
+    "trees",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Data Structures course",
+    "Computer Science Data Structures",
+    "Data Structures for beginners",
+    "Data Structures revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-data-structures.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4c30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-data-structures.app",
+    "appleId": "6842242549"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-data-structures.app"
+  },
+  "developer": "EqualInformation"
+}

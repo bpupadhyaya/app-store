@@ -1,0 +1,51 @@
+{
+  "slug": "neutron-transport-boltzwen",
+  "name": "Neutron Transport: Boltzwen",
+  "subtitle": "Graduate: Neutron Transport",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Boltzwen: study Neutron Transport at graduate level through tasks such as solving a one-group transport problem, or in classical syllabus order, with adaptive.",
+  "longDescription": "Boltzwen teaches Neutron Transport at graduate level. The material covers the neutron transport equation, discrete ordinates, diffusion and spherical harmonics, and criticality.\n\nClassical view walks through Neutron Transport in textbook order. Real-World view turns the same material into situations such as solving a one-group transport problem.\n\nShort adaptive quizzes check each idea, and every answer, right or wrong, is followed by a full explanation. When criticality proves tricky, more practice on it comes back until it is secure.\n\nBoltzwen is coming soon. The core will be free to use, with an optional monthly Plus subscription adding more.",
+  "tags": [
+    "neutron transport",
+    "neutron transport course",
+    "neutron transport practice",
+    "neutron transport quiz",
+    "nuclear engineering",
+    "graduate neutron transport",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "the neutron transport equation",
+    "discrete ordinates",
+    "criticality"
+  ],
+  "aliases": [
+    "Neutron Transport",
+    "Neutron Transport course",
+    "Neutron Transport graduate",
+    "graduate Neutron Transport",
+    "Neutron Transport study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nuc-grad-neutron-transport.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5bc525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nuc-grad-neutron-transport.app",
+    "appleId": "6842665115"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nuc-grad-neutron-transport.app"
+  },
+  "developer": "EqualInformation"
+}

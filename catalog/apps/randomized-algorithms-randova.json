@@ -1,0 +1,47 @@
+{
+  "slug": "randomized-algorithms-randova",
+  "name": "Randomized Algorithms: Randova",
+  "subtitle": "Randomized Algorithms study",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "From random sampling to probabilistic analysis: structured practice for graduate-level students, in a Classical syllabus view or a Real-World view.",
+  "longDescription": "Randomized Algorithms helps graduate-level students build confidence in random sampling and hashing. Topics also include probabilistic analysis, Monte Carlo methods and random sampling.\n\nA placement-style first quiz on hashing and probabilistic analysis estimates your starting point. From there the app picks questions that stretch you without overwhelming you, and explains each answer in plain steps, whether it concerns Monte Carlo methods or random sampling.\n\nThe Classical view mirrors a standard teaching sequence for random sampling. The Real-World view turns the same material into practical problems, such as applying probabilistic analysis to a realistic situation.",
+  "tags": [
+    "randomized algorithms",
+    "computer science",
+    "random sampling",
+    "hashing",
+    "probabilistic analysis",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Randomized Algorithms course",
+    "Computer Science Randomized Algorithms",
+    "Randomized Algorithms for beginners",
+    "Randomized Algorithms revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-randomized-algorithms.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8bce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-randomized-algorithms.app",
+    "appleId": "6842245256"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-randomized-algorithms.app"
+  },
+  "developer": "EqualInformation"
+}

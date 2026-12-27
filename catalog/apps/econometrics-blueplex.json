@@ -1,0 +1,46 @@
+{
+  "slug": "econometrics-blueplex",
+  "name": "Econometrics: Blueplex",
+  "subtitle": "Regression and inference",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn to use statistics to test economic ideas. Regression, inference and more.",
+  "longDescription": "Learn to use statistics to test economic ideas.\n\nEach unit starts from a concrete problem about regression, then widens to inference, model fit and time series basics.\n\nClassical view gives a structured path through econometrics. Real-World view poses realistic problems, weakest topics first, perhaps regression before inference. Quizzes and explanations adjust to what you already know about econometrics.",
+  "tags": [
+    "econometrics",
+    "regression",
+    "inference",
+    "model fit",
+    "time series basics",
+    "undergraduate course",
+    "adaptive learning",
+    "practice quizzes"
+  ],
+  "aliases": [
+    "Econometrics",
+    "Econometrics course",
+    "Econometrics study",
+    "Econometrics lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-eco-econometrics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3ad826",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-eco-econometrics.app",
+    "appleId": "6843081692"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-eco-econometrics.app"
+  },
+  "developer": "EqualInformation"
+}

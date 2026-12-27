@@ -1,0 +1,47 @@
+{
+  "slug": "embedded-systems-tickwren",
+  "name": "Embedded Systems: Tickwren",
+  "subtitle": "Embedded Systems study",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Embedded Systems: work through microcontroller programming, interfaces and timers, with every answer explained step by step.",
+  "longDescription": "What do you actually do in Embedded Systems? You work through microcontroller programming, interfaces and timers, one short quiz at a time, and see exactly how each correct answer is reached.\n\nClassical view keeps to textbook sequence, so microcontroller programming and interfaces come in their usual places. Real-World view starts from a situation, for example one that needs interrupts, and asks what you would do.\n\nQuizzes in Embedded Systems adapt: a miss on interfaces sends you to a short refresher before the next set, and later questions return to small devices so it is not forgotten.",
+  "tags": [
+    "embedded systems",
+    "computer engineering",
+    "microcontroller programming",
+    "interfaces",
+    "timers",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Embedded Systems course",
+    "Computer Engineering Embedded Systems",
+    "Embedded Systems for beginners",
+    "Embedded Systems revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-eng-embedded-systems.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce8030",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-eng-embedded-systems.app",
+    "appleId": "6842240718"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-eng-embedded-systems.app"
+  },
+  "developer": "EqualInformation"
+}

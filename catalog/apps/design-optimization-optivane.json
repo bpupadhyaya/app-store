@@ -1,0 +1,51 @@
+{
+  "slug": "design-optimization-optivane",
+  "name": "Design Optimization: Optivane",
+  "subtitle": "Graduate: Design Optimization",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn Design Optimization at graduate level with adaptive quizzes and explained answers: optimising a wing section.",
+  "longDescription": "Optivane is a study app on Design Optimization, at graduate level. Core themes: optimisation for engineering design, gradients, constraints, multidisciplinary design, and surrogates.\n\nTwo views, one subject. Classical lays Design Optimization out in conventional order; Real-World drops you into tasks such as optimising a wing section.\n\nQuestions adapt to your results, so time goes to the topics that need it, and each answer carries a worked explanation.\n\nOptivane is on its way, free at the core with an optional monthly Plus plan for extra features.",
+  "tags": [
+    "design optimization",
+    "design optimization course",
+    "design optimization practice",
+    "design optimization quiz",
+    "aerospace engineering",
+    "graduate design optimization",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "gradients",
+    "constraints",
+    "multidisciplinary design"
+  ],
+  "aliases": [
+    "Design Optimization",
+    "Design Optimization course",
+    "Design Optimization graduate",
+    "graduate Design Optimization",
+    "Design Optimization study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-aero-mdo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6ac525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-aero-mdo.app",
+    "appleId": "6842239494"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-aero-mdo.app"
+  },
+  "developer": "EqualInformation"
+}

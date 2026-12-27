@@ -1,0 +1,51 @@
+{
+  "slug": "statistical-physics-ergodane",
+  "name": "Statistical Physics: Ergodane",
+  "subtitle": "Graduate: Statistical Physics",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Ergodane: study Statistical Physics at graduate level through tasks such as computing a partition function, or in classical syllabus order, with adaptive.",
+  "longDescription": "Ergodane is a study app on Statistical Physics, at graduate level. Core themes: ensembles, partition functions, quantum statistics, fluctuations, and phase behaviour.\n\nTwo views, one subject. Classical lays Statistical Physics out in conventional order; Real-World drops you into tasks such as computing a partition function.\n\nQuestions adapt to your results, so time goes to the topics that need it, and each answer carries a worked explanation.\n\nWatch for Ergodane: free to begin, with optional monthly Plus for those who want more.",
+  "tags": [
+    "statistical physics",
+    "statistical physics course",
+    "statistical physics practice",
+    "statistical physics quiz",
+    "physics",
+    "graduate statistical physics",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "ensembles",
+    "partition functions",
+    "quantum statistics"
+  ],
+  "aliases": [
+    "Statistical Physics",
+    "Statistical Physics course",
+    "Statistical Physics graduate",
+    "graduate Statistical Physics",
+    "Statistical Physics study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-phys-grad-stat-mech.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#47c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-phys-grad-stat-mech.app",
+    "appleId": "6842254352"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-phys-grad-stat-mech.app"
+  },
+  "developer": "EqualInformation"
+}

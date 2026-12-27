@@ -1,0 +1,47 @@
+{
+  "slug": "fpga-hdl-design-lutorel",
+  "name": "FPGA HDL Design: Lutorel",
+  "subtitle": "FPGA HDL Design study",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn Verilog or VHDL alongside finite state machines; adaptive questions in FPGA HDL Design find your weak spots and revisit them.",
+  "longDescription": "Made for undergraduate-level students, this app covers Verilog or VHDL, finite state machines, simulation and building circuits on FPGAs.\n\nLessons on Verilog or VHDL and finite state machines are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on simulation turns into something you can learn from.\n\nTwo ways to study finite state machines: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to Verilog or VHDL if that is where you need it.",
+  "tags": [
+    "fpga hdl design",
+    "computer engineering",
+    "verilog or vhdl",
+    "finite state machines",
+    "simulation",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "FPGA HDL Design course",
+    "Computer Engineering FPGA HDL Design",
+    "FPGA HDL Design for beginners",
+    "FPGA HDL Design revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-eng-fpga-hdl-design.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ceaf",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-eng-fpga-hdl-design.app",
+    "appleId": "6842240774"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-eng-fpga-hdl-design.app"
+  },
+  "developer": "EqualInformation"
+}

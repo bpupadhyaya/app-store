@@ -1,0 +1,47 @@
+{
+  "slug": "vlsi-design-fanwick",
+  "name": "VLSI Design: Fanwick",
+  "subtitle": "VLSI Design · Undergraduate",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A study companion for undergraduate-level students: CMOS gates, layout, delay, and quizzes that adapt to what you know.",
+  "longDescription": "Start with CMOS gates. Move on to layout, then designing digital integrated circuits. Return to delay once the basics feel steady. That is the rhythm of VLSI Design, a practice app for undergraduate-level students.\n\nEvery quiz item on CMOS gates or layout comes with an explanation, and the app notes which ideas you handle well. If power is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving layout. Both views use the same adaptive engine, so your progress on designing digital integrated circuits counts either way.",
+  "tags": [
+    "vlsi design",
+    "computer engineering",
+    "cmos gates",
+    "layout",
+    "delay",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "VLSI Design course",
+    "Computer Engineering VLSI Design",
+    "VLSI Design for beginners",
+    "VLSI Design revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-eng-vlsi-design.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce30bf",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-eng-vlsi-design.app",
+    "appleId": "6842240675"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-eng-vlsi-design.app"
+  },
+  "developer": "EqualInformation"
+}

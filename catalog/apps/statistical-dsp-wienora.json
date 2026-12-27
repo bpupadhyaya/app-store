@@ -1,0 +1,49 @@
+{
+  "slug": "statistical-dsp-wienora",
+  "name": "Statistical DSP: Wienora",
+  "subtitle": "Estimation, detection",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate-level course on statistical signal processing: estimation, detection and adaptive filters, with adaptive quizzes.",
+  "longDescription": "This app teaches statistical signal processing at graduate-level depth. Topics in statistical signal processing include estimation, detection and adaptive filters. Derive an estimator.\n\nIn the Classical view statistical signal processing is taught in standard syllabus order; the Real-World view starts from realistic situations involving estimation and works back to the ideas. Every answer about detection in statistical signal processing opens a full explanation, and the quiz adapts so repeated mistakes on estimation get extra practice.\n\nThis statistical signal processing app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "statistical signal processing",
+    "statistical dsp",
+    "estimation",
+    "detection",
+    "adaptive filters",
+    "course",
+    "study",
+    "quiz",
+    "statistical dsp course",
+    "statistical dsp practice",
+    "learn statistical dsp",
+    "study statistical dsp"
+  ],
+  "aliases": [
+    "Statistical DSP",
+    "Statistical signal processing",
+    "adaptive filters"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ee-statistical-signal-processing.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d225b4",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ee-statistical-signal-processing.app",
+    "appleId": "6842248274"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ee-statistical-signal-processing.app"
+  },
+  "developer": "EqualInformation"
+}

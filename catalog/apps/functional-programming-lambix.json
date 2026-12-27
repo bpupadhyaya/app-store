@@ -1,0 +1,47 @@
+{
+  "slug": "functional-programming-lambix",
+  "name": "Functional Programming: Lambix",
+  "subtitle": "Functional Programming study",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Higher-order functions, immutability and more: Functional Programming adapts its questions to you and explains every answer.",
+  "longDescription": "This app gives undergraduate-level students a focused place to study higher-order functions, immutability and recursion.\n\nQuestions are matched to your level and adjusted after each answer on higher-order functions. Detailed explanations walk through the reasoning behind every result, including the trickier points on types.\n\nUse Classical when you want the syllabus in order, with higher-order functions early on. Use Real-World when you would rather meet lazy evaluation inside practical problems.",
+  "tags": [
+    "functional programming",
+    "computer science",
+    "higher-order functions",
+    "immutability",
+    "recursion",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Functional Programming course",
+    "Computer Science Functional Programming",
+    "Functional Programming for beginners",
+    "Functional Programming revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-functional-programming.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce4630",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-functional-programming.app",
+    "appleId": "6842242728"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-functional-programming.app"
+  },
+  "developer": "EqualInformation"
+}

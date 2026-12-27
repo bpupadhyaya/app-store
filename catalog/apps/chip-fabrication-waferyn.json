@@ -1,0 +1,47 @@
+{
+  "slug": "chip-fabrication-waferyn",
+  "name": "Chip Fabrication: Waferyn",
+  "subtitle": "Chip Fabrication study",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A study companion for undergraduate-level students: wafers, process steps, yield, and quizzes that adapt to what you know.",
+  "longDescription": "Start with wafers. Move on to process steps, then how integrated circuits are made. Return to yield once the basics feel steady. That is the rhythm of Chip Fabrication, a practice app for undergraduate-level students.\n\nEvery quiz item on wafers or process steps comes with an explanation, and the app notes which ideas you handle well. If packaging is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving process steps. Both views use the same adaptive engine, so your progress on how integrated circuits are made counts either way.",
+  "tags": [
+    "chip fabrication",
+    "computer engineering",
+    "wafers",
+    "process steps",
+    "yield",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Chip Fabrication course",
+    "Computer Engineering Chip Fabrication",
+    "Chip Fabrication for beginners",
+    "Chip Fabrication revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ce-semiconductor-fabrication.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#50ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ce-semiconductor-fabrication.app",
+    "appleId": "6842240912"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ce-semiconductor-fabrication.app"
+  },
+  "developer": "EqualInformation"
+}

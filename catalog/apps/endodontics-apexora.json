@@ -1,0 +1,47 @@
+{
+  "slug": "endodontics-apexora",
+  "name": "Endodontics: Apexora",
+  "subtitle": "Endodontics · Undergraduate",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn pulp diagnosis alongside access; adaptive questions in Endodontics find your weak spots and revisit them.",
+  "longDescription": "Made for undergraduate-level students, this app covers pulp diagnosis, access, instrumentation and obturation.\n\nLessons on pulp diagnosis and access are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on instrumentation turns into something you can learn from.\n\nTwo ways to study access: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to retreatment if that is where you need it.",
+  "tags": [
+    "endodontics",
+    "dentistry",
+    "pulp diagnosis",
+    "access",
+    "instrumentation",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Endodontics course",
+    "Dentistry Endodontics",
+    "Endodontics for beginners",
+    "Endodontics revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-dent-endodontics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce6530",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-dent-endodontics.app",
+    "appleId": "6843525574"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-dent-endodontics.app"
+  },
+  "developer": "EqualInformation"
+}

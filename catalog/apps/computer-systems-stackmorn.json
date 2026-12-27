@@ -1,0 +1,47 @@
+{
+  "slug": "computer-systems-stackmorn",
+  "name": "Computer Systems: Stackmorn",
+  "subtitle": "Computer Systems study",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Build skill in memory hierarchy, then machine code; short quizzes with detailed explanations steer you to what needs work.",
+  "longDescription": "Struggling with machine code? Curious about memory hierarchy? Computer Systems lets undergraduate-level students practise both, along with networks and concurrency.\n\nAdaptive quizzes pay attention to your mistakes in memory hierarchy, networks and the rest. Miss a question on how programs run and you will see an explanation, a related example and another try later on.\n\nSwitch between Classical, which follows the standard order from memory hierarchy onward, and Real-World, which sets tasks around concurrency the way they appear in daily life or work.",
+  "tags": [
+    "computer systems",
+    "computer science",
+    "memory hierarchy",
+    "machine code",
+    "networks",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Computer Systems course",
+    "Computer Science Computer Systems",
+    "Computer Systems for beginners",
+    "Computer Systems revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-computer-systems.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3049ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-computer-systems.app",
+    "appleId": "6842242732"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-computer-systems.app"
+  },
+  "developer": "EqualInformation"
+}

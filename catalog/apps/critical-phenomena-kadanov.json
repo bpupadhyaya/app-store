@@ -1,0 +1,51 @@
+{
+  "slug": "critical-phenomena-kadanov",
+  "name": "Critical Phenomena: Kadanov",
+  "subtitle": "Graduate: Critical Phenomena",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn Critical Phenomena at graduate level with adaptive quizzes and explained answers: deriving a critical exponent.",
+  "longDescription": "Kadanov is a study app on Critical Phenomena, at graduate level. Core themes: phase transitions, scaling, renormalisation group, universality, and exponents.\n\nTwo views, one subject. Classical lays Critical Phenomena out in conventional order; Real-World drops you into tasks such as deriving a critical exponent.\n\nQuestions adapt to your results, so time goes to the topics that need it, and each answer carries a worked explanation.\n\nKadanov is coming soon. The core will be free to use, with an optional monthly Plus subscription adding more.",
+  "tags": [
+    "critical phenomena",
+    "critical phenomena course",
+    "critical phenomena practice",
+    "critical phenomena quiz",
+    "physics",
+    "graduate critical phenomena",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "phase transitions",
+    "scaling",
+    "renormalisation group"
+  ],
+  "aliases": [
+    "Critical Phenomena",
+    "Critical Phenomena course",
+    "Critical Phenomena graduate",
+    "graduate Critical Phenomena",
+    "Critical Phenomena study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-phys-stat-field-theory.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25a4c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-phys-stat-field-theory.app",
+    "appleId": "6842254354"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-phys-stat-field-theory.app"
+  },
+  "developer": "EqualInformation"
+}

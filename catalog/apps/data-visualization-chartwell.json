@@ -1,0 +1,47 @@
+{
+  "slug": "data-visualization-chartwell",
+  "name": "Data Visualization: Chartwell",
+  "subtitle": "Data Visualization study",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A study companion for undergraduate-level students: visual encoding, charts, interaction, and quizzes that adapt to what you know.",
+  "longDescription": "Start with visual encoding. Move on to charts, then visual encoding. Return to interaction once the basics feel steady. That is the rhythm of Data Visualization, a practice app for undergraduate-level students.\n\nEvery quiz item on visual encoding or charts comes with an explanation, and the app notes which ideas you handle well. If communicating data clearly is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving charts. Both views use the same adaptive engine, so your progress on visual encoding counts either way.",
+  "tags": [
+    "data visualization",
+    "computer science",
+    "visual encoding",
+    "charts",
+    "interaction",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Data Visualization course",
+    "Computer Science Data Visualization",
+    "Data Visualization for beginners",
+    "Data Visualization revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-data-visualization.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30b2ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-data-visualization.app",
+    "appleId": "6842244033"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-data-visualization.app"
+  },
+  "developer": "EqualInformation"
+}

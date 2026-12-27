@@ -1,0 +1,51 @@
+{
+  "slug": "cam-and-cnc-gcodely",
+  "name": "CAM and CNC: Gcodely",
+  "subtitle": "Undergraduate: CAM and CNC",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Gcodely: study CAM and CNC at undergraduate level through tasks such as writing a milling program, or in classical syllabus order, with adaptive quizzes.",
+  "longDescription": "A typical task: writing a milling program. That is the sort of problem Gcodely builds CAM and CNC skills with, at undergraduate level.\n\nAlongside it, the Classical view gives a textbook-ordered path through CNC programming, toolpaths, G-code, cutting parameters, and fixturing.\n\nAdaptive quizzes return to fixturing and other weak spots until they are secure, and explanations after every answer show the steps.\n\nComing soon, Gcodely keeps its core free and offers Plus as an optional monthly subscription.",
+  "tags": [
+    "cam and cnc",
+    "cam and cnc course",
+    "cam and cnc practice",
+    "cam and cnc quiz",
+    "mechanical engineering",
+    "undergraduate cam and cnc",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "cnc programming",
+    "toolpaths",
+    "g-code"
+  ],
+  "aliases": [
+    "CAM and CNC",
+    "CAM and CNC course",
+    "CAM and CNC undergraduate",
+    "undergraduate CAM and CNC",
+    "CAM and CNC study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-me-cam-cnc.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c4c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-me-cam-cnc.app",
+    "appleId": "6842673805"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-me-cam-cnc.app"
+  },
+  "developer": "EqualInformation"
+}

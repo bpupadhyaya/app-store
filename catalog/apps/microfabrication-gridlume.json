@@ -1,0 +1,47 @@
+{
+  "slug": "microfabrication-gridlume",
+  "name": "Microfabrication: Gridlume",
+  "subtitle": "Microfabrication · Graduate",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Build skill in lithography, then deposition; short quizzes with detailed explanations steer you to what needs work.",
+  "longDescription": "Struggling with deposition? Curious about lithography? Microfabrication lets graduate-level students practise both, along with etching and doping.\n\nAdaptive quizzes pay attention to your mistakes in lithography, etching and the rest. Miss a question on cleanroom processing steps and you will see an explanation, a related example and another try later on.\n\nSwitch between Classical, which follows the standard order from lithography onward, and Real-World, which sets tasks around doping the way they appear in daily life or work.",
+  "tags": [
+    "microfabrication",
+    "computer engineering",
+    "lithography",
+    "deposition",
+    "etching",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Microfabrication course",
+    "Computer Engineering Microfabrication",
+    "Microfabrication for beginners",
+    "Microfabrication revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ce-advanced-microfabrication.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3077ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ce-advanced-microfabrication.app",
+    "appleId": "6842241789"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ce-advanced-microfabrication.app"
+  },
+  "developer": "EqualInformation"
+}

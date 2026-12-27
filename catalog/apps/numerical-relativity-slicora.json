@@ -1,0 +1,51 @@
+{
+  "slug": "numerical-relativity-slicora",
+  "name": "Numerical Relativity: Slicora",
+  "subtitle": "Numerical Relativity",
+  "categories": [
+    "physics",
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study how Einstein's equations are solved on a computer, including black-hole simulations and stability of solutions.",
+  "longDescription": "Study how Einstein's equations are solved on a computer, including black-hole simulations and stability of solutions. Items ask which numerical choice keeps a simulation stable.\n\nExpect lessons on Einstein field equations numerically and black-hole simulations, then stability of solutions. Two views let you take Numerical Relativity as a syllabus-style path or as problems framed the way they arise in practice.\n\nYour quiz results drive the order of Numerical Relativity material: weak spots come back sooner, strong ones are spaced out, and every answer is explained. Numerical Relativity is pitched at the graduate level.",
+  "tags": [
+    "numerical relativity",
+    "physics",
+    "graduate course",
+    "study guide",
+    "practice quiz",
+    "einstein field equations numerically",
+    "black-hole simulations",
+    "stability of solutions",
+    "numerical relativity quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Numerical Relativity",
+    "Numerical Relativity course",
+    "Numerical Relativity study app",
+    "Physics Numerical Relativity"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-phys-grad-numerical-relativity.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2c9bbe",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-phys-grad-numerical-relativity.app",
+    "appleId": "6842759033"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-phys-grad-numerical-relativity.app"
+  },
+  "developer": "EqualInformation"
+}

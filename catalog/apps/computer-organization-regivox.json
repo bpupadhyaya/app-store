@@ -1,0 +1,48 @@
+{
+  "slug": "computer-organization-regivox",
+  "name": "Computer Organization: Regivox",
+  "subtitle": "Computer Organization study",
+  "categories": [
+    "computer-science",
+    "business-management",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Build skill in number representation, then logic; short quizzes with detailed explanations steer you to what needs work.",
+  "longDescription": "Struggling with logic? Curious about number representation? Computer Organization lets undergraduate-level students practise both, along with datapaths and memory.\n\nAdaptive quizzes pay attention to your mistakes in number representation, datapaths and the rest. Miss a question on assembly language and you will see an explanation, a related example and another try later on.\n\nSwitch between Classical, which follows the standard order from number representation onward, and Real-World, which sets tasks around memory the way they appear in daily life or work.",
+  "tags": [
+    "computer organization",
+    "computer engineering",
+    "number representation",
+    "logic",
+    "datapaths",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Computer Organization course",
+    "Computer Engineering Computer Organization",
+    "Computer Organization for beginners",
+    "Computer Organization revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ce-computation-structures.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3063ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ce-computation-structures.app",
+    "appleId": "6842240668"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ce-computation-structures.app"
+  },
+  "developer": "EqualInformation"
+}

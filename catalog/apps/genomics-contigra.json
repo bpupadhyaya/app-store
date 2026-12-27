@@ -1,0 +1,50 @@
+{
+  "slug": "genomics-contigra",
+  "name": "Genomics: Contigra",
+  "subtitle": "Genomics quizzes",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study Genomics: genome structure, sequencing and comparative Genomics.",
+  "longDescription": "Study Genomics: genome structure, sequencing and comparative Genomics. You read a sequence-coverage plot.\n\nExpect lessons on genome structure and sequencing, then comparative Genomics. Two views let you take Genomics as a syllabus-style path or as problems framed the way they arise in practice.\n\nThe adaptive engine tracks which Genomics ideas are secure, repeats the shaky ones and explains each answer thoroughly. Genomics is pitched at the undergraduate level.",
+  "tags": [
+    "genomics",
+    "biology",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "genome structure",
+    "sequencing",
+    "comparative genomics",
+    "genomics quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Genomics",
+    "Genomics course",
+    "Genomics study app",
+    "Biology Genomics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bio-genomics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#be2c39",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bio-genomics.app",
+    "appleId": "6842758884"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bio-genomics.app"
+  },
+  "developer": "EqualInformation"
+}

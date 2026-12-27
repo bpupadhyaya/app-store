@@ -1,0 +1,49 @@
+{
+  "slug": "optimal-control-hamilvo",
+  "name": "Optimal Control: Hamilvo",
+  "subtitle": "Calculus of variations",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate-level course on optimal control: calculus of variations, dynamic programming and LQR, with adaptive quizzes.",
+  "longDescription": "This app teaches optimal control at graduate-level depth. Topics in optimal control include calculus of variations, dynamic programming and LQR. Solve an LQR problem.\n\nSwitch between the Classical view, which follows optimal control in its usual topic order, and the Real-World view, which poses the same ideas as practical problems. Every answer about dynamic programming in optimal control opens a full explanation, and the quiz adapts so repeated mistakes on calculus of variations get extra practice.\n\nThis optimal control app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "optimal control",
+    "calculus of variations",
+    "dynamic programming",
+    "lqr",
+    "course",
+    "study",
+    "quiz",
+    "optimal control course",
+    "optimal control practice",
+    "learn optimal control",
+    "study optimal control",
+    "optimal control quiz"
+  ],
+  "aliases": [
+    "Optimal Control",
+    "Optimal control",
+    "LQR"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ee-optimal-control.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#bd18b9",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ee-optimal-control.app",
+    "appleId": "6842247997"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ee-optimal-control.app"
+  },
+  "developer": "EqualInformation"
+}

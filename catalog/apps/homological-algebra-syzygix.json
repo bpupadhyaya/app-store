@@ -1,0 +1,50 @@
+{
+  "slug": "homological-algebra-syzygix",
+  "name": "Homological Algebra: Syzygix",
+  "subtitle": "Homological Algebra quizzes",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study homological algebra: chain complexes, derived functors, Ext and Tor.",
+  "longDescription": "Study homological algebra: chain complexes, derived functors, Ext and Tor. You compute homology of a small complex.\n\nCore themes are chain complexes, derived functors and Ext and Tor, each taught step by step in Classical form and then applied in Real-World Homological Algebra cases.\n\nThe adaptive engine tracks which homological algebra ideas are secure, repeats the shaky ones and explains each answer thoroughly. Homological Algebra is pitched at the graduate level.",
+  "tags": [
+    "homological algebra",
+    "mathematics",
+    "graduate course",
+    "study guide",
+    "practice quiz",
+    "chain complexes",
+    "derived functors",
+    "ext and tor",
+    "homological algebra quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Homological Algebra",
+    "Homological Algebra course",
+    "Homological Algebra study app",
+    "Mathematics Homological Algebra"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-math-grad-homological-algebra.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#83be2c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-math-grad-homological-algebra.app",
+    "appleId": "6842758642"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-math-grad-homological-algebra.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "health-physics-sievara",
+  "name": "Health Physics: Sievara",
+  "subtitle": "Undergraduate: Health Physics",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Sievara: study Health Physics at undergraduate level through tasks such as calculating worker dose, or in classical syllabus order, with adaptive quizzes.",
+  "longDescription": "Sievara is a study app on Health Physics, at undergraduate level. Core themes: dose, units and limits, shielding and distance, internal exposure, and monitoring.\n\nTwo views, one subject. Classical lays Health Physics out in conventional order; Real-World drops you into tasks such as calculating worker dose.\n\nQuestions adapt to your results, so time goes to the topics that need it, and each answer carries a worked explanation.\n\nNot yet released: Sievara will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "health physics",
+    "health physics course",
+    "health physics practice",
+    "health physics quiz",
+    "nuclear engineering",
+    "undergraduate health physics",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "dose",
+    "units and limits",
+    "shielding and distance"
+  ],
+  "aliases": [
+    "Health Physics",
+    "Health Physics course",
+    "Health Physics undergraduate",
+    "undergraduate Health Physics",
+    "Health Physics study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nuc-health-physics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c5bd",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nuc-health-physics.app",
+    "appleId": "6842663952"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nuc-health-physics.app"
+  },
+  "developer": "EqualInformation"
+}

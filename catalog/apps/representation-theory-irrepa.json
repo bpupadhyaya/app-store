@@ -1,0 +1,49 @@
+{
+  "slug": "representation-theory-irrepa",
+  "name": "Representation Theory: Irrepa",
+  "subtitle": "Group representations",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A undergraduate-level course on representation theory: group representations, characters and irreducibles, with adaptive quizzes.",
+  "longDescription": "This app teaches representation theory at undergraduate-level depth. Topics in representation theory include group representations, characters and irreducibles. Build a character table.\n\nIn the Classical view representation theory is taught in standard syllabus order; the Real-World view starts from realistic situations involving group representations and works back to the ideas. Every answer about characters in representation theory opens a full explanation, and the quiz adapts so repeated mistakes on group representations get extra practice.\n\nThis representation theory app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "representation theory",
+    "group representations",
+    "characters",
+    "irreducibles",
+    "course",
+    "study",
+    "quiz",
+    "representation theory course",
+    "representation theory practice",
+    "learn representation theory",
+    "study representation theory",
+    "representation theory quiz"
+  ],
+  "aliases": [
+    "Representation Theory",
+    "Representation theory",
+    "irreducibles"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-math-representation-theory.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3320b5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-math-representation-theory.app",
+    "appleId": "6842252220"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-math-representation-theory.app"
+  },
+  "developer": "EqualInformation"
+}

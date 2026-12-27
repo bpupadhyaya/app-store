@@ -1,0 +1,50 @@
+{
+  "slug": "nonparametric-stats-permutix",
+  "name": "Nonparametric Stats: Permutix",
+  "subtitle": "Nonparametric Stats study",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study Nonparametric statistics: rank tests, the bootstrap and kernel smoothing.",
+  "longDescription": "Study Nonparametric statistics: rank tests, the bootstrap and kernel smoothing. You choose a test when normality fails.\n\nTopics include rank tests, bootstrap methods and kernel smoothing. In Nonparametric Stats, the Classical view follows the usual teaching order while the Real-World view puts the same ideas into practical situations.\n\nFrequent Nonparametric Stats quizzes decide what you see next, and explanations after each item show the reasoning rather than only the answer. Nonparametric Stats is pitched at the undergraduate level.",
+  "tags": [
+    "nonparametric stats",
+    "mathematics",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "rank tests",
+    "bootstrap methods",
+    "kernel smoothing",
+    "nonparametric stats quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Nonparametric Stats",
+    "Nonparametric Stats course",
+    "Nonparametric Stats study app",
+    "Mathematics Nonparametric Stats"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-math-nonparametric-statistics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2c58be",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-math-nonparametric-statistics.app",
+    "appleId": "6842758672"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-math-nonparametric-statistics.app"
+  },
+  "developer": "EqualInformation"
+}

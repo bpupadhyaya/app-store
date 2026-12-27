@@ -1,0 +1,47 @@
+{
+  "slug": "cariology-enamidex",
+  "name": "Cariology: Enamidex",
+  "subtitle": "Cariology · Undergraduate",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A study companion for undergraduate-level students: caries process, risk assessment, remineralisation, and quizzes that adapt to what you know.",
+  "longDescription": "Start with caries process. Move on to risk assessment, then caries process. Return to remineralisation once the basics feel steady. That is the rhythm of Cariology, a practice app for undergraduate-level students.\n\nEvery quiz item on caries process or risk assessment comes with an explanation, and the app notes which ideas you handle well. If prevention is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving risk assessment. Both views use the same adaptive engine, so your progress on caries process counts either way.",
+  "tags": [
+    "cariology",
+    "dentistry",
+    "caries process",
+    "risk assessment",
+    "remineralisation",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Cariology course",
+    "Dentistry Cariology",
+    "Cariology for beginners",
+    "Cariology revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-dent-cariology.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce7e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-dent-cariology.app",
+    "appleId": "6843525046"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-dent-cariology.app"
+  },
+  "developer": "EqualInformation"
+}

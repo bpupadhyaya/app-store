@@ -1,0 +1,49 @@
+{
+  "slug": "advanced-analog-ic-sarvela",
+  "name": "Advanced Analog IC: Sarvela",
+  "subtitle": "Feedback amplifiers, noise",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate-level course on advanced analogue integrated circuits: feedback amplifiers, noise and data converters, with adaptive quizzes.",
+  "longDescription": "This app teaches advanced analogue integrated circuits at graduate-level depth. Topics in advanced analogue integrated circuits include feedback amplifiers, noise and data converters. Compensate an amplifier.\n\nTwo ways in to advanced analogue integrated circuits: a Classical view that follows the subject in its usual order, and a Real-World view built around practical problems in feedback amplifiers. Quizzes adjust to your level in advanced analogue integrated circuits, and each explanation walks through the reasoning rather than just the result.\n\nThis advanced analogue integrated circuits app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "advanced analogue integrated circuits",
+    "advanced analog ic",
+    "feedback amplifiers",
+    "noise",
+    "data converters",
+    "course",
+    "study",
+    "quiz",
+    "advanced analog ic course",
+    "advanced analog ic practice",
+    "learn advanced analog ic",
+    "study advanced analog ic"
+  ],
+  "aliases": [
+    "Advanced Analog IC",
+    "Advanced analogue integrated circuits",
+    "data converters"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ee-advanced-analog-ic.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2fa4c9",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ee-advanced-analog-ic.app",
+    "appleId": "6842249067"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ee-advanced-analog-ic.app"
+  },
+  "developer": "EqualInformation"
+}

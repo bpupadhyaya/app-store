@@ -1,0 +1,47 @@
+{
+  "slug": "oral-pathology-stomapath",
+  "name": "Oral Pathology: Stomapath",
+  "subtitle": "Oral Pathology · Undergraduate",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn oral lesions alongside cysts; adaptive questions in Oral Pathology find your weak spots and revisit them.",
+  "longDescription": "Made for undergraduate-level students, this app covers oral lesions, cysts, tumours and biopsy.\n\nLessons on oral lesions and cysts are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on tumours turns into something you can learn from.\n\nTwo ways to study cysts: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to diagnostic features if that is where you need it.",
+  "tags": [
+    "oral pathology",
+    "dentistry",
+    "oral lesions",
+    "cysts",
+    "tumours",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Oral Pathology course",
+    "Dentistry Oral Pathology",
+    "Oral Pathology for beginners",
+    "Oral Pathology revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-dent-oral-pathology.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce5e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-dent-oral-pathology.app",
+    "appleId": "6843526729"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-dent-oral-pathology.app"
+  },
+  "developer": "EqualInformation"
+}

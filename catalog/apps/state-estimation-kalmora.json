@@ -1,0 +1,51 @@
+{
+  "slug": "state-estimation-kalmora",
+  "name": "State Estimation: Kalmora",
+  "subtitle": "Graduate: State Estimation",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Kalmora: study State Estimation at graduate level through tasks such as building a simple filter, or in classical syllabus order, with adaptive quizzes.",
+  "longDescription": "Kalmora is a study app on State Estimation, at graduate level. Core themes: Kalman filtering, estimators, sensor fusion, and navigation accuracy.\n\nTwo views, one subject. Classical lays State Estimation out in conventional order; Real-World drops you into tasks such as building a simple filter.\n\nQuestions adapt to your results, so time goes to the topics that need it, and each answer carries a worked explanation.\n\nComing soon, Kalmora keeps its core free and offers Plus as an optional monthly subscription.",
+  "tags": [
+    "state estimation",
+    "state estimation course",
+    "state estimation practice",
+    "state estimation quiz",
+    "aerospace engineering",
+    "graduate state estimation",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "kalman filtering",
+    "estimators",
+    "sensor fusion"
+  ],
+  "aliases": [
+    "State Estimation",
+    "State Estimation course",
+    "State Estimation graduate",
+    "graduate State Estimation",
+    "State Estimation study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-aero-estimation.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c525ad",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-aero-estimation.app",
+    "appleId": "6842239211"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-aero-estimation.app"
+  },
+  "developer": "EqualInformation"
+}

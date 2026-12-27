@@ -1,0 +1,47 @@
+{
+  "slug": "periodontics-gingivane",
+  "name": "Periodontics: Gingivane",
+  "subtitle": "Periodontics · Undergraduate",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise gum disease and scaling with adaptive quizzes and full explanations in Periodontics.",
+  "longDescription": "Periodontics is a study app for undergraduate-level students. You practise gum disease, scaling and root planing, with questions that become harder or easier as the app learns where you are strong and where you slip.\n\nIn the Classical view the material follows a familiar syllabus order, so the syllabus order puts gum disease ahead of classification. The Real-World view instead sets problems the way they turn up outside the classroom, such as a task built around scaling.\n\nAfter each answer on gum disease or scaling, a full explanation shows why it works. Weak areas such as maintenance are brought back in later quizzes until they stick.",
+  "tags": [
+    "periodontics",
+    "dentistry",
+    "gum disease",
+    "scaling",
+    "root planing",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Periodontics course",
+    "Dentistry Periodontics",
+    "Periodontics for beginners",
+    "Periodontics revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-dent-periodontics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#305ece",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-dent-periodontics.app",
+    "appleId": "6843526955"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-dent-periodontics.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "qcd-physics-gluonex",
+  "name": "QCD Physics: Gluonex",
+  "subtitle": "Adaptive QCD Physics",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study quantum chromodynamics: quark confinement, lattice methods and the running strong coupling.",
+  "longDescription": "Study quantum chromodynamics: quark confinement, lattice methods and the running strong coupling. You explain what the lattice spacing and volume change in a calculation.\n\nCoverage runs from quark confinement through lattice methods to the strong coupling, in a Classical syllabus view of QCD Physics and a Real-World problem view.\n\nQCD Physics tests adapt as you go and send you back to the specific idea you missed, with worked explanations after every question. QCD Physics is pitched at the graduate level.",
+  "tags": [
+    "qcd physics",
+    "physics",
+    "graduate course",
+    "study guide",
+    "practice quiz",
+    "quark confinement",
+    "lattice methods",
+    "the strong coupling",
+    "qcd physics quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "QCD Physics",
+    "QCD Physics course",
+    "QCD Physics study app",
+    "QCD Physics review"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-phys-grad-qcd.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3c2cbe",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-phys-grad-qcd.app",
+    "appleId": "6842758942"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-phys-grad-qcd.app"
+  },
+  "developer": "EqualInformation"
+}

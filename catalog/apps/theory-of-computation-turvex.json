@@ -1,0 +1,47 @@
+{
+  "slug": "theory-of-computation-turvex",
+  "name": "Theory of Computation: Turvex",
+  "subtitle": "Theory of Computation study",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn automata alongside regular languages; adaptive questions in Theory of Computation find your weak spots and revisit them.",
+  "longDescription": "Made for undergraduate-level students, this app covers automata, regular languages, Turing machines and decidability.\n\nLessons on automata and regular languages are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on Turing machines turns into something you can learn from.\n\nTwo ways to study regular languages: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to automata if that is where you need it.",
+  "tags": [
+    "theory of computation",
+    "computer science",
+    "automata",
+    "regular languages",
+    "turing machines",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Theory of Computation course",
+    "Computer Science Theory of Computation",
+    "Theory of Computation for beginners",
+    "Theory of Computation revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-theory-of-computation.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30cec9",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-theory-of-computation.app",
+    "appleId": "6842242862"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-theory-of-computation.app"
+  },
+  "developer": "EqualInformation"
+}

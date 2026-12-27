@@ -1,0 +1,49 @@
+{
+  "slug": "hydrologic-modeling-catchmo",
+  "name": "Hydrologic Modeling: Catchmo",
+  "subtitle": "Rainfall-runoff, routing",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Hydrologic modelling (graduate-level): practise rainfall-runoff, routing and calibration with explained answers.",
+  "longDescription": "Work through hydrologic modelling, from rainfall-runoff to calibration. Along the way: rainfall-runoff, routing and calibration. Simulate a hydrograph from rainfall.\n\nSwitch between the Classical view, which follows hydrologic modelling in its usual topic order, and the Real-World view, which poses the same ideas as practical problems. Adaptive quizzes track what you have mastered in hydrologic modelling, then steer the next questions towards your weakest area, such as routing.\n\nThis hydrologic modelling app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "hydrologic modelling",
+    "hydrologic modeling",
+    "rainfall-runoff",
+    "routing",
+    "calibration",
+    "course",
+    "study",
+    "quiz",
+    "hydrologic modeling course",
+    "hydrologic modeling practice",
+    "learn hydrologic modeling",
+    "study hydrologic modeling"
+  ],
+  "aliases": [
+    "Hydrologic Modeling",
+    "Hydrologic modelling",
+    "calibration"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ear-grad-hydrologic-modeling.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#38d08f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ear-grad-hydrologic-modeling.app",
+    "appleId": "6842828536"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ear-grad-hydrologic-modeling.app"
+  },
+  "developer": "EqualInformation"
+}

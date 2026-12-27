@@ -1,0 +1,47 @@
+{
+  "slug": "chip-design-eda-placerix",
+  "name": "Chip Design EDA: Placerix",
+  "subtitle": "Chip Design EDA · Graduate",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Logic synthesis, placement and more: Chip Design EDA adapts its questions to you and explains every answer.",
+  "longDescription": "This app gives graduate-level students a focused place to study logic synthesis, placement and routing.\n\nQuestions are matched to your level and adjusted after each answer on logic synthesis. Detailed explanations walk through the reasoning behind every result, including the trickier points on timing closure.\n\nUse Classical when you want the syllabus in order, with logic synthesis early on. Use Real-World when you would rather meet electronic design automation inside practical problems.",
+  "tags": [
+    "chip design eda",
+    "computer engineering",
+    "logic synthesis",
+    "placement",
+    "routing",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Chip Design EDA course",
+    "Computer Engineering Chip Design EDA",
+    "Chip Design EDA for beginners",
+    "Chip Design EDA revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ce-eda-vlsi-cad.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3049",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ce-eda-vlsi-cad.app",
+    "appleId": "6842242213"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ce-eda-vlsi-cad.app"
+  },
+  "developer": "EqualInformation"
+}

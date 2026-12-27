@@ -1,0 +1,49 @@
+{
+  "slug": "oceanography-brinemar",
+  "name": "Oceanography: Brinemar",
+  "subtitle": "Ocean basins, marine life",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A undergraduate-level course on oceanography: ocean basins, marine life and circulation, with adaptive quizzes.",
+  "longDescription": "This app teaches oceanography at undergraduate-level depth. Topics in oceanography include ocean basins, marine life and circulation. Link currents to climate.\n\nTwo ways in to oceanography: a Classical view that follows the subject in its usual order, and a Real-World view built around practical problems in ocean basins. Adaptive quizzes track what you have mastered in oceanography, then steer the next questions towards your weakest area, such as marine life.\n\nThis oceanography app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "oceanography",
+    "ocean basins",
+    "marine life",
+    "circulation",
+    "course",
+    "study",
+    "quiz",
+    "oceanography course",
+    "oceanography practice",
+    "learn oceanography",
+    "study oceanography",
+    "oceanography quiz"
+  ],
+  "aliases": [
+    "Oceanography",
+    "marine life",
+    "circulation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ear-oceanography.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#262ae2",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ear-oceanography.app",
+    "appleId": "6842781916"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ear-oceanography.app"
+  },
+  "developer": "EqualInformation"
+}

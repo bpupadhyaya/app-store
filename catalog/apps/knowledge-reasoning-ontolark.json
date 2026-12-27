@@ -1,0 +1,47 @@
+{
+  "slug": "knowledge-reasoning-ontolark",
+  "name": "Knowledge Reasoning: Ontolark",
+  "subtitle": "Knowledge Reasoning study",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Practise logic-based agents and ontologies with adaptive quizzes and full explanations in Knowledge Reasoning.",
+  "longDescription": "Knowledge Reasoning is a study app for undergraduate-level students. You practise logic-based agents, ontologies and planning, with questions that become harder or easier as the app learns where you are strong and where you slip.\n\nIn the Classical view the material follows a familiar syllabus order, so the syllabus order puts logic-based agents ahead of reasoning under uncertainty. The Real-World view instead sets problems the way they turn up outside the classroom, such as a task built around ontologies.\n\nAfter each answer on logic-based agents or ontologies, a full explanation shows why it works. Weak areas such as logic-based agents are brought back in later quizzes until they stick.",
+  "tags": [
+    "knowledge reasoning",
+    "computer science",
+    "logic-based agents",
+    "ontologies",
+    "planning",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Knowledge Reasoning course",
+    "Computer Science Knowledge Reasoning",
+    "Knowledge Reasoning for beginners",
+    "Knowledge Reasoning revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-knowledge-representation.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce5f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-knowledge-representation.app",
+    "appleId": "6842245075"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-knowledge-representation.app"
+  },
+  "developer": "EqualInformation"
+}

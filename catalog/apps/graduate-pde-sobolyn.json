@@ -1,0 +1,49 @@
+{
+  "slug": "graduate-pde-sobolyn",
+  "name": "Graduate PDE: Sobolyn",
+  "subtitle": "Sobolev spaces, weak solutions",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn graduate partial differential equations at graduate-level depth: Sobolev spaces, weak solutions and elliptic regularity.",
+  "longDescription": "Graduate partial differential equations is explored here through Sobolev spaces, weak solutions and elliptic regularity. Find a weak solution.\n\nTwo ways in to graduate partial differential equations: a Classical view that follows the subject in its usual order, and a Real-World view built around practical problems in Sobolev spaces. Every answer about weak solutions in graduate partial differential equations opens a full explanation, and the quiz adapts so repeated mistakes on Sobolev spaces get extra practice.\n\nThis graduate partial differential equations app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "graduate partial differential equations",
+    "graduate pde",
+    "sobolev spaces",
+    "weak solutions",
+    "elliptic regularity",
+    "course",
+    "study",
+    "quiz",
+    "graduate pde course",
+    "graduate pde practice",
+    "learn graduate pde",
+    "study graduate pde"
+  ],
+  "aliases": [
+    "Graduate PDE",
+    "Graduate partial differential equations",
+    "elliptic regularity"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-math-pde-graduate.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#591acc",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-math-pde-graduate.app",
+    "appleId": "6842253237"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-math-pde-graduate.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "learning-theory-vapnora",
+  "name": "Learning Theory: Vapnora",
+  "subtitle": "Learning Theory · Graduate",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A study companion for graduate-level students: PAC learning, VC dimension, generalisation bounds, and quizzes that adapt to what you know.",
+  "longDescription": "Start with PAC learning. Move on to VC dimension, then PAC learning. Return to generalisation bounds once the basics feel steady. That is the rhythm of Learning Theory, a practice app for graduate-level students.\n\nEvery quiz item on PAC learning or VC dimension comes with an explanation, and the app notes which ideas you handle well. If online learning is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving VC dimension. Both views use the same adaptive engine, so your progress on PAC learning counts either way.",
+  "tags": [
+    "learning theory",
+    "computer science",
+    "pac learning",
+    "vc dimension",
+    "generalisation bounds",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Learning Theory course",
+    "Computer Science Learning Theory",
+    "Learning Theory for beginners",
+    "Learning Theory revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-learning-theory.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30c6ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-learning-theory.app",
+    "appleId": "6842246008"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-learning-theory.app"
+  },
+  "developer": "EqualInformation"
+}

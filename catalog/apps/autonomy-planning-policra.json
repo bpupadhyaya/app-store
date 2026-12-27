@@ -1,0 +1,51 @@
+{
+  "slug": "autonomy-planning-policra",
+  "name": "Autonomy Planning: Policra",
+  "subtitle": "Graduate: Autonomy Planning",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Practise Autonomy Planning at graduate level: autonomous Planning, decision under uncertainty and more, with Classical and Real-World views.",
+  "longDescription": "Autonomy Planning is the focus of Policra, written at graduate level. Expect practice on autonomous Planning, search, motion Planning, scheduling, and decision under uncertainty.\n\nThe Real-World view frames the work around tasks such as Planning a vehicle path. The Classical view keeps to the familiar order of a syllabus.\n\nQuizzes adapt as you go, spending time where you are weakest, and each one ends with explanations that show how an answer is reached.\n\nNot yet released: Policra will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "autonomy planning",
+    "autonomy planning course",
+    "autonomy planning practice",
+    "autonomy planning quiz",
+    "aerospace engineering",
+    "graduate autonomy planning",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "autonomous planning",
+    "search",
+    "motion planning"
+  ],
+  "aliases": [
+    "Autonomy Planning",
+    "Autonomy Planning course",
+    "Autonomy Planning graduate",
+    "graduate Autonomy Planning",
+    "Autonomy Planning study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-aero-autonomous-decision.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c52925",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-aero-autonomous-decision.app",
+    "appleId": "6842239526"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-aero-autonomous-decision.app"
+  },
+  "developer": "EqualInformation"
+}

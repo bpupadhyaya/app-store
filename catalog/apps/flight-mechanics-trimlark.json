@@ -1,0 +1,51 @@
+{
+  "slug": "flight-mechanics-trimlark",
+  "name": "Flight Mechanics: Trimlark",
+  "subtitle": "Flight Mechanics",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Flight Mechanics at undergraduate level: aircraft performance, climb and range, stability, and equations of motion. Adaptive quizzes with full explanations.",
+  "longDescription": "Trimlark is a study app on Flight Mechanics, at undergraduate level. Core themes: aircraft performance, climb and range, stability, and equations of motion.\n\nTwo views, one subject. Classical lays Flight Mechanics out in conventional order; Real-World drops you into tasks such as computing range.\n\nQuestions adapt to your results, so time goes to the topics that need it, and each answer carries a worked explanation.\n\nNot yet released: Trimlark will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "flight mechanics",
+    "flight mechanics course",
+    "flight mechanics practice",
+    "flight mechanics quiz",
+    "aerospace engineering",
+    "undergraduate flight mechanics",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "aircraft performance",
+    "climb and range",
+    "stability"
+  ],
+  "aliases": [
+    "Flight Mechanics",
+    "Flight Mechanics course",
+    "Flight Mechanics undergraduate",
+    "undergraduate Flight Mechanics",
+    "Flight Mechanics study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-eng-flight-mechanics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3c25c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-eng-flight-mechanics.app",
+    "appleId": "6842237156"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-eng-flight-mechanics.app"
+  },
+  "developer": "EqualInformation"
+}

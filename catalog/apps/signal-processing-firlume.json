@@ -1,0 +1,49 @@
+{
+  "slug": "signal-processing-firlume",
+  "name": "Signal Processing: Firlume",
+  "subtitle": "Fourier analysis, filters",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn signal Processing at undergraduate-level depth: Fourier analysis, filters and the z-transform.",
+  "longDescription": "Signal Processing is explored here through Fourier analysis, filters and the z-transform. Design a filter with the z-transform in mind.\n\nStudy signal Processing in its conventional order in the Classical view, or take on realistic tasks around filters in the Real-World view. Adaptive quizzes track what you have mastered in signal Processing, then steer the next questions towards your weakest area, such as filters.\n\nThis signal Processing app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "signal processing",
+    "fourier analysis",
+    "filters",
+    "the z-transform",
+    "course",
+    "study",
+    "quiz",
+    "signal processing course",
+    "signal processing practice",
+    "learn signal processing",
+    "study signal processing",
+    "signal processing quiz"
+  ],
+  "aliases": [
+    "Signal Processing",
+    "Signal processing",
+    "the z-transform"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-eng-digital-signal-processing.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25d285",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-eng-digital-signal-processing.app",
+    "appleId": "6842247168"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-eng-digital-signal-processing.app"
+  },
+  "developer": "EqualInformation"
+}

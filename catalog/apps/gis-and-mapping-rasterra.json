@@ -1,0 +1,49 @@
+{
+  "slug": "gis-and-mapping-rasterra",
+  "name": "GIS and Mapping: Rasterra",
+  "subtitle": "Coordinate systems, map design",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A undergraduate-level course on GIS and Mapping: coordinate systems, map design and spatial queries, with adaptive quizzes.",
+  "longDescription": "This app teaches GIS and Mapping at undergraduate-level depth. Topics in GIS and Mapping include coordinate systems, map design and spatial queries. Choose a projection and query layers.\n\nIn the Classical view GIS and Mapping is taught in standard syllabus order; the Real-World view starts from realistic situations involving coordinate systems and works back to the ideas. Short adaptive quizzes notice where you slip on coordinate systems in GIS and Mapping and send you to the matching lesson before moving on.\n\nThis GIS and Mapping app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "gis and mapping",
+    "coordinate systems",
+    "map design",
+    "spatial queries",
+    "course",
+    "study",
+    "quiz",
+    "gis and mapping course",
+    "gis and mapping practice",
+    "learn gis and mapping",
+    "study gis and mapping",
+    "gis and mapping quiz"
+  ],
+  "aliases": [
+    "GIS and Mapping",
+    "GIS and mapping",
+    "spatial queries"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ear-gis-mapping.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#9926e2",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ear-gis-mapping.app",
+    "appleId": "6842829288"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ear-gis-mapping.app"
+  },
+  "developer": "EqualInformation"
+}

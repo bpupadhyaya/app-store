@@ -1,0 +1,47 @@
+{
+  "slug": "rendering-animation-photonyx",
+  "name": "Rendering Animation: Photonyx",
+  "subtitle": "Rendering Animation · Graduate",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Simulation of motion, character animation and more: Rendering Animation adapts its questions to you and explains every answer.",
+  "longDescription": "This app gives graduate-level students a focused place to study simulation of motion, character animation and physically based rendering.\n\nQuestions are matched to your level and adjusted after each answer on simulation of motion. Detailed explanations walk through the reasoning behind every result, including the trickier points on simulation of motion.\n\nUse Classical when you want the syllabus in order, with simulation of motion early on. Use Real-World when you would rather meet character animation inside practical problems.",
+  "tags": [
+    "rendering animation",
+    "computer science",
+    "simulation of motion",
+    "character animation",
+    "physically based rendering",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Rendering Animation course",
+    "Computer Science Rendering Animation",
+    "Rendering Animation for beginners",
+    "Rendering Animation revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-advanced-graphics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3043",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-advanced-graphics.app",
+    "appleId": "6842246216"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-advanced-graphics.app"
+  },
+  "developer": "EqualInformation"
+}

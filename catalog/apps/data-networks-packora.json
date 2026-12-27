@@ -1,0 +1,49 @@
+{
+  "slug": "data-networks-packora",
+  "name": "Data Networks: Packora",
+  "subtitle": "Protocols, routing",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Data Networks (undergraduate-level): practise protocols, routing and congestion control with explained answers.",
+  "longDescription": "Work through data Networks, from protocols to congestion control. Along the way: protocols, routing and congestion control. Trace a route.\n\nTwo ways in to data Networks: a Classical view that follows the subject in its usual order, and a Real-World view built around practical problems in protocols. Adaptive quizzes track what you have mastered in data Networks, then steer the next questions towards your weakest area, such as routing.\n\nThis data Networks app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "data networks",
+    "protocols",
+    "routing",
+    "congestion control",
+    "course",
+    "study",
+    "quiz",
+    "data networks course",
+    "data networks practice",
+    "learn data networks",
+    "study data networks",
+    "data networks quiz"
+  ],
+  "aliases": [
+    "Data Networks",
+    "Data networks",
+    "congestion control"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ee-communication-networks.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ad2868",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ee-communication-networks.app",
+    "appleId": "6842247304"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ee-communication-networks.app"
+  },
+  "developer": "EqualInformation"
+}

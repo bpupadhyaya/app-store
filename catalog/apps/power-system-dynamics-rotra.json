@@ -1,0 +1,50 @@
+{
+  "slug": "power-system-dynamics-rotra",
+  "name": "Power System Dynamics: Rotra",
+  "subtitle": "Swing equation, stability",
+  "categories": [
+    "electrical-engineering",
+    "engineering-practice",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Power system dynamics (graduate-level): practise swing equation, stability and generator control with explained answers.",
+  "longDescription": "Work through power system dynamics, from swing equation to generator control. Along the way: swing equation, stability and generator control. Test a stability margin.\n\nStudy power system dynamics in its conventional order in the Classical view, or take on realistic tasks around stability in the Real-World view. Short adaptive quizzes notice where you slip on swing equation in power system dynamics and send you to the matching lesson before moving on.\n\nThis power system dynamics app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "power system dynamics",
+    "swing equation",
+    "stability",
+    "generator control",
+    "course",
+    "study",
+    "quiz",
+    "power system dynamics course",
+    "power system dynamics practice",
+    "learn power system dynamics",
+    "study power system dynamics",
+    "power system dynamics quiz"
+  ],
+  "aliases": [
+    "Power System Dynamics",
+    "Power system dynamics",
+    "generator control"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ee-power-system-dynamics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#bb2b49",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ee-power-system-dynamics.app",
+    "appleId": "6842249670"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ee-power-system-dynamics.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "orthodontics-orthovector",
+  "name": "Orthodontics: Orthovector",
+  "subtitle": "Orthodontics · Undergraduate",
+  "categories": [
+    "health-medicine",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A study companion for undergraduate-level students: growth, malocclusion, cephalometrics, and quizzes that adapt to what you know.",
+  "longDescription": "Start with growth. Move on to malocclusion, then growth. Return to cephalometrics once the basics feel steady. That is the rhythm of Orthodontics, a practice app for undergraduate-level students.\n\nEvery quiz item on growth or malocclusion comes with an explanation, and the app notes which ideas you handle well. If appliances and tooth movement is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving malocclusion. Both views use the same adaptive engine, so your progress on growth counts either way.",
+  "tags": [
+    "orthodontics",
+    "dentistry",
+    "growth",
+    "malocclusion",
+    "cephalometrics",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Orthodontics course",
+    "Dentistry Orthodontics",
+    "Orthodontics for beginners",
+    "Orthodontics revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-dent-orthodontics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce8530",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-dent-orthodontics.app",
+    "appleId": "6843526946"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-dent-orthodontics.app"
+  },
+  "developer": "EqualInformation"
+}

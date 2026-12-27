@@ -1,0 +1,48 @@
+{
+  "slug": "reinforcement-learning-rewlux",
+  "name": "Reinforcement Learning: Rewlux",
+  "subtitle": "Reinforcement Learning study",
+  "categories": [
+    "artificial-intelligence",
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn Markov decision processes alongside value learning; adaptive questions in Reinforcement Learning find your weak spots and revisit them.",
+  "longDescription": "Made for graduate-level students, this app covers Markov decision processes, value learning, policy gradients and exploration.\n\nLessons on Markov decision processes and value learning are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on policy gradients turns into something you can learn from.\n\nTwo ways to study value learning: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to Markov decision processes if that is where you need it.",
+  "tags": [
+    "reinforcement learning",
+    "computer science",
+    "markov decision processes",
+    "value learning",
+    "policy gradients",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Reinforcement Learning course",
+    "Computer Science Reinforcement Learning",
+    "Reinforcement Learning for beginners",
+    "Reinforcement Learning revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-reinforcement-learning.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7ece30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-reinforcement-learning.app",
+    "appleId": "6842245988"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-reinforcement-learning.app"
+  },
+  "developer": "EqualInformation"
+}

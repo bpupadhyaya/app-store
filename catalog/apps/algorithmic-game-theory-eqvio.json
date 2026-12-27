@@ -1,0 +1,48 @@
+{
+  "slug": "algorithmic-game-theory-eqvio",
+  "name": "Algorithmic Game Theory: Eqvio",
+  "subtitle": "Algorithmic Game Theory study",
+  "categories": [
+    "computer-science",
+    "economics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Algorithmic Game Theory: work through equilibria, mechanism design and auctions, with every answer explained step by step.",
+  "longDescription": "What do you actually do in Algorithmic Game Theory? You work through equilibria, mechanism design and auctions, one short quiz at a time, and see exactly how each correct answer is reached.\n\nClassical view keeps to textbook sequence, so equilibria and mechanism design come in their usual places. Real-World view starts from a situation, for example one that needs price of anarchy, and asks what you would do.\n\nQuizzes in Algorithmic Game Theory adapt: a miss on mechanism design sends you to a short refresher before the next set, and later questions return to equilibria so it is not forgotten.",
+  "tags": [
+    "algorithmic game theory",
+    "computer science",
+    "equilibria",
+    "mechanism design",
+    "auctions",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Algorithmic Game Theory course",
+    "Computer Science Algorithmic Game Theory",
+    "Algorithmic Game Theory for beginners",
+    "Algorithmic Game Theory revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-algorithmic-game-theory.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce8730",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-algorithmic-game-theory.app",
+    "appleId": "6842245352"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-algorithmic-game-theory.app"
+  },
+  "developer": "EqualInformation"
+}

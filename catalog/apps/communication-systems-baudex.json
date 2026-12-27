@@ -1,0 +1,50 @@
+{
+  "slug": "communication-systems-baudex",
+  "name": "Communication Systems: Baudex",
+  "subtitle": "Analogue modulation, sampling",
+  "categories": [
+    "electrical-engineering",
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A undergraduate-level course on communication Systems: analogue modulation, sampling and noise, with adaptive quizzes.",
+  "longDescription": "This app teaches communication Systems at undergraduate-level depth. Topics in communication Systems include analogue modulation, sampling and noise. Compute bandwidth.\n\nTwo ways in to communication Systems: a Classical view that follows the subject in its usual order, and a Real-World view built around practical problems in analogue modulation. Adaptive quizzes track what you have mastered in communication Systems, then steer the next questions towards your weakest area, such as sampling.\n\nThis communication Systems app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "communication systems",
+    "analogue modulation",
+    "sampling",
+    "noise",
+    "course",
+    "study",
+    "quiz",
+    "communication systems course",
+    "communication systems practice",
+    "learn communication systems",
+    "study communication systems",
+    "communication systems quiz"
+  ],
+  "aliases": [
+    "Communication Systems",
+    "Communication systems",
+    "noise"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-eng-communication-systems.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#e26126",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-eng-communication-systems.app",
+    "appleId": "6842247394"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-eng-communication-systems.app"
+  },
+  "developer": "EqualInformation"
+}

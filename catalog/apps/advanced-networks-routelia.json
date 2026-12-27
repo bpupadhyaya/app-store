@@ -1,0 +1,47 @@
+{
+  "slug": "advanced-networks-routelia",
+  "name": "Advanced Networks: Routelia",
+  "subtitle": "Advanced Networks · Graduate",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn routing alongside congestion control; adaptive questions in Advanced Networks find your weak spots and revisit them.",
+  "longDescription": "Made for graduate-level students, this app covers routing, congestion control, data centres and wireless and network design.\n\nLessons on routing and congestion control are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on data centres turns into something you can learn from.\n\nTwo ways to study congestion control: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to routing if that is where you need it.",
+  "tags": [
+    "advanced networks",
+    "computer science",
+    "routing",
+    "congestion control",
+    "data centres",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Advanced Networks course",
+    "Computer Science Advanced Networks",
+    "Advanced Networks for beginners",
+    "Advanced Networks revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-advanced-networks.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ae30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-advanced-networks.app",
+    "appleId": "6842245658"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-advanced-networks.app"
+  },
+  "developer": "EqualInformation"
+}

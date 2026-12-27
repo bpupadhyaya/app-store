@@ -1,0 +1,50 @@
+{
+  "slug": "variational-calc-extremora",
+  "name": "Variational Calc: Extremora",
+  "subtitle": "Variational Calc study",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study the calculus of variations: the Euler-Lagrange equation, constraints and direct methods.",
+  "longDescription": "Study the calculus of variations: the Euler-Lagrange equation, constraints and direct methods. You find the curve that minimizes a functional.\n\nCoverage runs from Euler-Lagrange equation through constrained problems to direct methods, in a Classical syllabus view of Variational Calc and a Real-World problem view.\n\nFrequent Variational Calc quizzes decide what you see next, and explanations after each item show the reasoning rather than only the answer. Variational Calc is pitched at the undergraduate level.",
+  "tags": [
+    "variational calc",
+    "mathematics",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "euler-lagrange equation",
+    "constrained problems",
+    "direct methods",
+    "variational calc quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Variational Calc",
+    "Variational Calc course",
+    "Variational Calc study app",
+    "Mathematics Variational Calc"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-math-calculus-of-variations.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#be2c7c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-math-calculus-of-variations.app",
+    "appleId": "6842761169"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-math-calculus-of-variations.app"
+  },
+  "developer": "EqualInformation"
+}

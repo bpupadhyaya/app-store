@@ -1,0 +1,49 @@
+{
+  "slug": "lie-groups-weylix",
+  "name": "Lie Groups: Weylix",
+  "subtitle": "Lie algebras, matrix groups",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Adaptive graduate-level study of lie Groups, covering Lie algebras, matrix Groups and exponential map.",
+  "longDescription": "A focused graduate-level study of lie Groups: Lie algebras, matrix Groups and exponential map. Compute an exponential.\n\nSwitch between the Classical view, which follows lie Groups in its usual topic order, and the Real-World view, which poses the same ideas as practical problems. Every answer about matrix Groups in lie Groups opens a full explanation, and the quiz adapts so repeated mistakes on Lie algebras get extra practice.\n\nThis lie Groups app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "lie groups",
+    "lie algebras",
+    "matrix groups",
+    "exponential map",
+    "course",
+    "study",
+    "quiz",
+    "lie groups course",
+    "lie groups practice",
+    "learn lie groups",
+    "study lie groups",
+    "lie groups quiz"
+  ],
+  "aliases": [
+    "Lie Groups",
+    "Lie groups",
+    "exponential map"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-math-lie-groups.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d24d25",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-math-lie-groups.app",
+    "appleId": "6842252750"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-math-lie-groups.app"
+  },
+  "developer": "EqualInformation"
+}

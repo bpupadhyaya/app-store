@@ -1,0 +1,49 @@
+{
+  "slug": "geodynamics-rheomant",
+  "name": "Geodynamics: Rheomant",
+  "subtitle": "Mantle convection",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate-level course on geodynamics: mantle convection, lithospheric flexure and heat flow, with adaptive quizzes.",
+  "longDescription": "This app teaches geodynamics at graduate-level depth. Topics in geodynamics include mantle convection, lithospheric flexure and heat flow. Estimate plate cooling with a simple model.\n\nIn the Classical view geodynamics is taught in standard syllabus order; the Real-World view starts from realistic situations involving mantle convection and works back to the ideas. Every answer about lithospheric flexure in geodynamics opens a full explanation, and the quiz adapts so repeated mistakes on mantle convection get extra practice.\n\nThis geodynamics app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "geodynamics",
+    "mantle convection",
+    "lithospheric flexure",
+    "heat flow",
+    "course",
+    "study",
+    "quiz",
+    "geodynamics course",
+    "geodynamics practice",
+    "learn geodynamics",
+    "study geodynamics",
+    "geodynamics quiz"
+  ],
+  "aliases": [
+    "Geodynamics",
+    "lithospheric flexure",
+    "heat flow"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ear-grad-tectonophysics-geodynamics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ad3728",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ear-grad-tectonophysics-geodynamics.app",
+    "appleId": "6842830380"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ear-grad-tectonophysics-geodynamics.app"
+  },
+  "developer": "EqualInformation"
+}

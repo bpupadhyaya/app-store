@@ -1,0 +1,51 @@
+{
+  "slug": "general-relativity-geodara",
+  "name": "General Relativity: Geodara",
+  "subtitle": "General Relativity",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Geodara: study General Relativity at undergraduate level through tasks such as computing time dilation, or in classical syllabus order, with adaptive quizzes.",
+  "longDescription": "Geodara teaches General Relativity at undergraduate level. The material covers spacetime and gravity: tensors, the equivalence principle, Schwarzschild solution, and cosmology basics.\n\nClassical view walks through General Relativity in textbook order. Real-World view turns the same material into situations such as computing time dilation.\n\nShort adaptive quizzes check each idea, and every answer, right or wrong, is followed by a full explanation. When cosmology basics proves tricky, more practice on it comes back until it is secure.\n\nComing soon, Geodara keeps its core free and offers Plus as an optional monthly subscription.",
+  "tags": [
+    "general relativity",
+    "general relativity course",
+    "general relativity practice",
+    "general relativity quiz",
+    "physics",
+    "undergraduate general relativity",
+    "undergraduate course",
+    "adaptive learning",
+    "study app",
+    "tensors",
+    "the equivalence principle",
+    "schwarzschild solution"
+  ],
+  "aliases": [
+    "General Relativity",
+    "General Relativity course",
+    "General Relativity undergraduate",
+    "undergraduate General Relativity",
+    "General Relativity study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-phys-general-relativity.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#254ec5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-phys-general-relativity.app",
+    "appleId": "6842253874"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-phys-general-relativity.app"
+  },
+  "developer": "EqualInformation"
+}

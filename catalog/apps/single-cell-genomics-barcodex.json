@@ -1,0 +1,50 @@
+{
+  "slug": "single-cell-genomics-barcodex",
+  "name": "Single-Cell Genomics: Barcodex",
+  "subtitle": "Learn Single-Cell Genomics",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study single-cell Genomics: sequencing protocols, clustering cells and trajectory inference.",
+  "longDescription": "Study single-cell Genomics: sequencing protocols, clustering cells and trajectory inference. You decide how to normalize and cluster a dataset.\n\nStart with sequencing protocols, move through clustering cells, and finish with trajectory inference. Study Single-Cell Genomics in the Classical order or switch to Real-World problems at any point.\n\nQuizzes adjust to your answers, so time goes to the gaps in single-cell Genomics rather than what you already know; each result is explained in detail. Single-Cell Genomics is pitched at the graduate level.",
+  "tags": [
+    "single-cell genomics",
+    "biology",
+    "graduate course",
+    "study guide",
+    "practice quiz",
+    "sequencing protocols",
+    "clustering cells",
+    "trajectory inference",
+    "single-cell genomics quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Single-Cell Genomics",
+    "Single-Cell Genomics course",
+    "Single-Cell Genomics study app",
+    "Biology Single-Cell Genomics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bio-grad-single-cell-genomics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#be5b2c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bio-grad-single-cell-genomics.app",
+    "appleId": "6842760057"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bio-grad-single-cell-genomics.app"
+  },
+  "developer": "EqualInformation"
+}

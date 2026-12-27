@@ -1,0 +1,49 @@
+{
+  "slug": "advanced-nlp-tokenvale",
+  "name": "Advanced NLP: Tokenvale",
+  "subtitle": "Advanced NLP · Graduate",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Advanced NLP: work through transformers, parsing and semantics, with every answer explained step by step.",
+  "longDescription": "What do you actually do in Advanced NLP? You work through transformers, parsing and semantics, one short quiz at a time, and see exactly how each correct answer is reached.\n\nClassical view keeps to textbook sequence, so transformers and parsing come in their usual places. Real-World view starts from a situation, for example one that needs large language model methods, and asks what you would do.\n\nQuizzes in Advanced NLP adapt: a miss on parsing sends you to a short refresher before the next set, and later questions return to transformers so it is not forgotten.",
+  "tags": [
+    "advanced nlp",
+    "computer science",
+    "advanced natural language processing",
+    "transformers",
+    "parsing",
+    "semantics",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Advanced Natural Language Processing",
+    "Advanced natural language processing course",
+    "Computer Science Advanced NLP",
+    "Advanced natural language processing for beginners",
+    "Advanced natural language processing revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-advanced-nlp.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#7930ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-advanced-nlp.app",
+    "appleId": "6842245999"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-advanced-nlp.app"
+  },
+  "developer": "EqualInformation"
+}

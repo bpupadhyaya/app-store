@@ -1,0 +1,47 @@
+{
+  "slug": "operating-systems-kernelyn",
+  "name": "Operating Systems: Kernelyn",
+  "subtitle": "Operating Systems study",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A study companion for undergraduate-level students: processes, scheduling, memory management, and quizzes that adapt to what you know.",
+  "longDescription": "Start with processes. Move on to scheduling, then synchronisation. Return to memory management once the basics feel steady. That is the rhythm of Operating Systems, a practice app for undergraduate-level students.\n\nEvery quiz item on processes or scheduling comes with an explanation, and the app notes which ideas you handle well. If file Systems is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving scheduling. Both views use the same adaptive engine, so your progress on synchronisation counts either way.",
+  "tags": [
+    "operating systems",
+    "computer science",
+    "processes",
+    "scheduling",
+    "memory management",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Operating Systems course",
+    "Computer Science Operating Systems",
+    "Operating Systems for beginners",
+    "Operating Systems revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-operating-systems.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#309ece",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-operating-systems.app",
+    "appleId": "6842242950"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-operating-systems.app"
+  },
+  "developer": "EqualInformation"
+}

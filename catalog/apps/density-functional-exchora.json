@@ -1,0 +1,50 @@
+{
+  "slug": "density-functional-exchora",
+  "name": "Density Functional: Exchora",
+  "subtitle": "Density Functional quizzes",
+  "categories": [
+    "chemistry",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn density functional theory: Kohn-Sham equations, functionals and basis sets.",
+  "longDescription": "Learn density functional theory: Kohn-Sham equations, functionals and basis sets. You choose a functional and basis for a task.\n\nKohn-sham equations comes first, followed by functionals and basis sets. Classical Density Functional lessons keep a textbook order; Real-World cases reuse the ideas in realistic settings.\n\nThe adaptive engine tracks which density functional ideas are secure, repeats the shaky ones and explains each answer thoroughly. Density Functional is pitched at the graduate level.",
+  "tags": [
+    "density functional",
+    "chemistry",
+    "graduate course",
+    "study guide",
+    "practice quiz",
+    "kohn-sham equations",
+    "functionals",
+    "basis sets",
+    "density functional quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Density Functional",
+    "Density Functional course",
+    "Density Functional study app",
+    "Chemistry Density Functional"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-chem-grad-density-functional.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#be2ca6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-chem-grad-density-functional.app",
+    "appleId": "6842759318"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-chem-grad-density-functional.app"
+  },
+  "developer": "EqualInformation"
+}

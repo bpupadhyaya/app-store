@@ -1,0 +1,47 @@
+{
+  "slug": "trials-in-justice-randomaria",
+  "name": "Trials in Justice: Randomaria",
+  "subtitle": "Trials in Justice · Graduate",
+  "categories": [
+    "law-policy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn evidence alongside sentencing outcomes; adaptive questions in Trials in Justice find your weak spots and revisit them.",
+  "longDescription": "Made for graduate-level students, this app covers evidence, sentencing outcomes, procedure and evaluating court practice.\n\nLessons on evidence and sentencing outcomes are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on procedure turns into something you can learn from.\n\nTwo ways to study sentencing outcomes: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to evidence if that is where you need it.",
+  "tags": [
+    "trials in justice",
+    "criminology",
+    "evidence",
+    "sentencing outcomes",
+    "procedure",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Trials in Justice course",
+    "Criminology Trials in Justice",
+    "Trials in Justice for beginners",
+    "Trials in Justice revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-crj-grad-experimental-crim.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6b30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-crj-grad-experimental-crim.app",
+    "appleId": "6843542212"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-crj-grad-experimental-crim.app"
+  },
+  "developer": "EqualInformation"
+}

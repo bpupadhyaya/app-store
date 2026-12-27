@@ -1,0 +1,47 @@
+{
+  "slug": "computational-biology-genvira",
+  "name": "Computational Biology: Genvira",
+  "subtitle": "Computational Biology study",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "From sequence alignment to phylogenetics: structured practice for undergraduate-level students, in a Classical syllabus view or a Real-World view.",
+  "longDescription": "Computational Biology helps undergraduate-level students build confidence in sequence alignment and genomics. Topics also include phylogenetics, protein modelling and sequence alignment.\n\nA placement-style first quiz on genomics and phylogenetics estimates your starting point. From there the app picks questions that stretch you without overwhelming you, and explains each answer in plain steps, whether it concerns protein modelling or sequence alignment.\n\nThe Classical view mirrors a standard teaching sequence for sequence alignment. The Real-World view turns the same material into practical problems, such as applying phylogenetics to a realistic situation.",
+  "tags": [
+    "computational biology",
+    "computer science",
+    "sequence alignment",
+    "genomics",
+    "phylogenetics",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Computational Biology course",
+    "Computer Science Computational Biology",
+    "Computational Biology for beginners",
+    "Computational Biology revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-computational-biology.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3084",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-computational-biology.app",
+    "appleId": "6842244053"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-computational-biology.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "embedded-design-cohervane",
+  "name": "Embedded Design: Cohervane",
+  "subtitle": "Embedded Design · Graduate",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Build skill in microcontrollers, then real-time constraints; short quizzes with detailed explanations steer you to what needs work.",
+  "longDescription": "Struggling with real-time constraints? Curious about microcontrollers? Embedded Design lets graduate-level students practise both, along with power management and hardware-software integration.\n\nAdaptive quizzes pay attention to your mistakes in microcontrollers, power management and the rest. Miss a question on microcontrollers and you will see an explanation, a related example and another try later on.\n\nSwitch between Classical, which follows the standard order from microcontrollers onward, and Real-World, which sets tasks around hardware-software integration the way they appear in daily life or work.",
+  "tags": [
+    "embedded design",
+    "computer engineering",
+    "microcontrollers",
+    "real-time constraints",
+    "power management",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Embedded Design course",
+    "Computer Engineering Embedded Design",
+    "Embedded Design for beginners",
+    "Embedded Design revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ce-embedded-systems-grad.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#71ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ce-embedded-systems-grad.app",
+    "appleId": "6842241243"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ce-embedded-systems-grad.app"
+  },
+  "developer": "EqualInformation"
+}

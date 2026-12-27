@@ -1,0 +1,49 @@
+{
+  "slug": "coding-theory-parivex",
+  "name": "Coding Theory: Parivex",
+  "subtitle": "Linear codes, error correction",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate-level course on Coding theory: linear codes, error correction and decoding, with adaptive quizzes.",
+  "longDescription": "This app teaches Coding theory at graduate-level depth. Topics in Coding theory include linear codes, error correction and decoding. Decode a codeword.\n\nStudy Coding theory in its conventional order in the Classical view, or take on realistic tasks around error correction in the Real-World view. Every answer about error correction in Coding theory opens a full explanation, and the quiz adapts so repeated mistakes on linear codes get extra practice.\n\nThis Coding theory app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "coding theory",
+    "linear codes",
+    "error correction",
+    "decoding",
+    "course",
+    "study",
+    "quiz",
+    "coding theory course",
+    "coding theory practice",
+    "learn coding theory",
+    "study coding theory",
+    "coding theory quiz"
+  ],
+  "aliases": [
+    "Coding Theory",
+    "Coding theory",
+    "decoding"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ee-coding-theory.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ad5328",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ee-coding-theory.app",
+    "appleId": "6842248334"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ee-coding-theory.app"
+  },
+  "developer": "EqualInformation"
+}

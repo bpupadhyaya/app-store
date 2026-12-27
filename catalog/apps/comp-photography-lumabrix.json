@@ -1,0 +1,50 @@
+{
+  "slug": "comp-photography-lumabrix",
+  "name": "Comp Photography: Lumabrix",
+  "subtitle": "Comp Photography study",
+  "categories": [
+    "computer-science",
+    "arts-design",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Comp Photography: work through imaging pipelines, HDR and panoramas, with every answer explained step by step.",
+  "longDescription": "What do you actually do in Comp Photography? You work through imaging pipelines, HDR and panoramas, one short quiz at a time, and see exactly how each correct answer is reached.\n\nClassical view keeps to textbook sequence, so imaging pipelines and HDR come in their usual places. Real-World view starts from a situation, for example one that needs computational cameras, and asks what you would do.\n\nQuizzes in Comp Photography adapt: a miss on HDR sends you to a short refresher before the next set, and later questions return to imaging pipelines so it is not forgotten.",
+  "tags": [
+    "comp photography",
+    "computer science",
+    "computational photography",
+    "imaging pipelines",
+    "hdr",
+    "panoramas",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Computational Photography",
+    "Computational Photography course",
+    "Computer Science Comp Photography",
+    "Computational Photography for beginners",
+    "Computational Photography revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-computational-photography.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8e30ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-computational-photography.app",
+    "appleId": "6842245069"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-computational-photography.app"
+  },
+  "developer": "EqualInformation"
+}

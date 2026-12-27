@@ -1,0 +1,49 @@
+{
+  "slug": "science-comms-lucidara",
+  "name": "Science Comms: Lucidara",
+  "subtitle": "Explaining evidence, visuals",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A undergraduate-level course on science communication: explaining evidence, visuals and risk messaging, with adaptive quizzes.",
+  "longDescription": "This app teaches science communication at undergraduate-level depth. Topics in science communication include explaining evidence, visuals and risk messaging. Rewrite a finding for the public.\n\nSwitch between the Classical view, which follows science communication in its usual topic order, and the Real-World view, which poses the same ideas as practical problems. Quizzes adjust to your level in science communication, and each explanation walks through the reasoning rather than just the result.\n\nThis science communication app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "science communication",
+    "science comms",
+    "explaining evidence",
+    "visuals",
+    "risk messaging",
+    "course",
+    "study",
+    "quiz",
+    "science comms course",
+    "science comms practice",
+    "learn science comms",
+    "study science comms"
+  ],
+  "aliases": [
+    "Science Comms",
+    "Science communication",
+    "risk messaging"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-com-science-communication.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25d26b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-com-science-communication.app",
+    "appleId": "6843552864"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-com-science-communication.app"
+  },
+  "developer": "EqualInformation"
+}

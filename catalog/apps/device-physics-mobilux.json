@@ -1,0 +1,49 @@
+{
+  "slug": "device-physics-mobilux",
+  "name": "Device Physics: Mobilux",
+  "subtitle": "Carrier transport, junctions",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn semiconductor device physics at graduate-level depth: carrier transport, junctions and MOS physics.",
+  "longDescription": "Semiconductor device physics is explored here through carrier transport, junctions and MOS physics. Compute a depletion width.\n\nIn the Classical view semiconductor device physics is taught in standard syllabus order; the Real-World view starts from realistic situations involving carrier transport and works back to the ideas. Every answer about junctions in semiconductor device physics opens a full explanation, and the quiz adapts so repeated mistakes on carrier transport get extra practice.\n\nThis semiconductor device physics app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "semiconductor device physics",
+    "device physics",
+    "carrier transport",
+    "junctions",
+    "mos physics",
+    "course",
+    "study",
+    "quiz",
+    "device physics course",
+    "device physics practice",
+    "learn device physics",
+    "study device physics"
+  ],
+  "aliases": [
+    "Device Physics",
+    "Semiconductor device physics",
+    "MOS physics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ee-advanced-semiconductor-devices.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3f2fd9",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ee-advanced-semiconductor-devices.app",
+    "appleId": "6842249519"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ee-advanced-semiconductor-devices.app"
+  },
+  "developer": "EqualInformation"
+}

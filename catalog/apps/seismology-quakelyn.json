@@ -1,0 +1,49 @@
+{
+  "slug": "seismology-quakelyn",
+  "name": "Seismology: Quakelyn",
+  "subtitle": "Wave propagation",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Seismology (graduate-level): practise wave propagation, earthquake location and magnitude with explained answers.",
+  "longDescription": "Work through seismology, from wave propagation to magnitude. Along the way: wave propagation, earthquake location and magnitude. Locate an earthquake from arrival times.\n\nIn the Classical view seismology is taught in standard syllabus order; the Real-World view starts from realistic situations involving wave propagation and works back to the ideas. Adaptive quizzes track what you have mastered in seismology, then steer the next questions towards your weakest area, such as earthquake location.\n\nThis seismology app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "seismology",
+    "wave propagation",
+    "earthquake location",
+    "magnitude",
+    "course",
+    "study",
+    "quiz",
+    "seismology course",
+    "seismology practice",
+    "learn seismology",
+    "study seismology",
+    "seismology quiz"
+  ],
+  "aliases": [
+    "Seismology",
+    "earthquake location",
+    "magnitude"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ear-grad-seismology.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3b1cdb",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ear-grad-seismology.app",
+    "appleId": "6842830703"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ear-grad-seismology.app"
+  },
+  "developer": "EqualInformation"
+}

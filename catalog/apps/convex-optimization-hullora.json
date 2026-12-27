@@ -1,0 +1,49 @@
+{
+  "slug": "convex-optimization-hullora",
+  "name": "Convex Optimization: Hullora",
+  "subtitle": "Convex sets, duality",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Adaptive graduate-level study of convex optimisation, covering convex sets, duality and interior-point methods.",
+  "longDescription": "A focused graduate-level study of convex optimisation: convex sets, duality and interior-point methods. Check convexity.\n\nSwitch between the Classical view, which follows convex optimisation in its usual topic order, and the Real-World view, which poses the same ideas as practical problems. Short adaptive quizzes notice where you slip on convex sets in convex optimisation and send you to the matching lesson before moving on.\n\nThis convex optimisation app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "convex optimisation",
+    "convex optimization",
+    "convex sets",
+    "duality",
+    "interior-point methods",
+    "course",
+    "study",
+    "quiz",
+    "convex optimization course",
+    "convex optimization practice",
+    "learn convex optimization",
+    "study convex optimization"
+  ],
+  "aliases": [
+    "Convex Optimization",
+    "Convex optimisation",
+    "interior-point methods"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ee-convex-optimization.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#385cd0",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ee-convex-optimization.app",
+    "appleId": "6842248842"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ee-convex-optimization.app"
+  },
+  "developer": "EqualInformation"
+}

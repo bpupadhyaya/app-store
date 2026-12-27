@@ -1,0 +1,51 @@
+{
+  "slug": "cfd-aerospace-fluxelle",
+  "name": "CFD Aerospace: Fluxelle",
+  "subtitle": "Graduate: CFD Aerospace",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn CFD Aerospace at graduate level with adaptive quizzes and explained answers: checking grid convergence.",
+  "longDescription": "Think of tasks such as checking grid convergence. That is the kind of work Fluxelle uses to make CFD Aerospace concrete, at graduate level.\n\nBehind it sits a full study path through computational fluid dynamics for Aerospace, grids, discretisation, solvers, and verification. Prefer a conventional route? The Classical view follows the usual syllabus sequence instead.\n\nQuizzes arrive often and adapt: weak spots return with new questions, strong areas move on, and explanations show the reasoning behind every answer.\n\nNot yet released: Fluxelle will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "cfd aerospace",
+    "cfd aerospace course",
+    "cfd aerospace practice",
+    "cfd aerospace quiz",
+    "aerospace engineering",
+    "graduate cfd aerospace",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "grids",
+    "discretisation",
+    "solvers"
+  ],
+  "aliases": [
+    "CFD Aerospace",
+    "CFD Aerospace course",
+    "CFD Aerospace graduate",
+    "graduate CFD Aerospace",
+    "CFD Aerospace study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-aero-cfd.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25bbc5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-aero-cfd.app",
+    "appleId": "6842238732"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-aero-cfd.app"
+  },
+  "developer": "EqualInformation"
+}

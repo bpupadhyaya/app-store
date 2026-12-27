@@ -1,0 +1,49 @@
+{
+  "slug": "numerical-weather-assimila",
+  "name": "Numerical Weather: Assimila",
+  "subtitle": "Model equations",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Numerical weather prediction (graduate-level): practise model equations, data assimilation and ensembles with explained answers.",
+  "longDescription": "Work through numerical weather prediction, from model equations to ensembles. Along the way: model equations, data assimilation and ensembles. Interpret ensemble spread.\n\nIn the Classical view numerical weather prediction is taught in standard syllabus order; the Real-World view starts from realistic situations involving model equations and works back to the ideas. Adaptive quizzes track what you have mastered in numerical weather prediction, then steer the next questions towards your weakest area, such as data assimilation.\n\nThis numerical weather prediction app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "numerical weather prediction",
+    "numerical weather",
+    "model equations",
+    "data assimilation",
+    "ensembles",
+    "course",
+    "study",
+    "quiz",
+    "numerical weather course",
+    "numerical weather practice",
+    "learn numerical weather",
+    "study numerical weather"
+  ],
+  "aliases": [
+    "Numerical Weather",
+    "Numerical weather prediction",
+    "ensembles"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ear-grad-numerical-weather-prediction.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#23c37c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ear-grad-numerical-weather-prediction.app",
+    "appleId": "6842833942"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ear-grad-numerical-weather-prediction.app"
+  },
+  "developer": "EqualInformation"
+}

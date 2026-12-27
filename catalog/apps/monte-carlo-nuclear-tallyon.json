@@ -1,0 +1,51 @@
+{
+  "slug": "monte-carlo-nuclear-tallyon",
+  "name": "Monte Carlo Nuclear: Tallyon",
+  "subtitle": "Graduate: Monte Carlo Nuclear",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Tallyon: study Monte Carlo Nuclear at graduate level through tasks such as estimating k-effective, or in classical syllabus order, with adaptive quizzes.",
+  "longDescription": "A typical task: estimating k-effective. That is the sort of problem Tallyon builds Monte Carlo Nuclear skills with, at graduate level.\n\nAlongside it, the Classical view gives a textbook-ordered path through Monte Carlo neutron and photon transport, sampling, tallies, variance reduction, and statistics.\n\nAdaptive quizzes return to statistics and other weak spots until they are secure, and explanations after every answer show the steps.\n\nComing soon, Tallyon keeps its core free and offers Plus as an optional monthly subscription.",
+  "tags": [
+    "monte carlo nuclear",
+    "monte carlo nuclear course",
+    "monte carlo nuclear practice",
+    "monte carlo nuclear quiz",
+    "nuclear engineering",
+    "graduate monte carlo nuclear",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "sampling",
+    "tallies",
+    "variance reduction"
+  ],
+  "aliases": [
+    "Monte Carlo Nuclear",
+    "Monte Carlo Nuclear course",
+    "Monte Carlo Nuclear graduate",
+    "graduate Monte Carlo Nuclear",
+    "Monte Carlo Nuclear study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-nuc-grad-monte-carlo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#5bc525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-nuc-grad-monte-carlo.app",
+    "appleId": "6842665275"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-nuc-grad-monte-carlo.app"
+  },
+  "developer": "EqualInformation"
+}

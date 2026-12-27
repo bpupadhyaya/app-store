@@ -1,0 +1,49 @@
+{
+  "slug": "crypto-foundations-zerolith",
+  "name": "Crypto Foundations: Zerolith",
+  "subtitle": "Crypto Foundations · Graduate",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "One-way functions, proofs of security and more: Crypto Foundations adapts its questions to you and explains every answer.",
+  "longDescription": "This app gives graduate-level students a focused place to study one-way functions, proofs of security and encryption.\n\nQuestions are matched to your level and adjusted after each answer on one-way functions. Detailed explanations walk through the reasoning behind every result, including the trickier points on signatures.\n\nUse Classical when you want the syllabus in order, with one-way functions early on. Use Real-World when you would rather meet protocols inside practical problems.",
+  "tags": [
+    "crypto foundations",
+    "computer science",
+    "cryptography foundations",
+    "one-way functions",
+    "proofs of security",
+    "encryption",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Cryptography Foundations",
+    "Cryptography Foundations course",
+    "Computer Science Crypto Foundations",
+    "Cryptography Foundations for beginners",
+    "Cryptography Foundations revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-advanced-cryptography.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#303cce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-advanced-cryptography.app",
+    "appleId": "6842245859"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-advanced-cryptography.app"
+  },
+  "developer": "EqualInformation"
+}

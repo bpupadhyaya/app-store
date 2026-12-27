@@ -1,0 +1,47 @@
+{
+  "slug": "game-programming-spritemoor",
+  "name": "Game Programming: Spritemoor",
+  "subtitle": "Game Programming study",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn game loops alongside physics; adaptive questions in Game Programming find your weak spots and revisit them.",
+  "longDescription": "Made for undergraduate-level students, this app covers game loops, physics, rendering and AI behaviour.\n\nLessons on game loops and physics are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on rendering turns into something you can learn from.\n\nTwo ways to study physics: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to engine architecture if that is where you need it.",
+  "tags": [
+    "game programming",
+    "computer science",
+    "game loops",
+    "physics",
+    "rendering",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Game Programming course",
+    "Computer Science Game Programming",
+    "Game Programming for beginners",
+    "Game Programming revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-game-programming.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6ace30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-game-programming.app",
+    "appleId": "6842244063"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-game-programming.app"
+  },
+  "developer": "EqualInformation"
+}

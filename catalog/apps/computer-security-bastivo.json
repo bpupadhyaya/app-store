@@ -1,0 +1,47 @@
+{
+  "slug": "computer-security-bastivo",
+  "name": "Computer Security: Bastivo",
+  "subtitle": "Computer Security study",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Build skill in cryptography basics, then malware; short quizzes with detailed explanations steer you to what needs work.",
+  "longDescription": "Struggling with malware? Curious about cryptography basics? Computer Security lets undergraduate-level students practise both, along with web security and authentication.\n\nAdaptive quizzes pay attention to your mistakes in cryptography basics, web security and the rest. Miss a question on access control and you will see an explanation, a related example and another try later on.\n\nSwitch between Classical, which follows the standard order from cryptography basics onward, and Real-World, which sets tasks around authentication the way they appear in daily life or work.",
+  "tags": [
+    "computer security",
+    "computer science",
+    "cryptography basics",
+    "malware",
+    "web security",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Computer Security course",
+    "Computer Science Computer Security",
+    "Computer Security for beginners",
+    "Computer Security revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-computer-security.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce304f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-computer-security.app",
+    "appleId": "6842243138"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-computer-security.app"
+  },
+  "developer": "EqualInformation"
+}

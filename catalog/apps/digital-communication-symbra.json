@@ -1,0 +1,49 @@
+{
+  "slug": "digital-communication-symbra",
+  "name": "Digital Communication: Symbra",
+  "subtitle": "Modulation, detection",
+  "categories": [
+    "social-sciences",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Adaptive graduate-level study of digital communication, covering modulation, detection and channel coding.",
+  "longDescription": "A focused graduate-level study of digital communication: modulation, detection and channel coding. Compute error probability.\n\nTwo ways in to digital communication: a Classical view that follows the subject in its usual order, and a Real-World view built around practical problems in modulation. Every answer about detection in digital communication opens a full explanation, and the quiz adapts so repeated mistakes on modulation get extra practice.\n\nThis digital communication app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "digital communication",
+    "modulation",
+    "detection",
+    "channel coding",
+    "course",
+    "study",
+    "quiz",
+    "digital communication course",
+    "digital communication practice",
+    "learn digital communication",
+    "study digital communication",
+    "digital communication quiz"
+  ],
+  "aliases": [
+    "Digital Communication",
+    "Digital communication",
+    "channel coding"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ee-digital-communications.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#23c385",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ee-digital-communications.app",
+    "appleId": "6842248530"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ee-digital-communications.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "image-processing-pixelune",
+  "name": "Image Processing: Pixelune",
+  "subtitle": "Filtering, transforms",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Image Processing (undergraduate-level): practise filtering, transforms and segmentation with explained answers.",
+  "longDescription": "Work through image Processing, from filtering to segmentation. Along the way: filtering, transforms and segmentation. Design a filter.\n\nStudy image Processing in its conventional order in the Classical view, or take on realistic tasks around transforms in the Real-World view. Adaptive quizzes track what you have mastered in image Processing, then steer the next questions towards your weakest area, such as transforms.\n\nThis image Processing app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "image processing",
+    "filtering",
+    "transforms",
+    "segmentation",
+    "course",
+    "study",
+    "quiz",
+    "image processing course",
+    "image processing practice",
+    "learn image processing",
+    "study image processing",
+    "image processing quiz"
+  ],
+  "aliases": [
+    "Image Processing",
+    "Image processing",
+    "segmentation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ee-image-processing.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#1aa9cc",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ee-image-processing.app",
+    "appleId": "6842247680"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ee-image-processing.app"
+  },
+  "developer": "EqualInformation"
+}

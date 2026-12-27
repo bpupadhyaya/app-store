@@ -1,0 +1,51 @@
+{
+  "slug": "many-body-physics-landaura",
+  "name": "Many-Body Physics: Landaura",
+  "subtitle": "Graduate: Many-Body Physics",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn Many-Body Physics at graduate level with adaptive quizzes and explained answers: solving a toy model.",
+  "longDescription": "Think of tasks such as solving a toy model. That is the kind of work Landaura uses to make Many-Body Physics concrete, at graduate level.\n\nBehind it sits a full study path through interacting quantum systems, second quantisation, Green's functions, and approximations. Prefer a conventional route? The Classical view follows the usual syllabus sequence instead.\n\nQuizzes arrive often and adapt: weak spots return with new questions, strong areas move on, and explanations show the reasoning behind every answer.\n\nLandaura is coming soon. The core will be free to use, with an optional monthly Plus subscription adding more.",
+  "tags": [
+    "many-body physics",
+    "many-body physics course",
+    "many-body physics practice",
+    "many-body physics quiz",
+    "physics",
+    "graduate many-body physics",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "interacting quantum systems",
+    "second quantisation",
+    "green's functions"
+  ],
+  "aliases": [
+    "Many-Body Physics",
+    "Many-Body Physics course",
+    "Many-Body Physics graduate",
+    "graduate Many-Body Physics",
+    "Many-Body Physics study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-phys-many-body.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6725c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-phys-many-body.app",
+    "appleId": "6842254684"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-phys-many-body.app"
+  },
+  "developer": "EqualInformation"
+}

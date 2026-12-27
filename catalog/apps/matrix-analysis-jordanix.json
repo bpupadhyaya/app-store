@@ -1,0 +1,50 @@
+{
+  "slug": "matrix-analysis-jordanix",
+  "name": "Matrix Analysis: Jordanix",
+  "subtitle": "Matrix Analysis quizzes",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn matrix analysis: eigenvalue bounds, norms and positive definite matrices.",
+  "longDescription": "Learn matrix analysis: eigenvalue bounds, norms and positive definite matrices. You bound an eigenvalue with a norm.\n\nEigenvalue bounds comes first, followed by matrix norms and positive definite matrices. Classical Matrix Analysis lessons keep a textbook order; Real-World cases reuse the ideas in realistic settings.\n\nThe adaptive engine tracks which matrix analysis ideas are secure, repeats the shaky ones and explains each answer thoroughly. Matrix Analysis is pitched at the undergraduate level.",
+  "tags": [
+    "matrix analysis",
+    "mathematics",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "eigenvalue bounds",
+    "matrix norms",
+    "positive definite matrices",
+    "matrix analysis quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Matrix Analysis",
+    "Matrix Analysis course",
+    "Matrix Analysis study app",
+    "Mathematics Matrix Analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-math-matrix-analysis.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2ca7be",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-math-matrix-analysis.app",
+    "appleId": "6842761286"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-math-matrix-analysis.app"
+  },
+  "developer": "EqualInformation"
+}

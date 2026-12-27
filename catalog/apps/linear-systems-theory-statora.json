@@ -1,0 +1,49 @@
+{
+  "slug": "linear-systems-theory-statora",
+  "name": "Linear Systems Theory: Statora",
+  "subtitle": "State space, controllability",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate-level course on linear Systems theory: state space, controllability and observability, with adaptive quizzes.",
+  "longDescription": "This app teaches linear Systems theory at graduate-level depth. Topics in linear Systems theory include state space, controllability and observability. Test controllability.\n\nStudy linear Systems theory in its conventional order in the Classical view, or take on realistic tasks around controllability in the Real-World view. Every answer about controllability in linear Systems theory opens a full explanation, and the quiz adapts so repeated mistakes on state space get extra practice.\n\nThis linear Systems theory app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "linear systems theory",
+    "state space",
+    "controllability",
+    "observability",
+    "course",
+    "study",
+    "quiz",
+    "linear systems theory course",
+    "linear systems theory practice",
+    "learn linear systems theory",
+    "study linear systems theory",
+    "linear systems theory quiz"
+  ],
+  "aliases": [
+    "Linear Systems Theory",
+    "Linear systems theory",
+    "observability"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ee-linear-systems-theory.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c98c2f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ee-linear-systems-theory.app",
+    "appleId": "6842247895"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ee-linear-systems-theory.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "meteorology-cumulor",
+  "name": "Meteorology: Cumulor",
+  "subtitle": "Pressure",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Meteorology (undergraduate-level): practise pressure, clouds and precipitation and thermodynamic diagrams with explained answers.",
+  "longDescription": "Work through meteorology, from pressure to thermodynamic diagrams. Along the way: pressure, clouds and precipitation and thermodynamic diagrams. Read a skew-T diagram.\n\nIn the Classical view meteorology is taught in standard syllabus order; the Real-World view starts from realistic situations involving pressure and works back to the ideas. Adaptive quizzes track what you have mastered in meteorology, then steer the next questions towards your weakest area, such as clouds and precipitation.\n\nThis meteorology app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "meteorology",
+    "pressure",
+    "clouds and precipitation",
+    "thermodynamic diagrams",
+    "course",
+    "study",
+    "quiz",
+    "meteorology course",
+    "meteorology practice",
+    "learn meteorology",
+    "study meteorology",
+    "meteorology quiz"
+  ],
+  "aliases": [
+    "Meteorology",
+    "clouds and precipitation",
+    "thermodynamic diagrams"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ear-meteorology.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8bad28",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ear-meteorology.app",
+    "appleId": "6842782525"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ear-meteorology.app"
+  },
+  "developer": "EqualInformation"
+}

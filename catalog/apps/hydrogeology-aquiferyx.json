@@ -1,0 +1,49 @@
+{
+  "slug": "hydrogeology-aquiferyx",
+  "name": "Hydrogeology: Aquiferyx",
+  "subtitle": "Aquifers, Darcy flow",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn hydrogeology at undergraduate-level depth: aquifers, Darcy flow and well tests.",
+  "longDescription": "Hydrogeology is explored here through aquifers, Darcy flow and well tests. Compute groundwater flow rates.\n\nSwitch between the Classical view, which follows hydrogeology in its usual topic order, and the Real-World view, which poses the same ideas as practical problems. Short adaptive quizzes notice where you slip on aquifers in hydrogeology and send you to the matching lesson before moving on.\n\nThis hydrogeology app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "hydrogeology",
+    "aquifers",
+    "darcy flow",
+    "well tests",
+    "course",
+    "study",
+    "quiz",
+    "hydrogeology course",
+    "hydrogeology practice",
+    "learn hydrogeology",
+    "study hydrogeology",
+    "hydrogeology quiz"
+  ],
+  "aliases": [
+    "Hydrogeology",
+    "Darcy flow",
+    "well tests"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ear-hydrogeology.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#23c374",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ear-hydrogeology.app",
+    "appleId": "6842781584"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ear-hydrogeology.app"
+  },
+  "developer": "EqualInformation"
+}

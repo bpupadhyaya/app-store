@@ -1,0 +1,51 @@
+{
+  "slug": "flight-control-autopilox",
+  "name": "Flight Control: Autopilox",
+  "subtitle": "Graduate: Flight Control",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Autopilox: study Flight Control at graduate level through tasks such as designing a pitch controller, or in classical syllabus order, with adaptive quizzes.",
+  "longDescription": "A typical task: designing a pitch controller. That is the sort of problem Autopilox builds Flight Control skills with, at graduate level.\n\nAlongside it, the Classical view gives a textbook-ordered path through aircraft stability and control, linear models, handling qualities, and feedback design.\n\nAdaptive quizzes return to feedback design and other weak spots until they are secure, and explanations after every answer show the steps.\n\nAutopilox is coming soon. The core will be free to use, with an optional monthly Plus subscription adding more.",
+  "tags": [
+    "flight control",
+    "flight control course",
+    "flight control practice",
+    "flight control quiz",
+    "aerospace engineering",
+    "graduate flight control",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "aircraft stability and control",
+    "linear models",
+    "handling qualities"
+  ],
+  "aliases": [
+    "Flight Control",
+    "Flight Control course",
+    "Flight Control graduate",
+    "graduate Flight Control",
+    "Flight Control study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-aero-advanced-flight-control.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#25c5ae",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-aero-advanced-flight-control.app",
+    "appleId": "6842239215"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-aero-advanced-flight-control.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "quantum-hardware-transmora",
+  "name": "Quantum Hardware: Transmora",
+  "subtitle": "Quantum Hardware study",
+  "categories": [
+    "physics",
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn superconducting and ion-trap qubits alongside control electronics; adaptive questions in Quantum Hardware find your weak spots and revisit them.",
+  "longDescription": "Made for undergraduate-level students, this app covers superconducting and ion-trap qubits, control electronics, error correction hardware and superconducting and ion-trap qubits.\n\nLessons on superconducting and ion-trap qubits and control electronics are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on error correction hardware turns into something you can learn from.\n\nTwo ways to study control electronics: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to control electronics if that is where you need it.",
+  "tags": [
+    "quantum hardware",
+    "computer engineering",
+    "superconducting and ion-trap",
+    "control electronics",
+    "error correction hardware",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Quantum Hardware course",
+    "Computer Engineering Quantum Hardware",
+    "Quantum Hardware for beginners",
+    "Quantum Hardware revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ce-quantum-hardware.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#a830ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ce-quantum-hardware.app",
+    "appleId": "6842241027"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ce-quantum-hardware.app"
+  },
+  "developer": "EqualInformation"
+}

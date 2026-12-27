@@ -1,0 +1,47 @@
+{
+  "slug": "parallel-hardware-warpenta",
+  "name": "Parallel Hardware: Warpenta",
+  "subtitle": "Parallel Hardware study",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Build skill in SIMD, then GPUs; short quizzes with detailed explanations steer you to what needs work.",
+  "longDescription": "Struggling with GPUs? Curious about SIMD? Parallel Hardware lets undergraduate-level students practise both, along with multiprocessors and accelerators.\n\nAdaptive quizzes pay attention to your mistakes in SIMD, multiprocessors and the rest. Miss a question on hardware-level parallelism and you will see an explanation, a related example and another try later on.\n\nSwitch between Classical, which follows the standard order from SIMD onward, and Real-World, which sets tasks around accelerators the way they appear in daily life or work.",
+  "tags": [
+    "parallel hardware",
+    "computer engineering",
+    "simd",
+    "gpus",
+    "multiprocessors",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Parallel Hardware course",
+    "Computer Engineering Parallel Hardware",
+    "Parallel Hardware for beginners",
+    "Parallel Hardware revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ce-parallel-computer-architecture.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce306a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ce-parallel-computer-architecture.app",
+    "appleId": "6842240909"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ce-parallel-computer-architecture.app"
+  },
+  "developer": "EqualInformation"
+}

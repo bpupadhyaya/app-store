@@ -1,0 +1,47 @@
+{
+  "slug": "type-systems-typenor",
+  "name": "Type Systems: Typenor",
+  "subtitle": "Type Systems · Graduate",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Build skill in typing rules, then polymorphism; short quizzes with detailed explanations steer you to what needs work.",
+  "longDescription": "Struggling with polymorphism? Curious about typing rules? Type Systems lets graduate-level students practise both, along with soundness proofs and safe language design.\n\nAdaptive quizzes pay attention to your mistakes in typing rules, soundness proofs and the rest. Miss a question on typing rules and you will see an explanation, a related example and another try later on.\n\nSwitch between Classical, which follows the standard order from typing rules onward, and Real-World, which sets tasks around safe language design the way they appear in daily life or work.",
+  "tags": [
+    "type systems",
+    "computer science",
+    "typing rules",
+    "polymorphism",
+    "soundness proofs",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Type Systems course",
+    "Computer Science Type Systems",
+    "Type Systems for beginners",
+    "Type Systems revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-type-systems.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce3063",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-type-systems.app",
+    "appleId": "6842245188"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-type-systems.app"
+  },
+  "developer": "EqualInformation"
+}

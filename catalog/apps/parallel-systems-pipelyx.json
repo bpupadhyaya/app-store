@@ -1,0 +1,47 @@
+{
+  "slug": "parallel-systems-pipelyx",
+  "name": "Parallel Systems: Pipelyx",
+  "subtitle": "Parallel Systems · Graduate",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A study companion for graduate-level students: multicore, coherence, interconnects, and quizzes that adapt to what you know.",
+  "longDescription": "Start with multicore. Move on to coherence, then multicore. Return to interconnects once the basics feel steady. That is the rhythm of Parallel Systems, a practice app for graduate-level students.\n\nEvery quiz item on multicore or coherence comes with an explanation, and the app notes which ideas you handle well. If programming parallel machines is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving coherence. Both views use the same adaptive engine, so your progress on multicore counts either way.",
+  "tags": [
+    "parallel systems",
+    "computer engineering",
+    "multicore",
+    "coherence",
+    "interconnects",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Parallel Systems course",
+    "Computer Engineering Parallel Systems",
+    "Parallel Systems for beginners",
+    "Parallel Systems revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ce-advanced-parallel-architecture.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30cdce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ce-advanced-parallel-architecture.app",
+    "appleId": "6842241511"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ce-advanced-parallel-architecture.app"
+  },
+  "developer": "EqualInformation"
+}

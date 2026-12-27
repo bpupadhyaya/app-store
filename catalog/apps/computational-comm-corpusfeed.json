@@ -1,0 +1,50 @@
+{
+  "slug": "computational-comm-corpusfeed",
+  "name": "Computational Comm: Corpusfeed",
+  "subtitle": "Text analysis",
+  "categories": [
+    "computer-science",
+    "social-sciences",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Adaptive graduate-level study of computational communication research, covering text analysis, network analysis and reproducible workflows.",
+  "longDescription": "A focused graduate-level study of computational communication research: text analysis, network analysis and reproducible workflows. Analyse a corpus of posts.\n\nIn the Classical view computational communication research is taught in standard syllabus order; the Real-World view starts from realistic situations involving text analysis and works back to the ideas. Quizzes adjust to your level in computational communication research, and each explanation walks through the reasoning rather than just the result.\n\nThis computational communication research app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "computational communication research",
+    "computational comm",
+    "text analysis",
+    "network analysis",
+    "reproducible workflows",
+    "course",
+    "study",
+    "quiz",
+    "computational comm course",
+    "computational comm practice",
+    "learn computational comm",
+    "study computational comm"
+  ],
+  "aliases": [
+    "Computational Comm",
+    "Computational communication research",
+    "reproducible workflows"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-com-grad-computational-communication.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#bb2b55",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-com-grad-computational-communication.app",
+    "appleId": "6843551841"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-com-grad-computational-communication.app"
+  },
+  "developer": "EqualInformation"
+}

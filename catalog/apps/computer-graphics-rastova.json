@@ -1,0 +1,47 @@
+{
+  "slug": "computer-graphics-rastova",
+  "name": "Computer Graphics: Rastova",
+  "subtitle": "Computer Graphics study",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Computer Graphics: work through rasterisation, shading and ray tracing, with every answer explained step by step.",
+  "longDescription": "What do you actually do in Computer Graphics? You work through rasterisation, shading and ray tracing, one short quiz at a time, and see exactly how each correct answer is reached.\n\nClassical view keeps to textbook sequence, so rasterisation and shading come in their usual places. Real-World view starts from a situation, for example one that needs transformations, and asks what you would do.\n\nQuizzes in Computer Graphics adapt: a miss on shading sends you to a short refresher before the next set, and later questions return to scene modelling so it is not forgotten.",
+  "tags": [
+    "computer graphics",
+    "computer science",
+    "rasterisation",
+    "shading",
+    "ray tracing",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Computer Graphics course",
+    "Computer Science Computer Graphics",
+    "Computer Graphics for beginners",
+    "Computer Graphics revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-computer-graphics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce94",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-computer-graphics.app",
+    "appleId": "6842243722"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-computer-graphics.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "magnetism-exchanga",
+  "name": "Magnetism: Exchanga",
+  "subtitle": "Magnetism quizzes",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn magnetism: exchange interaction, domains and spin waves.",
+  "longDescription": "Learn magnetism: exchange interaction, domains and spin waves. You identify the order from a susceptibility curve.\n\nExchange interaction comes first, followed by domains and spin waves. Classical Magnetism lessons keep a textbook order; Real-World cases reuse the ideas in realistic settings.\n\nThe adaptive engine tracks which magnetism ideas are secure, repeats the shaky ones and explains each answer thoroughly. Magnetism is pitched at the graduate level.",
+  "tags": [
+    "magnetism",
+    "physics",
+    "graduate course",
+    "study guide",
+    "practice quiz",
+    "exchange interaction",
+    "domains",
+    "spin waves",
+    "magnetism quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Magnetism",
+    "Magnetism course",
+    "Magnetism study app",
+    "Physics Magnetism"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-phys-grad-magnetism.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2cbe42",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-phys-grad-magnetism.app",
+    "appleId": "6842758470"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-phys-grad-magnetism.app"
+  },
+  "developer": "EqualInformation"
+}

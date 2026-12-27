@@ -1,0 +1,50 @@
+{
+  "slug": "proteomics-peptilo",
+  "name": "Proteomics: Peptilo",
+  "subtitle": "Learn Proteomics",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study Proteomics: mass-spectrometry workflows, protein identification and modifications.",
+  "longDescription": "Study Proteomics: mass-spectrometry workflows, protein identification and modifications. You read a spectrum to identify a peptide.\n\nMass-spectrometry workflows comes first, followed by protein identification and post-translational changes. Classical Proteomics lessons keep a textbook order; Real-World cases reuse the ideas in realistic settings.\n\nQuizzes adjust to your answers, so time goes to the gaps in Proteomics rather than what you already know; each result is explained in detail. Proteomics is pitched at the graduate level.",
+  "tags": [
+    "proteomics",
+    "biology",
+    "graduate course",
+    "study guide",
+    "practice quiz",
+    "mass-spectrometry workflows",
+    "protein identification",
+    "post-translational changes",
+    "proteomics quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Proteomics",
+    "Proteomics course",
+    "Proteomics study app",
+    "Biology Proteomics"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-bio-grad-proteomics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2c45be",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-bio-grad-proteomics.app",
+    "appleId": "6842758331"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-bio-grad-proteomics.app"
+  },
+  "developer": "EqualInformation"
+}

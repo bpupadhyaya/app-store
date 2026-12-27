@@ -1,0 +1,47 @@
+{
+  "slug": "reconfigurable-fpga-fabrivex",
+  "name": "Reconfigurable FPGA: Fabrivex",
+  "subtitle": "Reconfigurable FPGA · Graduate",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Programmable logic, high-level synthesis and more: Reconfigurable FPGA adapts its questions to you and explains every answer.",
+  "longDescription": "This app gives graduate-level students a focused place to study programmable logic, high-level synthesis and mapping algorithms to fabric.\n\nQuestions are matched to your level and adjusted after each answer on programmable logic. Detailed explanations walk through the reasoning behind every result, including the trickier points on programmable logic.\n\nUse Classical when you want the syllabus in order, with programmable logic early on. Use Real-World when you would rather meet high-level synthesis inside practical problems.",
+  "tags": [
+    "reconfigurable fpga",
+    "computer engineering",
+    "programmable logic",
+    "high-level synthesis",
+    "mapping algorithms to",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Reconfigurable FPGA course",
+    "Computer Engineering Reconfigurable FPGA",
+    "Reconfigurable FPGA for beginners",
+    "Reconfigurable FPGA revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ce-reconfigurable-computing.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3042ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ce-reconfigurable-computing.app",
+    "appleId": "6842241149"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ce-reconfigurable-computing.app"
+  },
+  "developer": "EqualInformation"
+}

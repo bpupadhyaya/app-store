@@ -1,0 +1,48 @@
+{
+  "slug": "econ-data-science-datanomix",
+  "name": "Econ Data Science: Datanomix",
+  "subtitle": "Data cleaning",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn data skills for economics. Data cleaning, visualisation and more.",
+  "longDescription": "Learn data skills for economics.\n\nTopics include data cleaning, visualisation and prediction, with causal inference as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in Econ data science. A slip on data cleaning returns as targeted practice, and you can read a complete explanation for every Econ data science item in either the Classical or the Real-World view, including visualisation. A undergraduate introduction to Econ data science that adapts to what you answer, with step-by-step explanations after every item.",
+  "tags": [
+    "econ data science",
+    "econ",
+    "data",
+    "science",
+    "data cleaning",
+    "visualisation",
+    "prediction",
+    "causal inference",
+    "undergraduate course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Econ Data Science",
+    "Econ Data Science course",
+    "Econ Data Science study",
+    "Econ Data Science lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-eco-economic-data-science.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c230ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-eco-economic-data-science.app",
+    "appleId": "6843086092"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-eco-economic-data-science.app"
+  },
+  "developer": "EqualInformation"
+}

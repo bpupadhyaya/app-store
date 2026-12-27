@@ -1,0 +1,47 @@
+{
+  "slug": "complexity-theory-hardolin",
+  "name": "Complexity Theory: Hardolin",
+  "subtitle": "Complexity Theory · Graduate",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn complexity classes alongside reductions; adaptive questions in Complexity Theory find your weak spots and revisit them.",
+  "longDescription": "Made for graduate-level students, this app covers complexity classes, reductions, NP-completeness and hardness of approximation.\n\nLessons on complexity classes and reductions are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on NP-completeness turns into something you can learn from.\n\nTwo ways to study reductions: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to complexity classes if that is where you need it.",
+  "tags": [
+    "complexity theory",
+    "computer science",
+    "complexity classes",
+    "reductions",
+    "np-completeness",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Complexity Theory course",
+    "Computer Science Complexity Theory",
+    "Complexity Theory for beginners",
+    "Complexity Theory revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-computational-complexity.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ceb5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-computational-complexity.app",
+    "appleId": "6842245094"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-computational-complexity.app"
+  },
+  "developer": "EqualInformation"
+}

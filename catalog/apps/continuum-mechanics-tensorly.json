@@ -1,0 +1,51 @@
+{
+  "slug": "continuum-mechanics-tensorly",
+  "name": "Continuum Mechanics: Tensorly",
+  "subtitle": "Graduate: Continuum Mechanics",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Practise Continuum Mechanics at graduate level: stress and strain tensors, objective rates and more, with Classical and Real-World views.",
+  "longDescription": "Think of tasks such as transforming a stress tensor. That is the kind of work Tensorly uses to make Continuum Mechanics concrete, at graduate level.\n\nBehind it sits a full study path through stress and strain tensors, conservation laws, constitutive models, and objective rates. Prefer a conventional route? The Classical view follows the usual syllabus sequence instead.\n\nQuizzes arrive often and adapt: weak spots return with new questions, strong areas move on, and explanations show the reasoning behind every answer.\n\nTensorly is coming soon. The core will be free to use, with an optional monthly Plus subscription adding more.",
+  "tags": [
+    "continuum mechanics",
+    "continuum mechanics course",
+    "continuum mechanics practice",
+    "continuum mechanics quiz",
+    "mechanical engineering",
+    "graduate continuum mechanics",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "stress and strain tensors",
+    "conservation laws",
+    "constitutive models"
+  ],
+  "aliases": [
+    "Continuum Mechanics",
+    "Continuum Mechanics course",
+    "Continuum Mechanics graduate",
+    "graduate Continuum Mechanics",
+    "Continuum Mechanics study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-me-grad-continuum-mechanics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#4725c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-me-grad-continuum-mechanics.app",
+    "appleId": "6842674487"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-me-grad-continuum-mechanics.app"
+  },
+  "developer": "EqualInformation"
+}

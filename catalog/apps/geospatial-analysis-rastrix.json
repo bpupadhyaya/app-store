@@ -1,0 +1,49 @@
+{
+  "slug": "geospatial-analysis-rastrix",
+  "name": "Geospatial Analysis: Rastrix",
+  "subtitle": "Raster and vector data",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate-level course on Geospatial analysis: raster and vector data, spatial statistics and interpolation, with adaptive quizzes.",
+  "longDescription": "This app teaches Geospatial analysis at graduate-level depth. Topics in Geospatial analysis include raster and vector data, spatial statistics and interpolation. Interpolate values across a map.\n\nIn the Classical view Geospatial analysis is taught in standard syllabus order; the Real-World view starts from realistic situations involving raster and vector data and works back to the ideas. Quizzes adjust to your level in Geospatial analysis, and each explanation walks through the reasoning rather than just the result.\n\nThis Geospatial analysis app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "geospatial analysis",
+    "raster and vector data",
+    "spatial statistics",
+    "interpolation",
+    "course",
+    "study",
+    "quiz",
+    "geospatial analysis course",
+    "geospatial analysis practice",
+    "learn geospatial analysis",
+    "study geospatial analysis",
+    "geospatial analysis quiz"
+  ],
+  "aliases": [
+    "Geospatial Analysis",
+    "Geospatial analysis",
+    "interpolation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ear-grad-geospatial-analysis.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#be2fd9",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ear-grad-geospatial-analysis.app",
+    "appleId": "6842828968"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ear-grad-geospatial-analysis.app"
+  },
+  "developer": "EqualInformation"
+}

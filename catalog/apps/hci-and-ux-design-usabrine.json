@@ -1,0 +1,46 @@
+{
+  "slug": "hci-and-ux-design-usabrine",
+  "name": "HCI and UX Design: Usabrine",
+  "subtitle": "HCI and UX Design study",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn usability alongside prototyping; adaptive questions in HCI and UX Design find your weak spots and revisit them.",
+  "longDescription": "Made for undergraduate-level students, this app covers usability, prototyping, interface evaluation and design thinking for software.\n\nLessons on usability and prototyping are short and followed by quizzes. When you answer, a worked explanation appears, so a wrong answer on interface evaluation turns into something you can learn from.\n\nTwo ways to study prototyping: Classical, which keeps to the usual order of topics, and Real-World, which frames practice as realistic problems. Either way the question mix adapts to your answers, giving more time to usability if that is where you need it.",
+  "tags": [
+    "hci and ux design",
+    "computer science",
+    "usability",
+    "prototyping",
+    "interface evaluation",
+    "undergraduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Human-Computer Interaction And User Experience Design",
+    "Human-computer interaction and user experience Design course",
+    "Computer Science HCI and UX Design"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-hci.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c230ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-hci.app",
+    "appleId": "6842243562"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-hci.app"
+  },
+  "developer": "EqualInformation"
+}

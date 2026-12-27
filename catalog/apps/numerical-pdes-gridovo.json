@@ -1,0 +1,49 @@
+{
+  "slug": "numerical-pdes-gridovo",
+  "name": "Numerical PDEs: Gridovo",
+  "subtitle": "Finite differences",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn numerical methods for partial differential equations at graduate-level depth: finite differences, finite elements and stability.",
+  "longDescription": "Numerical methods for partial differential equations is explored here through finite differences, finite elements and stability. Check stability.\n\nSwitch between the Classical view, which follows numerical methods for partial differential equations in its usual topic order, and the Real-World view, which poses the same ideas as practical problems. Every answer about finite elements in numerical methods for partial differential equations opens a full explanation, and the quiz adapts so repeated mistakes on finite differences get extra practice.\n\nThis numerical methods for partial differential equations app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "numerical methods for partial differential equations",
+    "numerical pdes",
+    "finite differences",
+    "finite elements",
+    "stability",
+    "course",
+    "study",
+    "quiz",
+    "numerical pdes course",
+    "numerical pdes practice",
+    "learn numerical pdes",
+    "study numerical pdes"
+  ],
+  "aliases": [
+    "Numerical PDEs",
+    "Numerical methods for partial differential equations",
+    "stability"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-math-numerical-pde.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2f59c9",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-math-numerical-pde.app",
+    "appleId": "6842253068"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-math-numerical-pde.app"
+  },
+  "developer": "EqualInformation"
+}

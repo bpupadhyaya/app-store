@@ -1,0 +1,51 @@
+{
+  "slug": "hypersonics-plasmorr",
+  "name": "Hypersonics: Plasmorr",
+  "subtitle": "Graduate: Hypersonics",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn Hypersonics at graduate level with adaptive quizzes and explained answers: estimating stagnation heating.",
+  "longDescription": "Studying Hypersonics at graduate level? Plasmorr works through hypersonic flight, shock layers, heating, real-gas effects, and vehicle design.\n\nUse the Classical view when you want the topics in their conventional order, and the Real-World view when you would rather learn through tasks such as estimating stagnation heating.\n\nFrequent checks keep the app honest about what you know. Missed questions lead to targeted practice, and explanations follow each answer so vehicle design and the rest make sense.\n\nComing soon, Plasmorr keeps its core free and offers Plus as an optional monthly subscription.",
+  "tags": [
+    "hypersonics",
+    "hypersonics course",
+    "hypersonics practice",
+    "hypersonics quiz",
+    "aerospace engineering",
+    "graduate hypersonics",
+    "graduate course",
+    "adaptive learning",
+    "study app",
+    "hypersonic flight",
+    "shock layers",
+    "heating"
+  ],
+  "aliases": [
+    "Hypersonics",
+    "Hypersonics course",
+    "Hypersonics graduate",
+    "graduate Hypersonics",
+    "Hypersonics study guide"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-aero-hypersonics.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c54a25",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-aero-hypersonics.app",
+    "appleId": "6842238498"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-aero-hypersonics.app"
+  },
+  "developer": "EqualInformation"
+}

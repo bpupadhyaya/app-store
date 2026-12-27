@@ -1,0 +1,49 @@
+{
+  "slug": "analog-ic-design-mosvelle",
+  "name": "Analog IC Design: Mosvelle",
+  "subtitle": "MOS amplifiers",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn analogue integrated circuit design at undergraduate-level depth: MOS amplifiers, current mirrors and frequency response.",
+  "longDescription": "Analogue integrated circuit design is explored here through MOS amplifiers, current mirrors and frequency response. Bias a stage.\n\nIn the Classical view analogue integrated circuit design is taught in standard syllabus order; the Real-World view starts from realistic situations involving MOS amplifiers and works back to the ideas. Every answer about current mirrors in analogue integrated circuit design opens a full explanation, and the quiz adapts so repeated mistakes on MOS amplifiers get extra practice.\n\nThis analogue integrated circuit design app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "analogue integrated circuit design",
+    "analog ic design",
+    "mos amplifiers",
+    "current mirrors",
+    "frequency response",
+    "course",
+    "study",
+    "quiz",
+    "analog ic design course",
+    "analog ic design practice",
+    "learn analog ic design",
+    "study analog ic design"
+  ],
+  "aliases": [
+    "Analog IC Design",
+    "Analogue integrated circuit design",
+    "frequency response"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ee-analog-ic-design.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3c2bbb",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ee-analog-ic-design.app",
+    "appleId": "6842247264"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ee-analog-ic-design.app"
+  },
+  "developer": "EqualInformation"
+}

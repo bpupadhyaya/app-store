@@ -1,0 +1,49 @@
+{
+  "slug": "nonlinear-control-lyapra",
+  "name": "Nonlinear Control: Lyapra",
+  "subtitle": "Lyapunov stability",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate-level course on nonlinear control: Lyapunov stability, feedback linearisation and phase plane, with adaptive quizzes.",
+  "longDescription": "This app teaches nonlinear control at graduate-level depth. Topics in nonlinear control include Lyapunov stability, feedback linearisation and phase plane. Prove stability.\n\nIn the Classical view nonlinear control is taught in standard syllabus order; the Real-World view starts from realistic situations involving Lyapunov stability and works back to the ideas. Short adaptive quizzes notice where you slip on Lyapunov stability in nonlinear control and send you to the matching lesson before moving on.\n\nThis nonlinear control app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "nonlinear control",
+    "lyapunov stability",
+    "feedback linearisation",
+    "phase plane",
+    "course",
+    "study",
+    "quiz",
+    "nonlinear control course",
+    "nonlinear control practice",
+    "learn nonlinear control",
+    "study nonlinear control",
+    "nonlinear control quiz"
+  ],
+  "aliases": [
+    "Nonlinear Control",
+    "Nonlinear control",
+    "phase plane"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ee-nonlinear-control.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d99d2f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ee-nonlinear-control.app",
+    "appleId": "6842247926"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ee-nonlinear-control.app"
+  },
+  "developer": "EqualInformation"
+}

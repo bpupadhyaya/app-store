@@ -1,0 +1,49 @@
+{
+  "slug": "basin-analysis-subsidra",
+  "name": "Basin Analysis: Subsidra",
+  "subtitle": "Subsidence",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate-level course on basin analysis: subsidence, stratigraphic architecture and thermal history, with adaptive quizzes.",
+  "longDescription": "This app teaches basin analysis at graduate-level depth. Topics in basin analysis include subsidence, stratigraphic architecture and thermal history. Reconstruct burial history.\n\nStudy basin analysis in its conventional order in the Classical view, or take on realistic tasks around stratigraphic architecture in the Real-World view. Quizzes adjust to your level in basin analysis, and each explanation walks through the reasoning rather than just the result.\n\nThis basin analysis app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "basin analysis",
+    "subsidence",
+    "stratigraphic architecture",
+    "thermal history",
+    "course",
+    "study",
+    "quiz",
+    "basin analysis course",
+    "basin analysis practice",
+    "learn basin analysis",
+    "study basin analysis",
+    "basin analysis quiz"
+  ],
+  "aliases": [
+    "Basin Analysis",
+    "Basin analysis",
+    "thermal history"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ear-grad-sedimentary-basins.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2b31bb",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ear-grad-sedimentary-basins.app",
+    "appleId": "6842832866"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ear-grad-sedimentary-basins.app"
+  },
+  "developer": "EqualInformation"
+}

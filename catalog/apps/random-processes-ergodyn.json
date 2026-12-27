@@ -1,0 +1,49 @@
+{
+  "slug": "random-processes-ergodyn",
+  "name": "Random Processes: Ergodyn",
+  "subtitle": "Stationarity, correlation",
+  "categories": [
+    "electrical-engineering",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate-level course on random Processes: stationarity, correlation and power spectra, with adaptive quizzes.",
+  "longDescription": "This app teaches random Processes at graduate-level depth. Topics in random Processes include stationarity, correlation and power spectra. Compute an autocorrelation.\n\nStudy random Processes in its conventional order in the Classical view, or take on realistic tasks around correlation in the Real-World view. Short adaptive quizzes notice where you slip on stationarity in random Processes and send you to the matching lesson before moving on.\n\nThis random Processes app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "random processes",
+    "stationarity",
+    "correlation",
+    "power spectra",
+    "course",
+    "study",
+    "quiz",
+    "random processes course",
+    "random processes practice",
+    "learn random processes",
+    "study random processes",
+    "random processes quiz"
+  ],
+  "aliases": [
+    "Random Processes",
+    "Random processes",
+    "power spectra"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-ee-stochastic-processes.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#bb2b9f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-ee-stochastic-processes.app",
+    "appleId": "6842247766"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-ee-stochastic-processes.app"
+  },
+  "developer": "EqualInformation"
+}

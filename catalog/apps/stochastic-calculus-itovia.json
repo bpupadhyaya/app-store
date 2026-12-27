@@ -1,0 +1,49 @@
+{
+  "slug": "stochastic-calculus-itovia",
+  "name": "Stochastic Calculus: Itovia",
+  "subtitle": "Brownian motion, Ito integral",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate-level course on stochastic calculus: Brownian motion, Ito integral and martingales, with adaptive quizzes.",
+  "longDescription": "This app teaches stochastic calculus at graduate-level depth. Topics in stochastic calculus include Brownian motion, Ito integral and martingales. Apply Ito's lemma.\n\nStudy stochastic calculus in its conventional order in the Classical view, or take on realistic tasks around Ito integral in the Real-World view. Short adaptive quizzes notice where you slip on Brownian motion in stochastic calculus and send you to the matching lesson before moving on.\n\nThis stochastic calculus app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "stochastic calculus",
+    "brownian motion",
+    "ito integral",
+    "martingales",
+    "course",
+    "study",
+    "quiz",
+    "stochastic calculus course",
+    "stochastic calculus practice",
+    "learn stochastic calculus",
+    "study stochastic calculus",
+    "stochastic calculus quiz"
+  ],
+  "aliases": [
+    "Stochastic Calculus",
+    "Stochastic calculus",
+    "martingales"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-math-stochastic-calculus.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#207fb5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-math-stochastic-calculus.app",
+    "appleId": "6842252991"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-math-stochastic-calculus.app"
+  },
+  "developer": "EqualInformation"
+}

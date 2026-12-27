@@ -1,0 +1,49 @@
+{
+  "slug": "algebraic-geometry-sheafel",
+  "name": "Algebraic Geometry: Sheafel",
+  "subtitle": "Varieties, sheaves, schemes",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate-level course on algebraic geometry: varieties, sheaves and schemes, with adaptive quizzes.",
+  "longDescription": "This app teaches algebraic geometry at graduate-level depth. Topics in algebraic geometry include varieties, sheaves and schemes. Describe a variety.\n\nTwo ways in to algebraic geometry: a Classical view that follows the subject in its usual order, and a Real-World view built around practical problems in varieties. Short adaptive quizzes notice where you slip on varieties in algebraic geometry and send you to the matching lesson before moving on.\n\nThis algebraic geometry app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "algebraic geometry",
+    "varieties",
+    "sheaves",
+    "schemes",
+    "course",
+    "study",
+    "quiz",
+    "algebraic geometry course",
+    "algebraic geometry practice",
+    "learn algebraic geometry",
+    "study algebraic geometry",
+    "algebraic geometry quiz"
+  ],
+  "aliases": [
+    "Algebraic Geometry",
+    "Algebraic geometry",
+    "schemes"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-math-algebraic-geometry.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d92f8c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-math-algebraic-geometry.app",
+    "appleId": "6842252682"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-math-algebraic-geometry.app"
+  },
+  "developer": "EqualInformation"
+}

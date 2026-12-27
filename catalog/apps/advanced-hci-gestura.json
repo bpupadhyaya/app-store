@@ -1,0 +1,49 @@
+{
+  "slug": "advanced-hci-gestura",
+  "name": "Advanced HCI: Gestura",
+  "subtitle": "Advanced HCI · Graduate",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Build skill in evaluation of interfaces, then interaction theory; short quizzes with detailed explanations steer you to what needs work.",
+  "longDescription": "Struggling with interaction theory? Curious about evaluation of interfaces? Advanced HCI lets graduate-level students practise both, along with advanced user study methods and evaluation of interfaces.\n\nAdaptive quizzes pay attention to your mistakes in evaluation of interfaces, advanced user study methods and the rest. Miss a question on interaction theory and you will see an explanation, a related example and another try later on.\n\nSwitch between Classical, which follows the standard order from evaluation of interfaces onward, and Real-World, which sets tasks around evaluation of interfaces the way they appear in daily life or work.",
+  "tags": [
+    "advanced hci",
+    "computer science",
+    "advanced human-computer interaction",
+    "evaluation of interfaces",
+    "interaction theory",
+    "advanced user study",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Advanced Human-Computer Interaction",
+    "Advanced human-computer interaction course",
+    "Computer Science Advanced HCI",
+    "Advanced human-computer interaction for beginners",
+    "Advanced human-computer interaction revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-advanced-hci.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3071ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-advanced-hci.app",
+    "appleId": "6842246467"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-advanced-hci.app"
+  },
+  "developer": "EqualInformation"
+}

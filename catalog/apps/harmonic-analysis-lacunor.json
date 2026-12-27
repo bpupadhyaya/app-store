@@ -1,0 +1,50 @@
+{
+  "slug": "harmonic-analysis-lacunor",
+  "name": "Harmonic Analysis: Lacunor",
+  "subtitle": "Learn Harmonic Analysis",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study harmonic analysis: Fourier series and transforms, singular integrals and wavelets.",
+  "longDescription": "Study harmonic analysis: Fourier series and transforms, singular integrals and wavelets. You prove convergence of a series in a stated norm.\n\nFourier series and transforms comes first, followed by singular integrals and wavelets. Classical Harmonic Analysis lessons keep a textbook order; Real-World cases reuse the ideas in realistic settings.\n\nQuizzes adjust to your answers, so time goes to the gaps in harmonic analysis rather than what you already know; each result is explained in detail. Harmonic Analysis is pitched at the graduate level.",
+  "tags": [
+    "harmonic analysis",
+    "mathematics",
+    "graduate course",
+    "study guide",
+    "practice quiz",
+    "fourier series and transforms",
+    "singular integrals",
+    "wavelets",
+    "harmonic analysis quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Harmonic Analysis",
+    "Harmonic Analysis course",
+    "Harmonic Analysis study app",
+    "Mathematics Harmonic Analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-math-grad-harmonic-analysis.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2cbea4",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-math-grad-harmonic-analysis.app",
+    "appleId": "6842758889"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-math-grad-harmonic-analysis.app"
+  },
+  "developer": "EqualInformation"
+}

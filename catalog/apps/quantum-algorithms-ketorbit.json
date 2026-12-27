@@ -1,0 +1,48 @@
+{
+  "slug": "quantum-algorithms-ketorbit",
+  "name": "Quantum Algorithms: Ketorbit",
+  "subtitle": "Quantum Algorithms · Graduate",
+  "categories": [
+    "computer-science",
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Qubits, Shor's and Grover's Algorithms and more: Quantum Algorithms adapts its questions to you and explains every answer.",
+  "longDescription": "This app gives graduate-level students a focused place to study qubits, Shor's and Grover's Algorithms and quantum complexity ideas.\n\nQuestions are matched to your level and adjusted after each answer on qubits. Detailed explanations walk through the reasoning behind every result, including the trickier points on qubits.\n\nUse Classical when you want the syllabus in order, with qubits early on. Use Real-World when you would rather meet Shor's and Grover's Algorithms inside practical problems.",
+  "tags": [
+    "quantum algorithms",
+    "computer science",
+    "qubits",
+    "shor's and grover's",
+    "quantum complexity ideas",
+    "graduate",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Quantum Algorithms course",
+    "Computer Science Quantum Algorithms",
+    "Quantum Algorithms for beginners",
+    "Quantum Algorithms revision"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-cs-quantum-complexity.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#35ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-cs-quantum-complexity.app",
+    "appleId": "6842245285"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-cs-quantum-complexity.app"
+  },
+  "developer": "EqualInformation"
+}

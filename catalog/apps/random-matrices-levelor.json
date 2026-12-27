@@ -1,0 +1,50 @@
+{
+  "slug": "random-matrices-levelor",
+  "name": "Random Matrices: Levelor",
+  "subtitle": "Random Matrices quizzes",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn random matrix theory: eigenvalue distributions, universality and free probability.",
+  "longDescription": "Learn random matrix theory: eigenvalue distributions, universality and free probability. You identify the limiting law for a matrix ensemble.\n\nStart with eigenvalue distributions, move through universality, and finish with free probability. Study Random Matrices in the Classical order or switch to Real-World problems at any point.\n\nThe adaptive engine tracks which random matrices ideas are secure, repeats the shaky ones and explains each answer thoroughly. Random Matrices is pitched at the graduate level.",
+  "tags": [
+    "random matrices",
+    "mathematics",
+    "graduate course",
+    "study guide",
+    "practice quiz",
+    "eigenvalue distributions",
+    "universality",
+    "free probability",
+    "random matrices quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Random Matrices",
+    "Random Matrices course",
+    "Random Matrices study app",
+    "Mathematics Random Matrices"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-math-grad-random-matrices.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#be2c5e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-math-grad-random-matrices.app",
+    "appleId": "6842759031"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-math-grad-random-matrices.app"
+  },
+  "developer": "EqualInformation"
+}

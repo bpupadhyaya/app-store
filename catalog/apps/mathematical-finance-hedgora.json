@@ -1,0 +1,49 @@
+{
+  "slug": "mathematical-finance-hedgora",
+  "name": "Mathematical Finance: Hedgora",
+  "subtitle": "Binomial models",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A undergraduate-level course on mathematical finance: binomial models, option pricing and risk-neutral valuation, with adaptive quizzes.",
+  "longDescription": "This app teaches mathematical finance at undergraduate-level depth. Topics in mathematical finance include binomial models, option pricing and risk-neutral valuation. Price an option.\n\nSwitch between the Classical view, which follows mathematical finance in its usual topic order, and the Real-World view, which poses the same ideas as practical problems. Short adaptive quizzes notice where you slip on binomial models in mathematical finance and send you to the matching lesson before moving on.\n\nThis mathematical finance app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "mathematical finance",
+    "binomial models",
+    "option pricing",
+    "risk-neutral valuation",
+    "course",
+    "study",
+    "quiz",
+    "mathematical finance course",
+    "mathematical finance practice",
+    "learn mathematical finance",
+    "study mathematical finance",
+    "mathematical finance quiz"
+  ],
+  "aliases": [
+    "Mathematical Finance",
+    "Mathematical finance",
+    "risk-neutral valuation"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-math-mathematical-finance.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#1cdb64",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-math-mathematical-finance.app",
+    "appleId": "6842252043"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-math-mathematical-finance.app"
+  },
+  "developer": "EqualInformation"
+}

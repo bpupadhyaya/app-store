@@ -1,0 +1,47 @@
+{
+  "slug": "universal-design-curbcut",
+  "name": "Universal Design: Curbcut",
+  "subtitle": "Design for everyone",
+  "categories": [
+    "languages-linguistics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Create products, spaces and services usable by the widest range of abilities, using accessibility principles and audits.",
+  "longDescription": "Universal design makes things usable by all. You learn its principles, accessibility standards, assistive technology, sensory and mobility needs, inclusive research, digital accessibility and design critique.\n\nClassical view teaches principles first. Real-World view might ask you to audit a building entrance or website and suggest fixes.\n\nLearners design for an average user.",
+  "tags": [
+    "universal design",
+    "accessibility",
+    "inclusive design",
+    "disability studies",
+    "assistive technology",
+    "ux",
+    "architecture",
+    "design",
+    "undergraduate"
+  ],
+  "aliases": [
+    "Universal Design",
+    "Accessible Design",
+    "Inclusive Design",
+    "Design for Accessibility"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-dsd-accessible-design.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce5d",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-dsd-accessible-design.app",
+    "appleId": "6843773284"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-dsd-accessible-design.app"
+  },
+  "developer": "EqualInformation"
+}
