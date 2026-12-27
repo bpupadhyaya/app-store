@@ -1,0 +1,46 @@
+{
+  "slug": "functional-safety-asilgate",
+  "name": "Functional Safety: Asilgate",
+  "subtitle": "Hazards and safety levels",
+  "categories": [
+    "engineering-practice",
+    "education"
+  ],
+  "shortDescription": "Learn to make machines safe by design. Hazards, safety levels and more.",
+  "longDescription": "Learn to make machines safe by design.\n\nEach unit starts from a concrete problem about hazards, then widens to safety levels, standards and fault tolerance.\n\nClassical view gives a structured path through functional safety. Real-World view poses realistic problems, weakest topics first, perhaps hazards before safety levels. Quizzes and explanations adjust to what you already know about functional safety.",
+  "tags": [
+    "functional safety",
+    "functional",
+    "safety",
+    "hazards",
+    "safety levels",
+    "standards",
+    "fault tolerance",
+    "college course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Functional Safety",
+    "Functional Safety course",
+    "Functional Safety study",
+    "Functional Safety lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-asilgate.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d85626",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.asilgate.app",
+    "appleId": "6849683052"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.asilgate.app"
+  },
+  "developer": "EqualInformation"
+}

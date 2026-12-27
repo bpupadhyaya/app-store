@@ -1,0 +1,48 @@
+{
+  "slug": "design-tech-nursery-lemlune",
+  "name": "Design Tech Nursery: Lemlune",
+  "subtitle": "Design Tech · Nursery",
+  "categories": [
+    "k12-science",
+    "engineering-practice",
+    "education"
+  ],
+  "level": "k12",
+  "shortDescription": "A study companion for Nursery learners: building with blocks, joining paper and card, simple tools, and quizzes that adapt to what you know.",
+  "longDescription": "Start with building with blocks. Move on to joining paper and card, then making a model. Return to simple tools once the basics feel steady. That is the rhythm of Design and Technology for Nursery, a practice app for Nursery learners.\n\nEvery quiz item on building with blocks or joining paper and card comes with an explanation, and the app notes which ideas you handle well. If safe cutting and gluing is shaky it shows up again soon; if you have it, you move forward.\n\nChoose Classical for syllabus order or Real-World for practical scenarios involving joining paper and card. Both views use the same adaptive engine, so your progress on making a model counts either way.",
+  "tags": [
+    "design tech nursery",
+    "design and technology",
+    "building with blocks",
+    "joining paper and",
+    "simple tools",
+    "k-12",
+    "adaptive learning",
+    "practice quizzes",
+    "study app"
+  ],
+  "aliases": [
+    "Design Tech Nursery course",
+    "Design and Technology Nursery",
+    "Design and Technology lessons for Nursery",
+    "Design and Technology Nursery practice"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lemlune.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3047ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lemlune.app",
+    "appleId": "6846591002"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lemlune.app"
+  },
+  "developer": "EqualInformation"
+}

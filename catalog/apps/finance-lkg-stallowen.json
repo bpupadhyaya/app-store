@@ -1,0 +1,47 @@
+{
+  "slug": "finance-lkg-stallowen",
+  "name": "Finance LKG: Stallowen",
+  "subtitle": "Finance, LKG",
+  "categories": [
+    "k12-humanities",
+    "finance-accounting",
+    "education"
+  ],
+  "level": "k12",
+  "shortDescription": "Learn to recognise coins and share. Finance for LKG with adaptive quizzes.",
+  "longDescription": "Learn to recognise coins and share. This finance app is written for LKG learners and keeps explanations plain and concrete.\n\nEach unit starts from a concrete problem about coins, then widens to sharing, choosing and counting.\n\nClassical view gives a structured path through finance at LKG. Real-World view poses realistic problems, weakest topics first, perhaps coins before sharing. Quizzes and explanations adjust to what you already know about finance at LKG.",
+  "tags": [
+    "finance",
+    "lkg",
+    "k-12",
+    "school",
+    "kids learning",
+    "adaptive learning",
+    "quizzes",
+    "explanations",
+    "money"
+  ],
+  "aliases": [
+    "Finance LKG",
+    "LKG finance",
+    "Finance for school"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-finance-lkg-stallowen.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#d82631",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.stallowen.app",
+    "appleId": "6840875209"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.stallowen.app"
+  },
+  "developer": "EqualInformation"
+}

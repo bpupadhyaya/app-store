@@ -1,0 +1,49 @@
+{
+  "slug": "gate-ece-prep-livir",
+  "name": "GATE ECE Prep: Livir",
+  "subtitle": "Signals and systems",
+  "categories": [
+    "test-prep",
+    "education"
+  ],
+  "level": "exam",
+  "shortDescription": "Practice for GATE Electronics and Communication Engineering. Covers signals and systems, analog circuits and digital logic, with explained answers.",
+  "longDescription": "GATE Electronics and Communication Engineering rewards steady practice, and this app is built around it: signals and systems, analog circuits and digital logic. Solve transfer-function and Boolean minimisation problems under time limits.\n\nSwitch between the Classical view, which follows GATE Electronics and Communication Engineering in its usual topic order, and the Real-World view, which poses the same ideas as practical problems. Short adaptive quizzes notice where you slip on signals and systems in GATE Electronics and Communication Engineering and send you to the matching lesson before moving on.\n\nThis app is an independent study aid for GATE Electronics and Communication Engineering. It is not affiliated with, endorsed by or sponsored by the organisation that sets GATE Electronics and Communication Engineering, and it makes no promise about results.",
+  "tags": [
+    "gate electronics and communication engineering",
+    "gate ece prep",
+    "signals and systems",
+    "analog circuits",
+    "digital logic",
+    "exam prep",
+    "practice test",
+    "study guide",
+    "gate ece prep course",
+    "gate ece prep practice",
+    "learn gate ece prep",
+    "study gate ece prep"
+  ],
+  "aliases": [
+    "GATE ECE Prep",
+    "GATE ECE",
+    "GATE Electronics and Communication Engineering"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-livir.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#dadb1c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.livir.app",
+    "appleId": "6846600700"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.livir.app"
+  },
+  "developer": "EqualInformation"
+}

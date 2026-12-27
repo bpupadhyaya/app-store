@@ -1,0 +1,46 @@
+{
+  "slug": "entry-and-landing-retrova",
+  "name": "Entry and Landing: Retrova",
+  "subtitle": "Re-entry and heat shields",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "shortDescription": "Study how vehicles come back through the atmosphere. Re-entry, heat shields and more.",
+  "longDescription": "Study how vehicles come back through the atmosphere.\n\nThe syllabus-style path runs from re-entry through heat shields to descent, finishing with guidance.\n\nBoth views of entry and landing are adaptive. Do well on re-entry and the app moves on; struggle with heat shields and it builds a short remedial path with worked explanations before you continue.",
+  "tags": [
+    "entry and landing",
+    "entry",
+    "landing",
+    "re-entry",
+    "heat shields",
+    "descent",
+    "guidance",
+    "college course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Entry and Landing",
+    "Entry and Landing course",
+    "Entry and Landing study",
+    "Entry and Landing lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-retrova.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#8326d8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.retrova.app",
+    "appleId": "6849683155"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.retrova.app"
+  },
+  "developer": "EqualInformation"
+}

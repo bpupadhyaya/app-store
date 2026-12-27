@@ -1,0 +1,48 @@
+{
+  "slug": "thinking-nursery-whymbo",
+  "name": "Thinking Nursery: Whymbo",
+  "subtitle": "Thinking for Nursery",
+  "categories": [
+    "k12-computing",
+    "education"
+  ],
+  "level": "k12",
+  "shortDescription": "Learn Thinking for Nursery with adaptive quizzes and explained answers: sorting toys into groups.",
+  "longDescription": "Thinking is the focus of Whymbo, written for Nursery. Expect practice on noticing, naming and sorting everyday objects, simple patterns, and wondering aloud.\n\nThe Real-World view frames the work around tasks such as sorting toys into groups. The Classical view keeps to the familiar order of a syllabus.\n\nQuizzes adapt as you go, spending time where you are weakest, and each one ends with explanations that show how an answer is reached.\n\nNot yet released: Whymbo will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "thinking",
+    "nursery",
+    "thinking nursery",
+    "k-12",
+    "school",
+    "homework help",
+    "thinking practice",
+    "quiz",
+    "adaptive learning",
+    "explanations"
+  ],
+  "aliases": [
+    "Thinking Nursery",
+    "Nursery Thinking",
+    "Thinking for Nursery",
+    "Thinking school course"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-thinking-nursery-whymbo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c5253c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.whymbo.app",
+    "appleId": "6840878422"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.whymbo.app"
+  },
+  "developer": "EqualInformation"
+}

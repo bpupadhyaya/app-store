@@ -1,0 +1,50 @@
+{
+  "slug": "nuclear-chemistry-isotrace",
+  "name": "Nuclear Chemistry: Isotrace",
+  "subtitle": "Adaptive Nuclear Chemistry",
+  "categories": [
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study nuclear chemistry: radioactive decay, isotopes and fuel cycle chemistry.",
+  "longDescription": "Study nuclear chemistry: radioactive decay, isotopes and fuel cycle chemistry. You compute a half-life.\n\nTopics include radioactive decay, isotopes and fuel cycle chemistry. In Nuclear Chemistry, the Classical view follows the usual teaching order while the Real-World view puts the same ideas into practical situations.\n\nNuclear Chemistry tests adapt as you go and send you back to the specific idea you missed, with worked explanations after every question. Nuclear Chemistry is pitched at the undergraduate level.",
+  "tags": [
+    "nuclear chemistry",
+    "energy and nuclear engineering",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "radioactive decay",
+    "isotopes",
+    "fuel cycle chemistry",
+    "nuclear chemistry quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Nuclear Chemistry",
+    "Nuclear Chemistry course",
+    "Nuclear Chemistry study app",
+    "Energy and Nuclear Engineering Nuclear Chemistry"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-isotrace.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2c7ebe",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.isotrace.app",
+    "appleId": "6851360469"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.isotrace.app"
+  },
+  "developer": "EqualInformation"
+}

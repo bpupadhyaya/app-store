@@ -1,0 +1,46 @@
+{
+  "slug": "humanoid-balance-zmpora",
+  "name": "Humanoid Balance: Zmpora",
+  "subtitle": "Centre of mass and gait",
+  "categories": [
+    "artificial-intelligence",
+    "education"
+  ],
+  "shortDescription": "Study how humanoid robots keep balance. Centre of mass, gait and more.",
+  "longDescription": "Study how humanoid robots keep balance.\n\nExpect questions on centre of mass and gait early, then harder mixed problems that pull in control and stability.\n\nIn Classical view humanoid balance follows a standard teaching sequence; in Real-World view the same skills appear as practical jobs, starting where you are weakest, such as centre of mass. Every answer on gait comes with a full explanation.",
+  "tags": [
+    "humanoid balance",
+    "humanoid",
+    "balance",
+    "centre of mass",
+    "gait",
+    "control",
+    "stability",
+    "college course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Humanoid Balance",
+    "Humanoid Balance course",
+    "Humanoid Balance study",
+    "Humanoid Balance lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zmpora.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#ce308f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zmpora.app",
+    "appleId": "6849682867"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zmpora.app"
+  },
+  "developer": "EqualInformation"
+}

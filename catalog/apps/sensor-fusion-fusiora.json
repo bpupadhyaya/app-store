@@ -1,0 +1,46 @@
+{
+  "slug": "sensor-fusion-fusiora",
+  "name": "Sensor Fusion: Fusiora",
+  "subtitle": "Kalman filters and IMUs",
+  "categories": [
+    "artificial-intelligence",
+    "education"
+  ],
+  "shortDescription": "Learn to combine sensors into one estimate. Kalman filters, IMUs and more.",
+  "longDescription": "Learn to combine sensors into one estimate.\n\nWork through Kalman filters, IMUs, radar and lidar, checking yourself with quizzes after every block.\n\nLearn sensor fusion in Classical order, or tackle it through Real-World problems that put Kalman filters and IMUs to work. Frequent quizzes tune the next sensor fusion lesson to you, and explanations accompany every answer.",
+  "tags": [
+    "sensor fusion",
+    "sensor",
+    "fusion",
+    "kalman filters",
+    "imus",
+    "radar",
+    "lidar",
+    "college course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Sensor Fusion",
+    "Sensor Fusion course",
+    "Sensor Fusion study",
+    "Sensor Fusion lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fusiora.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#40ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fusiora.app",
+    "appleId": "6849682902"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fusiora.app"
+  },
+  "developer": "EqualInformation"
+}

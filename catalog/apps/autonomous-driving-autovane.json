@@ -1,0 +1,46 @@
+{
+  "slug": "autonomous-driving-autovane",
+  "name": "Autonomous Driving: Autovane",
+  "subtitle": "Perception and planning",
+  "categories": [
+    "artificial-intelligence",
+    "education"
+  ],
+  "shortDescription": "Study how vehicles drive themselves. Perception, planning and more.",
+  "longDescription": "Study how vehicles drive themselves.\n\nShort tasks build fluency in perception and planning; longer scenarios combine control with testing.\n\nPick Classical for the syllabus order of autonomous driving or Real-World for applied scenarios involving perception. Either way, quiz results on planning decide what the app serves next, and explanations show every step.",
+  "tags": [
+    "autonomous driving",
+    "autonomous",
+    "driving",
+    "perception",
+    "planning",
+    "control",
+    "testing",
+    "college course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Autonomous Driving",
+    "Autonomous Driving course",
+    "Autonomous Driving study",
+    "Autonomous Driving lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-autovane.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce89",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.autovane.app",
+    "appleId": "6849682819"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.autovane.app"
+  },
+  "developer": "EqualInformation"
+}

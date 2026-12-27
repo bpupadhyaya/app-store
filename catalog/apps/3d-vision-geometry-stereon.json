@@ -1,0 +1,46 @@
+{
+  "slug": "3d-vision-geometry-stereon",
+  "name": "3D Vision Geometry: Stereon",
+  "subtitle": "Camera models and stereo",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "shortDescription": "Learn how machines see in three dimensions. Camera models, stereo and more.",
+  "longDescription": "Learn how machines see in three dimensions.\n\nTopics include camera models, stereo and point clouds, with pose as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in 3d vision geometry. A slip on camera models returns as targeted practice, and you can read a complete explanation for every 3d vision geometry item in either the Classical or the Real-World view, including stereo. A college introduction to 3d vision geometry that adapts to what you answer, with step-by-step explanations after every item.",
+  "tags": [
+    "3d vision geometry",
+    "vision",
+    "geometry",
+    "camera models",
+    "stereo",
+    "point clouds",
+    "pose",
+    "college course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "3D Vision Geometry",
+    "3D Vision Geometry course",
+    "3D Vision Geometry study",
+    "3D Vision Geometry lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-stereon.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#3033ce",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.stereon.app",
+    "appleId": "6849682919"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.stereon.app"
+  },
+  "developer": "EqualInformation"
+}

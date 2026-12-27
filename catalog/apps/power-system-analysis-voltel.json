@@ -1,0 +1,51 @@
+{
+  "slug": "power-system-analysis-voltel",
+  "name": "Power System Analysis: Voltel",
+  "subtitle": "Power System Analysis study",
+  "categories": [
+    "electrical-engineering",
+    "mechanical-engineering",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study power system analysis: load flow, fault analysis and stability.",
+  "longDescription": "Study power system analysis: load flow, fault analysis and stability. You solve a load flow.\n\nTopics include load flow, fault analysis and stability. In Power System Analysis, the Classical view follows the usual teaching order while the Real-World view puts the same ideas into practical situations.\n\nFrequent Power System Analysis quizzes decide what you see next, and explanations after each item show the reasoning rather than only the answer. Power System Analysis is pitched at the undergraduate level.",
+  "tags": [
+    "power system analysis",
+    "energy and nuclear engineering",
+    "undergraduate course",
+    "study guide",
+    "practice quiz",
+    "load flow",
+    "fault analysis",
+    "stability",
+    "power system analysis quiz",
+    "adaptive learning",
+    "explained answers",
+    "self study"
+  ],
+  "aliases": [
+    "Power System Analysis",
+    "Power System Analysis course",
+    "Power System Analysis study app",
+    "Energy and Nuclear Engineering Power System Analysis"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-voltel.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#2c4dbe",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.voltel.app",
+    "appleId": "6851359658"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.voltel.app"
+  },
+  "developer": "EqualInformation"
+}

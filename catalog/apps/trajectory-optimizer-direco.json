@@ -1,0 +1,46 @@
+{
+  "slug": "trajectory-optimizer-direco",
+  "name": "Trajectory Optimizer: Direco",
+  "subtitle": "Trajectories and constraints",
+  "categories": [
+    "aerospace-engineering",
+    "education"
+  ],
+  "shortDescription": "Learn to compute best paths for vehicles. Trajectories, constraints and more.",
+  "longDescription": "Learn to compute best paths for vehicles.\n\nWork through trajectories, constraints, optimal control and numerical methods, checking yourself with quizzes after every block.\n\nLearn trajectory Optimizer in Classical order, or tackle it through Real-World problems that put trajectories and constraints to work. Frequent quizzes tune the next trajectory Optimizer lesson to you, and explanations accompany every answer.",
+  "tags": [
+    "trajectory optimizer",
+    "trajectory",
+    "optimizer",
+    "trajectories",
+    "constraints",
+    "optimal control",
+    "numerical methods",
+    "college course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Trajectory Optimizer",
+    "Trajectory Optimizer course",
+    "Trajectory Optimizer study",
+    "Trajectory Optimizer lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-direco.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#75ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.direco.app",
+    "appleId": "6849683234"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.direco.app"
+  },
+  "developer": "EqualInformation"
+}

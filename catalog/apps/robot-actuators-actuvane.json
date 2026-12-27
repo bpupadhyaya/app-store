@@ -1,0 +1,46 @@
+{
+  "slug": "robot-actuators-actuvane",
+  "name": "Robot Actuators: Actuvane",
+  "subtitle": "Motors and gearing",
+  "categories": [
+    "artificial-intelligence",
+    "education"
+  ],
+  "shortDescription": "Study the motors that move robots. Motors, gearing and more.",
+  "longDescription": "Study the motors that move robots.\n\nPractice sets move through motors, gearing, sensors and torque control, each ending with a worked explanation of why the right answer is right and where the wrong ones go astray.\n\nSwitch between the Classical view, which follows a textbook order through robot Actuators, and the Real-World view, which frames motors as tasks you would meet in practice. Adaptive quizzes notice what you miss in gearing and steer you back to it. This is a college subject app for robot Actuators: lessons, practice and quizzes with full explanations, in the Classical and Real-World views.",
+  "tags": [
+    "robot actuators",
+    "robot",
+    "actuators",
+    "motors",
+    "gearing",
+    "sensors",
+    "torque control",
+    "college course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "Robot Actuators",
+    "Robot Actuators course",
+    "Robot Actuators study",
+    "Robot Actuators lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-actuvane.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#26c5d8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.actuvane.app",
+    "appleId": "6849683146"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.actuvane.app"
+  },
+  "developer": "EqualInformation"
+}

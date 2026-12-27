@@ -1,0 +1,47 @@
+{
+  "slug": "finance-nursery-swapkin",
+  "name": "Finance Nursery: Swapkin",
+  "subtitle": "Finance, Nursery",
+  "categories": [
+    "k12-humanities",
+    "finance-accounting",
+    "education"
+  ],
+  "level": "k12",
+  "shortDescription": "Learn first money ideas through play. Finance for Nursery with adaptive quizzes.",
+  "longDescription": "Learn first money ideas through play. This finance app is written for Nursery learners and keeps explanations plain and concrete.\n\nShort tasks build fluency in coins and spending; longer scenarios combine saving with sharing.\n\nPick Classical for the syllabus order of finance at Nursery or Real-World for applied scenarios involving coins. Either way, quiz results on spending decide what the app serves next, and explanations show every step.",
+  "tags": [
+    "finance",
+    "nursery",
+    "k-12",
+    "school",
+    "kids learning",
+    "adaptive learning",
+    "quizzes",
+    "explanations",
+    "money"
+  ],
+  "aliases": [
+    "Finance Nursery",
+    "Nursery finance",
+    "Finance for school"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-finance-nursery-swapkin.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#30ce54",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.swapkin.app",
+    "appleId": "6840875204"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.swapkin.app"
+  },
+  "developer": "EqualInformation"
+}

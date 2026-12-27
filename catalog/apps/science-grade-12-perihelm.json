@@ -1,0 +1,46 @@
+{
+  "slug": "science-grade-12-perihelm",
+  "name": "Science Grade 12: Perihelm",
+  "subtitle": "Science, Grade 12",
+  "categories": [
+    "k12-science",
+    "education"
+  ],
+  "level": "k12",
+  "shortDescription": "Grade 12 science: advanced physics, chemistry and biology ideas. Grade 12 learners work with forces and fields, energy and reactions, equilibrium.",
+  "longDescription": "Grade 12 science: advanced physics, chemistry and biology ideas. Grade 12 learners work with forces and fields, energy and reactions, equilibrium, genetics and evolution, data analysis and experiment design. This app is pitched at Grade 12 level.\n\nClassical view takes physics, chemistry and biology units in order. Real-World view poses applied problems: for example, you analyse lab data from an experiment and decide whether the results support a hypothesis.\n\nAdaptive quizzes notice where you slip, such as mixing up units, and misreading graphs and error bars, and link straight to short remediation before moving on.",
+  "tags": [
+    "science",
+    "grade 12",
+    "physics",
+    "chemistry",
+    "biology",
+    "data analysis",
+    "experiments",
+    "genetics"
+  ],
+  "aliases": [
+    "Grade 12 science",
+    "12th grade science",
+    "senior science",
+    "Year 13 science"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-science-grade-12-perihelm.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#304ace",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.perihelm.app",
+    "appleId": "6840412364"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.perihelm.app"
+  },
+  "developer": "EqualInformation"
+}

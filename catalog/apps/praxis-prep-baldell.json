@@ -1,0 +1,50 @@
+{
+  "slug": "praxis-prep-baldell",
+  "name": "Praxis Prep: Baldell",
+  "subtitle": "Subject knowledge",
+  "categories": [
+    "education-teaching",
+    "test-prep",
+    "education"
+  ],
+  "level": "exam",
+  "shortDescription": "Praxis tests: practise subject knowledge and teaching principles with adaptive quizzes and full explanations.",
+  "longDescription": "This app helps you prepare for Praxis tests. You will practise subject knowledge and teaching principles for Praxis tests. Practise by test area.\n\nTwo ways in to praxis tests: a Classical view that follows the subject in its usual order, and a Real-World view built around practical problems in subject knowledge. Adaptive quizzes track what you have mastered in praxis tests, then steer the next questions towards your weakest area, such as teaching principles.\n\nThis app is an independent study aid for Praxis tests. It is not affiliated with, endorsed by or sponsored by the organisation that sets Praxis tests, and it makes no promise about results.",
+  "tags": [
+    "praxis tests",
+    "praxis prep",
+    "subject knowledge",
+    "teaching principles",
+    "exam prep",
+    "practice test",
+    "study guide",
+    "praxis prep course",
+    "praxis prep practice",
+    "learn praxis prep",
+    "study praxis prep",
+    "praxis tests quiz"
+  ],
+  "aliases": [
+    "Praxis Prep",
+    "Praxis",
+    "Praxis tests"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-baldell.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c33f23",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.baldell.app",
+    "appleId": "6846537574"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.baldell.app"
+  },
+  "developer": "EqualInformation"
+}

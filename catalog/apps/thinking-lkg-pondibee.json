@@ -1,0 +1,48 @@
+{
+  "slug": "thinking-lkg-pondibee",
+  "name": "Thinking LKG: Pondibee",
+  "subtitle": "Thinking for LKG",
+  "categories": [
+    "k12-computing",
+    "education"
+  ],
+  "level": "k12",
+  "shortDescription": "Thinking for LKG: matching, sorting and noticing patterns in pictures, and answering simple questions. Adaptive quizzes with full explanations.",
+  "longDescription": "Thinking for LKG, from matching onward: Pondibee gives you lessons, practice and quizzes in one place.\n\nYou can study it two ways. In the Classical view, topics run in syllabus order. In the Real-World view, you meet them in tasks such as matching shadows to animals.\n\nEach quiz answer unlocks a step-by-step explanation, and the next set of questions leans toward whatever you got wrong. The list of topics includes matching, sorting and noticing patterns in pictures, and answering simple questions.\n\nPondibee is coming soon. The core will be free to use, with an optional monthly Plus subscription adding more.",
+  "tags": [
+    "thinking",
+    "lkg",
+    "thinking lkg",
+    "k-12",
+    "school",
+    "homework help",
+    "thinking practice",
+    "quiz",
+    "adaptive learning",
+    "explanations"
+  ],
+  "aliases": [
+    "Thinking LKG",
+    "LKG Thinking",
+    "Thinking for LKG",
+    "Thinking school course"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-thinking-lkg-pondibee.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#99c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pondibee.app",
+    "appleId": "6840878526"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pondibee.app"
+  },
+  "developer": "EqualInformation"
+}

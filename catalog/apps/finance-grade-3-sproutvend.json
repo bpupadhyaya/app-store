@@ -1,0 +1,47 @@
+{
+  "slug": "finance-grade-3-sproutvend",
+  "name": "Finance Grade 3: Sproutvend",
+  "subtitle": "Finance, Grade 3",
+  "categories": [
+    "k12-humanities",
+    "finance-accounting",
+    "education"
+  ],
+  "level": "k12",
+  "shortDescription": "Learn to save, spend and share. Finance for Grade 3 with adaptive quizzes.",
+  "longDescription": "Learn to save, spend and share. This finance app is written for Grade 3 learners and keeps explanations plain and concrete.\n\nPractice sets move through saving, spending, sharing and value, each ending with a worked explanation of why the right answer is right and where the wrong ones go astray.\n\nSwitch between the Classical view, which follows a textbook order through finance at Grade 3, and the Real-World view, which frames saving as tasks you would meet in practice. Adaptive quizzes notice what you miss in spending and steer you back to it.",
+  "tags": [
+    "finance",
+    "grade 3",
+    "k-12",
+    "school",
+    "kids learning",
+    "adaptive learning",
+    "quizzes",
+    "explanations",
+    "money"
+  ],
+  "aliases": [
+    "Finance Grade 3",
+    "Grade 3 finance",
+    "Finance for school"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sproutvend.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#26d8af",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sproutvend.app",
+    "appleId": "6840875514"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sproutvend.app"
+  },
+  "developer": "EqualInformation"
+}

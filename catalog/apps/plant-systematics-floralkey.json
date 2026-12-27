@@ -1,0 +1,49 @@
+{
+  "slug": "plant-systematics-floralkey",
+  "name": "Plant Systematics: Floralkey",
+  "subtitle": "Identification keys",
+  "categories": [
+    "biology",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A undergraduate-level course on plant systematics: identification keys, plant families and phylogeny, with adaptive quizzes.",
+  "longDescription": "This app teaches plant systematics at undergraduate-level depth. Topics in plant systematics include identification keys, plant families and phylogeny. Use a key.\n\nStudy plant systematics in its conventional order in the Classical view, or take on realistic tasks around plant families in the Real-World view. Adaptive quizzes track what you have mastered in plant systematics, then steer the next questions towards your weakest area, such as plant families.\n\nThis plant systematics app is an independent learning aid and is not affiliated with any school, college or university.",
+  "tags": [
+    "plant systematics",
+    "identification keys",
+    "plant families",
+    "phylogeny",
+    "course",
+    "study",
+    "quiz",
+    "plant systematics course",
+    "plant systematics practice",
+    "learn plant systematics",
+    "study plant systematics",
+    "plant systematics quiz"
+  ],
+  "aliases": [
+    "Plant Systematics",
+    "Plant systematics",
+    "phylogeny"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-course-zoo-plant-taxonomy.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#6aad28",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.course-zoo-plant-taxonomy.app",
+    "appleId": "6843765543"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.course-zoo-plant-taxonomy.app"
+  },
+  "developer": "EqualInformation"
+}

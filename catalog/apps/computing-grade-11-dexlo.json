@@ -1,0 +1,48 @@
+{
+  "slug": "computing-grade-11-dexlo",
+  "name": "Computing Grade 11: Dexlo",
+  "subtitle": "Computing for Grade 11",
+  "categories": [
+    "k12-computing",
+    "education"
+  ],
+  "level": "k12",
+  "shortDescription": "Dexlo: study Computing for Grade 11 through tasks such as tracing a recursive function, or in classical syllabus order, with adaptive quizzes.",
+  "longDescription": "Think of tasks such as tracing a recursive function. That is the kind of work Dexlo uses to make Computing concrete, for Grade 11.\n\nBehind it sits a full study path through programming at upper-secondary level: functions, recursion, data structures, complexity, and testing. Prefer a conventional route? The Classical view follows the usual syllabus sequence instead.\n\nQuizzes arrive often and adapt: weak spots return with new questions, strong areas move on, and explanations show the reasoning behind every answer.\n\nNot yet released: Dexlo will start free, and Plus is an optional monthly extra.",
+  "tags": [
+    "computing",
+    "grade 11",
+    "computing grade 11",
+    "k-12",
+    "school",
+    "homework help",
+    "computing practice",
+    "quiz",
+    "adaptive learning",
+    "explanations"
+  ],
+  "aliases": [
+    "Computing Grade 11",
+    "Grade 11 Computing",
+    "Computing for Grade 11",
+    "Computing school course"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-computing-grade-11-dexlo.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#c56525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dexlo.app",
+    "appleId": "6840932911"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dexlo.app"
+  },
+  "developer": "EqualInformation"
+}

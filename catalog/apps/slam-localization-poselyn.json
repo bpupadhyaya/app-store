@@ -1,0 +1,46 @@
+{
+  "slug": "slam-localization-poselyn",
+  "name": "SLAM Localization: Poselyn",
+  "subtitle": "Maps and particle filters",
+  "categories": [
+    "artificial-intelligence",
+    "education"
+  ],
+  "shortDescription": "Study how robots map and locate themselves. Maps, particle filters and more.",
+  "longDescription": "Study how robots map and locate themselves.\n\nThe syllabus-style path runs from maps through particle filters to loop closure, finishing with odometry.\n\nBoth views of slam localization are adaptive. Do well on maps and the app moves on; struggle with particle filters and it builds a short remedial path with worked explanations before you continue. This is a college subject app for slam localization: lessons, practice and quizzes with full explanations, in the Classical and Real-World views.",
+  "tags": [
+    "slam localization",
+    "slam",
+    "localization",
+    "maps",
+    "particle filters",
+    "loop closure",
+    "odometry",
+    "college course",
+    "adaptive learning"
+  ],
+  "aliases": [
+    "SLAM Localization",
+    "SLAM Localization course",
+    "SLAM Localization study",
+    "SLAM Localization lessons"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-poselyn.html",
+  "releasedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "accent": "#bf26d8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.poselyn.app",
+    "appleId": "6849682888"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.poselyn.app"
+  },
+  "developer": "EqualInformation"
+}
