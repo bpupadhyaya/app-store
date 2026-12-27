@@ -8,8 +8,8 @@
     "education"
   ],
   "level": "graduate",
-  "shortDescription": "Learn how machines recognise patterns. Classifiers, feature extraction and more.",
-  "longDescription": "Learn how machines recognise patterns.\n\nYou will meet classifiers, feature extraction, clustering and neural networks as short lessons followed by checks, so gaps show up before they grow.\n\nTwo views, one subject: Classical for ordered study of pattern recognition, Real-World for applied problems on classifiers. Quizzes adapt to your results on feature extraction, and each explanation opens in full so you can follow the reasoning.",
+  "shortDescription": "Practise building classifiers, extracting features and clustering data, with graduate-level reasoning about errors and generalisation.",
+  "longDescription": "Pattern recognition teaches machines to sort and group data. You cover Bayesian decision rules, nearest-neighbour and linear classifiers, feature extraction and dimension reduction, clustering methods, and how to estimate error without fooling yourself.\n\nThe Classical route is a staged syllabus with formal notation and derivations. In Real-World mode you work as a data scientist at a hospital or a factory line, say choosing features to separate defective parts from good ones. Tasks are served weakest-first, so a topic you stumble on comes round sooner.\n\nQuizzes adapt: when they see you unsure about overfitting or distance measures, they guide you to the next lesson. Every answer arrives with a complete explanation, worked step by step. Graduate level.",
   "tags": [
     "pattern recognition",
     "pattern",

@@ -6,8 +6,8 @@
     "aerospace-engineering",
     "education"
   ],
-  "shortDescription": "Learn to compute best paths for vehicles. Trajectories, constraints and more.",
-  "longDescription": "Learn to compute best paths for vehicles.\n\nWork through trajectories, constraints, optimal control and numerical methods, checking yourself with quizzes after every block.\n\nLearn trajectory Optimizer in Classical order, or tackle it through Real-World problems that put trajectories and constraints to work. Frequent quizzes tune the next trajectory Optimizer lesson to you, and explanations accompany every answer.",
+  "shortDescription": "Practise formulating trajectory problems with constraints and solving them as optimal control tasks, at an advanced technical level.",
+  "longDescription": "Trajectory optimisation finds the best path for a vehicle or robot under limits. You work on writing a cost function, dynamics and path constraints, direct transcription into a nonlinear programme, collocation ideas, and checking whether a solution is truly optimal.\n\nClassical learners proceed through theory in course order with formal calculus of variations and control notation. In the Real-World view you work as a guidance engineer: one task is to set constraints so a drone reaches a target quickly without exceeding thrust or hitting an obstacle. Weakest-first selection puts your least reliable formulation step forward.\n\nAdaptive quizzes detect where your modelling slips and steer you to the next lesson. Every answer is explained completely, step by step. Advanced technical study, upper undergraduate to graduate.",
   "tags": [
     "trajectory optimizer",
     "trajectory",

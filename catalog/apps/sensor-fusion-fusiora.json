@@ -6,8 +6,8 @@
     "artificial-intelligence",
     "education"
   ],
-  "shortDescription": "Learn to combine sensors into one estimate. Kalman filters, IMUs and more.",
-  "longDescription": "Learn to combine sensors into one estimate.\n\nWork through Kalman filters, IMUs, radar and lidar, checking yourself with quizzes after every block.\n\nLearn sensor fusion in Classical order, or tackle it through Real-World problems that put Kalman filters and IMUs to work. Frequent quizzes tune the next sensor fusion lesson to you, and explanations accompany every answer.",
+  "shortDescription": "Practise combining Kalman filters, inertial sensors and radar measurements into one reliable estimate, at an advanced technical level.",
+  "longDescription": "Sensor fusion merges imperfect measurements into a better estimate than any single sensor gives. You work through state and measurement models, the Kalman filter predict and update cycle, noise covariances, inertial measurement units and drift, and combining radar or other range data.\n\nClassical learners follow the filter derivation in course order with formal matrix notation. In the Real-World view you work as a navigation engineer: one task is to tune process noise so a tracker follows a manoeuvring target without lagging. Weakest-first selection places your least secure idea forward.\n\nAdaptive quizzes detect where matrix steps or intuition slip and steer you to the next lesson. Every answer comes with a full explanation, stepwise. Advanced technical level, upper undergraduate to graduate.",
   "tags": [
     "sensor fusion",
     "sensor",

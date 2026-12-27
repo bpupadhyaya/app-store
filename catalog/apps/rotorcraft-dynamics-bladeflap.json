@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "graduate",
-  "shortDescription": "Study the motion and loads of rotors. Blade flapping, inflow and more.",
-  "longDescription": "Study the motion and loads of rotors.\n\nEach unit starts from a concrete problem about blade flapping, then widens to inflow, stability and vibration.\n\nClassical view gives a structured path through rotorcraft dynamics. Real-World view poses realistic problems, weakest topics first, perhaps blade flapping before inflow. Quizzes and explanations adjust to what you already know about rotorcraft dynamics.",
+  "shortDescription": "Analyse blade flapping, inflow and stability in rotorcraft with graduate-level equations and worked problems.",
+  "longDescription": "Rotorcraft dynamics explains how a helicopter rotor behaves in flight. You study rotating blade motion, flapping hinge dynamics, momentum and blade element inflow, trim in hover and forward flight, and the stability of the whole rotor-fuselage system.\n\nThe Classical view runs the derivations in course order with formal notation. In the Real-World view you work as a flight dynamics engineer: one task is to find the flapping response when the pilot tilts the swashplate for forward flight. Weakest-first selection picks the derivation steps you handle least well.\n\nAdaptive quizzes catch persistent algebra slips and steer you to the next lesson. Every answer is explained completely, step by step. Graduate level.",
   "tags": [
     "rotorcraft dynamics",
     "rotorcraft",

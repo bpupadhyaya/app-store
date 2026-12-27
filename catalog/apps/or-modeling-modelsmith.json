@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "undergraduate",
-  "shortDescription": "Learn to turn a business problem into a model. Model formulation, validation and more.",
-  "longDescription": "Learn to turn a business problem into a model.\n\nExpect questions on model formulation and validation early, then harder mixed problems that pull in solver use and interpretation.\n\nIn Classical view or modeling follows a standard teaching sequence; in Real-World view the same skills appear as practical jobs, starting where you are weakest, such as model formulation. Every answer on validation comes with a full explanation.",
+  "shortDescription": "Practise turning decision problems into mathematical models, running them through solvers and interpreting the results sensibly.",
+  "longDescription": "Operations research modelling is the craft of turning a messy decision into something a solver can handle. You practise defining variables and constraints, writing an objective, checking a model against reality, using solver output, and reading things like shadow prices.\n\nIn the Classical view, the course builds step by step from formulation to validation, using formal terms. In the Real-World view you serve as an analyst for a delivery firm or hospital, for instance formulating a staff schedule that meets demand at lowest cost. Tasks are selected weakest-first so your shakiest modelling step gets attention.\n\nAdaptive quizzes pick up on recurring slips and point you to the next material. All answers are fully explained, stepwise for model building. Undergraduate level.",
   "tags": [
     "or modeling",
     "modeling",

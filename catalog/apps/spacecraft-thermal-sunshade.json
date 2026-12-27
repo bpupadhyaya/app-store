@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "undergraduate",
-  "shortDescription": "Learn how Spacecraft manage heat. Heat loads, radiators and more.",
-  "longDescription": "Learn how Spacecraft manage heat.\n\nExpect questions on heat loads and radiators early, then harder mixed problems that pull in insulation and thermal models.\n\nIn Classical view Spacecraft thermal follows a standard teaching sequence; in Real-World view the same skills appear as practical jobs, starting where you are weakest, such as heat loads. Every answer on radiators comes with a full explanation.",
+  "shortDescription": "Practise heat load estimates, radiator sizing and insulation choices to keep a spacecraft within its temperature limits.",
+  "longDescription": "Spacecraft thermal control keeps electronics neither frozen nor cooked. You cover heat loads from sunlight, planet glow and onboard power, radiative heat exchange, radiator sizing, multilayer insulation, and heaters and heat pipes.\n\nIn the Classical view the topics run in course order with formal heat transfer notation. In the Real-World view you work as a thermal engineer: one task is to size a radiator panel so a box dissipating a set power stays below its limit. Tasks come weakest-first, so the calculations you handle poorly return.\n\nAdaptive quizzes notice recurring slips and steer you to the next lesson. Every answer is explained completely, step by step. Undergraduate level.",
   "tags": [
     "spacecraft thermal",
     "spacecraft",

@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "graduate",
-  "shortDescription": "Study thin structures that bend. Bending of Plates, shell equations and more.",
-  "longDescription": "Study thin structures that bend.\n\nThe syllabus-style path runs from bending of Plates through shell equations to buckling, finishing with numerical analysis.\n\nBoth views of theory of Plates and Shells are adaptive. Do well on bending of Plates and the app moves on; struggle with shell equations and it builds a short remedial path with worked explanations before you continue.",
+  "shortDescription": "Practise analysing bending of plates and shell behaviour, from governing equations to boundary conditions, at graduate engineering level.",
+  "longDescription": "Plates and shells are thin structures that carry loads by bending and stretching. You work on plate bending theory and its governing equation, boundary conditions, rectangular and circular plates, membrane versus bending action in shells, and common shell forms such as cylinders and domes.\n\nThe Classical view follows a course sequence with formal notation and derivations. In the Real-World view you act as a structural engineer for a tank or roof: one task is to estimate the central deflection of a loaded plate and judge if it is acceptable. The weakest-first rule picks the calculation types you handle least well.\n\nAdaptive quizzes catch persistent slips and steer you to the next material. Every answer has a complete worked explanation. Graduate level.",
   "tags": [
     "theory of plates and shells",
     "theory",

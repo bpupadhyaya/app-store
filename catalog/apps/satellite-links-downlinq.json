@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "undergraduate",
-  "shortDescription": "Study how satellites talk to the ground. Link budgets, antennas and more.",
-  "longDescription": "Study how satellites talk to the ground.\n\nThe syllabus-style path runs from link budgets through antennas to modulation, finishing with ground stations.\n\nBoth views of satellite links are adaptive. Do well on link budgets and the app moves on; struggle with antennas and it builds a short remedial path with worked explanations before you continue.",
+  "shortDescription": "Practise link budgets, antenna gain and modulation choices to see how a satellite signal reaches the ground.",
+  "longDescription": "A satellite link is a chain of gains and losses between transmitter and receiver. You work on free-space path loss, antenna gain and beamwidth, noise temperature and signal-to-noise ratio, modulation and coding trade-offs, and rain fade margins.\n\nClassical learners follow a syllabus order with formal communications notation and decibel arithmetic. In Real-World mode you work as a ground station engineer: one task is to size a dish so a downlink meets its required margin. Tasks come weakest-first, so the calculations you fumble return more often.\n\nAdaptive quizzes detect where your decibel reasoning slips and guide you to the next lesson. Every answer is explained fully, step by step with each term accounted for. Undergraduate level.",
   "tags": [
     "satellite links",
     "satellite",

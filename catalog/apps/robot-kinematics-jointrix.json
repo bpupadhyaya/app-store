@@ -6,8 +6,8 @@
     "artificial-intelligence",
     "education"
   ],
-  "shortDescription": "Learn how robot arms move. Joints, forward kinematics and more.",
-  "longDescription": "Learn how robot arms move.\n\nYou will meet joints, forward kinematics, inverse kinematics and workspace as short lessons followed by checks, so gaps show up before they grow.\n\nTwo views, one subject: Classical for ordered study of robot kinematics, Real-World for applied problems on joints. Quizzes adapt to your results on forward kinematics, and each explanation opens in full so you can follow the reasoning.",
+  "shortDescription": "Practise forward and inverse kinematics for robot arms, from joint angles to end-effector position, at an advanced technical level.",
+  "longDescription": "Robot kinematics describes how a manipulator moves without asking what forces cause it. You work with joint types and coordinate frames, homogeneous transformations, forward kinematics from joint angles to hand position, inverse kinematics, and the Jacobian that links joint and tool speeds.\n\nIn the Classical view the course proceeds in order with formal matrix notation. In the Real-World view you act as a robotics engineer: one task is to find joint angles that place a two-link arm's gripper at a target point. Weakest-first selection pushes your least secure calculation forward.\n\nAdaptive quizzes notice recurring algebra or frame errors and lead you to the next lesson. Each answer is explained fully with steps shown. Advanced technical study, suited to upper undergraduate and graduate learners.",
   "tags": [
     "robot kinematics",
     "robot",

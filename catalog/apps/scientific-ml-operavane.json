@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "graduate",
-  "shortDescription": "Study machine learning for science and engineering. Physics-informed networks, surrogates and more.",
-  "longDescription": "Study machine learning for science and engineering.\n\nThe syllabus-style path runs from physics-informed networks through surrogates to operator learning, finishing with uncertainty.\n\nBoth views of scientific ml are adaptive. Do well on physics-informed networks and the app moves on; struggle with surrogates and it builds a short remedial path with worked explanations before you continue.",
+  "shortDescription": "Practise physics-informed networks, surrogate models and operator learning, with graduate-level attention to uncertainty.",
+  "longDescription": "Scientific machine learning blends data-driven models with physical law. You work on physics-informed neural networks that penalise equation residuals, surrogate models of costly simulations, operator learning that maps functions to functions, and quantifying uncertainty in predictions.\n\nThe Classical view runs the methods in course order with formal mathematical notation. In the Real-World view you work as a computational scientist: one task is to choose a loss that enforces a heat equation and a boundary condition on a network. Weakest-first selection puts the methods you grasp least in front of you.\n\nAdaptive quizzes detect where reasoning breaks down and steer you to the next lesson. Every answer is explained fully, stepwise for derivations. Graduate level.",
   "tags": [
     "scientific ml",
     "scientific",

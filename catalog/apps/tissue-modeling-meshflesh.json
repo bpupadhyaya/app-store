@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "graduate",
-  "shortDescription": "Learn to model living tissue. Continuum models, remodelling and more.",
-  "longDescription": "Learn to model living tissue.\n\nExpect questions on continuum models and remodelling early, then harder mixed problems that pull in finite elements and calibration.\n\nIn Classical view tissue modeling follows a standard teaching sequence; in Real-World view the same skills appear as practical jobs, starting where you are weakest, such as continuum models. Every answer on remodelling comes with a full explanation.",
+  "shortDescription": "Practise continuum models, tissue remodelling and finite element thinking for soft and hard tissues, at graduate level.",
+  "longDescription": "Tissue modelling uses mechanics to predict how living material behaves. You work on stress and strain in soft tissues, nonlinear and viscoelastic responses, growth and remodelling laws, and how finite element meshes represent tissue geometry.\n\nIn the Classical view the course is ordered with formal continuum mechanics notation. In the Real-World view you work as a biomechanics modeller: one task is to pick boundary conditions for an artery wall simulation and explain what goes wrong if they are poorly chosen. Tasks arrive weakest-first, so the weakest concept gets rehearsed.\n\nAdaptive quizzes notice recurring mistakes and steer you to the next lesson. Every answer is explained completely, with derivation steps. Graduate level.",
   "tags": [
     "tissue modeling",
     "tissue",

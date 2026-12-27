@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "graduate",
-  "shortDescription": "Study programs that describe uncertainty. Generative models, inference and more.",
-  "longDescription": "Study programs that describe uncertainty.\n\nThe syllabus-style path runs from generative models through inference to probabilistic languages, finishing with Bayesian updates.\n\nBoth views of prob Programming are adaptive. Do well on generative models and the app moves on; struggle with inference and it builds a short remedial path with worked explanations before you continue.",
+  "shortDescription": "Practise writing generative models and running inference in probabilistic programs, at graduate level.",
+  "longDescription": "Probabilistic programming lets you describe a model as a program and get inference automatically. You cover generative models with latent variables, priors and posteriors, sampling methods such as MCMC, variational approximations, and how to check a fitted model.\n\nThe Classical view goes through the ideas in a set course order with formal probability notation. In the Real-World view you work as a data scientist or modelling engineer: one task is to express a simple hierarchical model for several clinics and judge whether the sampler has converged. Weakest-first selection decides what you rehearse.\n\nAdaptive quizzes spot where your probabilistic reasoning slips and guide you to the next lesson. Each answer is explained fully, step by step. Graduate level.",
   "tags": [
     "prob programming",
     "prob",

@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "undergraduate",
-  "shortDescription": "Study the Structures that survive launch. Loads, stiffness and more.",
-  "longDescription": "Study the Structures that survive launch.\n\nEach unit starts from a concrete problem about loads, then widens to stiffness, vibration and materials.\n\nClassical view gives a structured path through Spacecraft Structures. Real-World view poses realistic problems, weakest topics first, perhaps loads before stiffness. Quizzes and explanations adjust to what you already know about Spacecraft Structures.",
+  "shortDescription": "Practise estimating launch loads, stiffness and vibration behaviour for spacecraft structures, with adaptive quizzes.",
+  "longDescription": "Spacecraft structures must survive launch and then stay light and stable in orbit. You study launch load cases, structural stiffness and natural frequency requirements, sandwich panels and common materials, joints and fasteners, and vibration and shock environments.\n\nClassical learners go through the material in order with formal structural terms. In the Real-World view you work as a structures engineer: one task is to check that a panel's first mode lies above the launcher's required frequency. Weakest-first selection picks the topics you handle least well.\n\nAdaptive quizzes sense where your estimates drift and steer you to the next lesson. Each answer is explained fully, with steps shown. Undergraduate level.",
   "tags": [
     "spacecraft structures",
     "spacecraft",

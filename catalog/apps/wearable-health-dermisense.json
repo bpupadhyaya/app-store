@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "graduate",
-  "shortDescription": "Study the engineering of wearable devices. Sensors, data and more.",
-  "longDescription": "Study the engineering of wearable devices.\n\nEach unit starts from a concrete problem about sensors, then widens to data, power and privacy.\n\nClassical view gives a structured path through wearable health. Real-World view poses realistic problems, weakest topics first, perhaps sensors before data. Quizzes and explanations adjust to what you already know about wearable health.",
+  "shortDescription": "Practise how wearable sensors collect health data, manage power and turn signals into useful information, at graduate level.",
+  "longDescription": "Wearable health technology brings measurement to the body. You study skin-contact and optical sensors, signal quality and motion artefacts, low-power design and battery trade-offs, wireless data transfer, and turning raw signals into trustworthy indicators.\n\nIn the Classical view topics follow course order with formal engineering terms. In the Real-World view you work as a device engineer: one task is to decide how to filter a noisy heart-rate signal while keeping battery drain low. Weakest-first selection gives you the design trade-offs you handle least well.\n\nAdaptive quizzes notice where your reasoning drifts and guide you to the next lesson. Each answer is explained completely, step by step. Graduate level. Educational content, not medical advice.",
   "tags": [
     "wearable health",
     "wearable",

@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "graduate",
-  "shortDescription": "Study how wireless Networks share the air. MAC protocols, routing and more.",
-  "longDescription": "Study how wireless Networks share the air.\n\nWork through MAC protocols, routing, wireless capacity and mobility, checking yourself with quizzes after every block.\n\nLearn wireless Networks in Classical order, or tackle it through Real-World problems that put MAC protocols and routing to work. Frequent quizzes tune the next wireless Networks lesson to you, and explanations accompany every answer.",
+  "shortDescription": "Practise MAC protocols, routing and capacity limits in wireless networks with graduate-level problems.",
+  "longDescription": "Wireless networks share a noisy, open medium. You study medium access control such as random access and scheduling, hidden and exposed terminals, routing in multihop and ad hoc networks, interference, and capacity limits.\n\nThe Classical view runs through layers in course order with formal notation and analysis. In the Real-World view you work as a network engineer: one task is to explain why throughput collapses when many stations contend and what protocol change helps. Weakest-first selection gives you the protocol ideas you handle least confidently.\n\nAdaptive quizzes notice where your analysis slips and steer you to the next lesson. Each answer comes with a full explanation, with steps shown. Graduate level.",
   "tags": [
     "wireless networks",
     "wireless",

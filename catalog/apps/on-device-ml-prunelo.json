@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "graduate",
-  "shortDescription": "Study how to run models on phones and sensors. Compression, quantisation and more.",
-  "longDescription": "Study how to run models on phones and sensors.\n\nWork through compression, quantisation, efficient inference and edge hardware, checking yourself with quizzes after every block.\n\nLearn on-device ml in Classical order, or tackle it through Real-World problems that put compression and quantisation to work. Frequent quizzes tune the next on-device ml lesson to you, and explanations accompany every answer.",
+  "shortDescription": "Practise shrinking and speeding up neural networks with compression, quantisation and efficient inference for edge hardware.",
+  "longDescription": "On-device machine learning fits models into phones and sensors. You study pruning and distillation, quantisation from 32-bit to 8-bit and below, memory and latency budgets, efficient layer designs, and how accelerator hardware shapes what runs well.\n\nIn the Classical view, topics run in course order with formal terms and equations. The Real-World view assigns roles like embedded ML engineer: for example, choosing a quantisation scheme to bring a vision model under a memory limit while watching accuracy loss. Tasks are picked weakest-first so each build strengthens a gap.\n\nAdaptive quizzes notice where trade-off reasoning goes astray and steer you to the next material. Full explanations follow every answer, stepped out for calculations. This is a graduate-level technical course.",
   "tags": [
     "on-device ml",
     "on-device",

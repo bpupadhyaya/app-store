@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "undergraduate",
-  "shortDescription": "Study how systems fail. Failure analysis, risk and more.",
-  "longDescription": "Study how systems fail.\n\nEach unit starts from a concrete problem about failure analysis, then widens to risk, controls and lessons.\n\nClassical view gives a structured path through system Hazards. Real-World view poses realistic problems, weakest topics first, perhaps failure analysis before risk. Quizzes and explanations adjust to what you already know about system Hazards.",
+  "shortDescription": "Practise analysing failures, assessing risk and choosing controls for engineered systems, with hazard analysis methods.",
+  "longDescription": "System hazards analysis asks how things can go wrong and what to do about it. You work with hazard identification, failure mode and effects analysis, fault trees, risk matrices of likelihood and severity, and layers of controls.\n\nIn the Classical view the methods are taught in course order with formal safety terms. In the Real-World view you work as a safety engineer: one task is to build a small fault tree for a pump losing flow and rank the causes. Tasks are chosen weakest-first so the method you handle worst returns.\n\nAdaptive quizzes notice where your risk logic slips and steer you to the next lesson. Each answer is explained fully, step by step. Undergraduate level.",
   "tags": [
     "system hazards",
     "system",
