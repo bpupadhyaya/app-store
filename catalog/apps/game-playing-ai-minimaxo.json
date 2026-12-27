@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "undergraduate",
-  "shortDescription": "Study how programs play games. Minimax, Monte Carlo search and more.",
-  "longDescription": "Study how programs play games.\n\nThe syllabus-style path runs from minimax through Monte Carlo search to self-play, finishing with heuristics.\n\nBoth views of game Playing ai are adaptive. Do well on minimax and the app moves on; struggle with Monte Carlo search and it builds a short remedial path with worked explanations before you continue.",
+  "shortDescription": "Practise game-playing algorithms: minimax, alpha-beta pruning, Monte Carlo tree search, heuristics and self-play.",
+  "longDescription": "Game-playing AI searches for strong moves. Learners meet game trees, minimax and alpha-beta pruning, evaluation heuristics, Monte Carlo tree search with its exploration bonus, and how self-play and learned value functions improve play.\n\nThe Classical view takes the algorithms in syllabus order with formal definitions. The Real-World view assigns jobs such as an engine developer who must make a tic-tac-toe or checkers bot choose moves within a time limit, starting with the topics you find hardest.\n\nThe adaptive engine notices topics you are unsure about and queues the right material next. Every answer is explained step by step, with traced search trees. Undergraduate level.",
   "tags": [
     "game playing ai",
     "game",

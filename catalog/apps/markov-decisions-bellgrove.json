@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "undergraduate",
-  "shortDescription": "Study sequential Decisions. States, policies and more.",
-  "longDescription": "Study sequential Decisions.\n\nWork through states, policies, value iteration and partial observability, checking yourself with quizzes after every block.\n\nLearn Markov Decisions in Classical order, or tackle it through Real-World problems that put states and policies to work. Frequent quizzes tune the next Markov Decisions lesson to you, and explanations accompany every answer.",
+  "shortDescription": "Practise Markov decision processes: states, actions, policies, value iteration and partial observability.",
+  "longDescription": "Markov decision processes model decisions under uncertainty. Learners meet states, actions and rewards, the Bellman equation, policy and value iteration, discounting, and what changes when the state is only partly observed.\n\nIn the Classical view the material runs in course order with formal definitions. In the Real-World view you act as an operations analyst, for example finding an inventory policy for a small shop by value iteration, with weakest topics first.\n\nWhenever a quiz exposes uncertainty, the app steers you to the lesson that addresses it. Every answer is worked step by step. Undergraduate level.",
   "tags": [
     "markov decisions",
     "markov",

@@ -6,8 +6,8 @@
     "artificial-intelligence",
     "education"
   ],
-  "shortDescription": "Study how humanoid robots keep balance. Centre of mass, gait and more.",
-  "longDescription": "Study how humanoid robots keep balance.\n\nExpect questions on centre of mass and gait early, then harder mixed problems that pull in control and stability.\n\nIn Classical view humanoid balance follows a standard teaching sequence; in Real-World view the same skills appear as practical jobs, starting where you are weakest, such as centre of mass. Every answer on gait comes with a full explanation.",
+  "shortDescription": "Practise how humanoid robots stay upright: centre of mass, zero moment point, gait and balance control.",
+  "longDescription": "Humanoid balance is the control of two-legged robots. Learners meet centre of mass and support polygons, the zero moment point, inverted-pendulum models, gait phases, and feedback control for disturbance rejection.\n\nThe Classical view follows the topic in order with formal dynamics terms. The Real-World view casts you as a robotics engineer, say checking whether a planned step keeps the zero moment point inside the foot, with the weakest ideas first.\n\nWhenever a quiz exposes uncertainty, the app steers you to the lesson that addresses it. Every answer is worked step by step. Advanced, professional-training level.",
   "tags": [
     "humanoid balance",
     "humanoid",

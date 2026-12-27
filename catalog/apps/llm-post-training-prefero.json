@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "graduate",
-  "shortDescription": "Study how language models are tuned after pretraining. Supervised tuning, preference learning and more.",
-  "longDescription": "Study how language models are tuned after pretraining.\n\nShort tasks build fluency in supervised tuning and preference learning; longer scenarios combine reward models with safety.\n\nPick Classical for the syllabus order of llm post-training or Real-World for applied scenarios involving supervised tuning. Either way, quiz results on preference learning decide what the app serves next, and explanations show every step.",
+  "shortDescription": "Practise post-training language models: supervised tuning, preference learning, reward models and safety.",
+  "longDescription": "Post-training turns a raw language model into a helpful assistant. Learners meet instruction tuning data, preference optimisation, reward models, reinforcement learning from feedback, evaluation, and safety and refusal behaviour.\n\nThe Classical view follows the pipeline in graduate order with formal terms. The Real-World view casts you as a training engineer, for example choosing between more supervised data or preference pairs to fix a weakness, weakest areas first.\n\nEach quiz tunes itself to you, catching uncertain ideas and recommending the next step. Every answer is explained step by step. Graduate level.",
   "tags": [
     "llm post-training",
     "post-training",

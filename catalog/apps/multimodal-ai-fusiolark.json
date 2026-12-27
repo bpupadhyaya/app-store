@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "graduate",
-  "shortDescription": "Study models that combine text, images and audio. Vision-language models, alignment and more.",
-  "longDescription": "Study models that combine text, images and audio.\n\nEach unit starts from a concrete problem about vision-language models, then widens to alignment, generation and benchmarks.\n\nClassical view gives a structured path through multimodal ai. Real-World view poses realistic problems, weakest topics first, perhaps vision-language models before alignment. Quizzes and explanations adjust to what you already know about multimodal ai.",
+  "shortDescription": "Practise multimodal AI: vision-language models, alignment between modalities, generation and benchmarks.",
+  "longDescription": "Multimodal AI joins text with images, audio and video. Learners meet contrastive image-text training, vision encoders and fusion, captioning and question answering, image generation basics, and benchmarks.\n\nThe Classical view moves through the architectures in graduate order with formal terms. The Real-World view puts you in an ML engineer's seat, such as diagnosing why a model ignores the image, with weaker topics first.\n\nThe adaptive engine notices topics you are unsure about and queues the right material next. Every answer is explained step by step. Graduate level.",
   "tags": [
     "multimodal ai",
     "multimodal",

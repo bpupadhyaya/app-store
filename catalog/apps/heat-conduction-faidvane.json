@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "graduate",
-  "shortDescription": "Learn heat flow by conduction. Steady conduction, fins and more.",
-  "longDescription": "Learn heat flow by conduction.\n\nThe syllabus-style path runs from steady conduction through fins to transient heating, finishing with numerical methods.\n\nBoth views of conduction heat transfer are adaptive. Do well on steady conduction and the app moves on; struggle with fins and it builds a short remedial path with worked explanations before you continue.",
+  "shortDescription": "Practise conduction heat transfer: steady conduction, fins, transient heating and analytical solution methods.",
+  "longDescription": "Conduction is heat flow through solids. Learners meet Fourier's law and thermal resistance networks, steady one- and two-dimensional conduction, extended surfaces or fins, lumped-capacitance and semi-infinite transients, and separation of variables.\n\nClassical view: topics in graduate-course order with formal notation. Real-World view: jobs such as a thermal engineer sizing fins on an electronics heat sink to keep a chip below its limit, with your weakest topics served first.\n\nPractice questions adapt as you go, flagging unsure areas and recommending what to study next. Every answer is solved step by step. Graduate level.",
   "tags": [
     "conduction heat transfer",
     "conduction",

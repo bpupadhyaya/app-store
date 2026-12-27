@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "graduate",
-  "shortDescription": "Study learning when many agents interact. Cooperation, competition and more.",
-  "longDescription": "Study learning when many agents interact.\n\nWork through cooperation, competition, communication and equilibrium, checking yourself with quizzes after every block.\n\nLearn multi-agent rl in Classical order, or tackle it through Real-World problems that put cooperation and competition to work. Frequent quizzes tune the next multi-agent rl lesson to you, and explanations accompany every answer.",
+  "shortDescription": "Practise multi-agent reinforcement learning: cooperation, competition, communication and equilibria.",
+  "longDescription": "Multi-agent RL has several learners sharing an environment. Learners meet cooperative and competitive games, non-stationarity, centralised training with decentralised execution, emergent communication, and Nash equilibria.\n\nIn the Classical view topics follow graduate order with formal terms. In the Real-World view you act as a research engineer making two warehouse robots avoid collisions, with weakest ideas first.\n\nShort quizzes watch where your answers wobble and send you straight to the lesson that fills the gap. Every answer is explained step by step. Graduate level.",
   "tags": [
     "multi-agent rl",
     "multi-agent",

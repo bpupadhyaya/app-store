@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "undergraduate",
-  "shortDescription": "Learn to model yes-or-no decisions. Binary variables, cutting planes and more.",
-  "longDescription": "Learn to model yes-or-no decisions.\n\nEach unit starts from a concrete problem about binary variables, then widens to cutting planes, branch and bound and scheduling.\n\nClassical view gives a structured path through integer Programming. Real-World view poses realistic problems, weakest topics first, perhaps binary variables before cutting planes. Quizzes and explanations adjust to what you already know about integer Programming.",
+  "shortDescription": "Practise integer programming: binary variables, cutting planes, branch and bound and scheduling models.",
+  "longDescription": "Integer programming optimises when decisions are whole numbers. Learners meet modelling yes-or-no choices with binary variables, linear relaxations, branch and bound trees, cutting planes, knapsack and assignment problems, and scheduling formulations.\n\nThe Classical view takes methods in course order with formal optimisation terms. The Real-World view assigns roles like a planner modelling which warehouses to open, with the weakest areas first.\n\nAdaptive questions spot the places you are unsure of and lead you to the matching material. Every answer is worked step by step. Undergraduate level.",
   "tags": [
     "integer programming",
     "integer",

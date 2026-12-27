@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "graduate",
-  "shortDescription": "Study training models without pooling data. Client-server training, privacy and more.",
-  "longDescription": "Study training models without pooling data.\n\nTopics include client-server training, privacy and aggregation, with heterogeneity as the capstone that ties the earlier ideas together.\n\nThe app adapts as you answer in Federated learning. A slip on client-server training returns as targeted practice, and you can read a complete explanation for every Federated learning item in either the Classical or the Real-World view, including privacy.",
+  "shortDescription": "Practise training models across many devices without pooling data, covering aggregation, privacy and non-identical clients.",
+  "longDescription": "Federated learning trains one shared model while raw data stays on phones, hospitals or sensors. Core topics are federated averaging, communication cost, differential privacy and secure aggregation, client drift under non-identical data, and personalisation for individual users.\n\nClassical view: topics in formal order, from the client-server protocol to convergence analysis and privacy guarantees. Real-World view: you work as an ML engineer, such as tuning rounds and client sampling for a keyboard-prediction model when half the devices drop out, and the app starts with the tasks you handle worst.\n\nYour answers reveal what needs attention, and the app uses them to choose what you meet next. Every answer is explained step by step, with the maths shown where it helps. Graduate level.",
   "tags": [
     "federated learning",
     "federated",

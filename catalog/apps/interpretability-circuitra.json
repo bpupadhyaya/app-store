@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "graduate",
-  "shortDescription": "Study how to understand what models do. Feature attribution, probing and more.",
-  "longDescription": "Study how to understand what models do.\n\nEach unit starts from a concrete problem about feature attribution, then widens to probing, circuits and faithfulness.\n\nClassical view gives a structured path through interpretability. Real-World view poses realistic problems, weakest topics first, perhaps feature attribution before probing. Quizzes and explanations adjust to what you already know about interpretability.",
+  "shortDescription": "Practise explaining neural networks: feature attribution, probing, circuits and testing faithfulness.",
+  "longDescription": "Interpretability asks why a model produced an answer. Learners meet saliency and integrated gradients, linear probes, activation patching, circuit analysis, and checks of whether an explanation is faithful.\n\nThe Classical view moves through methods in graduate order with formal terms. The Real-World view casts you as an auditing engineer, say testing whether a highlighted feature really drives a prediction, with weakest methods first.\n\nWhere your answers show doubt, the app sends you to the right material before moving on. Each answer is explained step by step. Graduate level.",
   "tags": [
     "interpretability",
     "feature attribution",

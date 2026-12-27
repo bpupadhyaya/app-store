@@ -8,8 +8,8 @@
     "education"
   ],
   "level": "graduate",
-  "shortDescription": "Learn the AI behind game characters. Behaviour trees, pathfinding and more.",
-  "longDescription": "Learn the AI behind game characters.\n\nShort tasks build fluency in behaviour trees and pathfinding; longer scenarios combine planning with learning agents.\n\nPick Classical for the syllabus order of game artificial intelligence or Real-World for applied scenarios involving behaviour trees. Either way, quiz results on pathfinding decide what the app serves next, and explanations show every step.",
+  "shortDescription": "Practise game artificial intelligence: behaviour trees, pathfinding, planning and making non-player characters believable.",
+  "longDescription": "Game AI makes characters act convincingly in play. Learners meet finite state machines, behaviour trees, A* pathfinding and navigation meshes, utility systems, goal-oriented planning, and techniques for tuning difficulty and perception.\n\nIn the Classical view the topics follow course order with formal terms. In the Real-World view you work as an AI programmer, for example debugging a guard whose behaviour tree flips between patrol and chase every frame, with the tasks you handle worst coming first.\n\nShort quizzes watch where your answers wobble and send you straight to the lesson that fills the gap. Every answer is fully explained, step by step for algorithms. Graduate level.",
   "tags": [
     "game artificial intelligence",
     "game",

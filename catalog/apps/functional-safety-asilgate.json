@@ -6,8 +6,8 @@
     "engineering-practice",
     "education"
   ],
-  "shortDescription": "Learn to make machines safe by design. Hazards, safety levels and more.",
-  "longDescription": "Learn to make machines safe by design.\n\nEach unit starts from a concrete problem about hazards, then widens to safety levels, standards and fault tolerance.\n\nClassical view gives a structured path through functional safety. Real-World view poses realistic problems, weakest topics first, perhaps hazards before safety levels. Quizzes and explanations adjust to what you already know about functional safety.",
+  "shortDescription": "Practise functional safety: hazard analysis, safety integrity levels, standards and designing for safe failure.",
+  "longDescription": "Functional safety makes sure that electronic and software controls fail safely. Learners meet hazard and risk analysis, safety integrity levels, fault tolerance and diagnostic coverage, failure rate calculations, and how standards structure the safety lifecycle.\n\nThe Classical view moves through the lifecycle in order with formal standards terminology. The Real-World view puts you in roles such as a safety engineer assigning an integrity level to a braking function, with the weakest topics served first.\n\nWhere your answers show doubt, the app sends you to the right material before moving on. Every answer is explained step by step, including the probability arithmetic. Advanced professional-training level.",
   "tags": [
     "functional safety",
     "functional",

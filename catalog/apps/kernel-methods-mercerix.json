@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "graduate",
-  "shortDescription": "Study learning with kernels. Support vectors, reproducing kernels and more.",
-  "longDescription": "Study learning with kernels.\n\nShort tasks build fluency in support vectors and reproducing kernels; longer scenarios combine Gaussian processes with regularisation.\n\nPick Classical for the syllabus order of kernel Methods or Real-World for applied scenarios involving support vectors. Either way, quiz results on reproducing kernels decide what the app serves next, and explanations show every step.",
+  "shortDescription": "Practise kernel methods: support vector machines, reproducing kernels, Gaussian processes and regularisation.",
+  "longDescription": "Kernel methods learn nonlinear patterns through similarity functions. Learners meet the kernel trick, margins and support vectors, Mercer's condition, reproducing kernel Hilbert spaces, Gaussian process regression, and regularisation.\n\nThe Classical view works through theory in graduate order with formal notation. The Real-World view casts you as a machine learning engineer picking a kernel and regularisation strength for a small dataset, weakest ideas first.\n\nYour answers reveal what needs attention, and the app uses them to choose what you meet next. Every answer is explained step by step. Graduate level.",
   "tags": [
     "kernel methods",
     "kernel",

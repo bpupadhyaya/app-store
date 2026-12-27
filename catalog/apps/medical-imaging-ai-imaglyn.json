@@ -8,8 +8,8 @@
     "education"
   ],
   "level": "graduate",
-  "shortDescription": "Study AI that reads medical images. Segmentation, diagnosis support and more.",
-  "longDescription": "Study AI that reads medical images.\n\nThe syllabus-style path runs from segmentation through diagnosis support to radiology data, finishing with validation.\n\nBoth views of medical Imaging ai are adaptive. Do well on segmentation and the app moves on; struggle with diagnosis support and it builds a short remedial path with worked explanations before you continue.",
+  "shortDescription": "Practise AI for medical images: segmentation, diagnosis support, radiology datasets and validation.",
+  "longDescription": "Medical imaging AI analyses scans with learned models. Learners meet segmentation networks, dataset labelling and bias, classification for diagnosis support, evaluation metrics such as Dice and AUC, and external validation.\n\nThe Classical view takes topics in graduate order with formal terms. The Real-World view casts you as a research engineer judging whether a model validated at one hospital will generalise, with weakest topics first.\n\nPractice questions adapt as you go, flagging unsure areas and recommending what to study next. Every answer is explained step by step. This is educational content, not medical advice. Graduate level.",
   "tags": [
     "medical imaging ai",
     "medical",

@@ -8,8 +8,8 @@
     "education"
   ],
   "level": "graduate",
-  "shortDescription": "Learn to build Systems that survive failures. Redundancy, error detection and more.",
-  "longDescription": "Learn to build Systems that survive failures.\n\nYou will meet redundancy, error detection, consensus and recovery as short lessons followed by checks, so gaps show up before they grow.\n\nTwo views, one subject: Classical for ordered study of fault-tolerant Systems, Real-World for applied problems on redundancy. Quizzes adapt to your results on error detection, and each explanation opens in full so you can follow the reasoning.",
+  "shortDescription": "Practise designing systems that keep running through failures using redundancy, error detection, consensus and recovery.",
+  "longDescription": "Fault tolerance is the engineering of systems that survive broken parts. Learners study replication and failover, parity and checksum codes, Byzantine and crash faults, quorum-based consensus, checkpointing, and how to reason about availability numbers such as nines.\n\nClassical view: a formal sequence from fault models to detection, masking and recovery, with proofs and standard terminology. Real-World view: you act as a reliability engineer, for example sizing replicas for a payment service so that one data-centre loss causes no downtime, and the weakest topics come up first.\n\nAs you answer, the quiz picks up on weak spots and steers your next study session toward them. Every answer is explained step by step, including worked availability calculations. Graduate level.",
   "tags": [
     "fault-tolerant systems",
     "fault-tolerant",

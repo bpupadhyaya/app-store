@@ -7,8 +7,8 @@
     "education"
   ],
   "level": "undergraduate",
-  "shortDescription": "Study structured knowledge for machines. Ontologies, triples and more.",
-  "longDescription": "Study structured knowledge for machines.\n\nEach unit starts from a concrete problem about ontologies, then widens to triples, querying and reasoning.\n\nClassical view gives a structured path through knowledge Graphs. Real-World view poses realistic problems, weakest topics first, perhaps ontologies before triples. Quizzes and explanations adjust to what you already know about knowledge Graphs.",
+  "shortDescription": "Practise knowledge graphs: ontologies, subject-predicate-object triples, querying and reasoning over linked data.",
+  "longDescription": "Knowledge graphs store facts as connected entities. Learners meet triples and RDF, ontologies and classes, SPARQL queries, graph reasoning and inference, entity linking, and graph quality.\n\nIn the Classical view the topics follow a syllabus with formal terms. In the Real-World view you work as a data engineer modelling products and suppliers as a graph, with your weakest topics first. Practice items range across ontologies, triples and querying.\n\nWhenever a quiz exposes uncertainty, the app steers you to the lesson that addresses it. Every answer is explained step by step. Undergraduate level.",
   "tags": [
     "knowledge graphs",
     "knowledge",
