@@ -17,6 +17,7 @@ import { ROOT } from './lib/catalog.mjs';
 import { probeIos, probePlay } from './refresh-store-status.mjs';
 import { webDescription, shorten } from './lib/storetext.mjs';
 import { monetizationFor } from './lib/monetization.mjs';
+import { sanitizeApp } from './lib/sanitize.mjs';
 const argv = process.argv.slice(2);
 const opt = k => { const i = argv.indexOf('--' + k); return i > -1 ? argv[i + 1] : undefined; }, flag = k => argv.includes('--' + k);
 const DRY = flag('dry');
@@ -157,7 +158,7 @@ async function build(rec, ex) {
   return { entry };
 }
 
-function save(entry) { if (DRY) return; fs.writeFileSync(path.join(APPS, entry.slug + '.json'), JSON.stringify(entry, null, 2) + '\n'); }
+function save(entry) { if (DRY) return; sanitizeApp(entry); fs.writeFileSync(path.join(APPS, entry.slug + '.json'), JSON.stringify(entry, null, 2) + '\n'); }
 
 // ---- main: ASC apps
 if (!flag('repo-only') && !FILL) for (const acct of accounts) {
@@ -174,7 +175,7 @@ if (!flag('repo-only') && !FILL) for (const acct of accounts) {
         const p = path.join(APPS, ex._f); const cur = JSON.parse(fs.readFileSync(p, 'utf8')); let ch = [];
         if (!cur.ios.bundleId) { cur.ios.bundleId = rec.bundle; ch.push('bundleId'); }
         if (cur.ios.status === 'soon' && rank(rec.best) >= 3) { cur.ios.status = 'review'; ch.push('ios soon->review'); }
-        if (ch.length) { report.existingUpgraded.push(`${cur.slug}: ${ch.join(', ')}`); if (!DRY) fs.writeFileSync(p, JSON.stringify(cur, null, 2) + '\n'); }
+        if (ch.length) { report.existingUpgraded.push(`${cur.slug}: ${ch.join(', ')}`); if (!DRY) fs.writeFileSync(p, JSON.stringify(sanitizeApp(cur), null, 2) + '\n'); }
       }
       continue;
     }
@@ -268,7 +269,7 @@ if (FILL) {
     if (tabs.length) { cur.screenshots = [...(cur.screenshots || []), ...tabs.map(x => ({ src: x, device: 'tablet', caption: '' }))]; ch.push(`${tabs.length} tablet shots`); }
     if (shots.length && needShots) { cur.screenshots = [...shots.map(s => ({ src: s, device: 'phone', caption: '' })), ...(cur.screenshots || []).filter(x => x.device === 'tablet')]; ch.push(`${shots.length} shots (${src})`); }
     if (heroSrc && needHero) { cur.hero = `${arel}/hero.webp`; ch.push('hero'); }
-    if (ch.length) { if (!DRY) fs.writeFileSync(p, JSON.stringify(cur, null, 2) + '\n'); filled.push(`${cur.slug}: ${ch.join(', ')}`); }
+    if (ch.length) { if (!DRY) fs.writeFileSync(p, JSON.stringify(sanitizeApp(cur), null, 2) + '\n'); filled.push(`${cur.slug}: ${ch.join(', ')}`); }
     if (needShots && !shots.length) still.push(`${cur.slug} [ios=${cur.ios.status}] ${rd ? 'repo ' + rd + ' has no store-composed iPhone art' : 'no repo/ASC art'}`);
   }
   console.log(`\nFILLED ${filled.length}`); filled.forEach(x => console.log('  ' + x));

@@ -2,6 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { loadCatalog, ROOT } from './lib/catalog.mjs';
+import { BANNED } from './lib/sanitize.mjs';
 const cat = loadCatalog({ sample: process.argv.includes('--sample') });
 const errs = [];
 const err = (w, m) => errs.push(w + ': ' + m);
@@ -34,6 +35,7 @@ for (const a of cat.apps) {
     if (!a.categories.some(c => subjectIds.has(c))) err(w, 'placeholder needs a subject category');
     if (isStr(a.subtitle) && a.subtitle.length > 40) err(w, 'subtitle > 40 chars');
     if (isStr(a.longDescription) && a.longDescription.length < 200) err(w, 'longDescription too short');
+    for (const k of ['name', 'subtitle', 'shortDescription', 'longDescription', 'promoText', 'whatsNew']) if (isStr(a[k]) && BANNED.test(a[k])) err(w, k + ' cites a banned source reference (university course, mapping or source document); reword it');
     if (scrubRe && scrubRe.test(JSON.stringify(a))) err(w, 'contains a term from the private scrub list');
     longs.set(a.longDescription, (longs.get(a.longDescription) || 0) + 1);
   }

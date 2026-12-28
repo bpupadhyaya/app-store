@@ -9,6 +9,7 @@
 //   docs/tasks/<SLUG>-STORE-TEXT.md (slug upper, hyphens removed or kept), publish-program/assets/<slug>/store*/ (art).
 // Existing hand-edited fields (editorial, related, tags, accent, categories) are kept; everything else is refreshed.
 // Needs: macOS sips and/or cwebp for image optimisation (falls back to copying). Prints a reviewable diff summary.
+import { sanitizeApp } from './lib/sanitize.mjs';
 import fs from 'node:fs'; import path from 'node:path'; import os from 'node:os'; import { execFileSync, spawnSync } from 'node:child_process';
 import { ROOT } from './lib/catalog.mjs';
 import { probeIos, probePlay } from './refresh-store-status.mjs';
@@ -135,6 +136,6 @@ if (same) entry.updatedAt = old.updatedAt;
 console.log(`${slug}: ${name} | ${categories.join(',')} | ios=${ios.status} android=${android.status} | shots=${screenshots.length} | text=${textFile ? path.basename(textFile) : 'MISSING'} | ${same ? 'unchanged' : old.slug ? 'updated' : 'new'}`);
 if (!textFile) console.log(LK ? 'NOTE: no STORE-TEXT file; copy derived from the App Store lookup description. Review the entry.' : 'WARN: no STORE-TEXT file and no lookup; description is thin.');
 if (flag('dry')) { fs.rmSync(TMP, { recursive: true, force: true }); console.log(JSON.stringify(entry, null, 2)); process.exit(0); }
-fs.rmSync(TMP, { recursive: true, force: true }); fs.rmSync(TMP, { recursive: true, force: true }); fs.mkdirSync(path.dirname(outFile), { recursive: true }); fs.writeFileSync(outFile, JSON.stringify(entry, null, 2) + '\n');
+fs.rmSync(TMP, { recursive: true, force: true }); fs.rmSync(TMP, { recursive: true, force: true }); fs.mkdirSync(path.dirname(outFile), { recursive: true }); fs.writeFileSync(outFile, JSON.stringify(sanitizeApp(entry), null, 2) + '\n');
 const v = spawnSync('node', [path.join(ROOT, 'tools/validate-catalog.mjs')], { encoding: 'utf8' }); process.stdout.write(v.stdout); process.stderr.write(v.stderr);
 process.exit(v.status);
