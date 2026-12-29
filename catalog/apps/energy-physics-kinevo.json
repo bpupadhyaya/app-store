@@ -27,8 +27,8 @@
   "ageRating": "4+",
   "privacyUrl": "https://equalinformation.com/privacy-kinevo.html",
   "supportUrl": "https://equalinformation.com/app-support-kinevo.html",
-  "releasedAt": "2026-12-23",
-  "updatedAt": "2026-12-26",
+  "releasedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "version": "1.0",
   "icon": "assets/apps/energy-physics-kinevo/icon-512.webp",
   "hero": "assets/apps/energy-physics-kinevo/hero.webp",
@@ -55,9 +55,10 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "bundleId": "com.equalinformation.kinevo.app"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/energy-physics-kinevo/id6851359778",
+    "bundleId": "com.equalinformation.kinevo.app",
+    "appleId": "6851359778"
   },
   "android": {
     "status": "soon",
