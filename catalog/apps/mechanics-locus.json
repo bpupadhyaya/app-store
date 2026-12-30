@@ -1,0 +1,50 @@
+{
+  "slug": "mechanics-locus",
+  "name": "Mechanics: Locus",
+  "subtitle": "Units, motion with resistance",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A undergraduate course in Mechanics, covering units and dimensions and the kinematics of a particle and pulleys and inclined planes, with explained quizzes.",
+  "longDescription": "Here you study Mechanics step by step: units and dimensions and the kinematics of a particle, pulleys and inclined planes, momentum, impulse and collisions and angular momentum. Each idea is built from the one before it.\n\nClassical view: a syllabus-style path through the topics in order, with units, lessons and mastery marks. Real-World view: a ride-safety analyst working for an amusement-park engineering team needs the course material; your task draws on work and kinetic energy. Games view: short skill games such as Cannon Corner, which trains choosing a launch speed and angle, turn practice into play.\n\nFrequent adaptive quizzes explain every answer in full and steer you to the topics you most need. Written for undergraduate learners.",
+  "tags": [
+    "mechanics",
+    "units",
+    "equilibrium of a rigid body",
+    "pulleys and inclined planes",
+    "motion with resistance",
+    "work",
+    "momentum",
+    "work and kinetic energy",
+    "momentum, impulse and collisions",
+    "motion in a circle",
+    "angular momentum",
+    "undergraduate university physics",
+    "university physics",
+    "mathematical physics"
+  ],
+  "aliases": [
+    "mechanics course",
+    "mechanics for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nineger.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#41c78d",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nineger.app",
+    "appleId": "6853452496"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nineger.app"
+  },
+  "developer": "EqualInformation"
+}

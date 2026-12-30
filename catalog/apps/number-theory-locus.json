@@ -1,0 +1,49 @@
+{
+  "slug": "number-theory-locus",
+  "name": "Number Theory: Locus",
+  "subtitle": "Divisibility, congruences",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A undergraduate course in Number Theory, covering divisibility and orders and primitive roots, with explained quizzes.",
+  "longDescription": "Here you study Number Theory step by step: divisibility, orders and primitive roots, quadratic reciprocity and the Jacobi symbol and factorization. Each idea is built from the one before it.\n\nClassical view follows the usual course order, unit by unit. Real-World view: a junior verification engineer working for an a hardware company that builds embedded devices needs the course material; your task draws on divisibility. Games view: short skill games such as Remainder Rush, which trains fast modular arithmetic, turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. Number Theory is pitched at undergraduate level.",
+  "tags": [
+    "number theory",
+    "divisibility",
+    "congruences",
+    "orders and primitive roots",
+    "primality testing",
+    "factorization",
+    "undergraduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons",
+    "problem solving"
+  ],
+  "aliases": [
+    "number theory course",
+    "number theory for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kedopix.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#cc1cd2",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kedopix.app",
+    "appleId": "6853453513"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kedopix.app"
+  },
+  "developer": "EqualInformation"
+}

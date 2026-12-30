@@ -1,0 +1,50 @@
+{
+  "slug": "concentration-ineq-locus",
+  "name": "Concentration Ineq: Locus",
+  "subtitle": "Tail bounds from moments",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn tail bounds from moments, variance bounds, entropy functional and applications through lessons, adaptive quizzes and real-world tasks.",
+  "longDescription": "Concentration Ineq brings together tail bounds from moments, variance bounds, entropy functional and applications. You work through each in order, from first definitions to the harder results.\n\nThree ways in. Classical is the textbook route through the units. Real-World gives you tasks as they arrive at work: as an a/B testing analyst at an online retailer, you put tail bounds from moments to work on a real brief. Games: short skill games such as Tail Tamer turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. Concentration Ineq is pitched at graduate level.",
+  "tags": [
+    "concentration ineq",
+    "information and finance",
+    "tail bounds from moments",
+    "bounded differences",
+    "variance bounds",
+    "entropy functional",
+    "wasserstein distance",
+    "applications",
+    "graduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons"
+  ],
+  "aliases": [
+    "concentration ineq course",
+    "concentration ineq for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bugitim.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#de782f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bugitim.app",
+    "appleId": "6853464188"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bugitim.app"
+  },
+  "developer": "EqualInformation"
+}

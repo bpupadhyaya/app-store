@@ -1,0 +1,50 @@
+{
+  "slug": "standard-model-locus",
+  "name": "Standard Model: Locus",
+  "subtitle": "Spacetime symmetries",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate course in Standard Model, covering spacetime symmetries and electroweak theory and weak processes, with explained quizzes.",
+  "longDescription": "What does a full course in Standard Model cover? Spacetime symmetries, electroweak theory and weak processes, neutrino masses, mixing and oscillations and deep inelastic scattering. Each topic is a lesson with worked examples, then practice.\n\nClassical view: a syllabus-style path through the topics in order, with units, lessons and mastery marks. Real-World view: you join a collider experiment collaboration as a detector-simulation physicist and use spacetime symmetries to deliver the work. Games view: short skill games such as Helicity Flip, which trains distinguish chirality from helicity, turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. Standard Model is pitched at graduate level.",
+  "tags": [
+    "standard model",
+    "spacetime symmetries",
+    "gauge invariance",
+    "electroweak theory and weak processes",
+    "matter content",
+    "flavour physics",
+    "neutrino masses",
+    "quantum chromodynamics",
+    "neutrino masses, mixing and oscillations",
+    "deep inelastic scattering",
+    "graduate university physics",
+    "university physics",
+    "mathematical physics",
+    "adaptive quizzes"
+  ],
+  "aliases": [
+    "standard model course",
+    "standard model for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-diberer.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#e54128",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.diberer.app",
+    "appleId": "6853464880"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.diberer.app"
+  },
+  "developer": "EqualInformation"
+}

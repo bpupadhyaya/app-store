@@ -1,0 +1,50 @@
+{
+  "slug": "black-holes-locus",
+  "name": "Black Holes: Locus",
+  "subtitle": "Cold stars, geodesics, energy",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate course in Black Holes, covering cold stars, null geodesic congruences and energy, angular momentum and charge, with explained quizzes.",
+  "longDescription": "Cold stars, null geodesic congruences, energy, angular momentum and charge and hawking radiation are the heart of Black Holes. You meet them in a clear order, each with its own lesson and checks.\n\nClassical view: a syllabus-style path through the topics in order, with units, lessons and mastery marks. Real-World view: a neutron-star equation-of-state analyst working for a nuclear-astrophysics group needs the course material; your task draws on cold stars. Games view: short skill games such as Max Mass, which trains see why cold stars cannot grow without limit, turn practice into play.\n\nQuizzes adapt to what you get right and wrong, and every answer comes with a full explanation and a pointer to the next lesson. This course is at graduate level.",
+  "tags": [
+    "black holes",
+    "relativity and cosmology",
+    "cold stars",
+    "geodesics",
+    "gravitational collapse",
+    "null geodesic congruences",
+    "conformal compactification",
+    "charged black holes",
+    "rotating black holes",
+    "energy, angular momentum and charge",
+    "killing horizons",
+    "quantum fields in curved spacetime",
+    "hawking radiation",
+    "graduate astrophysics"
+  ],
+  "aliases": [
+    "black holes course",
+    "black holes for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pavezu.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#6732bd",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pavezu.app",
+    "appleId": "6853466486"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pavezu.app"
+  },
+  "developer": "EqualInformation"
+}

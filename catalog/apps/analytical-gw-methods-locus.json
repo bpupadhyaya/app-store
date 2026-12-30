@@ -1,0 +1,50 @@
+{
+  "slug": "analytical-gw-methods-locus",
+  "name": "Analytical GW Methods: Locus",
+  "subtitle": "Approximations, motivation",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn linearised gravity and gravitational waves, near-zone potentials and motivation through lessons, adaptive quizzes and real-world tasks.",
+  "longDescription": "Learn Analytical GW Methods through linearised gravity and gravitational waves, near-zone potentials, motivation and factorised multipoles. Lessons are written out in full, with every step of the working shown.\n\nClassical view: the topics laid out as a course, lesson by lesson. Real-World view: you join a gravitational-wave observatory as a detector-data scientist and use frequency evolution to deliver the work. Games view: short skill games such as Wave Sorter, which trains polarisations, turn practice into play.\n\nAfter each quiz you see a complete explanation of every answer and a suggested next step, chosen from your results. Level: graduate.",
+  "tags": [
+    "analytical gw methods",
+    "relativity and cosmology",
+    "approximations",
+    "near-zone potentials",
+    "radiated energy and radiation reaction",
+    "frequency evolution",
+    "motivation",
+    "conservative dynamics",
+    "factorised multipoles",
+    "graduate university physics",
+    "university physics",
+    "mathematical physics",
+    "adaptive quizzes",
+    "worked examples"
+  ],
+  "aliases": [
+    "analytical gw methods course",
+    "analytical gw methods for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lizelux.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#50d22c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lizelux.app",
+    "appleId": "6853466836"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lizelux.app"
+  },
+  "developer": "EqualInformation"
+}

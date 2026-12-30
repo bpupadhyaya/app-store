@@ -1,0 +1,50 @@
+{
+  "slug": "model-theory-locus",
+  "name": "Model Theory: Locus",
+  "subtitle": "Languages, complete theories",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn languages, complete theories, types and type spaces and introduction to stability through lessons, adaptive quizzes and real-world tasks.",
+  "longDescription": "What does a full course in Model Theory cover? Languages, complete theories, types and type spaces and introduction to stability. Each topic is a lesson with worked examples, then practice.\n\nThree ways in. Classical is the textbook route through the units. Real-World gives you tasks as they arrive at work: you join a hardware design company as a formal verification engineer and use elementary equivalence to deliver the work. Games: short skill games such as Structure Sorter, which trains structures and substructures, turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. Model Theory is pitched at graduate level.",
+  "tags": [
+    "model theory",
+    "logic",
+    "languages",
+    "elementary equivalence",
+    "complete theories",
+    "quantifier elimination",
+    "types and type spaces",
+    "saturation",
+    "introduction to stability",
+    "graduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples"
+  ],
+  "aliases": [
+    "model theory course",
+    "model theory for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bazolax.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#9b2bd8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bazolax.app",
+    "appleId": "6853464195"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bazolax.app"
+  },
+  "developer": "EqualInformation"
+}

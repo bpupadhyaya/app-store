@@ -1,0 +1,50 @@
+{
+  "slug": "logic-and-computability-locus",
+  "name": "Logic and Computability: Locus",
+  "subtitle": "Computable functions",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn computable functions, recursive and computably enumerable sets and representability through lessons, adaptive quizzes and real-world tasks.",
+  "longDescription": "The course runs from computable functions through to typed computation, with recursive and computably enumerable sets and representability in between, one lesson per topic.\n\nClassical view: the topics laid out as a course, lesson by lesson. Real-World view: as a verification engineer at a chip and embedded-systems company, you put undecidability to work on a real brief. Games view: short skill games such as Tape Runner, which trains machine tracing, turn practice into play.\n\nQuizzes adapt to what you get right and wrong, and every answer comes with a full explanation and a pointer to the next lesson. This course is at graduate level.",
+  "tags": [
+    "logic and computability",
+    "logic",
+    "computable functions",
+    "kleene normal form",
+    "undecidability",
+    "recursive and computably enumerable sets",
+    "reduction",
+    "turing reducibility",
+    "representability",
+    "second incompleteness",
+    "intuitionistic logic",
+    "typed computation",
+    "graduate mathematics",
+    "university mathematics"
+  ],
+  "aliases": [
+    "logic and computability course",
+    "logic and computability for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dakitul.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#2388cb",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dakitul.app",
+    "appleId": "6853464485"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dakitul.app"
+  },
+  "developer": "EqualInformation"
+}

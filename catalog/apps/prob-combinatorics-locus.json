@@ -1,0 +1,50 @@
+{
+  "slug": "prob-combinatorics-locus",
+  "name": "Prob Combinatorics: Locus",
+  "subtitle": "Alterations, correlation",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate course in Prob Combinatorics, covering alterations, correlation, connectivity and entropy, with explained quizzes.",
+  "longDescription": "What does a full course in Prob Combinatorics cover? Alterations, correlation, connectivity and entropy. Each topic is a lesson with worked examples, then practice.\n\nClassical view follows the usual course order, unit by unit. Real-World view: you join a search infrastructure company as a randomised algorithm engineer and use alterations to deliver the work. Games view: short skill games such as Expectation Lab, which trains first moment, turn practice into play.\n\nFrequent adaptive quizzes explain every answer in full and steer you to the topics you most need. Written for graduate learners.",
+  "tags": [
+    "prob combinatorics",
+    "combinatorics",
+    "alterations",
+    "chernoff bounds and discrepancy",
+    "correlation",
+    "connectivity",
+    "dependent random choice",
+    "entropy",
+    "graduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons"
+  ],
+  "aliases": [
+    "prob combinatorics course",
+    "prob combinatorics for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tazafi.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#334ad0",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tazafi.app",
+    "appleId": "6853462737"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tazafi.app"
+  },
+  "developer": "EqualInformation"
+}

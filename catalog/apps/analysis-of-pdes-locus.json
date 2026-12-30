@@ -1,0 +1,50 @@
+{
+  "slug": "analysis-of-pdes-locus",
+  "name": "Analysis of PDEs: Locus",
+  "subtitle": "Order, real analyticity",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate course in Analysis of PDEs, covering order and classification, function spaces I, parabolic evolution and characteristics, with explained quizzes.",
+  "longDescription": "Analysis of PDEs brings together order and classification, function spaces I, parabolic evolution and characteristics. You work through each in order, from first definitions to the harder results.\n\nClassical view: a syllabus-style path through the topics in order, with units, lessons and mastery marks. Real-World view: as a simulation validation analyst at an engineering software vendor, you put order and classification to work on a real brief. Games view: short skill games such as Type Sorter, which trains classification, turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. Analysis of PDEs is pitched at graduate level.",
+  "tags": [
+    "analysis of pdes",
+    "analysis and pdes",
+    "order",
+    "real analyticity",
+    "function spaces i",
+    "function spaces ii",
+    "elliptic boundary value problems",
+    "parabolic evolution",
+    "hyperbolic second-order equations",
+    "order and classification",
+    "characteristics",
+    "graduate mathematics",
+    "university mathematics",
+    "proof and problem solving"
+  ],
+  "aliases": [
+    "analysis of pdes course",
+    "analysis of pdes for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kilagix.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#29adc1",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kilagix.app",
+    "appleId": "6853460090"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kilagix.app"
+  },
+  "developer": "EqualInformation"
+}

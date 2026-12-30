@@ -1,0 +1,50 @@
+{
+  "slug": "perturbation-methods-locus",
+  "name": "Perturbation Methods: Locus",
+  "subtitle": "Approximating integrals",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn approximating integrals, matched asymptotic expansions I and matched asymptotics III through lessons, adaptive quizzes and real-world tasks.",
+  "longDescription": "Learn Perturbation Methods through approximating integrals, matched asymptotic expansions I, matched asymptotics III and WKB theory, turning points and semiclassics. Lessons are written out in full, with every step of the working shown.\n\nClassical view: the topics laid out as a course, lesson by lesson. Real-World view: you join an aircraft design bureau as a boundary-layer analyst and use matched asymptotic expansions I to deliver the work. Games view: short skill games such as Order Sorter, which trains asymptotic order, turn practice into play.\n\nAfter each quiz you see a complete explanation of every answer and a suggested next step, chosen from your results. Level: graduate.",
+  "tags": [
+    "perturbation methods",
+    "continuum mechanics",
+    "approximating integrals",
+    "stationary phase and steepest descents",
+    "matched asymptotic expansions i",
+    "matched asymptotic expansions ii",
+    "matched asymptotics iii",
+    "multiple scales i",
+    "multiple scales ii",
+    "graduate university physics",
+    "university physics",
+    "mathematical physics",
+    "adaptive quizzes",
+    "worked examples"
+  ],
+  "aliases": [
+    "perturbation methods course",
+    "perturbation methods for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zeboze.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#21e292",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zeboze.app",
+    "appleId": "6853463126"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zeboze.app"
+  },
+  "developer": "EqualInformation"
+}

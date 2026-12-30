@@ -1,0 +1,50 @@
+{
+  "slug": "dynamical-systems-locus",
+  "name": "Dynamical Systems: Locus",
+  "subtitle": "Flows, linearisation, Lyapunov",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A undergraduate course in Dynamical Systems, covering flows, bounding functions and basins of attraction, saddle-node and period three, with explained quizzes.",
+  "longDescription": "What does a full course in Dynamical Systems cover? Flows, bounding functions and basins of attraction, saddle-node and period three. Each topic is a lesson with worked examples, then practice.\n\nClassical view follows the usual course order, unit by unit. Real-World view: you join a regional wildlife agency as a population ecologist and use flows to deliver the work. Games view: short skill games such as Flow Painter, which trains flows and orbits, turn practice into play.\n\nFrequent adaptive quizzes explain every answer in full and steer you to the topics you most need. Written for undergraduate learners.",
+  "tags": [
+    "dynamical systems",
+    "flows",
+    "linearisation",
+    "nullclines",
+    "lyapunov",
+    "poincare index",
+    "poincare maps",
+    "saddle-node",
+    "hopf bifurcation",
+    "maps and fixed and periodic points",
+    "chaos and sensitive dependence",
+    "period three",
+    "undergraduate mathematics",
+    "university mathematics"
+  ],
+  "aliases": [
+    "dynamical systems course",
+    "dynamical systems for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-teramun.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#4621dd",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.teramun.app",
+    "appleId": "6853454809"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.teramun.app"
+  },
+  "developer": "EqualInformation"
+}

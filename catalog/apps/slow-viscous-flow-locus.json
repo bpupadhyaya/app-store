@@ -1,0 +1,50 @@
+{
+  "slug": "slow-viscous-flow-locus",
+  "name": "Slow Viscous Flow: Locus",
+  "subtitle": "General theorems, rigid sphere",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn general theorems, resistance and mobility and lubrication theory and the Reynolds equation through lessons, adaptive quizzes and real-world tasks.",
+  "longDescription": "The course runs from general theorems through to suspensions and complex fluids, with resistance and mobility and lubrication theory and the Reynolds equation in between, one lesson per topic.\n\nThree ways in. Classical is the textbook route through the units. Real-World gives you tasks as they arrive at work: as a microfluidic device engineer at a lab-on-chip diagnostics company, you take on a real brief from the course. Games: short skill games such as Slow Lane, which trains judge whether a flow is in the Stokes regime, turn practice into play.\n\nAfter each quiz you see a complete explanation of every answer and a suggested next step, chosen from your results. Level: graduate.",
+  "tags": [
+    "slow viscous flow",
+    "continuum mechanics",
+    "general theorems",
+    "general solutions",
+    "rigid sphere",
+    "resistance and mobility",
+    "drops and bubbles",
+    "thin films",
+    "viscous threads",
+    "suspensions and complex fluids",
+    "graduate university physics",
+    "university physics",
+    "mathematical physics",
+    "adaptive quizzes"
+  ],
+  "aliases": [
+    "slow viscous flow course",
+    "slow viscous flow for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kaseno.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#dd1c50",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kaseno.app",
+    "appleId": "6853462387"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kaseno.app"
+  },
+  "developer": "EqualInformation"
+}

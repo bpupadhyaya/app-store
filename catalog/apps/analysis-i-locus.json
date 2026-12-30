@@ -1,0 +1,48 @@
+{
+  "slug": "analysis-i-locus",
+  "name": "Analysis I: Locus",
+  "subtitle": "Real and complex numbers",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study real and complex numbers, series and convergence tests and continuity of real and complex functions with adaptive quizzes and full explanations.",
+  "longDescription": "What does a full course in Analysis I cover? Real and complex numbers, series and convergence tests, continuity of real and complex functions and power series and the elementary functions. Each topic is a lesson with worked examples, then practice.\n\nClassical view: a syllabus-style path through the topics in order, with units, lessons and mastery marks. Real-World view: you join a scientific computing company as a numerical software verifier and use sequences and limits to deliver the work. Games view: short skill games such as Bound Hunter, which trains suprema and infima, turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. Analysis I is pitched at undergraduate level.",
+  "tags": [
+    "analysis i",
+    "real and complex numbers",
+    "sequences and limits",
+    "series and convergence tests",
+    "continuity of real and complex functions",
+    "undergraduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons",
+    "problem solving"
+  ],
+  "aliases": [
+    "analysis i course",
+    "analysis i for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nofegex.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#42c42b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nofegex.app",
+    "appleId": "6853451776"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nofegex.app"
+  },
+  "developer": "EqualInformation"
+}

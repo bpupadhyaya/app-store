@@ -1,0 +1,49 @@
+{
+  "slug": "computational-projects-locus",
+  "name": "Computational Projects: Locus",
+  "subtitle": "Linear systems, least squares",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study solving nonlinear equations in one variable and ordinary differential equations with adaptive quizzes and full explanations.",
+  "longDescription": "What does a full course in Computational Projects cover? Solving nonlinear equations in one variable, ordinary differential equations, least squares and project craft. Each topic is a lesson with worked examples, then practice.\n\nClassical view: a syllabus-style path through the topics in order, with units, lessons and mastery marks. Real-World view: you join an instrument maker as a calibration analyst and use project craft to deliver the work. Games view: short skill games such as Digit Detective turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. Computational Projects is pitched at undergraduate level.",
+  "tags": [
+    "computational projects",
+    "numerical differentiation and quadrature",
+    "ordinary differential equations",
+    "linear systems",
+    "least squares",
+    "project craft",
+    "undergraduate computer science",
+    "computer science",
+    "algorithms and theory",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons",
+    "problem solving"
+  ],
+  "aliases": [
+    "computational projects course",
+    "computational projects for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vedepor.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#2747d1",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vedepor.app",
+    "appleId": "6853453737"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vedepor.app"
+  },
+  "developer": "EqualInformation"
+}

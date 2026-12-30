@@ -1,0 +1,50 @@
+{
+  "slug": "information-theory-locus",
+  "name": "Information Theory: Locus",
+  "subtitle": "Entropy, relative entropy",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate course in Information Theory, covering entropy and definition, entropy rate, feedback and entropy methods in combinatorics, with explained quizzes.",
+  "longDescription": "Entropy and definition, entropy rate, feedback and entropy methods in combinatorics are the heart of Information Theory. You meet them in a clear order, each with its own lesson and checks.\n\nClassical view follows the usual course order, unit by unit. Real-World view: a telemetry data analyst working for a space-science mission team needs the course material; your task draws on entropy and definition. Games view: short skill games such as Twenty Questions Budget, which trains entropy, turn practice into play.\n\nAfter each quiz you see a complete explanation of every answer and a suggested next step, chosen from your results. Level: graduate.",
+  "tags": [
+    "information theory",
+    "information and finance",
+    "entropy",
+    "relative entropy",
+    "prefix codes",
+    "entropy rate",
+    "feedback",
+    "differential entropy",
+    "entropy and definition",
+    "method of types",
+    "entropy methods in combinatorics",
+    "graduate computer science",
+    "computer science",
+    "algorithms and theory"
+  ],
+  "aliases": [
+    "information theory course",
+    "information theory for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-raniran.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#31d798",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.raniran.app",
+    "appleId": "6853464319"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.raniran.app"
+  },
+  "developer": "EqualInformation"
+}

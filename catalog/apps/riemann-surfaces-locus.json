@@ -1,0 +1,50 @@
+{
+  "slug": "riemann-surfaces-locus",
+  "name": "Riemann Surfaces: Locus",
+  "subtitle": "Multivalued functions, germs",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Multivalued functions, germs and algebraic functions and hyperelliptic surfaces: lessons, adaptive quizzes and a job-style path through the course.",
+  "longDescription": "Here you study Riemann Surfaces step by step: multivalued functions, germs, algebraic functions and hyperelliptic surfaces and automorphisms of the sphere. Each idea is built from the one before it.\n\nClassical view: the topics laid out as a course, lesson by lesson. Real-World view: a conformal-map analyst working for an aerospace research group needs the course material; your task draws on Riemann surfaces and holomorphic maps. Games view: short skill games such as Branch Walk, which trains following continuation around branch points, turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. Riemann Surfaces is pitched at undergraduate level.",
+  "tags": [
+    "riemann surfaces",
+    "multivalued functions",
+    "riemann surfaces and holomorphic maps",
+    "meromorphic and harmonic functions",
+    "germs",
+    "degree",
+    "tori",
+    "tori, lattices and elliptic functions",
+    "differentials, residues and divisors",
+    "automorphisms of the sphere",
+    "undergraduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes"
+  ],
+  "aliases": [
+    "riemann surfaces course",
+    "riemann surfaces for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lanibon.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#1738c8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lanibon.app",
+    "appleId": "6853454308"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lanibon.app"
+  },
+  "developer": "EqualInformation"
+}

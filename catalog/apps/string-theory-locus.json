@@ -1,0 +1,50 @@
+{
+  "slug": "string-theory-locus",
+  "name": "String Theory: Locus",
+  "subtitle": "Mode expansions, open strings",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate course in String Theory, covering mode expansions, open strings, D-branes and gauge fields and strings in background fields, with explained quizzes.",
+  "longDescription": "Here you study String Theory step by step: mode expansions, open strings, D-branes and gauge fields, strings in background fields and compactification, winding states and T-duality. Each idea is built from the one before it.\n\nClassical view follows the usual course order, unit by unit. Real-World view: a hadron-physics modeller working for a nuclear and particle physics laboratory needs the course material; you supply it. Games view: short skill games such as Spin the Ribbon turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. String Theory is pitched at graduate level.",
+  "tags": [
+    "string theory",
+    "mode expansions",
+    "open strings",
+    "loops",
+    "strings in background fields",
+    "compactification",
+    "open strings, d-branes and gauge fields",
+    "graduate university physics",
+    "university physics",
+    "mathematical physics",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons",
+    "problem solving"
+  ],
+  "aliases": [
+    "string theory course",
+    "string theory for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-likiman.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#a0bf2f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.likiman.app",
+    "appleId": "6853465036"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.likiman.app"
+  },
+  "developer": "EqualInformation"
+}

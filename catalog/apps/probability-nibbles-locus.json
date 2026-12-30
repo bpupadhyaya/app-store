@@ -1,0 +1,50 @@
+{
+  "slug": "probability-nibbles-locus",
+  "name": "Probability Nibbles: Locus",
+  "subtitle": "Wigner matrices, subordinators",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn wigner matrices, levy processes, exponential martingales and varadhan and schilder through lessons, adaptive quizzes and real-world tasks.",
+  "longDescription": "Probability Nibbles brings together wigner matrices, levy processes, exponential martingales and varadhan and schilder. You work through each in order, from first definitions to the harder results.\n\nClassical view: the topics laid out as a course, lesson by lesson. Real-World view: as a wireless systems analyst at a telecommunications equipment maker, you put wigner matrices to work on a real brief. Games view: short skill games such as Catalan Walk, which trains moment method, turn practice into play.\n\nFrequent adaptive quizzes explain every answer in full and steer you to the topics you most need. Written for graduate learners.",
+  "tags": [
+    "probability nibbles",
+    "probability",
+    "wigner matrices",
+    "stieltjes transform",
+    "levy processes",
+    "subordinators",
+    "exponential martingales",
+    "legendre duality",
+    "varadhan",
+    "varadhan and schilder",
+    "graduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes"
+  ],
+  "aliases": [
+    "probability nibbles course",
+    "probability nibbles for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lazokel.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#3640c2",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lazokel.app",
+    "appleId": "6853465522"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lazokel.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "number-fields-locus",
+  "name": "Number Fields: Locus",
+  "subtitle": "Ideals, units",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study number fields and algebraic integers, ideals and calculating class numbers with adaptive quizzes and full explanations.",
+  "longDescription": "Here you study Number Fields step by step: number fields and algebraic integers, ideals, calculating class numbers and cyclotomic fields and the Fermat equation. Each idea is built from the one before it.\n\nClassical view: a syllabus-style path through the topics in order, with units, lessons and mastery marks. Real-World view: a computer-algebra developer working for a scientific-software company needs the course material; your task draws on number fields and algebraic integers. Games view: short skill games such as Integer or Not, which trains deciding algebraic integrality, turn practice into play.\n\nFrequent adaptive quizzes explain every answer in full and steer you to the topics you most need. Written for undergraduate learners.",
+  "tags": [
+    "number fields",
+    "number fields and algebraic integers",
+    "rings of integers of quadratic fields",
+    "ideals",
+    "splitting of primes in quadratic fields",
+    "its finiteness and the minkowski bound",
+    "calculating class numbers",
+    "units",
+    "undergraduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons"
+  ],
+  "aliases": [
+    "number fields course",
+    "number fields for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zugopur.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#d9bd20",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zugopur.app",
+    "appleId": "6853454102"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zugopur.app"
+  },
+  "developer": "EqualInformation"
+}

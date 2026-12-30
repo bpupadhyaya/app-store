@@ -1,0 +1,47 @@
+{
+  "slug": "additive-combinatorics-locus",
+  "name": "Additive Combinatorics: Locus",
+  "subtitle": "Sumsets, ruzsa calculus",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate course in Additive Combinatorics, covering sumsets and doubling constants and additive energy and ruzsa calculus, with explained quizzes.",
+  "longDescription": "Sumsets and doubling constants and additive energy and ruzsa calculus are the heart of Additive Combinatorics. You meet them in a clear order, each with its own lesson and checks.\n\nClassical view: a syllabus-style path through the topics in order, with units, lessons and mastery marks. Real-World view: a data-structure analyst for a hashing library working for a software company needs the course material; your task draws on sumsets and doubling constants and additive energy. Games view: short skill games such as Sumset Builder, which trains estimate how large a sumset is, turn practice into play.\n\nQuizzes adapt to what you get right and wrong, and every answer comes with a full explanation and a pointer to the next lesson. This course is at graduate level.",
+  "tags": [
+    "additive combinatorics",
+    "combinatorics",
+    "sumsets",
+    "ruzsa calculus",
+    "graduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons",
+    "problem solving"
+  ],
+  "aliases": [
+    "additive combinatorics course",
+    "additive combinatorics for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tisudol.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#3178af",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tisudol.app",
+    "appleId": "6853462259"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tisudol.app"
+  },
+  "developer": "EqualInformation"
+}

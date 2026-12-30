@@ -1,0 +1,50 @@
+{
+  "slug": "quantum-mechanics-locus",
+  "name": "Quantum Mechanics: Locus",
+  "subtitle": "Stationary states, position",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study physical background and matter waves, wells and parity and position and momentum with adaptive quizzes and full explanations.",
+  "longDescription": "What does a full course in Quantum Mechanics cover? Physical background and matter waves, wells and parity, position and momentum and spherical wells and the hydrogen atom. Each topic is a lesson with worked examples, then practice.\n\nClassical view follows the usual course order, unit by unit. Real-World view: you join a photodetector manufacturer as a detector engineer and use physical background and matter waves to deliver the work. Games view: short skill games such as Photon Pitch turn practice into play.\n\nFrequent adaptive quizzes explain every answer in full and steer you to the topics you most need. Written for undergraduate learners.",
+  "tags": [
+    "quantum mechanics",
+    "physical background and matter waves",
+    "stationary states",
+    "wells and parity",
+    "potential steps",
+    "position",
+    "hermitian operators",
+    "potential steps, barriers and tunnelling",
+    "position and momentum",
+    "orbital angular momentum",
+    "spherical wells and the hydrogen atom",
+    "undergraduate university physics",
+    "university physics",
+    "mathematical physics"
+  ],
+  "aliases": [
+    "quantum mechanics course",
+    "quantum mechanics for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-latufi.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#26b0e2",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.latufi.app",
+    "appleId": "6853453306"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.latufi.app"
+  },
+  "developer": "EqualInformation"
+}

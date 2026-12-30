@@ -1,0 +1,50 @@
+{
+  "slug": "graph-theory-locus",
+  "name": "Graph Theory: Locus",
+  "subtitle": "Graphs, planar graphs",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn graphs and trees, long paths, cycles and Hamilton cycles and graph colouring through lessons, adaptive quizzes and real-world tasks.",
+  "longDescription": "Graphs and trees, long paths, cycles and Hamilton cycles, graph colouring and probabilistic methods are the heart of Graph Theory. You meet them in a clear order, each with its own lesson and checks.\n\nThree ways in. Classical is the textbook route through the units. Real-World gives you tasks as they arrive at work: a network reliability analyst working for a regional telecom operator needs the course material; your task draws on graphs and trees. Games: short skill games such as Odd Vertex Hunt, which trains spot parity obstructions, turn practice into play.\n\nQuizzes adapt to what you get right and wrong, and every answer comes with a full explanation and a pointer to the next lesson. This course is at undergraduate level.",
+  "tags": [
+    "graph theory",
+    "graphs",
+    "planar graphs",
+    "long paths",
+    "extremal graph theory",
+    "eigenvalue methods",
+    "graph colouring",
+    "ramsey theory",
+    "graphs and trees",
+    "long paths, cycles and hamilton cycles",
+    "probabilistic methods",
+    "undergraduate mathematics",
+    "university mathematics",
+    "proof and problem solving"
+  ],
+  "aliases": [
+    "graph theory course",
+    "graph theory for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zofaven.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#8ae528",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zofaven.app",
+    "appleId": "6853453918"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zofaven.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "quantum-computation-locus",
+  "name": "Quantum Computation: Locus",
+  "subtitle": "Computation, composite systems",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Computation, discriminating quantum states and gates and universality and oracles: lessons, adaptive quizzes and a job-style path through the course.",
+  "longDescription": "Quantum Computation brings together computation, discriminating quantum states, gates and universality and oracles and quantum error correction. You work through each in order, from first definitions to the harder results.\n\nClassical view: the topics laid out as a course, lesson by lesson. Real-World view: as a cloud capacity analyst at a technology platform provider, you put computation to work on a real brief. Games view: short skill games such as Collapse Kitchen, which trains born rule and measurement, turn practice into play.\n\nFrequent adaptive quizzes explain every answer in full and steer you to the topics you most need. Written for undergraduate learners.",
+  "tags": [
+    "quantum computation",
+    "computation",
+    "composite systems",
+    "local operations and no-signalling",
+    "discriminating quantum states",
+    "bell states",
+    "quantum cryptography",
+    "gates",
+    "gates and universality and oracles",
+    "query algorithms",
+    "phase estimation and period finding",
+    "quantum error correction",
+    "undergraduate university physics",
+    "university physics"
+  ],
+  "aliases": [
+    "quantum computation course",
+    "quantum computation for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fegeger.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#32bd62",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fegeger.app",
+    "appleId": "6853455539"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fegeger.app"
+  },
+  "developer": "EqualInformation"
+}

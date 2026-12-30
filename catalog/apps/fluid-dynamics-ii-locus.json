@@ -1,0 +1,50 @@
+{
+  "slug": "fluid-dynamics-ii-locus",
+  "name": "Fluid Dynamics II: Locus",
+  "subtitle": "Stress, boundary conditions",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn stress and rate of strain, Stokes flow and generation and confinement of vorticity through lessons, adaptive quizzes and real-world tasks.",
+  "longDescription": "What does a full course in Fluid Dynamics II cover? Stress and rate of strain, Stokes flow, generation and confinement of vorticity and stability of unidirectional inviscid flow. Each topic is a lesson with worked examples, then practice.\n\nThree ways in. Classical is the textbook route through the units. Real-World gives you tasks as they arrive at work: you join a paint and coatings manufacturer as a rheology technician and use stress and rate of strain to deliver the work. Games: short skill games such as Shear Meter, which trains stress from velocity gradients, turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. Fluid Dynamics II is pitched at undergraduate level.",
+  "tags": [
+    "fluid dynamics ii",
+    "stress",
+    "boundary conditions",
+    "steady unidirectional flows",
+    "unsteady unidirectional flows",
+    "stokes flow",
+    "stokes flow past bodies",
+    "flow in a thin layer",
+    "stress and rate of strain",
+    "vorticity",
+    "generation and confinement of vorticity",
+    "boundary layer equations",
+    "similarity solutions",
+    "separation"
+  ],
+  "aliases": [
+    "fluid dynamics ii course",
+    "fluid dynamics ii for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dugugux.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#932dd7",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dugugux.app",
+    "appleId": "6853456032"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dugugux.app"
+  },
+  "developer": "EqualInformation"
+}

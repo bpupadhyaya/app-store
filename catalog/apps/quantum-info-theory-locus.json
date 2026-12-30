@@ -1,0 +1,50 @@
+{
+  "slug": "quantum-info-theory-locus",
+  "name": "Quantum Info Theory: Locus",
+  "subtitle": "Pure and mixed states, entropy",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study pure and mixed states and entropy and Shannon and von Neumann entropy with adaptive quizzes and full explanations.",
+  "longDescription": "Pure and mixed states, entropy and Shannon and von Neumann entropy, classical information over quantum channels and recoverability are the heart of Quantum Info Theory. You meet them in a clear order, each with its own lesson and checks.\n\nClassical view follows the usual course order, unit by unit. Real-World view: a quantum hardware characterisation engineer working for a superconducting-qubit start-up needs the course material; your task draws on open systems. Games view: short skill games such as Bloch Builder, which trains states and purity, turn practice into play.\n\nAfter each quiz you see a complete explanation of every answer and a suggested next step, chosen from your results. Level: graduate.",
+  "tags": [
+    "quantum info theory",
+    "pure and mixed states",
+    "open systems",
+    "channel representations",
+    "entropy",
+    "data compression",
+    "distance measures",
+    "entanglement as a resource",
+    "relative entropy",
+    "recoverability",
+    "graduate university physics",
+    "university physics",
+    "mathematical physics",
+    "adaptive quizzes"
+  ],
+  "aliases": [
+    "quantum info theory course",
+    "quantum info theory for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bisisil.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#229bdc",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bisisil.app",
+    "appleId": "6853465726"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bisisil.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "data-science-methods-locus",
+  "name": "Data Science Methods: Locus",
+  "subtitle": "Concentration inequalities",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn concentration inequalities, minimax rates of estimation and best approximation in normed spaces through lessons, adaptive quizzes and real-world tasks.",
+  "longDescription": "Concentration inequalities, minimax rates of estimation, best approximation in normed spaces and wavelets and multiresolution analysis are the heart of Data Science Methods. You meet them in a clear order, each with its own lesson and checks.\n\nThree ways in. Classical is the textbook route through the units. Real-World gives you tasks as they arrive at work: a model evaluation engineer working for a consumer-lending technology company needs the course material; your task draws on concentration inequalities. Games: short skill games such as Risk Gap, which trains separate sample error from population error, turn practice into play.\n\nQuizzes adapt to what you get right and wrong, and every answer comes with a full explanation and a pointer to the next lesson. This course is at graduate level.",
+  "tags": [
+    "data science methods",
+    "applied and computational analysis",
+    "concentration inequalities",
+    "complexity and generalisation",
+    "minimax rates of estimation",
+    "compact operators and the svd",
+    "bayesian inverse problems",
+    "best approximation in normed spaces",
+    "polynomial",
+    "wavelets and multiresolution analysis",
+    "graduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes"
+  ],
+  "aliases": [
+    "data science methods course",
+    "data science methods for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zavefin.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#9039ca",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zavefin.app",
+    "appleId": "6853460589"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zavefin.app"
+  },
+  "developer": "EqualInformation"
+}

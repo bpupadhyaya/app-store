@@ -1,0 +1,50 @@
+{
+  "slug": "mathematical-biology-locus",
+  "name": "Mathematical Biology: Locus",
+  "subtitle": "One species in continuous time",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "One species in continuous time and planar autonomous systems: lessons, adaptive quizzes and a job-style path through the course.",
+  "longDescription": "One species in continuous time, planar autonomous systems, randomness in small populations and moving toward chemicals are the heart of Mathematical Biology. You meet them in a clear order, each with its own lesson and checks.\n\nThree ways in. Classical is the textbook route through the units. Real-World gives you tasks as they arrive at work: a fisheries analyst working for a regional fisheries agency needs the course material; your task draws on one species in continuous time. Games: short skill games such as Harvest or Collapse, which trains find sustainable harvest, turn practice into play.\n\nQuizzes adapt to what you get right and wrong, and every answer comes with a full explanation and a pointer to the next lesson. This course is at undergraduate level.",
+  "tags": [
+    "mathematical biology",
+    "one species in continuous time",
+    "populations in generations",
+    "structure and memory in populations",
+    "planar autonomous systems",
+    "two interacting populations",
+    "modelling an enzyme reaction",
+    "randomness in small populations",
+    "spatial spread of populations",
+    "patterns from diffusion",
+    "moving toward chemicals",
+    "undergraduate mathematics",
+    "university mathematics",
+    "proof and problem solving"
+  ],
+  "aliases": [
+    "mathematical biology course",
+    "mathematical biology for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vatelem.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#d23836",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vatelem.app",
+    "appleId": "6853455504"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vatelem.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "causal-inference-locus",
+  "name": "Causal Inference: Locus",
+  "subtitle": "Graphs, comparisons over time",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn inference from the assignment mechanism alone and graphs, interventions and identification through lessons, adaptive quizzes and real-world tasks.",
+  "longDescription": "Inference from the assignment mechanism alone, graphs, interventions and identification, treatment determined by a threshold and what can be learned without strong assumptions are the heart of Causal Inference. You meet them in a clear order, each with its own lesson and checks.\n\nClassical view: the topics laid out as a course, lesson by lesson. Real-World view: a trial analyst working for an university clinical-trials unit needs the course material; you supply it. Games view: short skill games such as Reveal the Table, which trains potential outcomes, turn practice into play.\n\nAfter each quiz you see a complete explanation of every answer and a suggested next step, chosen from your results. Level: graduate.",
+  "tags": [
+    "causal inference",
+    "statistics",
+    "structural equations and graphs",
+    "graphs",
+    "adjusting for measured confounders",
+    "how robust is the conclusion",
+    "identification through an instrument",
+    "graphs, interventions and identification",
+    "treatment determined by a threshold",
+    "comparisons over time",
+    "graduate statistics",
+    "data analysis",
+    "adaptive quizzes",
+    "worked examples"
+  ],
+  "aliases": [
+    "causal inference course",
+    "causal inference for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nuvuma.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#32b844",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nuvuma.app",
+    "appleId": "6853466673"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nuvuma.app"
+  },
+  "developer": "EqualInformation"
+}

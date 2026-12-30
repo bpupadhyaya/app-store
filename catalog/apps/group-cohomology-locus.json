@@ -1,0 +1,50 @@
+{
+  "slug": "group-cohomology-locus",
+  "name": "Group Cohomology: Locus",
+  "subtitle": "Group rings, group splittings",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study homological algebra for group cohomology, crossed homomorphisms and cup products and the cohomology ring with adaptive quizzes and full explanations.",
+  "longDescription": "Group Cohomology brings together homological algebra for group cohomology, crossed homomorphisms, cup products and the cohomology ring and group splittings. You work through each in order, from first definitions to the harder results.\n\nClassical view follows the usual course order, unit by unit. Real-World view: as a crystallography software analyst at a materials-science laboratory, you put crossed homomorphisms to work on a real brief. Games view: short skill games such as Exact or Not, which trains reading complexes, turn practice into play.\n\nFrequent adaptive quizzes explain every answer in full and steer you to the topics you most need. Written for graduate learners.",
+  "tags": [
+    "group cohomology",
+    "algebra",
+    "homological algebra for group cohomology",
+    "group rings",
+    "crossed homomorphisms",
+    "classifying spaces",
+    "long exact sequences",
+    "cup products and the cohomology ring",
+    "central simple algebras",
+    "group splittings",
+    "graduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes"
+  ],
+  "aliases": [
+    "group cohomology course",
+    "group cohomology for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pulava.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#b9314e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pulava.app",
+    "appleId": "6853459345"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pulava.app"
+  },
+  "developer": "EqualInformation"
+}

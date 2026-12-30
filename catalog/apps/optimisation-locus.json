@@ -1,0 +1,50 @@
+{
+  "slug": "optimisation-locus",
+  "name": "Optimisation: Locus",
+  "subtitle": "Optimality, standard form",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A undergraduate course in Optimisation, covering convex sets and convex functions and Lagrange multipliers as shadow prices, with explained quizzes.",
+  "longDescription": "Learn Optimisation through convex sets and convex functions, Lagrange multipliers as shadow prices, linear programming duality and network flows. Lessons are written out in full, with every step of the working shown.\n\nClassical view follows the usual course order, unit by unit. Real-World view: you join a regional logistics operator as a network cost analyst and use convex sets and convex functions to deliver the work. Games view: short skill games such as Chord Check, which trains recognise convex sets and functions quickly, turn practice into play.\n\nAfter each quiz you see a complete explanation of every answer and a suggested next step, chosen from your results. Level: undergraduate.",
+  "tags": [
+    "optimisation",
+    "convex sets and convex functions",
+    "optimality",
+    "lagrange multipliers as shadow prices",
+    "linear programming duality",
+    "standard form",
+    "network flows",
+    "undergraduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons",
+    "problem solving"
+  ],
+  "aliases": [
+    "optimisation course",
+    "optimisation for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nozezom.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#b1ce30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nozezom.app",
+    "appleId": "6853452537"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nozezom.app"
+  },
+  "developer": "EqualInformation"
+}

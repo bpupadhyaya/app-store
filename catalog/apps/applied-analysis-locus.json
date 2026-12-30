@@ -1,0 +1,50 @@
+{
+  "slug": "applied-analysis-locus",
+  "name": "Applied Analysis: Locus",
+  "subtitle": "Banach and Hilbert spaces",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn Banach and Hilbert spaces, compact operators, relaxation and gradient flows through lessons, adaptive quizzes and real-world tasks.",
+  "longDescription": "Learn Applied Analysis through Banach and Hilbert spaces, compact operators, relaxation and gradient flows. Lessons are written out in full, with every step of the working shown.\n\nThree ways in. Classical is the textbook route through the units. Real-World gives you tasks as they arrive at work: you join an audio technology company as a signal-processing analyst and use Banach and Hilbert spaces to deliver the work. Games: short skill games such as Weak but Not Strong, which trains weak convergence, turn practice into play.\n\nQuizzes adapt to what you get right and wrong, and every answer comes with a full explanation and a pointer to the next lesson. This course is at graduate level.",
+  "tags": [
+    "applied analysis",
+    "applied and computational analysis",
+    "banach and hilbert spaces",
+    "distributions",
+    "unbounded operators",
+    "compact operators",
+    "coercivity",
+    "convexity",
+    "relaxation",
+    "bifurcation from a simple eigenvalue",
+    "monotone operators",
+    "gradient flows",
+    "graduate mathematics",
+    "university mathematics"
+  ],
+  "aliases": [
+    "applied analysis course",
+    "applied analysis for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-luperax.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#28c525",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.luperax.app",
+    "appleId": "6853460512"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.luperax.app"
+  },
+  "developer": "EqualInformation"
+}

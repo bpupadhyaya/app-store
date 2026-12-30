@@ -1,0 +1,50 @@
+{
+  "slug": "electrodynamics-locus",
+  "name": "Electrodynamics: Locus",
+  "subtitle": "Energy, moving point charges",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Maxwell equations in covariant form and retarded potentials and Green functions: lessons, adaptive quizzes and a job-style path through the course.",
+  "longDescription": "What does a full course in Electrodynamics cover? Maxwell equations in covariant form, retarded potentials and Green functions, electric and magnetic fields in matter and conductors. Each topic is a lesson with worked examples, then practice.\n\nClassical view: the topics laid out as a course, lesson by lesson. Real-World view: you join a telecommunications firm as an antenna engineer and use retarded potentials and Green functions to deliver the work. Games view: short skill games such as Gauge Switch, which trains recognise gauge-equivalent potentials., turn practice into play.\n\nFrequent adaptive quizzes explain every answer in full and steer you to the topics you most need. Written for undergraduate learners.",
+  "tags": [
+    "electrodynamics",
+    "maxwell equations in covariant form",
+    "energy",
+    "retarded potentials and green functions",
+    "moving point charges",
+    "electric and magnetic fields in matter",
+    "waves in media",
+    "conductors",
+    "undergraduate university physics",
+    "university physics",
+    "mathematical physics",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons"
+  ],
+  "aliases": [
+    "electrodynamics course",
+    "electrodynamics for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-movanen.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#da245b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.movanen.app",
+    "appleId": "6853455651"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.movanen.app"
+  },
+  "developer": "EqualInformation"
+}

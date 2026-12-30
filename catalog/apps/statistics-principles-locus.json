@@ -1,0 +1,50 @@
+{
+  "slug": "statistics-principles-locus",
+  "name": "Statistics Principles: Locus",
+  "subtitle": "Statistical models, wald",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn statistical models, stochastic convergence and decision theory through lessons, adaptive quizzes and real-world tasks.",
+  "longDescription": "The course runs from statistical models through to nonparametric inference and Monte Carlo, with stochastic convergence and decision theory in between, one lesson per topic.\n\nThree ways in. Classical is the textbook route through the units. Real-World gives you tasks as they arrive at work: as a clinical trial statistician at a contract research organisation, you put statistical models to work on a real brief. Games: short skill games such as Likelihood Hill, which trains likelihood and score, turn practice into play.\n\nAfter each quiz you see a complete explanation of every answer and a suggested next step, chosen from your results. Level: undergraduate.",
+  "tags": [
+    "statistics principles",
+    "statistical models",
+    "efficiency and sufficiency",
+    "stochastic convergence",
+    "wald",
+    "bayesian inference",
+    "decision theory",
+    "multivariate analysis",
+    "nonparametric inference and monte carlo",
+    "undergraduate statistics",
+    "statistics",
+    "data analysis",
+    "adaptive quizzes",
+    "worked examples"
+  ],
+  "aliases": [
+    "statistics principles course",
+    "statistics principles for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dakulon.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#c01f27",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dakulon.app",
+    "appleId": "6853454792"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dakulon.app"
+  },
+  "developer": "EqualInformation"
+}

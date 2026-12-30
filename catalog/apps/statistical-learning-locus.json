@@ -1,0 +1,50 @@
+{
+  "slug": "statistical-learning-locus",
+  "name": "Statistical Learning: Locus",
+  "subtitle": "Supervised learning, trees",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Supervised learning, linear mixed effects models and nonparametric regression: lessons, adaptive quizzes and a job-style path through the course.",
+  "longDescription": "Learn Statistical Learning through supervised learning, linear mixed effects models, nonparametric regression and high dimensions. Lessons are written out in full, with every step of the working shown.\n\nThree ways in. Classical is the textbook route through the units. Real-World gives you tasks as they arrive at work: you join a retail bank as a credit-risk modeller and use supervised learning to deliver the work. Games: short skill games such as Overfit Alarm, which trains tell training error from honest error, turn practice into play.\n\nQuizzes adapt to what you get right and wrong, and every answer comes with a full explanation and a pointer to the next lesson. This course is at graduate level.",
+  "tags": [
+    "statistical learning",
+    "statistics",
+    "supervised learning",
+    "linear models",
+    "model selection",
+    "linear mixed effects models",
+    "trees",
+    "neural networks",
+    "nonparametric regression",
+    "generalisation theory",
+    "unsupervised learning",
+    "high dimensions",
+    "graduate statistics",
+    "data analysis"
+  ],
+  "aliases": [
+    "statistical learning course",
+    "statistical learning for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-guvupil.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#65ba30",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.guvupil.app",
+    "appleId": "6853467592"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.guvupil.app"
+  },
+  "developer": "EqualInformation"
+}

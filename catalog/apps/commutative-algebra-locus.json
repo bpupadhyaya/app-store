@@ -1,0 +1,50 @@
+{
+  "slug": "commutative-algebra-locus",
+  "name": "Commutative Algebra: Locus",
+  "subtitle": "Rings, modules",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn rings and ideals, tensor products, integral extensions and Dedekind domains through lessons, adaptive quizzes and real-world tasks.",
+  "longDescription": "The course runs from rings and ideals through to Dedekind domains, with tensor products and integral extensions in between, one lesson per topic.\n\nClassical view: the topics laid out as a course, lesson by lesson. Real-World view: as an error-correcting code engineer at a storage hardware company, you put rings and ideals to work on a real brief. Games view: short skill games such as Prime Hunt turn practice into play.\n\nQuizzes adapt to what you get right and wrong, and every answer comes with a full explanation and a pointer to the next lesson. This course is at graduate level.",
+  "tags": [
+    "commutative algebra",
+    "algebra",
+    "rings",
+    "modules",
+    "localisation of rings and modules",
+    "tensor products",
+    "primary decomposition",
+    "integral extensions",
+    "rings and ideals",
+    "modules and submodules and quotients",
+    "direct and inverse limits",
+    "dimension theory",
+    "dedekind domains",
+    "graduate mathematics"
+  ],
+  "aliases": [
+    "commutative algebra course",
+    "commutative algebra for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vaseven.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#3340b6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vaseven.app",
+    "appleId": "6853458762"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vaseven.app"
+  },
+  "developer": "EqualInformation"
+}

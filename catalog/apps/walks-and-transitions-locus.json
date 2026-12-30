@@ -1,0 +1,50 @@
+{
+  "slug": "walks-and-transitions-locus",
+  "name": "Walks and Transitions: Locus",
+  "subtitle": "Random walks on graphs",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn random walks on graphs, harmonic functions and covariance through lessons, adaptive quizzes and real-world tasks.",
+  "longDescription": "What does a full course in Walks and Transitions cover? Random walks on graphs, harmonic functions, covariance and mixing times, spectral gaps and cover times. Each topic is a lesson with worked examples, then practice.\n\nClassical view: the topics laid out as a course, lesson by lesson. Real-World view: you join a telecommunications operator as a network-reliability analyst and use random walks on graphs to deliver the work. Games view: short skill games such as Return or Escape, which trains recurrence and transience, turn practice into play.\n\nFrequent adaptive quizzes explain every answer in full and steer you to the topics you most need. Written for graduate learners.",
+  "tags": [
+    "walks and transitions",
+    "probability",
+    "random walks on graphs",
+    "electrical networks",
+    "harmonic functions",
+    "covariance",
+    "percolation of the gaussian free field",
+    "mixing times",
+    "graduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons"
+  ],
+  "aliases": [
+    "walks and transitions course",
+    "walks and transitions for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sevedal.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#acc741",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sevedal.app",
+    "appleId": "6853465516"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sevedal.app"
+  },
+  "developer": "EqualInformation"
+}

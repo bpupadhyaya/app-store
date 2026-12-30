@@ -1,0 +1,48 @@
+{
+  "slug": "automata-and-languages-locus",
+  "name": "Automata and Languages: Locus",
+  "subtitle": "Universal machines, reductions",
+  "categories": [
+    "computer-science",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A undergraduate course in Automata and Languages, covering register machines and recursive functions and universal machines, with explained quizzes.",
+  "longDescription": "The course runs from register machines and recursive functions through to limits of context-free grammars, with universal machines and closure properties and the pumping lemma in between, one lesson per topic.\n\nClassical view follows the usual course order, unit by unit. Real-World view: as a tools engineer at a firmware tooling team, you put register machines and recursive functions to work on a real brief. Games view: short skill games such as Spool Tracer, which trains reading and tracing register programs, turn practice into play.\n\nQuizzes adapt to what you get right and wrong, and every answer comes with a full explanation and a pointer to the next lesson. This course is at undergraduate level.",
+  "tags": [
+    "automata and languages",
+    "universal machines",
+    "reductions",
+    "closure properties and the pumping lemma",
+    "limits of context-free grammars",
+    "undergraduate computer science",
+    "computer science",
+    "algorithms and theory",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons",
+    "problem solving"
+  ],
+  "aliases": [
+    "automata and languages course",
+    "automata and languages for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-masabel.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#26c3a9",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.masabel.app",
+    "appleId": "6853453686"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.masabel.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "local-fields-locus",
+  "name": "Local Fields: Locus",
+  "subtitle": "Absolute values, completion",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study absolute values, extensions of complete fields, Dedekind domains and local class field theory with adaptive quizzes and full explanations.",
+  "longDescription": "Local Fields brings together absolute values, extensions of complete fields, Dedekind domains and local class field theory. You work through each in order, from first definitions to the harder results.\n\nClassical view follows the usual course order, unit by unit. Real-World view: as a computer-algebra developer at a scientific software company, you put absolute values to work on a real brief. Games view: short skill games such as Nearest to Zero, which trains valuations and absolute values, turn practice into play.\n\nFrequent adaptive quizzes explain every answer in full and steer you to the topics you most need. Written for graduate learners.",
+  "tags": [
+    "local fields",
+    "number theory",
+    "absolute values",
+    "completion",
+    "extensions of complete fields",
+    "dedekind domains",
+    "local class field theory",
+    "graduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons",
+    "problem solving"
+  ],
+  "aliases": [
+    "local fields course",
+    "local fields for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dalolal.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#82d42a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dalolal.app",
+    "appleId": "6853464665"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dalolal.app"
+  },
+  "developer": "EqualInformation"
+}

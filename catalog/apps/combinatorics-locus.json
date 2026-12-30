@@ -1,0 +1,50 @@
+{
+  "slug": "combinatorics-locus",
+  "name": "Combinatorics: Locus",
+  "subtitle": "Chains, shadows, traces",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate course in Combinatorics, covering chains, antichains and the LYM inequality, intersecting families and projections, with explained quizzes.",
+  "longDescription": "Learn Combinatorics through chains, antichains and the LYM inequality, intersecting families, projections and polynomial methods. Lessons are written out in full, with every step of the working shown.\n\nClassical view: a syllabus-style path through the topics in order, with units, lessons and mastery marks. Real-World view: you join a software company as a test-suite designer and use chains, antichains and the LYM inequality to deliver the work. Games view: short skill games such as Antichain Climb turn practice into play.\n\nQuizzes adapt to what you get right and wrong, and every answer comes with a full explanation and a pointer to the next lesson. This course is at graduate level.",
+  "tags": [
+    "combinatorics",
+    "chains",
+    "shadows",
+    "intersecting families",
+    "traces",
+    "projections",
+    "oddtown",
+    "oddtown and fisher",
+    "polynomial methods",
+    "graduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples"
+  ],
+  "aliases": [
+    "combinatorics course",
+    "combinatorics for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rirabur.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#2d54e1",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rirabur.app",
+    "appleId": "6853462341"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rirabur.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "galois-theory-locus",
+  "name": "Galois Theory: Locus",
+  "subtitle": "Field extensions, separability",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn field extensions, separability and cyclotomic polynomials through lessons, adaptive quizzes and real-world tasks.",
+  "longDescription": "What does a full course in Galois Theory cover? Field extensions, separability, cyclotomic polynomials and computing Galois groups over the rationals. Each topic is a lesson with worked examples, then practice.\n\nClassical view: the topics laid out as a course, lesson by lesson. Real-World view: you join a storage device manufacturer as an error-correcting code engineer and use finite fields to deliver the work. Games view: short skill games such as Tower Builder, which trains tower law and minimal polynomials, turn practice into play.\n\nFrequent adaptive quizzes explain every answer in full and steer you to the topics you most need. Written for undergraduate learners.",
+  "tags": [
+    "galois theory",
+    "field extensions",
+    "simple extensions",
+    "separability",
+    "automorphism groups",
+    "finite fields",
+    "cyclotomic polynomials",
+    "symmetric polynomials",
+    "galois groups of cubics and quartics",
+    "undergraduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples"
+  ],
+  "aliases": [
+    "galois theory course",
+    "galois theory for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kagegon.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#1d80d1",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kagegon.app",
+    "appleId": "6853454146"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kagegon.app"
+  },
+  "developer": "EqualInformation"
+}

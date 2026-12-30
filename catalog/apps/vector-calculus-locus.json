@@ -1,0 +1,50 @@
+{
+  "slug": "vector-calculus-locus",
+  "name": "Vector Calculus: Locus",
+  "subtitle": "Curves in space, surfaces",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Curves in space, multiple integrals and change of variables and gradient and divergence: lessons, adaptive quizzes and a job-style path through the course.",
+  "longDescription": "Curves in space, multiple integrals and change of variables, gradient and divergence and Cartesian tensors are the heart of Vector Calculus. You meet them in a clear order, each with its own lesson and checks.\n\nThree ways in. Classical is the textbook route through the units. Real-World gives you tasks as they arrive at work: a trail and road geometry analyst working for a civil engineering consultancy needs the course material; your task draws on curves in space. Games: short skill games such as Frame Chaser turn practice into play.\n\nQuizzes adapt to what you get right and wrong, and every answer comes with a full explanation and a pointer to the next lesson. This course is at undergraduate level.",
+  "tags": [
+    "vector calculus",
+    "curves in space",
+    "line integrals and conservative fields",
+    "surfaces",
+    "gradient",
+    "orthogonal curvilinear coordinates",
+    "cartesian tensors",
+    "gradient and divergence",
+    "undergraduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons"
+  ],
+  "aliases": [
+    "vector calculus course",
+    "vector calculus for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-farepen.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#cd37b4",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.farepen.app",
+    "appleId": "6853452115"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.farepen.app"
+  },
+  "developer": "EqualInformation"
+}

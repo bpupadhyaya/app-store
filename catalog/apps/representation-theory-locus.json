@@ -1,0 +1,50 @@
+{
+  "slug": "representation-theory-locus",
+  "name": "Representation Theory: Locus",
+  "subtitle": "Complete reducibility, classes",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn complete reducibility, orthogonality, tensor products and semisimple algebras through lessons, adaptive quizzes and real-world tasks.",
+  "longDescription": "Representation Theory brings together complete reducibility, orthogonality, tensor products and semisimple algebras. You work through each in order, from first definitions to the harder results.\n\nClassical view: the topics laid out as a course, lesson by lesson. Real-World view: as a crystal symmetry analyst at a materials research institute, you put complete reducibility to work on a real brief. Games view: short skill games such as Invariant Hunt turn practice into play.\n\nFrequent adaptive quizzes explain every answer in full and steer you to the topics you most need. Written for undergraduate learners.",
+  "tags": [
+    "representation theory",
+    "complete reducibility",
+    "characters and small character tables",
+    "orthogonality",
+    "induced representations",
+    "arithmetic of characters",
+    "tensor products",
+    "classes",
+    "semisimple algebras",
+    "undergraduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples"
+  ],
+  "aliases": [
+    "representation theory course",
+    "representation theory for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zorumim.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#cc2cb7",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zorumim.app",
+    "appleId": "6853453956"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zorumim.app"
+  },
+  "developer": "EqualInformation"
+}

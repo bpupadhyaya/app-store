@@ -1,0 +1,49 @@
+{
+  "slug": "numerical-analysis-locus",
+  "name": "Numerical Analysis: Locus",
+  "subtitle": "Polynomial interpolation",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Polynomial interpolation, multistep methods and stiff equations: lessons, adaptive quizzes and a job-style path through the course.",
+  "longDescription": "Learn Numerical Analysis through polynomial interpolation, multistep methods, stiff equations and QR factorisation and linear least squares. Lessons are written out in full, with every step of the working shown.\n\nClassical view: the topics laid out as a course, lesson by lesson. Real-World view: you join an industrial sensor manufacturer as a calibration software engineer and use polynomial interpolation to deliver the work. Games view: short skill games such as Node Placer, which trains choosing interpolation nodes, turn practice into play.\n\nAfter each quiz you see a complete explanation of every answer and a suggested next step, chosen from your results. Level: undergraduate.",
+  "tags": [
+    "numerical analysis",
+    "polynomial interpolation",
+    "gaussian quadrature",
+    "multistep methods",
+    "stiff equations",
+    "lu factorisation",
+    "undergraduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons",
+    "problem solving"
+  ],
+  "aliases": [
+    "numerical analysis course",
+    "numerical analysis for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-leleton.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#9ec232",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.leleton.app",
+    "appleId": "6853453437"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.leleton.app"
+  },
+  "developer": "EqualInformation"
+}

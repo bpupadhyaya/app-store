@@ -1,0 +1,50 @@
+{
+  "slug": "noisy-mechanics-locus",
+  "name": "Noisy Mechanics: Locus",
+  "subtitle": "Langevin equation",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Langevin equation, stationary currents and detailed balance and nonlinear fields: lessons, adaptive quizzes and a job-style path through the course.",
+  "longDescription": "Langevin equation, stationary currents and detailed balance, nonlinear fields and large deviations are the heart of Noisy Mechanics. You meet them in a clear order, each with its own lesson and checks.\n\nThree ways in. Classical is the textbook route through the units. Real-World gives you tasks as they arrive at work: an optical-trap calibration technician working for a single-molecule biophysics laboratory needs the course material; your task draws on langevin equation. Games: short skill games such as Kick and Drag turn practice into play.\n\nQuizzes adapt to what you get right and wrong, and every answer comes with a full explanation and a pointer to the next lesson. This course is at graduate level.",
+  "tags": [
+    "noisy mechanics",
+    "soft matter and biological physics",
+    "langevin equation",
+    "additive and multiplicative noise",
+    "stationary currents and detailed balance",
+    "barrier crossing",
+    "noisy continuum mechanics",
+    "nonlinear fields",
+    "models a and b",
+    "models a and b, shear and nucleation",
+    "large deviations",
+    "graduate university physics",
+    "university physics",
+    "mathematical physics"
+  ],
+  "aliases": [
+    "noisy mechanics course",
+    "noisy mechanics for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zatafin.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#ca6f25",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zatafin.app",
+    "appleId": "6853463810"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zatafin.app"
+  },
+  "developer": "EqualInformation"
+}

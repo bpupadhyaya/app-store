@@ -1,0 +1,50 @@
+{
+  "slug": "complex-manifolds-locus",
+  "name": "Complex Manifolds: Locus",
+  "subtitle": "Complex manifolds, connections",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate course in Complex Manifolds, covering complex manifolds and connections, curvature and Chern classes, with explained quizzes.",
+  "longDescription": "Here you study Complex Manifolds step by step: complex manifolds, connections, curvature and Chern classes, Hermitian and Kahler metrics and vanishing theorems, ampleness and embedding. Each idea is built from the one before it.\n\nClassical view: a syllabus-style path through the topics in order, with units, lessons and mastery marks. Real-World view: a quantum-gravity research assistant working for a theoretical physics institute needs the course material; your task draws on Hodge theory on compact Kahler manifolds. Games view: short skill games such as Holomorphic or Not, which trains cauchy-Riemann in several variables, turn practice into play.\n\nFrequent adaptive quizzes explain every answer in full and steer you to the topics you most need. Written for graduate learners.",
+  "tags": [
+    "complex manifolds",
+    "differential geometry and topology",
+    "holomorphic vector bundles",
+    "connections",
+    "complex curves and projective varieties",
+    "hermitian and kahler metrics",
+    "hodge theory on compact kahler manifolds",
+    "vanishing theorems",
+    "connections, curvature and chern classes",
+    "graduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples"
+  ],
+  "aliases": [
+    "complex manifolds course",
+    "complex manifolds for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nefamil.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#891fda",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nefamil.app",
+    "appleId": "6853464025"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nefamil.app"
+  },
+  "developer": "EqualInformation"
+}

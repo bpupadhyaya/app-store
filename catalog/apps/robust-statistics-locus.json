@@ -1,0 +1,50 @@
+{
+  "slug": "robust-statistics-locus",
+  "name": "Robust Statistics: Locus",
+  "subtitle": "Contamination, l-estimators",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study contamination, sensitivity and breakdown, asymptotic theory of M-estimators and least favourable distribution with adaptive quizzes and full explanations.",
+  "longDescription": "What does a full course in Robust Statistics cover? Contamination, sensitivity and breakdown, asymptotic theory of M-estimators, least favourable distribution and robust regression. Each topic is a lesson with worked examples, then practice.\n\nClassical view: a syllabus-style path through the topics in order, with units, lessons and mastery marks. Real-World view: you join a manufacturing plant as a quality-control statistician and use contamination, sensitivity and breakdown to deliver the work. Games view: short skill games such as Break the Mean turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. Robust Statistics is pitched at graduate level.",
+  "tags": [
+    "robust statistics",
+    "statistics",
+    "contamination",
+    "m-estimators of location and scale",
+    "asymptotic theory of m-estimators",
+    "l-estimators",
+    "least favourable distribution",
+    "robust regression",
+    "contamination, sensitivity and breakdown",
+    "graduate statistics",
+    "data analysis",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons"
+  ],
+  "aliases": [
+    "robust statistics course",
+    "robust statistics for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dileka.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#3367bc",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dileka.app",
+    "appleId": "6853467199"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dileka.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "waves-locus",
+  "name": "Waves: Locus",
+  "subtitle": "Compressible inviscid flow",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn compressible inviscid flow and reflection, transmission and Rayleigh waves through lessons, adaptive quizzes and real-world tasks.",
+  "longDescription": "Here you study Waves step by step: compressible inviscid flow, reflection, transmission and Rayleigh waves, water waves and internal gravity waves and shocks. Each idea is built from the one before it.\n\nClassical view: the topics laid out as a course, lesson by lesson. Real-World view: an acoustic consultant working for a building-services engineering firm needs the course material; your task draws on compressible inviscid flow. Games view: short skill games such as Speed of Sound turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. Waves is pitched at undergraduate level.",
+  "tags": [
+    "waves",
+    "compressible inviscid flow",
+    "acoustic waves",
+    "elastic waves",
+    "reflection",
+    "dispersive waves",
+    "group velocity",
+    "water waves and internal gravity waves",
+    "ray theory",
+    "nonlinear waves",
+    "shocks",
+    "undergraduate university physics",
+    "university physics",
+    "mathematical physics"
+  ],
+  "aliases": [
+    "waves course",
+    "waves for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rilebol.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#b2302e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rilebol.app",
+    "appleId": "6853456250"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rilebol.app"
+  },
+  "developer": "EqualInformation"
+}

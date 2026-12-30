@@ -1,0 +1,50 @@
+{
+  "slug": "elliptic-curves-locus",
+  "name": "Elliptic Curves: Locus",
+  "subtitle": "Isogenies and endomorphisms",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Weierstrass equations and the group law and elliptic curves over the complex numbers: lessons, adaptive quizzes and a job-style path through the course.",
+  "longDescription": "Here you study Elliptic Curves step by step: Weierstrass equations and the group law, elliptic curves over the complex numbers, elliptic curves over local fields and Galois cohomology. Each idea is built from the one before it.\n\nThree ways in. Classical is the textbook route through the units. Real-World gives you tasks as they arrive at work: a curve parameter auditor working for a security consultancy needs the course material; your task draws on Weierstrass equations and the group law. Games: short skill games such as Chord and Tangent turn practice into play.\n\nFrequent adaptive quizzes explain every answer in full and steer you to the topics you most need. Written for graduate learners.",
+  "tags": [
+    "elliptic curves",
+    "number theory",
+    "weierstrass equations and the group law",
+    "isogenies and endomorphisms",
+    "elliptic curves over the complex numbers",
+    "elliptic curves over finite fields",
+    "elliptic curves over local fields",
+    "galois cohomology",
+    "graduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons"
+  ],
+  "aliases": [
+    "elliptic curves course",
+    "elliptic curves for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mebive.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#db33cf",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mebive.app",
+    "appleId": "6853464733"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mebive.app"
+  },
+  "developer": "EqualInformation"
+}

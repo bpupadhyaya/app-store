@@ -1,0 +1,50 @@
+{
+  "slug": "quantum-matter-tft-locus",
+  "name": "Quantum Matter TFT: Locus",
+  "subtitle": "Finite gauge theory, anyons",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Finite gauge theory, state spaces on surfaces and fusion categories: lessons, adaptive quizzes and a job-style path through the course.",
+  "longDescription": "Here you study Quantum Matter TFT step by step: finite gauge theory, state spaces on surfaces, fusion categories and PEPS for quantum doubles and string-nets. Each idea is built from the one before it.\n\nClassical view: the topics laid out as a course, lesson by lesson. Real-World view: a quantum-hardware theorist working for a quantum computing start-up needs the course material; your task draws on state spaces on surfaces. Games view: short skill games such as Cut and Glue, which trains cobordisms, turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. Quantum Matter TFT is pitched at graduate level.",
+  "tags": [
+    "quantum matter tft",
+    "finite gauge theory",
+    "group cohomology",
+    "state spaces on surfaces",
+    "fusion categories",
+    "anyons",
+    "peps for quantum doubles and string-nets",
+    "anyons and braiding data",
+    "graduate university physics",
+    "university physics",
+    "mathematical physics",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons"
+  ],
+  "aliases": [
+    "quantum matter tft course",
+    "quantum matter tft for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kekarux.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#68c138",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kekarux.app",
+    "appleId": "6853466252"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kekarux.app"
+  },
+  "developer": "EqualInformation"
+}

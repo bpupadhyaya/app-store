@@ -1,0 +1,50 @@
+{
+  "slug": "statistical-modelling-locus",
+  "name": "Statistical Modelling: Locus",
+  "subtitle": "Computing for modelling",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn computing for modelling, diagnostics, generalised linear models and binary classification through lessons, adaptive quizzes and real-world tasks.",
+  "longDescription": "Learn Statistical Modelling through computing for modelling, diagnostics, generalised linear models and binary classification. Lessons are written out in full, with every step of the working shown.\n\nClassical view: the topics laid out as a course, lesson by lesson. Real-World view: you join a hospital research unit as a clinical trial analyst and deliver the work. Games view: short skill games such as Fit the Line, which trains least squares as projection, turn practice into play.\n\nAfter each quiz you see a complete explanation of every answer and a suggested next step, chosen from your results. Level: undergraduate.",
+  "tags": [
+    "statistical modelling",
+    "computing for modelling",
+    "generalised least squares",
+    "diagnostics",
+    "omitted variable bias",
+    "exponential families",
+    "generalised linear models",
+    "inference for generalised linear models",
+    "binary classification",
+    "undergraduate statistics",
+    "statistics",
+    "data analysis",
+    "adaptive quizzes",
+    "worked examples"
+  ],
+  "aliases": [
+    "statistical modelling course",
+    "statistical modelling for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-rimeror.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#8fd232",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.rimeror.app",
+    "appleId": "6853454976"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.rimeror.app"
+  },
+  "developer": "EqualInformation"
+}

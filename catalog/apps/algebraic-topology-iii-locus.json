@@ -1,0 +1,50 @@
+{
+  "slug": "algebraic-topology-iii-locus",
+  "name": "Algebraic Topology III: Locus",
+  "subtitle": "Singular homology",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Singular homology, long exact sequences, orientations and vector bundles: lessons, adaptive quizzes and a job-style path through the course.",
+  "longDescription": "Algebraic Topology III brings together singular homology, long exact sequences, orientations and vector bundles. You work through each in order, from first definitions to the harder results.\n\nClassical view: the topics laid out as a course, lesson by lesson. Real-World view: as a topological data analyst at an analytics start-up, you put singular homology to work on a real brief. Games view: short skill games such as Chain Builder, which trains chain complexes, turn practice into play.\n\nFrequent adaptive quizzes explain every answer in full and steer you to the topics you most need. Written for graduate learners.",
+  "tags": [
+    "algebraic topology iii",
+    "differential geometry and topology",
+    "singular homology",
+    "long exact sequences",
+    "cw complexes",
+    "orientations",
+    "vector bundles",
+    "graduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons",
+    "problem solving"
+  ],
+  "aliases": [
+    "algebraic topology iii course",
+    "algebraic topology iii for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tokesax.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#2792b9",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tokesax.app",
+    "appleId": "6853463817"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tokesax.app"
+  },
+  "developer": "EqualInformation"
+}

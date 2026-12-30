@@ -1,0 +1,50 @@
+{
+  "slug": "stochastic-finance-locus",
+  "name": "Stochastic Finance: Locus",
+  "subtitle": "Conditional expectation, risk",
+  "categories": [
+    "finance-accounting",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn conditional expectation, stopping times and optional stopping and Brownian motion through lessons, adaptive quizzes and real-world tasks.",
+  "longDescription": "Conditional expectation, stopping times and optional stopping, Brownian motion and risk, hedging errors and model limits are the heart of Stochastic Finance. You meet them in a clear order, each with its own lesson and checks.\n\nClassical view: the topics laid out as a course, lesson by lesson. Real-World view: a quantitative analyst trainee working for an investment bank pricing desk needs the course material; you supply it. Games view: short skill games such as Information Sieve, which trains conditional expectation, turn practice into play.\n\nAfter each quiz you see a complete explanation of every answer and a suggested next step, chosen from your results. Level: undergraduate.",
+  "tags": [
+    "stochastic finance",
+    "conditional expectation",
+    "martingales",
+    "stopping times and optional stopping",
+    "pricing",
+    "brownian motion",
+    "black-scholes model and formula",
+    "risk, hedging errors and model limits",
+    "undergraduate quantitative finance",
+    "quantitative finance",
+    "financial mathematics",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons"
+  ],
+  "aliases": [
+    "stochastic finance course",
+    "stochastic finance for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-venotil.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#de2f8a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.venotil.app",
+    "appleId": "6853455134"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.venotil.app"
+  },
+  "developer": "EqualInformation"
+}

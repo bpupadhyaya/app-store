@@ -1,0 +1,50 @@
+{
+  "slug": "ramsey-theory-locus",
+  "name": "Ramsey Theory: Locus",
+  "subtitle": "Diagonal Ramsey numbers",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate course in Ramsey Theory, covering compactness and monotone subsequences and colourings of the integers, with explained quizzes.",
+  "longDescription": "Ramsey Theory brings together compactness and monotone subsequences, colourings of the integers, arithmetic progressions in finite colourings and Euclidean Ramsey theory. You work through each in order, from first definitions to the harder results.\n\nClassical view follows the usual course order, unit by unit. Real-World view: as a network reliability analyst at a telecommunications operator, you take on a real brief from the course. Games view: short skill games such as Party of Six, which trains pigeonhole reasoning in graphs, turn practice into play.\n\nFrequent adaptive quizzes explain every answer in full and steer you to the topics you most need. Written for graduate learners.",
+  "tags": [
+    "ramsey theory",
+    "combinatorics",
+    "compactness and monotone subsequences",
+    "diagonal ramsey numbers",
+    "colourings of the integers",
+    "grid colourings and the density theorems",
+    "euclidean ramsey theory",
+    "graduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons",
+    "problem solving"
+  ],
+  "aliases": [
+    "ramsey theory course",
+    "ramsey theory for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gulali.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#ba2657",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gulali.app",
+    "appleId": "6853462586"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gulali.app"
+  },
+  "developer": "EqualInformation"
+}

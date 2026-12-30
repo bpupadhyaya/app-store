@@ -1,0 +1,50 @@
+{
+  "slug": "continuum-hypothesis-locus",
+  "name": "Continuum Hypothesis: Locus",
+  "subtitle": "Ordinals, models of set theory",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn ordinals and transfinite induction and ordinal arithmetic and GCH and the continuum function through lessons, adaptive quizzes and real-world tasks.",
+  "longDescription": "Here you study Continuum Hypothesis step by step: ordinals and transfinite induction and ordinal arithmetic, GCH and the continuum function, GCH holds in L and cohen forcing. Each idea is built from the one before it.\n\nClassical view: the topics laid out as a course, lesson by lesson. Real-World view: a mathematical logician working for an university mathematics department needs the course material; your task draws on models of set theory. Games view: short skill games such as Rank Rush, which trains ranks and the hierarchy, turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. Continuum Hypothesis is pitched at graduate level.",
+  "tags": [
+    "continuum hypothesis",
+    "logic",
+    "ordinals",
+    "cardinals and cardinal arithmetic",
+    "gch and the continuum function",
+    "models of set theory",
+    "gch holds in l",
+    "forcing posets",
+    "cohen forcing",
+    "graduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples"
+  ],
+  "aliases": [
+    "continuum hypothesis course",
+    "continuum hypothesis for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-diragax.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#dcb32c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.diragax.app",
+    "appleId": "6853464390"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.diragax.app"
+  },
+  "developer": "EqualInformation"
+}

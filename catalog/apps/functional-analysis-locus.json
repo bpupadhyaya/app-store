@@ -1,0 +1,50 @@
+{
+  "slug": "functional-analysis-locus",
+  "name": "Functional Analysis: Locus",
+  "subtitle": "Weak and weak-star topologies",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate course in Functional Analysis, covering locally convex spaces and classical duals, reflexivity and lipschitz maps, with explained quizzes.",
+  "longDescription": "What does a full course in Functional Analysis cover? Locally convex spaces and classical duals, reflexivity, lipschitz maps and c-star algebras. Each topic is a lesson with worked examples, then practice.\n\nClassical view: a syllabus-style path through the topics in order, with units, lessons and mastery marks. Real-World view: you join a medical imaging company as an inverse-problems analyst and use locally convex spaces and classical duals to deliver the work. Games view: short skill games such as Norming Functional turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. Functional Analysis is pitched at graduate level.",
+  "tags": [
+    "functional analysis",
+    "analysis and pdes",
+    "weak and weak-star topologies",
+    "reflexivity",
+    "extreme points",
+    "schauder bases",
+    "lipschitz maps",
+    "banach algebras",
+    "c-star algebras",
+    "graduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples"
+  ],
+  "aliases": [
+    "functional analysis course",
+    "functional analysis for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pakikal.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#cb2964",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pakikal.app",
+    "appleId": "6853460239"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pakikal.app"
+  },
+  "developer": "EqualInformation"
+}

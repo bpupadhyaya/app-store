@@ -1,0 +1,50 @@
+{
+  "slug": "astrostatistics-locus",
+  "name": "Astrostatistics: Locus",
+  "subtitle": "Astronomical data",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Astronomical data, Bayesian inference, Markov chain Monte Carlo and model selection: lessons, adaptive quizzes and a job-style path through the course.",
+  "longDescription": "Astrostatistics brings together astronomical data, Bayesian inference, Markov chain Monte Carlo and model selection. You work through each in order, from first definitions to the harder results.\n\nThree ways in. Classical is the textbook route through the units. Real-World gives you tasks as they arrive at work: as a survey data scientist at a national sky-survey data centre, you put astronomical data to work on a real brief. Games: short skill games such as Noise Peeler turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. Astrostatistics is pitched at graduate level.",
+  "tags": [
+    "astrostatistics",
+    "astrophysics",
+    "astronomical data",
+    "fisher information",
+    "bayesian inference",
+    "monte carlo integration",
+    "markov chain monte carlo",
+    "gaussian processes",
+    "model selection",
+    "graduate astrophysics",
+    "astronomy and space",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons"
+  ],
+  "aliases": [
+    "astrostatistics course",
+    "astrostatistics for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sebubur.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#65c72d",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sebubur.app",
+    "appleId": "6853461437"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sebubur.app"
+  },
+  "developer": "EqualInformation"
+}

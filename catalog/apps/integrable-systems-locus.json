@@ -1,0 +1,49 @@
+{
+  "slug": "integrable-systems-locus",
+  "name": "Integrable Systems: Locus",
+  "subtitle": "Hamiltonian systems, lax pairs",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn Hamiltonian systems, dispersion, Hamiltonian structure and Lie point symmetries through lessons, adaptive quizzes and real-world tasks.",
+  "longDescription": "Integrable Systems brings together Hamiltonian systems, dispersion, Hamiltonian structure and Lie point symmetries. You work through each in order, from first definitions to the harder results.\n\nThree ways in. Classical is the textbook route through the units. Real-World gives you tasks as they arrive at work: as a coastal wave analyst at a harbour authority, you put dispersion to work on a real brief. Games: short skill games such as Bracket Bench, which trains poisson brackets, turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. Integrable Systems is pitched at undergraduate level.",
+  "tags": [
+    "integrable systems",
+    "hamiltonian systems",
+    "dispersion",
+    "lax pairs",
+    "hamiltonian structure",
+    "lie point symmetries",
+    "undergraduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons",
+    "problem solving"
+  ],
+  "aliases": [
+    "integrable systems course",
+    "integrable systems for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zabafem.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#d3d622",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zabafem.app",
+    "appleId": "6853456098"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zabafem.app"
+  },
+  "developer": "EqualInformation"
+}

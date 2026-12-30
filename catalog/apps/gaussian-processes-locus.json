@@ -1,0 +1,47 @@
+{
+  "slug": "gaussian-processes-locus",
+  "name": "Gaussian Processes: Locus",
+  "subtitle": "Gaussian processes, support",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Gaussian processes, metric entropy and support: lessons, adaptive quizzes and a job-style path through the course.",
+  "longDescription": "Gaussian processes, metric entropy and support are the heart of Gaussian Processes. You meet them in a clear order, each with its own lesson and checks.\n\nThree ways in. Classical is the textbook route through the units. Real-World gives you tasks as they arrive at work: a quantitative researcher working for a trading firm research group needs the course material; your task draws on Gaussian processes. Games: short skill games such as Kernel Validator turn practice into play.\n\nQuizzes adapt to what you get right and wrong, and every answer comes with a full explanation and a pointer to the next lesson. This course is at graduate level.",
+  "tags": [
+    "gaussian processes",
+    "statistics",
+    "metric entropy",
+    "support",
+    "graduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons",
+    "problem solving"
+  ],
+  "aliases": [
+    "gaussian processes course",
+    "gaussian processes for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kelopim.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#b8e41a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kelopim.app",
+    "appleId": "6853467770"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kelopim.app"
+  },
+  "developer": "EqualInformation"
+}

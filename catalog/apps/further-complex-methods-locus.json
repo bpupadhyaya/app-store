@@ -1,0 +1,48 @@
+{
+  "slug": "further-complex-methods-locus",
+  "name": "Further Complex Methods: Locus",
+  "subtitle": "Principal values, asymptotics",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Principal values, multivalued functions, branch points and cuts and hypergeometric: lessons, adaptive quizzes and a job-style path through the course.",
+  "longDescription": "What does a full course in Further Complex Methods cover? Principal values, multivalued functions, branch points and cuts, hypergeometric and asymptotics. Each topic is a lesson with worked examples, then practice.\n\nThree ways in. Classical is the textbook route through the units. Real-World gives you tasks as they arrive at work: you join an optics instrument maker as a signal-response analyst and use principal values to deliver the work. Games: short skill games such as Residue Runner, which trains contour integrals and residues, turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. Further Complex Methods is pitched at undergraduate level.",
+  "tags": [
+    "further complex methods",
+    "principal values",
+    "multivalued functions",
+    "hypergeometric",
+    "asymptotics",
+    "undergraduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons",
+    "problem solving"
+  ],
+  "aliases": [
+    "further complex methods course",
+    "further complex methods for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mezuli.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#3db4c6",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mezuli.app",
+    "appleId": "6853454304"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mezuli.app"
+  },
+  "developer": "EqualInformation"
+}

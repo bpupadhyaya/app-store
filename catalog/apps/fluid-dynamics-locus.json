@@ -1,0 +1,50 @@
+{
+  "slug": "fluid-dynamics-locus",
+  "name": "Fluid Dynamics: Locus",
+  "subtitle": "Continuum fields, forces",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Continuum fields, Bernoulli equation for steady flow and unsteady viscous flows: lessons, adaptive quizzes and a job-style path through the course.",
+  "longDescription": "The course runs from continuum fields through to rotating flows, with Bernoulli equation for steady flow and unsteady viscous flows in between, one lesson per topic.\n\nThree ways in. Classical is the textbook route through the units. Real-World gives you tasks as they arrive at work: as a wind-tunnel test engineer at an aerospace test facility, you put Bernoulli equation for steady flow to work on a real brief. Games: short skill games such as Streak or Path turn practice into play.\n\nAfter each quiz you see a complete explanation of every answer and a suggested next step, chosen from your results. Level: undergraduate.",
+  "tags": [
+    "fluid dynamics",
+    "continuum fields",
+    "conservation of mass",
+    "forces",
+    "bernoulli equation for steady flow",
+    "vorticity",
+    "viscosity",
+    "unsteady viscous flows",
+    "forces and pressure",
+    "unsteady potential flow",
+    "linear water waves",
+    "rotating flows",
+    "undergraduate mathematics",
+    "university mathematics"
+  ],
+  "aliases": [
+    "fluid dynamics course",
+    "fluid dynamics for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sasebar.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#59c71d",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sasebar.app",
+    "appleId": "6853453485"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sasebar.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "general-relativity-locus",
+  "name": "General Relativity: Locus",
+  "subtitle": "Special relativity as geometry",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A undergraduate course in General Relativity, covering special relativity as geometry and manifolds, tensors and the metric, with explained quizzes.",
+  "longDescription": "Special relativity as geometry, manifolds, tensors and the metric, classical tests and Black holes are the heart of General Relativity. You meet them in a clear order, each with its own lesson and checks.\n\nClassical view follows the usual course order, unit by unit. Real-World view: a satellite timing engineer working for a navigation satellite operator needs the course material; your task draws on special relativity as geometry. Games view: short skill games such as Cone Sorter turn practice into play.\n\nAfter each quiz you see a complete explanation of every answer and a suggested next step, chosen from your results. Level: undergraduate.",
+  "tags": [
+    "general relativity",
+    "special relativity as geometry",
+    "manifolds",
+    "connection",
+    "curvature",
+    "classical tests",
+    "manifolds, tensors and the metric",
+    "black holes",
+    "undergraduate university physics",
+    "university physics",
+    "mathematical physics",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons"
+  ],
+  "aliases": [
+    "general relativity course",
+    "general relativity for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gamiser.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#54c31d",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gamiser.app",
+    "appleId": "6853456006"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gamiser.app"
+  },
+  "developer": "EqualInformation"
+}

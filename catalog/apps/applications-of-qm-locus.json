@@ -1,0 +1,49 @@
+{
+  "slug": "applications-of-qm-locus",
+  "name": "Applications of QM: Locus",
+  "subtitle": "Partial waves",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A undergraduate course in Applications of QM, covering partial waves, phase shifts and resonances and crystalline solids, with explained quizzes.",
+  "longDescription": "The course runs from partial waves, phase shifts and resonances through to lattice vibrations and phonons, with crystalline solids and electrons in crystals in between, one lesson per topic.\n\nClassical view: a syllabus-style path through the topics in order, with units, lessons and mastery marks. Real-World view: as a quantum-chemistry software developer at a computational chemistry company, you take on a real brief from the course. Games view: short skill games such as Trial Run, which trains choosing trial states to bound an energy, turn practice into play.\n\nAfter each quiz you see a complete explanation of every answer and a suggested next step, chosen from your results. Level: undergraduate.",
+  "tags": [
+    "applications of qm",
+    "partial waves",
+    "a charged particle in a magnetic field",
+    "crystalline solids",
+    "electrons in crystals",
+    "lattice vibrations and phonons",
+    "undergraduate university physics",
+    "university physics",
+    "mathematical physics",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons",
+    "problem solving"
+  ],
+  "aliases": [
+    "applications of qm course",
+    "applications of qm for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sipasem.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#1f8dc0",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sipasem.app",
+    "appleId": "6853455797"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sipasem.app"
+  },
+  "developer": "EqualInformation"
+}

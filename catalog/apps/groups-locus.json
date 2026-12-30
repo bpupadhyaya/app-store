@@ -1,0 +1,50 @@
+{
+  "slug": "groups-locus",
+  "name": "Groups: Locus",
+  "subtitle": "Groups, subgroups, cosets",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Groups, axioms, examples and symmetry groups and cosets, Lagrange and small groups: lessons, adaptive quizzes and a job-style path through the course.",
+  "longDescription": "Learn Groups through groups, axioms, examples and symmetry groups, cosets, Lagrange and small groups, conjugacy, centres, class equation and Cauchy and orthogonal groups, rotations and reflections. Lessons are written out in full, with every step of the working shown.\n\nThree ways in. Classical is the textbook route through the units. Real-World gives you tasks as they arrive at work: you join a jewellery workshop as a product designer and use group actions to deliver the work. Games: short skill games such as Cycle Lab, which trains permutation fluency, turn practice into play.\n\nQuizzes adapt to what you get right and wrong, and every answer comes with a full explanation and a pointer to the next lesson. This course is at undergraduate level.",
+  "tags": [
+    "groups",
+    "permutations and the symmetric group",
+    "subgroups",
+    "cosets",
+    "group actions",
+    "conjugacy",
+    "normal subgroups",
+    "cosets, lagrange and small groups",
+    "cayley theorem",
+    "undergraduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples"
+  ],
+  "aliases": [
+    "groups course",
+    "groups for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fibosen.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#22d62e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fibosen.app",
+    "appleId": "6853451991"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fibosen.app"
+  },
+  "developer": "EqualInformation"
+}

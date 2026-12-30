@@ -1,0 +1,50 @@
+{
+  "slug": "algebraic-geometry-iii-locus",
+  "name": "Algebraic Geometry III: Locus",
+  "subtitle": "Presheaves, affine schemes",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Presheaves, sheaves, stalks and ringed spaces, morphisms and pushforward and pullback: lessons, adaptive quizzes and a job-style path through the course.",
+  "longDescription": "Here you study Algebraic Geometry III step by step: presheaves, sheaves, stalks and ringed spaces, morphisms, pushforward and pullback and cohomology of line bundles on projective space. Each idea is built from the one before it.\n\nThree ways in. Classical is the textbook route through the units. Real-World gives you tasks as they arrive at work: an error-correcting code designer working for a data-storage company needs the course material; your task draws on line bundles. Games: short skill games such as Gluing Table, which trains checking the sheaf axioms, turn practice into play.\n\nFrequent adaptive quizzes explain every answer in full and steer you to the topics you most need. Written for graduate learners.",
+  "tags": [
+    "algebraic geometry iii",
+    "algebraic geometry",
+    "presheaves",
+    "affine schemes",
+    "schemes",
+    "morphisms",
+    "properties of morphisms",
+    "pushforward and pullback",
+    "line bundles",
+    "schemes and gluing",
+    "graduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes"
+  ],
+  "aliases": [
+    "algebraic geometry iii course",
+    "algebraic geometry iii for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pakovin.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#1e8fcc",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pakovin.app",
+    "appleId": "6853459636"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pakovin.app"
+  },
+  "developer": "EqualInformation"
+}

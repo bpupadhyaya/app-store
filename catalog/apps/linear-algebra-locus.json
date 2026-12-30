@@ -1,0 +1,50 @@
+{
+  "slug": "linear-algebra-locus",
+  "name": "Linear Algebra: Locus",
+  "subtitle": "Vector spaces, direct sums",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn vector spaces, determinant, trace and the adjugate and multiplicities and Jordan normal form through lessons, adaptive quizzes and real-world tasks.",
+  "longDescription": "Linear Algebra brings together vector spaces, determinant, trace and the adjugate, multiplicities and Jordan normal form and inner product spaces. You work through each in order, from first definitions to the harder results.\n\nThree ways in. Classical is the textbook route through the units. Real-World gives you tasks as they arrive at work: as a data-modelling analyst at a survey research firm, you put vector spaces to work on a real brief. Games: short skill games such as Span Sorter, which trains decide whether a vector lies in a span, turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. Linear Algebra is pitched at undergraduate level.",
+  "tags": [
+    "linear algebra",
+    "vector spaces",
+    "direct sums",
+    "linear maps",
+    "determinant",
+    "eigenvalues",
+    "multiplicities and jordan normal form",
+    "dual bases and dual maps",
+    "determinant, trace and the adjugate",
+    "bilinear forms",
+    "inner product spaces",
+    "undergraduate mathematics",
+    "university mathematics",
+    "proof and problem solving"
+  ],
+  "aliases": [
+    "linear algebra course",
+    "linear algebra for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bitogax.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#b1336c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bitogax.app",
+    "appleId": "6853452654"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bitogax.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "statistical-physics-locus",
+  "name": "Statistical Physics: Locus",
+  "subtitle": "Microstates, paramagnets",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A undergraduate course in Statistical Physics, covering microstates, Maxwell distribution and kinetic theory and thermodynamics, with explained quizzes.",
+  "longDescription": "Learn Statistical Physics through microstates, Maxwell distribution and kinetic theory, thermodynamics and phase transitions. Lessons are written out in full, with every step of the working shown.\n\nClassical view follows the usual course order, unit by unit. Real-World view: you join a quantum-sensor manufacturer as a cryogenic test engineer and use microstates to deliver the work. Games view: short skill games such as Microstate Counter, which trains counting microstates and entropy, turn practice into play.\n\nAfter each quiz you see a complete explanation of every answer and a suggested next step, chosen from your results. Level: undergraduate.",
+  "tags": [
+    "statistical physics",
+    "microstates",
+    "boltzmann distribution and free energy",
+    "paramagnets",
+    "maxwell distribution and kinetic theory",
+    "interacting gases",
+    "thermodynamics",
+    "degeneracy",
+    "phase transitions",
+    "undergraduate university physics",
+    "university physics",
+    "mathematical physics",
+    "adaptive quizzes",
+    "worked examples"
+  ],
+  "aliases": [
+    "statistical physics course",
+    "statistical physics for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lemason.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#35bea3",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lemason.app",
+    "appleId": "6853455635"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lemason.app"
+  },
+  "developer": "EqualInformation"
+}

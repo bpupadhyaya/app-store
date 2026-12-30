@@ -1,0 +1,50 @@
+{
+  "slug": "asymptotic-methods-locus",
+  "name": "Asymptotic Methods: Locus",
+  "subtitle": "Order notation",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A undergraduate course in Asymptotic Methods, covering order notation, integration by parts and integral representation, with explained quizzes.",
+  "longDescription": "Asymptotic Methods brings together order notation, integration by parts, integral representation and bound states and the harmonic oscillator. You work through each in order, from first definitions to the harder results.\n\nClassical view follows the usual course order, unit by unit. Real-World view: as a numerical analyst for a scientific library at a numerical software company, you put order notation to work on a real brief. Games view: short skill games such as Big-O Sorting Yard, which trains order notation, turn practice into play.\n\nFrequent adaptive quizzes explain every answer in full and steer you to the topics you most need. Written for undergraduate learners.",
+  "tags": [
+    "asymptotic methods",
+    "order notation",
+    "properties of asymptotic series",
+    "integration by parts",
+    "interior and endpoint maxima",
+    "integral representation",
+    "turning points and connection formulae",
+    "bound states and the harmonic oscillator",
+    "undergraduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons"
+  ],
+  "aliases": [
+    "asymptotic methods course",
+    "asymptotic methods for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-detamu.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#1a4bc5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.detamu.app",
+    "appleId": "6853454716"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.detamu.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "analysis-of-functions-locus",
+  "name": "Analysis of Functions: Locus",
+  "subtitle": "Signed measures, distributions",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Signed measures, riemann-Lebesgue and inversion, distributions and embedding: lessons, adaptive quizzes and a job-style path through the course.",
+  "longDescription": "Analysis of Functions brings together signed measures, riemann-Lebesgue and inversion, distributions and embedding. You work through each in order, from first definitions to the harder results.\n\nThree ways in. Classical is the textbook route through the units. Real-World gives you tasks as they arrive at work: as an audio codec engineer at a consumer electronics company, you put riemann-Lebesgue and inversion to work on a real brief. Games: short skill games such as Swap or Stop, which trains convergence theorems, turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. Analysis of Functions is pitched at undergraduate level.",
+  "tags": [
+    "analysis of functions",
+    "signed measures",
+    "weak and weak-star topologies",
+    "riemann-lebesgue and inversion",
+    "distributions",
+    "periodic distributions",
+    "embedding",
+    "undergraduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons",
+    "problem solving"
+  ],
+  "aliases": [
+    "analysis of functions course",
+    "analysis of functions for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gevunun.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#d26b22",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gevunun.app",
+    "appleId": "6853454279"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gevunun.app"
+  },
+  "developer": "EqualInformation"
+}

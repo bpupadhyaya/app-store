@@ -1,0 +1,50 @@
+{
+  "slug": "topological-matter-locus",
+  "name": "Topological Matter: Locus",
+  "subtitle": "Duality, stabilisers",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Duality, anyons and braiding statistics and bulk-boundary correspondence: lessons, adaptive quizzes and a job-style path through the course.",
+  "longDescription": "What does a full course in Topological Matter cover? Duality, anyons and braiding statistics, bulk-boundary correspondence and topological quantum computation. Each topic is a lesson with worked examples, then practice.\n\nThree ways in. Classical is the textbook route through the units. Real-World gives you tasks as they arrive at work: you join a quantum-materials start-up as a magnet and spin-chain simulation scientist and use duality to deliver the work. Games: short skill games such as Spin Flip Field, which trains tell ordered from disordered chains, turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. Topological Matter is pitched at graduate level.",
+  "tags": [
+    "topological matter",
+    "duality",
+    "what topological order means",
+    "stabilisers",
+    "anyons and braiding statistics",
+    "bulk-boundary correspondence",
+    "majorana networks",
+    "non-abelian anyons",
+    "topological quantum computation",
+    "graduate university physics",
+    "university physics",
+    "mathematical physics",
+    "adaptive quizzes",
+    "worked examples"
+  ],
+  "aliases": [
+    "topological matter course",
+    "topological matter for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vinivul.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#8531af",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vinivul.app",
+    "appleId": "6853466171"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vinivul.app"
+  },
+  "developer": "EqualInformation"
+}

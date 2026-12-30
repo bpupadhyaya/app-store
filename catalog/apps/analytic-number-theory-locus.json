@@ -1,0 +1,50 @@
+{
+  "slug": "analytic-number-theory-locus",
+  "name": "Analytic Number Theory: Locus",
+  "subtitle": "Where the zeros are",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study counting primes without complex analysis and meromorphic continuation to the whole plane with adaptive quizzes and full explanations.",
+  "longDescription": "Counting primes without complex analysis, meromorphic continuation to the whole plane, cancellation in exponential sums and controlling the logarithmic derivative are the heart of Analytic Number Theory. You meet them in a clear order, each with its own lesson and checks.\n\nClassical view: a syllabus-style path through the topics in order, with units, lessons and mastery marks. Real-World view: a prime-distribution analyst working for an university number theory group needs the course material; your task draws on counting primes without complex analysis. Games view: short skill games such as Prime Counter turn practice into play.\n\nQuizzes adapt to what you get right and wrong, and every answer comes with a full explanation and a pointer to the next lesson. This course is at graduate level.",
+  "tags": [
+    "analytic number theory",
+    "number theory",
+    "counting primes without complex analysis",
+    "characters and dirichlet theorem",
+    "from the zeta function to the primes",
+    "where the zeros are",
+    "averages of arithmetic functions",
+    "cancellation in exponential sums",
+    "sifting integers by small primes",
+    "level of distribution",
+    "controlling the logarithmic derivative",
+    "graduate mathematics",
+    "university mathematics",
+    "proof and problem solving"
+  ],
+  "aliases": [
+    "analytic number theory course",
+    "analytic number theory for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-didafa.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#1dd15c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.didafa.app",
+    "appleId": "6853464739"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.didafa.app"
+  },
+  "developer": "EqualInformation"
+}

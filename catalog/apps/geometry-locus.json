@@ -1,0 +1,47 @@
+{
+  "slug": "geometry-locus",
+  "name": "Geometry: Locus",
+  "subtitle": "Spherical lines and distance",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A undergraduate course in Geometry, covering spherical lines and distance and spherical trigonometry, with explained quizzes.",
+  "longDescription": "Spherical lines and distance, spherical trigonometry, parametrising the sphere and shortest curves and hyperbolic triangles, area and parallel lines are the heart of Geometry. You meet them in a clear order, each with its own lesson and checks.\n\nClassical view follows the usual course order, unit by unit. Real-World view: a flight route planner working for an airline operations centre needs the course material; your task draws on spherical lines and distance. Games view: short skill games such as Great Circle Pilot, which trains distance on a sphere, turn practice into play.\n\nAfter each quiz you see a complete explanation of every answer and a suggested next step, chosen from your results. Level: undergraduate.",
+  "tags": [
+    "geometry",
+    "spherical lines and distance",
+    "spherical triangles and their area",
+    "spherical trigonometry",
+    "undergraduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons",
+    "problem solving"
+  ],
+  "aliases": [
+    "geometry course",
+    "geometry for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pevelil.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#24b0d0",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pevelil.app",
+    "appleId": "6853452630"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pevelil.app"
+  },
+  "developer": "EqualInformation"
+}

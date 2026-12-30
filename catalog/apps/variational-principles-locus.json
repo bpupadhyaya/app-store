@@ -1,0 +1,47 @@
+{
+  "slug": "variational-principles-locus",
+  "name": "Variational Principles: Locus",
+  "subtitle": "Least action",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study constrained extrema and Lagrange multipliers and functionals and the Euler-Lagrange equation with adaptive quizzes and full explanations.",
+  "longDescription": "The course runs from constrained extrema and Lagrange multipliers through to least action, with functionals and the Euler-Lagrange equation and constrained functionals and fields in between, one lesson per topic.\n\nClassical view: a syllabus-style path through the topics in order, with units, lessons and mastery marks. Real-World view: as an optical coatings engineer at a photonics manufacturer, you take on a real brief from the course. Games view: short skill games such as Saddle Sorter turn practice into play.\n\nAfter each quiz you see a complete explanation of every answer and a suggested next step, chosen from your results. Level: undergraduate.",
+  "tags": [
+    "variational principles",
+    "first integrals and the classic problems",
+    "constrained functionals and fields",
+    "least action",
+    "undergraduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons",
+    "problem solving"
+  ],
+  "aliases": [
+    "variational principles course",
+    "variational principles for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lerimel.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#d52462",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lerimel.app",
+    "appleId": "6853452614"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lerimel.app"
+  },
+  "developer": "EqualInformation"
+}

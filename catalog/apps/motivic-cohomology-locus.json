@@ -1,0 +1,48 @@
+{
+  "slug": "motivic-cohomology-locus",
+  "name": "Motivic Cohomology: Locus",
+  "subtitle": "Recap and tools",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Recap and tools and milnor K-theory and weight q equal to degree q: lessons, adaptive quizzes and a job-style path through the course.",
+  "longDescription": "Recap and tools, milnor K-theory and weight q equal to degree q, topologies and comparison theorems and k-theory and consequences are the heart of Motivic Cohomology. You meet them in a clear order, each with its own lesson and checks.\n\nClassical view: the topics laid out as a course, lesson by lesson. Real-World view: a research assistant in algebraic geometry working for an university research group needs the course material; your task draws on recap and tools. Games view: short skill games such as Cycle Sorter, which trains chow groups, turn practice into play.\n\nAfter each quiz you see a complete explanation of every answer and a suggested next step, chosen from your results. Level: graduate.",
+  "tags": [
+    "motivic cohomology",
+    "algebraic geometry",
+    "recap and tools",
+    "topologies and comparison theorems",
+    "k-theory and consequences",
+    "graduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons",
+    "problem solving"
+  ],
+  "aliases": [
+    "motivic cohomology course",
+    "motivic cohomology for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gudofu.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#4624df",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gudofu.app",
+    "appleId": "6853459777"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gudofu.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "machine-learning-maths-locus",
+  "name": "Machine Learning Maths: Locus",
+  "subtitle": "Risk, bias, concentration",
+  "categories": [
+    "artificial-intelligence",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study risk, finite classes, convexity and boosting and feedforward neural networks with adaptive quizzes and full explanations.",
+  "longDescription": "What does a full course in Machine Learning Maths cover? Risk, finite classes, convexity and boosting and feedforward neural networks. Each topic is a lesson with worked examples, then practice.\n\nClassical view: a syllabus-style path through the topics in order, with units, lessons and mastery marks. Real-World view: you join a retail bank as a model-risk analyst and use risk to deliver the work. Games view: short skill games such as Cut the Threshold, which trains bayes classifier and weighted losses, turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. Machine Learning Maths is pitched at undergraduate level.",
+  "tags": [
+    "machine learning maths",
+    "risk",
+    "bias",
+    "concentration",
+    "finite classes",
+    "shattering",
+    "convexity",
+    "subgradients",
+    "bias, variance and linear regression",
+    "decision trees and random forests",
+    "boosting and feedforward neural networks",
+    "undergraduate machine learning",
+    "machine learning",
+    "mathematical foundations"
+  ],
+  "aliases": [
+    "machine learning maths course",
+    "machine learning maths for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nosefum.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#23e58e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nosefum.app",
+    "appleId": "6853455285"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nosefum.app"
+  },
+  "developer": "EqualInformation"
+}

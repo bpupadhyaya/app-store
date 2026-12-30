@@ -1,0 +1,50 @@
+{
+  "slug": "solid-earth-fluids-locus",
+  "name": "Solid Earth Fluids: Locus",
+  "subtitle": "Conservation laws, isostasy",
+  "categories": [
+    "earth-environment",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study conservation laws, solidification and the Stefan problem and flow through porous media with adaptive quizzes and full explanations.",
+  "longDescription": "What does a full course in Solid Earth Fluids cover? Conservation laws, solidification and the Stefan problem, flow through porous media and compositional convection and the geodynamo. Each topic is a lesson with worked examples, then practice.\n\nClassical view: a syllabus-style path through the topics in order, with units, lessons and mastery marks. Real-World view: you join an university geophysics group as a geodynamics modeller and use conservation laws to deliver the work. Games view: short skill games such as Scale Sorter, which trains dimensionless groups and scalings, turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. Solid Earth Fluids is pitched at graduate level.",
+  "tags": [
+    "solid earth fluids",
+    "continuum mechanics",
+    "conservation laws",
+    "onset and scaling of thermal convection",
+    "isostasy",
+    "solidification and the stefan problem",
+    "binary solidification",
+    "flow through porous media",
+    "glacier and ice-sheet flow",
+    "graduate earth science",
+    "earth science",
+    "environmental fluids",
+    "adaptive quizzes",
+    "worked examples"
+  ],
+  "aliases": [
+    "solid earth fluids course",
+    "solid earth fluids for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gisuzux.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#e0bb28",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gisuzux.app",
+    "appleId": "6853463335"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gisuzux.app"
+  },
+  "developer": "EqualInformation"
+}

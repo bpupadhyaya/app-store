@@ -1,0 +1,50 @@
+{
+  "slug": "groups-rings-modules-locus",
+  "name": "Groups Rings Modules: Locus",
+  "subtitle": "Normal subgroups, rings",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn normal subgroups, rings, ideals and quotient rings and factorisation through lessons, adaptive quizzes and real-world tasks.",
+  "longDescription": "What does a full course in Groups Rings Modules cover? Normal subgroups, rings, ideals and quotient rings, factorisation and Jordan and rational canonical forms. Each topic is a lesson with worked examples, then practice.\n\nThree ways in. Classical is the textbook route through the units. Real-World gives you tasks as they arrive at work: you join a hardware security team as a cryptography engineer and use normal subgroups to deliver the work. Games: short skill games such as Coset Courier, which trains normal subgroup recognition, turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. Groups Rings Modules is pitched at undergraduate level.",
+  "tags": [
+    "groups rings modules",
+    "normal subgroups",
+    "group actions",
+    "sylow theorems",
+    "rings",
+    "prime and maximal ideals",
+    "factorisation",
+    "algebraic integers",
+    "rings, ideals and quotient rings",
+    "modules",
+    "jordan and rational canonical forms",
+    "undergraduate mathematics",
+    "university mathematics",
+    "proof and problem solving"
+  ],
+  "aliases": [
+    "groups rings modules course",
+    "groups rings modules for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lerifol.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#4e1de1",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lerifol.app",
+    "appleId": "6853452522"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lerifol.app"
+  },
+  "developer": "EqualInformation"
+}

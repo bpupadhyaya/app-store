@@ -1,0 +1,50 @@
+{
+  "slug": "homotopy-type-theory-locus",
+  "name": "Homotopy Type Theory: Locus",
+  "subtitle": "Dependent type theory, images",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study dependent type theory, propositions, sets and truncation levels and images and surjections with adaptive quizzes and full explanations.",
+  "longDescription": "Learn Homotopy Type Theory through dependent type theory, propositions, sets and truncation levels, images and surjections and symmetry and groups. Lessons are written out in full, with every step of the working shown.\n\nClassical view: a syllabus-style path through the topics in order, with units, lessons and mastery marks. Real-World view: you join a software verification company as a proof engineer and use dependent type theory to deliver the work. Games view: short skill games such as Judgement Sorter, which trains judgement forms and contexts, turn practice into play.\n\nQuizzes adapt to what you get right and wrong, and every answer comes with a full explanation and a pointer to the next lesson. This course is at graduate level.",
+  "tags": [
+    "homotopy type theory",
+    "logic",
+    "dependent type theory",
+    "identity types",
+    "homotopies",
+    "propositions",
+    "function extensionality",
+    "images",
+    "finite types",
+    "propositions, sets and truncation levels",
+    "images and surjections",
+    "higher inductive types and the circle",
+    "symmetry and groups",
+    "graduate mathematics"
+  ],
+  "aliases": [
+    "homotopy type theory course",
+    "homotopy type theory for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-kepopum.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#de922f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.kepopum.app",
+    "appleId": "6853464594"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.kepopum.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "numerical-analysis-ii-locus",
+  "name": "Numerical Analysis II: Locus",
+  "subtitle": "Fast Poisson solvers",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study truncation error and convergence and difference schemes for the diffusion equation with adaptive quizzes and full explanations.",
+  "longDescription": "Here you study Numerical Analysis II step by step: truncation error and convergence, difference schemes for the diffusion equation, Fourier expansions and spectral methods and eigenvalues and eigenvectors. Each idea is built from the one before it.\n\nClassical view follows the usual course order, unit by unit. Real-World view: a scientific software engineer working for an engineering simulation company needs the course material; your task draws on truncation error and convergence. Games view: short skill games such as Order Detective, which trains observed order of accuracy, turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. Numerical Analysis II is pitched at undergraduate level.",
+  "tags": [
+    "numerical analysis ii",
+    "truncation error and convergence",
+    "accuracy of the five-point method",
+    "fast poisson solvers",
+    "eigenvalue and fourier analysis",
+    "splitting methods",
+    "fourier expansions and spectral methods",
+    "regular splittings",
+    "krylov spaces",
+    "eigenvalues and eigenvectors",
+    "undergraduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes"
+  ],
+  "aliases": [
+    "numerical analysis ii course",
+    "numerical analysis ii for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fogunin.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#2a96df",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fogunin.app",
+    "appleId": "6853455211"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fogunin.app"
+  },
+  "developer": "EqualInformation"
+}

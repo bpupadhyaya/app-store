@@ -1,0 +1,50 @@
+{
+  "slug": "probability-locus",
+  "name": "Probability: Locus",
+  "subtitle": "Axioms of probability",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study classical probability and counting, discrete random variables and random walks and branching processes with adaptive quizzes and full explanations.",
+  "longDescription": "The course runs from classical probability and counting through to inequalities, with discrete random variables and random walks and branching processes in between, one lesson per topic.\n\nClassical view follows the usual course order, unit by unit. Real-World view: as a quality-control analyst at a manufacturing plant, you put classical probability and counting to work on a real brief. Games view: short skill games such as Odds Dealer, which trains counting outcomes quickly, turn practice into play.\n\nQuizzes adapt to what you get right and wrong, and every answer comes with a full explanation and a pointer to the next lesson. This course is at undergraduate level.",
+  "tags": [
+    "probability",
+    "classical probability and counting",
+    "axioms of probability",
+    "conditional probability and independence",
+    "discrete random variables",
+    "standard discrete distributions",
+    "random walks and branching processes",
+    "continuous random variables",
+    "joint distributions and transformations",
+    "inequalities",
+    "undergraduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes"
+  ],
+  "aliases": [
+    "probability course",
+    "probability for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-peberel.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#19d075",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.peberel.app",
+    "appleId": "6853451773"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.peberel.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "principles-of-qm-locus",
+  "name": "Principles of QM: Locus",
+  "subtitle": "Dirac formalism, translations",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A undergraduate course in Principles of QM, covering Dirac formalism, multiparticle systems and translations, rotations and parity, with explained quizzes.",
+  "longDescription": "Here you study Principles of QM step by step: Dirac formalism, multiparticle systems, translations, rotations and parity and spin dynamics and the uncertainty relation. Each idea is built from the one before it.\n\nClassical view: a syllabus-style path through the topics in order, with units, lessons and mastery marks. Real-World view: a junior laboratory scientist working for an a company making magnetic resonance imaging scanners needs the course material; your task draws on spin dynamics and the uncertainty relation. Games view: short skill games such as Bra-Ket Match, which trains dirac notation fluency, turn practice into play.\n\nFrequent adaptive quizzes explain every answer in full and steer you to the topics you most need. Written for undergraduate learners.",
+  "tags": [
+    "principles of qm",
+    "dirac formalism",
+    "time evolution",
+    "multiparticle systems",
+    "angular momentum",
+    "translations",
+    "quantum information basics",
+    "translations, rotations and parity",
+    "undergraduate university physics",
+    "university physics",
+    "mathematical physics",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons"
+  ],
+  "aliases": [
+    "principles of qm course",
+    "principles of qm for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zotozal.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#23e5b4",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zotozal.app",
+    "appleId": "6853455483"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zotozal.app"
+  },
+  "developer": "EqualInformation"
+}

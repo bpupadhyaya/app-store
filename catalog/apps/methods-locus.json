@@ -1,0 +1,50 @@
+{
+  "slug": "methods-locus",
+  "name": "Methods: Locus",
+  "subtitle": "Fourier series, resonance",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn Fourier series, Laplace in a disc and Bessel functions, definition and transient diffusion through lessons, adaptive quizzes and real-world tasks.",
+  "longDescription": "The course runs from Fourier series through to transient diffusion, with Laplace in a disc and Bessel functions and definition in between, one lesson per topic.\n\nClassical view: the topics laid out as a course, lesson by lesson. Real-World view: as an acoustics consultant at a musical instrument maker, you put Fourier series to work on a real brief. Games view: short skill games such as Coefficient Cascade turn practice into play.\n\nQuizzes adapt to what you get right and wrong, and every answer comes with a full explanation and a pointer to the next lesson. This course is at undergraduate level.",
+  "tags": [
+    "methods",
+    "fourier series",
+    "convergence of fourier series",
+    "eigenfunction expansions",
+    "wave and laplace equations",
+    "laplace in a disc and bessel functions",
+    "legendre polynomials and multipoles",
+    "resonance",
+    "definition",
+    "linear systems and the transfer function",
+    "characteristics and well-posedness",
+    "fundamental solutions",
+    "transient diffusion",
+    "undergraduate mathematics"
+  ],
+  "aliases": [
+    "methods course",
+    "methods for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-timekor.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#1bd4a9",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.timekor.app",
+    "appleId": "6853452758"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.timekor.app"
+  },
+  "developer": "EqualInformation"
+}

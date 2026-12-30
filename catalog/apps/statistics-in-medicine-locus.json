@@ -1,0 +1,48 @@
+{
+  "slug": "statistics-in-medicine-locus",
+  "name": "Statistics in Medicine: Locus",
+  "subtitle": "Causal inference",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study causal inference, infectious disease, clinical trial design and model checking with adaptive quizzes and full explanations.",
+  "longDescription": "Here you study Statistics in Medicine step by step: causal inference, infectious disease, clinical trial design and model checking. Each idea is built from the one before it.\n\nClassical view follows the usual course order, unit by unit. Real-World view: an observational study analyst working for a public health agency needs the course material; your task draws on causal inference. Games view: short skill games such as Cause or Coincidence, which trains causal reasoning with diagrams, turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. Statistics in Medicine is pitched at graduate level.",
+  "tags": [
+    "statistics in medicine",
+    "statistics",
+    "causal inference",
+    "infectious disease",
+    "clinical trial design",
+    "model checking",
+    "graduate statistics",
+    "data analysis",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons",
+    "problem solving"
+  ],
+  "aliases": [
+    "statistics in medicine course",
+    "statistics in medicine for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mufusom.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#b8b828",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mufusom.app",
+    "appleId": "6853466954"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mufusom.app"
+  },
+  "developer": "EqualInformation"
+}

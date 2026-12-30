@@ -1,0 +1,50 @@
+{
+  "slug": "classical-dynamics-locus",
+  "name": "Classical Dynamics: Locus",
+  "subtitle": "Constraints, steady precession",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Newtonian mechanics of N particles and small oscillations and normal modes: lessons, adaptive quizzes and a job-style path through the course.",
+  "longDescription": "Learn Classical Dynamics through Newtonian mechanics of N particles, small oscillations and normal modes, torque-free motion and stability and least action. Lessons are written out in full, with every step of the working shown.\n\nThree ways in. Classical is the textbook route through the units. Real-World gives you tasks as they arrive at work: you join a vehicle safety laboratory as a collision analyst and use Newtonian mechanics of N particles to deliver the work. Games: short skill games such as Collision Courier, which trains momentum and reduced mass, turn practice into play.\n\nQuizzes adapt to what you get right and wrong, and every answer comes with a full explanation and a pointer to the next lesson. This course is at undergraduate level.",
+  "tags": [
+    "classical dynamics",
+    "newtonian mechanics of n particles",
+    "constraints",
+    "ignorable coordinates",
+    "small oscillations and normal modes",
+    "angular momentum and the inertia tensor",
+    "torque-free motion and stability",
+    "steady precession",
+    "phase space and poisson brackets",
+    "least action",
+    "undergraduate university physics",
+    "university physics",
+    "mathematical physics",
+    "adaptive quizzes"
+  ],
+  "aliases": [
+    "classical dynamics course",
+    "classical dynamics for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gipumor.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#c9d33a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gipumor.app",
+    "appleId": "6853455389"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gipumor.app"
+  },
+  "developer": "EqualInformation"
+}

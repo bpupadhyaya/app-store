@@ -1,0 +1,50 @@
+{
+  "slug": "quantum-field-theory-locus",
+  "name": "Quantum Field Theory: Locus",
+  "subtitle": "Classical fields, interactions",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Classical fields, feynman diagrams and Maxwell theory: lessons, adaptive quizzes and a job-style path through the course.",
+  "longDescription": "The course runs from classical fields through to running couplings and effective field theory, with feynman diagrams and Maxwell theory in between, one lesson per topic.\n\nThree ways in. Classical is the textbook route through the units. Real-World gives you tasks as they arrive at work: as a junior theorist checking a mass-shell budget at an university theory group, you put classical fields to work on a real brief. Games: short skill games such as Mass Shell, which trains relativistic kinematics, turn practice into play.\n\nAfter each quiz you see a complete explanation of every answer and a suggested next step, chosen from your results. Level: graduate.",
+  "tags": [
+    "quantum field theory",
+    "classical fields",
+    "complex scalar field",
+    "interactions",
+    "feynman diagrams",
+    "spinors",
+    "maxwell theory",
+    "qed amplitudes",
+    "graduate university physics",
+    "university physics",
+    "mathematical physics",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons"
+  ],
+  "aliases": [
+    "quantum field theory course",
+    "quantum field theory for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-fedezil.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#9abd28",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.fedezil.app",
+    "appleId": "6853464838"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.fedezil.app"
+  },
+  "developer": "EqualInformation"
+}

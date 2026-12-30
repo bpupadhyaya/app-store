@@ -1,0 +1,50 @@
+{
+  "slug": "modern-stat-methods-locus",
+  "name": "Modern Stat Methods: Locus",
+  "subtitle": "Ridge regression, elastic net",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study ridge regression, optimality conditions, elastic net and multiple testing and the familywise error rate with adaptive quizzes and full explanations.",
+  "longDescription": "Modern Stat Methods brings together ridge regression, optimality conditions, elastic net and multiple testing and the familywise error rate. You work through each in order, from first definitions to the harder results.\n\nClassical view: a syllabus-style path through the topics in order, with units, lessons and mastery marks. Real-World view: as a genomics data analyst at a biotechnology company, you put ridge regression to work on a real brief. Games view: short skill games such as Shrink or Sink turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. Modern Stat Methods is pitched at graduate level.",
+  "tags": [
+    "modern stat methods",
+    "statistics",
+    "ridge regression",
+    "kernels and the kernel trick",
+    "kernel ridge regression",
+    "model selection",
+    "optimality conditions",
+    "signal strength and screening",
+    "oracle inequalities",
+    "elastic net",
+    "conditional independence",
+    "causal graphs",
+    "double/debiased machine learning",
+    "graduate statistics"
+  ],
+  "aliases": [
+    "modern stat methods course",
+    "modern stat methods for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-refimin.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#5e2acf",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.refimin.app",
+    "appleId": "6853466684"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.refimin.app"
+  },
+  "developer": "EqualInformation"
+}

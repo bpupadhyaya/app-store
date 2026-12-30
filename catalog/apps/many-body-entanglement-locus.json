@@ -1,0 +1,50 @@
+{
+  "slug": "many-body-entanglement-locus",
+  "name": "Many Body Entanglement: Locus",
+  "subtitle": "Entanglement of pure states",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Entanglement of pure states, area laws and their violation and matrix product states: lessons, adaptive quizzes and a job-style path through the course.",
+  "longDescription": "Many Body Entanglement brings together entanglement of pure states, area laws and their violation, matrix product states and entanglement spectra. You work through each in order, from first definitions to the harder results.\n\nThree ways in. Classical is the textbook route through the units. Real-World gives you tasks as they arrive at work: as a quantum-hardware benchmarking engineer at a quantum computing company, you put entanglement of pure states to work on a real brief. Games: short skill games such as Schmidt Splitter, which trains schmidt decomposition, turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. Many Body Entanglement is pitched at graduate level.",
+  "tags": [
+    "many body entanglement",
+    "entanglement of pure states",
+    "entanglement of mixed states",
+    "area laws and their violation",
+    "matrix product states",
+    "variational mps algorithms",
+    "entanglement spectra",
+    "graduate university physics",
+    "university physics",
+    "mathematical physics",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons",
+    "problem solving"
+  ],
+  "aliases": [
+    "many body entanglement course",
+    "many body entanglement for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-sofekux.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#3b20c5",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.sofekux.app",
+    "appleId": "6853466112"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.sofekux.app"
+  },
+  "developer": "EqualInformation"
+}

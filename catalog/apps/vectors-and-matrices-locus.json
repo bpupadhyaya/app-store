@@ -1,0 +1,50 @@
+{
+  "slug": "vectors-and-matrices-locus",
+  "name": "Vectors and Matrices: Locus",
+  "subtitle": "Complex numbers, span, lines",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study complex numbers, suffix notation, linear maps and quadratic forms with adaptive quizzes and full explanations.",
+  "longDescription": "Vectors and Matrices brings together complex numbers, suffix notation, linear maps and quadratic forms. You work through each in order, from first definitions to the harder results.\n\nClassical view: a syllabus-style path through the topics in order, with units, lessons and mastery marks. Real-World view: as a computer graphics engineer at a game or film studio, you put complex numbers to work on a real brief. Games view: short skill games such as Roots Orbit, which trains visualising complex multiplication and roots, turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. Vectors and Matrices is pitched at undergraduate level.",
+  "tags": [
+    "vectors and matrices",
+    "complex numbers",
+    "span",
+    "suffix notation",
+    "lines",
+    "matrices",
+    "linear maps",
+    "eigenvalues",
+    "span and linear independence",
+    "lines and planes",
+    "matrices and algebra",
+    "quadratic forms",
+    "undergraduate mathematics",
+    "university mathematics"
+  ],
+  "aliases": [
+    "vectors and matrices course",
+    "vectors and matrices for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mopudom.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#3450d9",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mopudom.app",
+    "appleId": "6853451603"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mopudom.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "algebraic-topology-locus",
+  "name": "Algebraic Topology: Locus",
+  "subtitle": "Covering spaces and lifting",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Homotopy of maps and homotopy equivalence and classification of coverings: lessons, adaptive quizzes and a job-style path through the course.",
+  "longDescription": "The course runs from homotopy of maps and homotopy equivalence through to rational homology, with classification of coverings and homology of spheres and applications in between, one lesson per topic.\n\nClassical view: the topics laid out as a course, lesson by lesson. Real-World view: as a data-shape analyst at a biomedical imaging lab, you put simplicial homology to work on a real brief. Games view: short skill games such as Rubber Band Shapes, which trains homotopy intuition, turn practice into play.\n\nQuizzes adapt to what you get right and wrong, and every answer comes with a full explanation and a pointer to the next lesson. This course is at undergraduate level.",
+  "tags": [
+    "algebraic topology",
+    "covering spaces and lifting",
+    "classification of coverings",
+    "free groups",
+    "simplicial homology",
+    "homology of spheres and applications",
+    "surfaces",
+    "rational homology",
+    "undergraduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons"
+  ],
+  "aliases": [
+    "algebraic topology course",
+    "algebraic topology for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-guzetem.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#2d21dd",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.guzetem.app",
+    "appleId": "6853454441"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.guzetem.app"
+  },
+  "developer": "EqualInformation"
+}

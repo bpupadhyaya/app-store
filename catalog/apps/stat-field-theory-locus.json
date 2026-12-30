@@ -1,0 +1,50 @@
+{
+  "slug": "stat-field-theory-locus",
+  "name": "Stat Field Theory: Locus",
+  "subtitle": "Gaussian fluctuations",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Domain walls and the lower critical dimension and scaling and universality: lessons, adaptive quizzes and a job-style path through the course.",
+  "longDescription": "Domain walls and the lower critical dimension, scaling and universality, exact lattice results and vortices are the heart of Stat Field Theory. You meet them in a clear order, each with its own lesson and checks.\n\nClassical view: the topics laid out as a course, lesson by lesson. Real-World view: a computational materials scientist working for a semiconductor materials startup needs the course material; your task draws on Gaussian fluctuations. Games view: short skill games such as Mean-Field Duel turn practice into play.\n\nAfter each quiz you see a complete explanation of every answer and a suggested next step, chosen from your results. Level: graduate.",
+  "tags": [
+    "stat field theory",
+    "gaussian fluctuations",
+    "scaling and universality",
+    "blocking",
+    "exact lattice results",
+    "continuous symmetry",
+    "vortices",
+    "blocking and fixed points and relevant",
+    "graduate university physics",
+    "university physics",
+    "mathematical physics",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons"
+  ],
+  "aliases": [
+    "stat field theory course",
+    "stat field theory for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bimegin.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#66df2e",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bimegin.app",
+    "appleId": "6853464978"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bimegin.app"
+  },
+  "developer": "EqualInformation"
+}

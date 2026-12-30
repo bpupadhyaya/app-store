@@ -1,0 +1,50 @@
+{
+  "slug": "logic-and-set-theory-locus",
+  "name": "Logic and Set Theory: Locus",
+  "subtitle": "Ordinals, cardinals, posets",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study ordinals and transfinite induction and recursion and posets and hasse diagrams with adaptive quizzes and full explanations.",
+  "longDescription": "The course runs from ordinals and transfinite induction and recursion through to ZF set theory as a first-order theory, with posets and hasse diagrams and predicate calculus with equality in between, one lesson per topic.\n\nClassical view: a syllabus-style path through the topics in order, with units, lessons and mastery marks. Real-World view: as a formal-verification engineer at a chip and embedded-software company, you put propositional calculus to work on a real brief. Games view: short skill games such as Truth Tiles turn practice into play.\n\nAfter each quiz you see a complete explanation of every answer and a suggested next step, chosen from your results. Level: undergraduate.",
+  "tags": [
+    "logic and set theory",
+    "ordinals",
+    "cardinals",
+    "posets",
+    "propositional calculus",
+    "soundness",
+    "predicate calculus with equality",
+    "completeness",
+    "posets and hasse diagrams",
+    "zf set theory as a first-order theory",
+    "undergraduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes"
+  ],
+  "aliases": [
+    "logic and set theory course",
+    "logic and set theory for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vuletan.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#7fc52f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vuletan.app",
+    "appleId": "6853454067"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vuletan.app"
+  },
+  "developer": "EqualInformation"
+}

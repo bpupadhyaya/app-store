@@ -1,0 +1,49 @@
+{
+  "slug": "gw-numerical-relativity-locus",
+  "name": "GW Numerical Relativity: Locus",
+  "subtitle": "Characteristic surfaces",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn characteristic surfaces, structure of the Einstein equations and diagnostic tools through lessons, adaptive quizzes and real-world tasks.",
+  "longDescription": "The course runs from characteristic surfaces through to binary black hole simulations, with structure of the Einstein equations and diagnostic tools in between, one lesson per topic.\n\nThree ways in. Classical is the textbook route through the units. Real-World gives you tasks as they arrive at work: as a numerical scheme reviewer at a scientific software team, you put characteristic surfaces to work on a real brief. Games: short skill games such as Light Cone Grid, which trains characteristics and domains of dependence, turn practice into play.\n\nAfter each quiz you see a complete explanation of every answer and a suggested next step, chosen from your results. Level: graduate.",
+  "tags": [
+    "gw numerical relativity",
+    "relativity and cosmology",
+    "characteristic surfaces",
+    "structure of the einstein equations",
+    "diagnostic tools",
+    "binary black hole simulations",
+    "graduate university physics",
+    "university physics",
+    "mathematical physics",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons",
+    "problem solving"
+  ],
+  "aliases": [
+    "gw numerical relativity course",
+    "gw numerical relativity for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nopigel.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#adcf3f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nopigel.app",
+    "appleId": "6853466731"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nopigel.app"
+  },
+  "developer": "EqualInformation"
+}

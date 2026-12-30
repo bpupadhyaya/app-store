@@ -1,0 +1,50 @@
+{
+  "slug": "analysis-ii-locus",
+  "name": "Analysis II: Locus",
+  "subtitle": "Uniform convergence, norms",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Learn uniform convergence, metric spaces, partial derivatives and inverse and implicit function theorems through lessons, adaptive quizzes and real-world tasks.",
+  "longDescription": "Here you study Analysis II step by step: uniform convergence, metric spaces, partial derivatives and inverse and implicit function theorems. Each idea is built from the one before it.\n\nClassical view: the topics laid out as a course, lesson by lesson. Real-World view: a numerical methods engineer working for a weather-modelling centre needs the course material; your task draws on uniform convergence. Games view: short skill games such as Sup-Norm Sprint, which trains estimating suprema of error functions, turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. Analysis II is pitched at undergraduate level.",
+  "tags": [
+    "analysis ii",
+    "uniform convergence",
+    "series of functions",
+    "metric spaces",
+    "norms",
+    "partial derivatives",
+    "norms, matrix norms and connectedness",
+    "higher derivatives",
+    "mean value inequality",
+    "inverse and implicit function theorems",
+    "undergraduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes"
+  ],
+  "aliases": [
+    "analysis ii course",
+    "analysis ii for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-pazirex.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#29cb5f",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.pazirex.app",
+    "appleId": "6853452892"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.pazirex.app"
+  },
+  "developer": "EqualInformation"
+}

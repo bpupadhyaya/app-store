@@ -1,0 +1,50 @@
+{
+  "slug": "cosmology-iii-locus",
+  "name": "Cosmology III: Locus",
+  "subtitle": "FLRW geometry, inflation",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "FLRW geometry, Boltzmann equation and Newtonian perturbation theory: lessons, adaptive quizzes and a job-style path through the course.",
+  "longDescription": "The course runs from FLRW geometry through to quantum initial conditions from inflation, with Boltzmann equation and Newtonian perturbation theory in between, one lesson per topic.\n\nClassical view: the topics laid out as a course, lesson by lesson. Real-World view: as a survey data analyst at a wide-field galaxy imaging consortium, you put FLRW geometry to work on a real brief. Games view: short skill games such as Redshift Runner turn practice into play.\n\nQuizzes adapt to what you get right and wrong, and every answer comes with a full explanation and a pointer to the next lesson. This course is at graduate level.",
+  "tags": [
+    "cosmology iii",
+    "relativity and cosmology",
+    "flrw geometry",
+    "dynamics of the expanding universe",
+    "thermal equilibrium",
+    "boltzmann equation",
+    "inflation",
+    "newtonian perturbation theory",
+    "gaussian random fields",
+    "relativistic perturbation theory",
+    "graduate astrophysics",
+    "astrophysics",
+    "astronomy and space",
+    "adaptive quizzes"
+  ],
+  "aliases": [
+    "cosmology iii course",
+    "cosmology iii for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-feraten.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#b43149",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.feraten.app",
+    "appleId": "6853466231"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.feraten.app"
+  },
+  "developer": "EqualInformation"
+}

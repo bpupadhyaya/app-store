@@ -1,0 +1,50 @@
+{
+  "slug": "complex-methods-locus",
+  "name": "Complex Methods: Locus",
+  "subtitle": "Harmonic functions, zeros",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study harmonic functions, multivalued functions, zeros and poles and inversion by contour integration with adaptive quizzes and full explanations.",
+  "longDescription": "Complex Methods brings together harmonic functions, multivalued functions, zeros and poles and inversion by contour integration. You work through each in order, from first definitions to the harder results.\n\nClassical view follows the usual course order, unit by unit. Real-World view: as a hydrodynamics engineer at a marine and civil engineering consultancy, you put harmonic functions to work on a real brief. Games view: short skill games such as Branch Walker turn practice into play.\n\nFrequent adaptive quizzes explain every answer in full and steer you to the topics you most need. Written for undergraduate learners.",
+  "tags": [
+    "complex methods",
+    "harmonic functions",
+    "conformal maps",
+    "multivalued functions",
+    "contour integrals",
+    "zeros",
+    "properties",
+    "inversion by contour integration",
+    "zeros and poles",
+    "undergraduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples"
+  ],
+  "aliases": [
+    "complex methods course",
+    "complex methods for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nirifu.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#c61e24",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nirifu.app",
+    "appleId": "6853453246"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nirifu.app"
+  },
+  "developer": "EqualInformation"
+}

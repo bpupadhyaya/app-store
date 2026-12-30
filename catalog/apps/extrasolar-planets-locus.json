@@ -1,0 +1,50 @@
+{
+  "slug": "extrasolar-planets-locus",
+  "name": "Extrasolar Planets: Locus",
+  "subtitle": "Radiative transfer, dynamics",
+  "categories": [
+    "astronomy",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Exoplanet census and detection methods and opacities and spectra: lessons, adaptive quizzes and a job-style path through the course.",
+  "longDescription": "The course runs from exoplanet census and detection methods through to planet types, with opacities and spectra and dynamics, clouds and hazes in hot atmospheres in between, one lesson per topic.\n\nClassical view: the topics laid out as a course, lesson by lesson. Real-World view: as a survey data analyst at a space-telescope science team, you put exoplanet census and detection methods to work on a real brief. Games view: short skill games such as Dip Detective, which trains transit signals, turn practice into play.\n\nQuizzes adapt to what you get right and wrong, and every answer comes with a full explanation and a pointer to the next lesson. This course is at graduate level.",
+  "tags": [
+    "extrasolar planets",
+    "astrophysics",
+    "exoplanet census and detection methods",
+    "characterising exoplanet atmospheres",
+    "radiative transfer",
+    "opacities and spectra",
+    "temperature structure",
+    "atmospheric chemistry",
+    "dynamics",
+    "models and retrieval",
+    "planetary interiors",
+    "planet types",
+    "graduate astrophysics",
+    "astronomy and space"
+  ],
+  "aliases": [
+    "extrasolar planets course",
+    "extrasolar planets for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-magozu.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#b92bb0",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.magozu.app",
+    "appleId": "6853461894"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.magozu.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "differential-equations-locus",
+  "name": "Differential Equations: Locus",
+  "subtitle": "Exponential growth",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study calculus tools for differential equations, equilibria and stability and step and impulse inputs with adaptive quizzes and full explanations.",
+  "longDescription": "Here you study Differential Equations step by step: calculus tools for differential equations, equilibria and stability, step and impulse inputs and transport and the wave equation. Each idea is built from the one before it.\n\nClassical view follows the usual course order, unit by unit. Real-World view: a reservoir and tank analyst working for a water utility needs the course material; your task draws on exponential growth. Games view: short skill games such as Tank Fill Race turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. Differential Equations is pitched at undergraduate level.",
+  "tags": [
+    "differential equations",
+    "exponential growth",
+    "separable and exact equations",
+    "equilibria and stability",
+    "complementary functions",
+    "oscillators",
+    "step and impulse inputs",
+    "ordinary and regular singular points",
+    "coupled first-order systems",
+    "transport and the wave equation",
+    "undergraduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes"
+  ],
+  "aliases": [
+    "differential equations course",
+    "differential equations for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gavakil.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#5ae41a",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gavakil.app",
+    "appleId": "6853451790"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gavakil.app"
+  },
+  "developer": "EqualInformation"
+}

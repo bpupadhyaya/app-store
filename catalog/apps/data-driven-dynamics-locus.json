@@ -1,0 +1,50 @@
+{
+  "slug": "data-driven-dynamics-locus",
+  "name": "Data Driven Dynamics: Locus",
+  "subtitle": "Flow maps, least squares",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn flow maps, dynamic mode decomposition, libraries and data assimilation through lessons, adaptive quizzes and real-world tasks.",
+  "longDescription": "What does a full course in Data Driven Dynamics cover? Flow maps, dynamic mode decomposition, libraries and data assimilation. Each topic is a lesson with worked examples, then practice.\n\nClassical view: the topics laid out as a course, lesson by lesson. Real-World view: you join an energy utility as a data engineer for a wind-turbine maintenance team and use flow maps to deliver the work. Games view: short skill games such as Snapshot Sort turn practice into play.\n\nFrequent adaptive quizzes explain every answer in full and steer you to the topics you most need. Written for graduate learners.",
+  "tags": [
+    "data driven dynamics",
+    "applied and computational analysis",
+    "flow maps",
+    "least squares",
+    "pca/pod",
+    "dynamic mode decomposition",
+    "koopman operator",
+    "libraries",
+    "training dynamical models in practice",
+    "bayesian state estimation",
+    "data assimilation",
+    "graduate mathematics",
+    "university mathematics",
+    "proof and problem solving"
+  ],
+  "aliases": [
+    "data driven dynamics course",
+    "data driven dynamics for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-loresar.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#4598c9",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.loresar.app",
+    "appleId": "6853460734"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.loresar.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "diophantine-analysis-locus",
+  "name": "Diophantine Analysis: Locus",
+  "subtitle": "Rational approximation",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study rational approximation, thue equations, transcendence and linear forms in logarithms with adaptive quizzes and full explanations.",
+  "longDescription": "What does a full course in Diophantine Analysis cover? Rational approximation, thue equations, transcendence and linear forms in logarithms. Each topic is a lesson with worked examples, then practice.\n\nClassical view follows the usual course order, unit by unit. Real-World view: you join an university group as a number-theory researcher and deliver the work. Games view: short skill games such as Convergent Climb, which trains pick the best rational approximation, turn practice into play.\n\nFrequent adaptive quizzes explain every answer in full and steer you to the topics you most need. Written for graduate learners.",
+  "tags": [
+    "diophantine analysis",
+    "number theory",
+    "rational approximation",
+    "thue equations",
+    "heights",
+    "transcendence",
+    "linear forms in logarithms",
+    "heights and weil height",
+    "graduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons"
+  ],
+  "aliases": [
+    "diophantine analysis course",
+    "diophantine analysis for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-merazel.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#5532ad",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.merazel.app",
+    "appleId": "6853464605"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.merazel.app"
+  },
+  "developer": "EqualInformation"
+}

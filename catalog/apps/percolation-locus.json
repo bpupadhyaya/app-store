@@ -1,0 +1,50 @@
+{
+  "slug": "percolation-locus",
+  "name": "Percolation: Locus",
+  "subtitle": "Bernoulli percolation, trees",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn Bernoulli percolation, uniqueness of the infinite cluster and longest increasing subsequences through lessons, adaptive quizzes and real-world tasks.",
+  "longDescription": "Learn Percolation through Bernoulli percolation, uniqueness of the infinite cluster, longest increasing subsequences and Brownian last passage percolation. Lessons are written out in full, with every step of the working shown.\n\nThree ways in. Classical is the textbook route through the units. Real-World gives you tasks as they arrive at work: you join an oil and gas services company as a porous-media analyst and use Bernoulli percolation to deliver the work. Games: short skill games such as Open or Closed, which trains percolation basics, turn practice into play.\n\nQuizzes adapt to what you get right and wrong, and every answer comes with a full explanation and a pointer to the next lesson. This course is at graduate level.",
+  "tags": [
+    "percolation",
+    "probability",
+    "bernoulli percolation",
+    "increasing events",
+    "uniqueness of the infinite cluster",
+    "planar percolation",
+    "trees",
+    "longest increasing subsequences",
+    "exponential last passage percolation",
+    "trees and branching processes",
+    "brownian last passage percolation",
+    "graduate mathematics",
+    "university mathematics",
+    "proof and problem solving"
+  ],
+  "aliases": [
+    "percolation course",
+    "percolation for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mirikun.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#3574d8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mirikun.app",
+    "appleId": "6853465358"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mirikun.app"
+  },
+  "developer": "EqualInformation"
+}

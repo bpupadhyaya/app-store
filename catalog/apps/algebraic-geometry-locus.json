@@ -1,0 +1,50 @@
+{
+  "slug": "algebraic-geometry-locus",
+  "name": "Algebraic Geometry: Locus",
+  "subtitle": "Affine varieties, dimension",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A undergraduate course in Algebraic Geometry, covering affine varieties, regular and rational maps and conics and plane cubics, with explained quizzes.",
+  "longDescription": "Learn Algebraic Geometry through affine varieties, regular and rational maps, conics and plane cubics and divisors and linear systems and maps to projective space. Lessons are written out in full, with every step of the working shown.\n\nClassical view: a syllabus-style path through the topics in order, with units, lessons and mastery marks. Real-World view: you join a security software company as a cryptography engineer and use dimension to deliver the work. Games view: short skill games such as Zero Hunter turn practice into play.\n\nQuizzes adapt to what you get right and wrong, and every answer comes with a full explanation and a pointer to the next lesson. This course is at undergraduate level.",
+  "tags": [
+    "algebraic geometry",
+    "affine varieties",
+    "irreducibility and components",
+    "regular and rational maps",
+    "dimension",
+    "conics",
+    "quadric surfaces",
+    "conics and plane cubics",
+    "algebraic curves",
+    "undergraduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples"
+  ],
+  "aliases": [
+    "algebraic geometry course",
+    "algebraic geometry for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gumuvur.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#df2427",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gumuvur.app",
+    "appleId": "6853454511"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gumuvur.app"
+  },
+  "developer": "EqualInformation"
+}

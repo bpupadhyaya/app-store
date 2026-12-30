@@ -1,0 +1,50 @@
+{
+  "slug": "statistics-locus",
+  "name": "Statistics: Locus",
+  "subtitle": "Sufficiency, using sufficiency",
+  "categories": [
+    "statistics-data",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Estimators and how to judge them, using sufficiency and Bayesian inference: lessons, adaptive quizzes and a job-style path through the course.",
+  "longDescription": "Estimators and how to judge them, using sufficiency, Bayesian inference and testing a whole distribution are the heart of Statistics. You meet them in a clear order, each with its own lesson and checks.\n\nClassical view: the topics laid out as a course, lesson by lesson. Real-World view: a survey analyst working for a public statistics office needs the course material; your task draws on estimators and how to judge them. Games view: short skill games such as Bias or Not, which trains recognise unbiased estimators, turn practice into play.\n\nAfter each quiz you see a complete explanation of every answer and a suggested next step, chosen from your results. Level: undergraduate.",
+  "tags": [
+    "statistics",
+    "estimators and how to judge them",
+    "sufficiency",
+    "using sufficiency",
+    "maximum likelihood",
+    "confidence intervals",
+    "bayesian inference",
+    "testing a hypothesis",
+    "testing a whole distribution",
+    "undergraduate statistics",
+    "data analysis",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons"
+  ],
+  "aliases": [
+    "statistics course",
+    "statistics for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vogitul.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#d74136",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vogitul.app",
+    "appleId": "6853453384"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vogitul.app"
+  },
+  "developer": "EqualInformation"
+}

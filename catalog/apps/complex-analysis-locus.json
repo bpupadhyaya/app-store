@@ -1,0 +1,50 @@
+{
+  "slug": "complex-analysis-locus",
+  "name": "Complex Analysis: Locus",
+  "subtitle": "Power series",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study complex plane and differentiability and conformal maps and Mobius transformations with adaptive quizzes and full explanations.",
+  "longDescription": "Complex plane and differentiability, conformal maps and Mobius transformations, consequences of the integral formula and argument principle are the heart of Complex Analysis. You meet them in a clear order, each with its own lesson and checks.\n\nClassical view: a syllabus-style path through the topics in order, with units, lessons and mastery marks. Real-World view: a signal-processing analyst working for an audio and sensor electronics firm needs the course material; your task draws on complex plane and differentiability. Games view: short skill games such as Conjugate Quest, which trains cauchy-Riemann fluency, turn practice into play.\n\nQuizzes adapt to what you get right and wrong, and every answer comes with a full explanation and a pointer to the next lesson. This course is at undergraduate level.",
+  "tags": [
+    "complex analysis",
+    "complex plane and differentiability",
+    "power series",
+    "contour integrals",
+    "consequences of the integral formula",
+    "isolated singularities",
+    "argument principle",
+    "power series, exponential and logarithm",
+    "undergraduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons"
+  ],
+  "aliases": [
+    "complex analysis course",
+    "complex analysis for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bisufor.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#6b2db7",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bisufor.app",
+    "appleId": "6853453054"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bisufor.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "intersection-theory-locus",
+  "name": "Intersection Theory: Locus",
+  "subtitle": "Motivation, cycles, divisors",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Motivation, proper pushforward, enumerative applications and extensions: lessons, adaptive quizzes and a job-style path through the course.",
+  "longDescription": "Learn Intersection Theory through motivation, proper pushforward, enumerative applications and extensions. Lessons are written out in full, with every step of the working shown.\n\nClassical view: the topics laid out as a course, lesson by lesson. Real-World view: you join a computer-aided design software firm as a curve-intersection analyst and use motivation to deliver the work. Games view: short skill games such as Cross-Count, which trains bezout counting, turn practice into play.\n\nAfter each quiz you see a complete explanation of every answer and a suggested next step, chosen from your results. Level: graduate.",
+  "tags": [
+    "intersection theory",
+    "algebraic geometry",
+    "motivation",
+    "cycles",
+    "proper pushforward",
+    "divisors",
+    "vector bundles",
+    "enumerative applications",
+    "degeneracy loci",
+    "extensions",
+    "graduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes"
+  ],
+  "aliases": [
+    "intersection theory course",
+    "intersection theory for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-gavolox.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#c93abf",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.gavolox.app",
+    "appleId": "6853459829"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.gavolox.app"
+  },
+  "developer": "EqualInformation"
+}

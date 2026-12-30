@@ -1,0 +1,50 @@
+{
+  "slug": "elliptic-pdes-locus",
+  "name": "Elliptic PDEs: Locus",
+  "subtitle": "Harmonic functions",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate course in Elliptic PDEs, covering harmonic functions and hölder spaces and the Newtonian potential, with explained quizzes.",
+  "longDescription": "Here you study Elliptic PDEs step by step: harmonic functions, hölder spaces and the Newtonian potential, barriers and regular boundary points and harnack inequality and Hölder continuity. Each idea is built from the one before it.\n\nClassical view follows the usual course order, unit by unit. Real-World view: a thermal analyst working for an electronics manufacturer needs the course material; your task draws on maximum principles. Games view: short skill games such as Mean Value Duel, which trains mean value property, turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. Elliptic PDEs is pitched at graduate level.",
+  "tags": [
+    "elliptic pdes",
+    "analysis and pdes",
+    "harmonic functions",
+    "maximum principles",
+    "schauder estimates",
+    "barriers and regular boundary points",
+    "local boundedness",
+    "harnack inequality and hölder continuity",
+    "graduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons"
+  ],
+  "aliases": [
+    "elliptic pdes course",
+    "elliptic pdes for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-ferule.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#c227c8",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.ferule.app",
+    "appleId": "6853460330"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.ferule.app"
+  },
+  "developer": "EqualInformation"
+}

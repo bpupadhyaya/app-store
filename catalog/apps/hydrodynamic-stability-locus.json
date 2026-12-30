@@ -1,0 +1,50 @@
+{
+  "slug": "hydrodynamic-stability-locus",
+  "name": "Hydrodynamic Stability: Locus",
+  "subtitle": "What stability means",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study what stability means, inviscid theory, rotating flows and weakly nonlinear theory with adaptive quizzes and full explanations.",
+  "longDescription": "Here you study Hydrodynamic Stability step by step: what stability means, inviscid theory, rotating flows and weakly nonlinear theory. Each idea is built from the one before it.\n\nClassical view follows the usual course order, unit by unit. Real-World view: a wing transition analyst working for an aircraft design office needs the course material; your task draws on normal modes. Games view: short skill games such as Growth or Decay turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. Hydrodynamic Stability is pitched at graduate level.",
+  "tags": [
+    "hydrodynamic stability",
+    "continuum mechanics",
+    "what stability means",
+    "interfacial instabilities",
+    "normal modes",
+    "inviscid theory",
+    "exactly solvable shear layers",
+    "viscous theory",
+    "thermal convection",
+    "rotating flows",
+    "temporal and spatial growth",
+    "non-normality and transient growth",
+    "weakly nonlinear theory",
+    "graduate university physics"
+  ],
+  "aliases": [
+    "hydrodynamic stability course",
+    "hydrodynamic stability for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-degomam.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#dd8526",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.degomam.app",
+    "appleId": "6853463573"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.degomam.app"
+  },
+  "developer": "EqualInformation"
+}

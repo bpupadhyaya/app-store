@@ -1,0 +1,50 @@
+{
+  "slug": "ising-model-locus",
+  "name": "Ising Model: Locus",
+  "subtitle": "Gibbs measures, limit laws",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn Gibbs measures, limit laws, random currents and the switching lemma and planar critical Ising through lessons, adaptive quizzes and real-world tasks.",
+  "longDescription": "Gibbs measures, limit laws, random currents and the switching lemma and planar critical Ising are the heart of Ising Model. You meet them in a clear order, each with its own lesson and checks.\n\nThree ways in. Classical is the textbook route through the units. Real-World gives you tasks as they arrive at work: a materials-simulation analyst working for a magnetic-materials research lab needs the course material; your task draws on phase diagram on the integer lattice. Games: short skill games such as Spin Ledger, which trains computing partition functions, turn practice into play.\n\nQuizzes adapt to what you get right and wrong, and every answer comes with a full explanation and a pointer to the next lesson. This course is at graduate level.",
+  "tags": [
+    "ising model",
+    "probability",
+    "gibbs measures",
+    "free energy and the transition",
+    "limit laws",
+    "bernoulli percolation",
+    "random currents and the switching lemma",
+    "phase diagram on the integer lattice",
+    "duality and sharpness and continuity",
+    "planar critical ising",
+    "graduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes"
+  ],
+  "aliases": [
+    "ising model course",
+    "ising model for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-zuborun.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#e41fd1",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.zuborun.app",
+    "appleId": "6853465275"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.zuborun.app"
+  },
+  "developer": "EqualInformation"
+}

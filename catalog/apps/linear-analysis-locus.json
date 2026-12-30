@@ -1,0 +1,50 @@
+{
+  "slug": "linear-analysis-locus",
+  "name": "Linear Analysis: Locus",
+  "subtitle": "Normed and Banach spaces",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "Study normed and Banach spaces, normality, orthonormal systems and bounded operators on Hilbert space with adaptive quizzes and full explanations.",
+  "longDescription": "Normed and Banach spaces, normality, orthonormal systems and bounded operators on Hilbert space are the heart of Linear Analysis. You meet them in a clear order, each with its own lesson and checks.\n\nClassical view follows the usual course order, unit by unit. Real-World view: a numerical methods engineer working for an engineering software vendor needs the course material; your task draws on normed and Banach spaces. Games view: short skill games such as Norm Balls, which trains norms and unit balls, turn practice into play.\n\nAfter each quiz you see a complete explanation of every answer and a suggested next step, chosen from your results. Level: undergraduate.",
+  "tags": [
+    "linear analysis",
+    "normed and banach spaces",
+    "normality",
+    "spaces of continuous functions",
+    "inner product spaces",
+    "orthonormal systems",
+    "duality",
+    "bounded operators on hilbert space",
+    "undergraduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons"
+  ],
+  "aliases": [
+    "linear analysis course",
+    "linear analysis for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nezudex.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#74d21c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.nezudex.app",
+    "appleId": "6853454269"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.nezudex.app"
+  },
+  "developer": "EqualInformation"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "advanced-qft-locus",
+  "name": "Advanced QFT: Locus",
+  "subtitle": "Gauge fixing, BRST symmetry",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate course in Advanced QFT, covering path integrals and generating functionals, BRST symmetry and non-abelian gauge theory, with explained quizzes.",
+  "longDescription": "Advanced QFT brings together path integrals and generating functionals, BRST symmetry, non-abelian gauge theory and effective field theory. You work through each in order, from first definitions to the harder results.\n\nClassical view: a syllabus-style path through the topics in order, with units, lessons and mastery marks. Real-World view: as a simulation physicist at a lattice and Monte Carlo group, you put path integrals and generating functionals to work on a real brief. Games view: short skill games such as Pairing Rush, which trains wick pairings and moments, turn practice into play.\n\nShort adaptive quizzes give a full explanation after every answer, then point you to what to study next. Advanced QFT is pitched at graduate level.",
+  "tags": [
+    "advanced qft",
+    "gauge fixing",
+    "brst symmetry",
+    "power counting",
+    "quantum electrodynamics at one loop",
+    "non-abelian gauge theory",
+    "effective field theory",
+    "graduate university physics",
+    "university physics",
+    "mathematical physics",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons",
+    "problem solving"
+  ],
+  "aliases": [
+    "advanced qft course",
+    "advanced qft for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-guzugox.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#1d62d1",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.guzugox.app",
+    "appleId": "6853465083"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.guzugox.app"
+  },
+  "developer": "EqualInformation"
+}

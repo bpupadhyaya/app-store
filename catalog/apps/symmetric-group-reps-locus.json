@@ -1,0 +1,50 @@
+{
+  "slug": "symmetric-group-reps-locus",
+  "name": "Symmetric Group Reps: Locus",
+  "subtitle": "Characters, young diagrams",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Study characters, specht modules, counting standard tableaux I and kostka numbers with adaptive quizzes and full explanations.",
+  "longDescription": "Characters, specht modules, counting standard tableaux I and kostka numbers are the heart of Symmetric Group Reps. You meet them in a clear order, each with its own lesson and checks.\n\nClassical view: a syllabus-style path through the topics in order, with units, lessons and mastery marks. Real-World view: a key-shuffle auditor working for a cryptography lab needs the course material; your task draws on characters. Games view: short skill games such as Cycle Sorter, which trains cycle types and class sizes, turn practice into play.\n\nQuizzes adapt to what you get right and wrong, and every answer comes with a full explanation and a pointer to the next lesson. This course is at graduate level.",
+  "tags": [
+    "symmetric group reps",
+    "algebra",
+    "characters",
+    "young diagrams",
+    "specht modules",
+    "parametrisation of the irreducibles",
+    "counting standard tableaux i",
+    "counting standard tableaux ii",
+    "kostka numbers",
+    "graduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples"
+  ],
+  "aliases": [
+    "symmetric group reps course",
+    "symmetric group reps for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-vegalu.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#b95327",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.vegalu.app",
+    "appleId": "6853459111"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.vegalu.app"
+  },
+  "developer": "EqualInformation"
+}

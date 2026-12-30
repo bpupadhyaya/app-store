@@ -1,0 +1,50 @@
+{
+  "slug": "lab-demonstrations-locus",
+  "name": "Lab Demonstrations: Locus",
+  "subtitle": "Shear instabilities, vortices",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn surface gravity and capillary waves, shear instabilities, jets and transition and gravity currents through lessons, adaptive quizzes and real-world tasks.",
+  "longDescription": "Surface gravity and capillary waves, shear instabilities, jets and transition, gravity currents and low Reynolds number are the heart of Lab Demonstrations. You meet them in a clear order, each with its own lesson and checks.\n\nClassical view: the topics laid out as a course, lesson by lesson. Real-World view: an experimental fluid dynamicist working for an university research laboratory needs the course material; you supply it. Games view: short skill games such as Scale the Model, which trains choosing dimensionless groups to match, turn practice into play.\n\nAfter each quiz you see a complete explanation of every answer and a suggested next step, chosen from your results. Level: graduate.",
+  "tags": [
+    "lab demonstrations",
+    "continuum mechanics",
+    "surface gravity and capillary waves",
+    "internal waves and inertial waves",
+    "shear instabilities",
+    "thermal convection",
+    "gravity currents",
+    "vortices",
+    "low reynolds number",
+    "shear instabilities, jets and transition",
+    "graduate university physics",
+    "university physics",
+    "mathematical physics",
+    "adaptive quizzes"
+  ],
+  "aliases": [
+    "lab demonstrations course",
+    "lab demonstrations for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-dapanir.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#c22dbf",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.dapanir.app",
+    "appleId": "6853463185"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.dapanir.app"
+  },
+  "developer": "EqualInformation"
+}

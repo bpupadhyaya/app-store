@@ -1,0 +1,50 @@
+{
+  "slug": "spectra-and-algorithms-locus",
+  "name": "Spectra and Algorithms: Locus",
+  "subtitle": "Spectrum, finite sections",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Learn spectrum and resolvent and the classification of spectra and finite sections through lessons, adaptive quizzes and real-world tasks.",
+  "longDescription": "Spectra and Algorithms brings together spectrum and resolvent and the classification of spectra, finite sections, towers of algorithms and impossibility results and applications. You work through each in order, from first definitions to the harder results.\n\nClassical view: the topics laid out as a course, lesson by lesson. Real-World view: as a numerical analyst at a materials research institute, you put spectrum and resolvent and the classification of spectra to work on a real brief. Games view: short skill games such as Disc or Circle turn practice into play.\n\nFrequent adaptive quizzes explain every answer in full and steer you to the topics you most need. Written for graduate learners.",
+  "tags": [
+    "spectra and algorithms",
+    "applied and computational analysis",
+    "spectrum",
+    "compact self-adjoint operators",
+    "finite sections",
+    "injection modulus",
+    "rectangular truncations",
+    "validated computation",
+    "applications",
+    "graduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples"
+  ],
+  "aliases": [
+    "spectra and algorithms course",
+    "spectra and algorithms for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-lamigol.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#2bb93c",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.lamigol.app",
+    "appleId": "6853460843"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.lamigol.app"
+  },
+  "developer": "EqualInformation"
+}

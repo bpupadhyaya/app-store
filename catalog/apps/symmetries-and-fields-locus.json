@@ -1,0 +1,50 @@
+{
+  "slug": "symmetries-and-fields-locus",
+  "name": "Symmetries and Fields: Locus",
+  "subtitle": "Matrix Lie groups",
+  "categories": [
+    "physics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "Matrix Lie groups and its Lie algebra and spinor representations: lessons, adaptive quizzes and a job-style path through the course.",
+  "longDescription": "Learn Symmetries and Fields through matrix Lie groups, its Lie algebra and spinor representations, compact simple Lie algebras and gauge theory II. Lessons are written out in full, with every step of the working shown.\n\nClassical view: the topics laid out as a course, lesson by lesson. Real-World view: you join a particle-physics collaboration as a detector-simulation physicist and use hadron multiplets to deliver the work. Games view: short skill games such as Exponential Forge turn practice into play.\n\nAfter each quiz you see a complete explanation of every answer and a suggested next step, chosen from your results. Level: graduate.",
+  "tags": [
+    "symmetries and fields",
+    "matrix lie groups",
+    "representations",
+    "rotations and spin",
+    "little groups",
+    "compact simple lie algebras",
+    "hadron multiplets",
+    "gauge theory i",
+    "gauge theory ii",
+    "graduate university physics",
+    "university physics",
+    "mathematical physics",
+    "adaptive quizzes",
+    "worked examples"
+  ],
+  "aliases": [
+    "symmetries and fields course",
+    "symmetries and fields for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tolinol.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#b7dd2b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.tolinol.app",
+    "appleId": "6853464961"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.tolinol.app"
+  },
+  "developer": "EqualInformation"
+}

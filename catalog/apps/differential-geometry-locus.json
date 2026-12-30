@@ -1,0 +1,47 @@
+{
+  "slug": "differential-geometry-locus",
+  "name": "Differential Geometry: Locus",
+  "subtitle": "Regular values",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "undergraduate",
+  "shortDescription": "A undergraduate course in Differential Geometry, covering smooth manifolds in Euclidean space and regular values, with explained quizzes.",
+  "longDescription": "Smooth manifolds in Euclidean space, regular values, parallel transport and geodesics on surfaces and constant curvature and hyperbolic geometry are the heart of Differential Geometry. You meet them in a clear order, each with its own lesson and checks.\n\nClassical view: a syllabus-style path through the topics in order, with units, lessons and mastery marks. Real-World view: a rail alignment engineer working for a national railway planner needs the course material; you supply it. Games view: short skill games such as Chart Weaver, which trains charts and tangent spaces, turn practice into play.\n\nQuizzes adapt to what you get right and wrong, and every answer comes with a full explanation and a pointer to the next lesson. This course is at undergraduate level.",
+  "tags": [
+    "differential geometry",
+    "smooth manifolds in euclidean space",
+    "regular values",
+    "global theory of curves",
+    "undergraduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples",
+    "interactive lessons",
+    "problem solving"
+  ],
+  "aliases": [
+    "differential geometry course",
+    "differential geometry for undergraduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-mamitan.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#dd6f2b",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.mamitan.app",
+    "appleId": "6853454546"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.mamitan.app"
+  },
+  "developer": "EqualInformation"
+}

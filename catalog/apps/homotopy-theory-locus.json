@@ -1,0 +1,50 @@
+{
+  "slug": "homotopy-theory-locus",
+  "name": "Homotopy Theory: Locus",
+  "subtitle": "Homotopy groups, CW complexes",
+  "categories": [
+    "mathematics",
+    "education"
+  ],
+  "level": "graduate",
+  "shortDescription": "A graduate course in Homotopy Theory, covering homotopy groups, fibre bundles, multiplicative structure and applications, with explained quizzes.",
+  "longDescription": "The course runs from homotopy groups through to applications, with fibre bundles and multiplicative structure in between, one lesson per topic.\n\nClassical view: a syllabus-style path through the topics in order, with units, lessons and mastery marks. Real-World view: as a topological data analyst at a data science consultancy, you put homotopy groups to work on a real brief. Games view: short skill games such as Loop Lasso, which trains homotopy groups and basepoints, turn practice into play.\n\nAfter each quiz you see a complete explanation of every answer and a suggested next step, chosen from your results. Level: graduate.",
+  "tags": [
+    "homotopy theory",
+    "differential geometry and topology",
+    "homotopy groups",
+    "cw complexes",
+    "fibre bundles",
+    "spectral sequences",
+    "multiplicative structure",
+    "serre classes",
+    "applications",
+    "graduate mathematics",
+    "university mathematics",
+    "proof and problem solving",
+    "adaptive quizzes",
+    "worked examples"
+  ],
+  "aliases": [
+    "homotopy theory course",
+    "homotopy theory for graduate students"
+  ],
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-bamuler.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "accent": "#2dc6e1",
+  "placeholder": true,
+  "ios": {
+    "status": "soon",
+    "bundleId": "com.equalinformation.bamuler.app",
+    "appleId": "6853464087"
+  },
+  "android": {
+    "status": "soon",
+    "package": "com.equalinformation.bamuler.app"
+  },
+  "developer": "EqualInformation"
+}
