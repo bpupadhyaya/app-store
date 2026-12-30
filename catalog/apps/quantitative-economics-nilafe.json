@@ -1,0 +1,43 @@
+{
+  "slug": "quantitative-economics-nilafe",
+  "name": "Quantitative Economics: Agora",
+  "subtitle": "Economics course, advanced",
+  "categories": [
+    "statistics-data",
+    "economics"
+  ],
+  "tags": [
+    "economics",
+    "university",
+    "course",
+    "adaptive",
+    "study"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Quantitative Economics: a university-level economics course with lessons, practice questions and worked explanations. Coming soon.",
+  "longDescription": "Quantitative Economics is a university-level course in economics, designed as a personal, adaptive tutor.\n\n### What is planned\n- Lessons and practice questions in two views, Classical and Real-World, plus short Games that build skills.\n- Worked explanations after every answer, and a course map showing what to study before and after.\n- Free core with an optional monthly Plus subscription (cancel any time).\n\nThis app is in development and not yet available to download. Not affiliated with any university, publisher or exam body.",
+  "whatsNew": "Coming soon.",
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-nilafe.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "version": "1.0.0",
+  "icon": "assets/apps/quantitative-economics-nilafe/icon-512.png",
+  "accent": "#47b297",
+  "ios": {
+    "status": "soon",
+    "url": "",
+    "bundleId": "com.equalinformation.nilafe.app"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.nilafe.app"
+  },
+  "related": [
+    "introductory-economics-bosofer",
+    "macroeconomics-safazol"
+  ]
+}

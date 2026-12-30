@@ -1,0 +1,43 @@
+{
+  "slug": "wittgenstein-tubenix",
+  "name": "Wittgenstein: Agora",
+  "subtitle": "Philosophy course, advanced",
+  "categories": [
+    "history-humanities",
+    "education"
+  ],
+  "tags": [
+    "philosophy",
+    "university",
+    "course",
+    "adaptive",
+    "study"
+  ],
+  "developer": "EqualInformation",
+  "shortDescription": "Wittgenstein: a university-level philosophy course with lessons, practice questions and worked explanations. Coming soon.",
+  "longDescription": "Wittgenstein is a university-level course in philosophy, designed as a personal, adaptive tutor.\n\n### What is planned\n- Lessons and practice questions in two views, Classical and Real-World, plus short Games that build skills.\n- Worked explanations after every answer, and a course map showing what to study before and after.\n- Free core with an optional monthly Plus subscription (cancel any time).\n\nThis app is in development and not yet available to download. Not affiliated with any university, publisher or exam body.",
+  "whatsNew": "Coming soon.",
+  "price": "Free",
+  "monetization": "Free core with an optional monthly Plus subscription",
+  "ageRating": "4+",
+  "privacyUrl": "https://equalinformation.com/privacy-tubenix.html",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "version": "1.0.0",
+  "icon": "assets/apps/wittgenstein-tubenix/icon-512.png",
+  "accent": "#6247b2",
+  "ios": {
+    "status": "soon",
+    "url": "",
+    "bundleId": "com.equalinformation.tubenix.app"
+  },
+  "android": {
+    "status": "soon",
+    "url": "",
+    "package": "com.equalinformation.tubenix.app"
+  },
+  "related": [
+    "practical-ethics-subufar",
+    "theaetetus-and-sophist-nodedel"
+  ]
+}
