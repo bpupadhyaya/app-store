@@ -25,8 +25,8 @@
   "price": "Free",
   "monetization": "Free with ads, optional monthly ad-free",
   "ageRating": "4+",
-  "releasedAt": "2026-10-21",
-  "updatedAt": "2026-11-12",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "icon": "assets/apps/chess-deluxe/icon-512.png",
   "privacyUrl": "https://equalinformation.com/privacy-chessdeluxe.html",
   "supportUrl": "https://equalinformation.com/app-support-chessdeluxe.html",
@@ -63,9 +63,9 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "appleId": "",
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/kingside-chess-coach/id6823564144",
+    "appleId": "6823564144",
     "bundleId": "com.equalinformation.chessdeluxe.app"
   },
   "android": {

@@ -25,8 +25,8 @@
   "ageRating": "4+",
   "privacyUrl": "https://equalinformation.com/world-heritage-games-site/privacy/",
   "supportUrl": "https://equalinformation.com/world-heritage-games-site/support/",
-  "releasedAt": "2026-10-12",
-  "updatedAt": "2026-11-17",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "version": "1.1.0",
   "icon": "assets/apps/string-music-of-the-world/icon-512.webp",
   "hero": "assets/apps/string-music-of-the-world/hero.webp",
@@ -53,9 +53,10 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "bundleId": "com.equalinformation.whg.stringmusicoftheworld"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/string-music-of-the-world/id6822154672",
+    "bundleId": "com.equalinformation.whg.stringmusicoftheworld",
+    "appleId": "6822154672"
   },
   "android": {
     "status": "live",

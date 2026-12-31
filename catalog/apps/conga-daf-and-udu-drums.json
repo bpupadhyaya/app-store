@@ -28,8 +28,8 @@
   "ageRating": "4+",
   "privacyUrl": "https://equalinformation.com/world-heritage-games-site/privacy/",
   "supportUrl": "https://equalinformation.com/world-heritage-games-site/support/",
-  "releasedAt": "2026-10-30",
-  "updatedAt": "2026-11-17",
+  "releasedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
   "version": "1.1.0",
   "icon": "assets/apps/conga-daf-and-udu-drums/icon-512.webp",
   "hero": "assets/apps/conga-daf-and-udu-drums/hero.webp",
@@ -56,9 +56,10 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "bundleId": "com.equalinformation.whg.congadafandududrums"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/conga-daf-udu-drums/id6829061973",
+    "bundleId": "com.equalinformation.whg.congadafandududrums",
+    "appleId": "6829061973"
   },
   "android": {
     "status": "soon",

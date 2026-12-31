@@ -28,8 +28,8 @@
   "ageRating": "4+",
   "privacyUrl": "https://equalinformation.com/world-heritage-games-site/privacy/",
   "supportUrl": "https://equalinformation.com/world-heritage-games-site/support/",
-  "releasedAt": "2026-10-30",
-  "updatedAt": "2026-11-17",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "version": "1.1.0",
   "icon": "assets/apps/saris-and-shawls-of-the-world/icon-512.webp",
   "hero": "assets/apps/saris-and-shawls-of-the-world/hero.webp",
@@ -56,9 +56,10 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "bundleId": "com.equalinformation.whg.sarisandshawlsoftheworld"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/saris-shawls-of-the-world/id6829067452",
+    "bundleId": "com.equalinformation.whg.sarisandshawlsoftheworld",
+    "appleId": "6829067452"
   },
   "android": {
     "status": "live",

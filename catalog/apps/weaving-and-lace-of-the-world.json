@@ -26,8 +26,8 @@
   "ageRating": "4+",
   "privacyUrl": "https://equalinformation.com/world-heritage-games-site/privacy/",
   "supportUrl": "https://equalinformation.com/world-heritage-games-site/support/",
-  "releasedAt": "2026-10-30",
-  "updatedAt": "2026-11-17",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "version": "1.1.0",
   "icon": "assets/apps/weaving-and-lace-of-the-world/icon-512.webp",
   "hero": "assets/apps/weaving-and-lace-of-the-world/hero.webp",
@@ -54,9 +54,10 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "bundleId": "com.equalinformation.whg.weavingandlaceoftheworld"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/weaving-lace-of-the-world/id6829066983",
+    "bundleId": "com.equalinformation.whg.weavingandlaceoftheworld",
+    "appleId": "6829066983"
   },
   "android": {
     "status": "live",

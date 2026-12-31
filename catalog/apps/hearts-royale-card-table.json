@@ -31,8 +31,8 @@
   "ageRating": "4+",
   "privacyUrl": "https://bpupadhyaya.github.io/privacy-heartsdeluxe.html",
   "supportUrl": "https://bpupadhyaya.github.io/app-support-heartsdeluxe.html",
-  "releasedAt": "2026-10-30",
-  "updatedAt": "2026-11-17",
+  "releasedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "version": "1.0.1",
   "icon": "assets/apps/hearts-royale-card-table/icon-512.webp",
   "hero": "assets/apps/hearts-royale-card-table/hero.webp",
@@ -59,9 +59,10 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "bundleId": "com.equalinformation.heartsdeluxe.app"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/hearts-royale-card-table/id6829063822",
+    "bundleId": "com.equalinformation.heartsdeluxe.app",
+    "appleId": "6829063822"
   },
   "android": {
     "status": "live",
