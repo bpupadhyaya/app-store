@@ -29,8 +29,8 @@
   "ageRating": "4+",
   "privacyUrl": "https://equalinformation.com/privacy-course-weld-thermal-cutting.html",
   "supportUrl": "https://equalinformation.com/app-support-course-weld-thermal-cutting.html",
-  "releasedAt": "2026-12-06",
-  "updatedAt": "2026-12-26",
+  "releasedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
   "version": "1.0.0",
   "icon": "assets/apps/thermal-cutting-dovwick/icon-512.webp",
   "hero": "assets/apps/thermal-cutting-dovwick/hero.webp",
@@ -57,9 +57,10 @@
     }
   ],
   "ios": {
-    "status": "soon",
-    "url": "",
-    "bundleId": "com.equalinformation.course-weld-thermal-cutting.app"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/thermal-cutting-dovwick/id6843819698",
+    "bundleId": "com.equalinformation.course-weld-thermal-cutting.app",
+    "appleId": "6843819698"
   },
   "android": {
     "status": "soon",

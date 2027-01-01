@@ -26,8 +26,8 @@
   "ageRating": "4+",
   "privacyUrl": "https://equalinformation.com/privacy-bimixa.html",
   "supportUrl": "https://equalinformation.com/app-support-bimixa.html",
-  "releasedAt": "2026-12-12",
-  "updatedAt": "2026-12-26",
+  "releasedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
   "version": "1.0",
   "icon": "assets/apps/theoretical-physics-1-bimixa/icon-512.webp",
   "hero": "assets/apps/theoretical-physics-1-bimixa/hero.webp",
@@ -54,9 +54,10 @@
     }
   ],
   "ios": {
-    "status": "review",
-    "url": "",
-    "bundleId": "com.equalinformation.bimixa.app"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/theoretical-physics-1-bimixa/id6846579014",
+    "bundleId": "com.equalinformation.bimixa.app",
+    "appleId": "6846579014"
   },
   "android": {
     "status": "soon",
