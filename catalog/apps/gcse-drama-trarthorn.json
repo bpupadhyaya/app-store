@@ -29,8 +29,8 @@
   "ageRating": "4+",
   "privacyUrl": "https://equalinformation.com/privacy-trarthorn.html",
   "supportUrl": "https://equalinformation.com/support-trarthorn.html",
-  "releasedAt": "2026-12-12",
-  "updatedAt": "2026-12-26",
+  "releasedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
   "version": "1.0",
   "icon": "assets/apps/gcse-drama-trarthorn/icon-512.webp",
   "hero": "assets/apps/gcse-drama-trarthorn/hero.webp",
@@ -57,9 +57,10 @@
     }
   ],
   "ios": {
-    "status": "soon",
-    "url": "",
-    "bundleId": "com.equalinformation.trarthorn.app"
+    "status": "live",
+    "url": "https://apps.apple.com/us/app/gcse-drama-trarthorn/id6846539558",
+    "bundleId": "com.equalinformation.trarthorn.app",
+    "appleId": "6846539558"
   },
   "android": {
     "status": "soon",
