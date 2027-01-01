@@ -30,14 +30,15 @@
   "monetization": "Free core with an optional monthly Plus subscription",
   "ageRating": "4+",
   "privacyUrl": "https://equalinformation.com/privacy-vipegim.html",
-  "releasedAt": "2026-12-26",
-  "updatedAt": "2026-12-26",
+  "releasedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "accent": "#31ce30",
   "placeholder": true,
   "ios": {
-    "status": "soon",
+    "status": "live",
     "bundleId": "com.equalinformation.vipegim.app",
-    "appleId": "6852508652"
+    "appleId": "6852508652",
+    "url": "https://apps.apple.com/us/app/reactor-physics-prism/id6852508652"
   },
   "android": {
     "status": "soon",
